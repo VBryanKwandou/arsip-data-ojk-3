@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <title>Pundiku - Laporan Keuangan</title>
+    <meta charset="utf-8">
+    <meta name="googlebot" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="https://pundiku.net/images/logo/logo-small.png" />
+    <link rel="icon" href="https://pundiku.net/images/logo/logo-small.png" type="image/x-icon">
+    <meta name="csrf-token" content="KVPQz3ze6Yr4XWHBEvIWpTjWZC3wgJ0wZUNYOjpM"> 
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Pundiku" />
+    <meta name="twitter:title" property="og:title" content="Pundiku - Laporan Keuangan" />
+    <meta name="keywords" content="Pundiku pinjaman online, peer to peer lending, pinjaman online, pinjaman online terdaftar ojk, pinjaman online bali, pinjaman online indonesia, pinjaman online bunga rendah, pinjaman tanpa jaminan, pinjam cepat cair, pendanaan online, investasi online, pinjaman online berijin ojk, investasi cepat untung" />
+    <meta property="og:title" content="Pundiku - Laporan Keuangan" />
+    <meta name="og:keywords" content="Pundiku pinjaman online, peer to peer lending, pinjaman online, pinjaman online terdaftar ojk, pinjaman online bali, pinjaman online indonesia, pinjaman online bunga rendah, pinjaman tanpa jaminan, pinjam cepat cair, pendanaan online, investasi online, pinjaman online berijin ojk" />
+    <meta property="og:description" content="Pundiku adalah Fintech Company dengan kantor pusat di Bali. Pundiku dalam bisnisnya dengan sistem peer to peer lending, menghubungkan pendana dengan peminjam, dimana para peminjam adalah pelaku UMKM." />
+    <meta name="description" content="Pundiku adalah Fintech Company dengan kantor pusat di Bali. Pundiku dalam bisnisnya dengan sistem peer to peer lending, menghubungkan pendana dengan peminjam, dimana para peminjam adalah pelaku UMKM.">
+    <meta name="twitter:description"  property="og:description" content="Pundiku adalah Fintech Company dengan kantor pusat di Bali. Pundiku dalam bisnisnya dengan sistem peer to peer lending, menghubungkan pendana dengan peminjam, dimana para peminjam adalah pelaku UMKM.">
+    <meta property="og:url" content="https://pundiku.net" />
+    <meta name="twitter:url"  property="og:description" content="https://pundiku.net">
+    <meta property="og:image" content="https://pundiku.net/images/logo/logo-small.png" />
+    <meta property="og:image:secure_url" content="https://pundiku.net/images/logo/logo-small.png" />
+    
+    
+    
+
+    <link href="https://pundiku.net/assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://pundiku.net/landingpage/css/style.css">
+    
+    <link rel="stylesheet" type="text/css" href="https://pundiku.net/assets/vendor/pace/blue.css">
+    <script src="https://pundiku.net/assets/vendor/jquery/jquery.min.js"></script>
+    <script src="https://pundiku.net/assets/vendor/fontawesome/all.min.js"></script>
+    
+
+        <!-- <script src="/asset/js/app.min.js"></script> -->
+    <!-- core css -->
+    <!-- <link href="/asset/css/ei-icon.css" rel="stylesheet"> -->
+    <!-- <link href="/asset/css/themify-icons.css" rel="stylesheet">
+    <link href="/asset/css/font-awesome.min.css" rel="stylesheet">
+    
+    <link href="/asset/css/app.css" rel="stylesheet"> -->
+    <!-- <link rel="shortcut icon" href="https://ipaymu.com/wp-content/themes/ipaymu-themes/assets/img/favicon.ico" /> -->
+    
+
+    <style>
+       .nav-item{
+          font-size: 16px;
+       }
+       
+       .dropdown {
+          position: relative;
+          display: inline-block;
+
+        }
+        
+      .dropdown-menu {
+          display: none;
+          position: absolute;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          /*padding: 12px 0;*/
+          z-index: 999;
+          margin-top: -10px;
+          text-transform: none;
+          font-size: 14px;
+          padding: 0;
+      }
+
+      .dropdown-menu a{
+        padding: 9px 20px;
+        color: white;
+        display: block;
+        border-bottom: 0.5px solid #474747;
+        visibility: visible;
+      }
+      .dropdown:hover .dropdown-menu {
+          display: block;
+      }
+     
+     .dropdown-menu a:hover, .dropdown-menu a:active, .dropdown-menu a:focus{
+         text-decoration: none;
+         background-color: #e8e6e6;
+         display: block;
+         visibility: visible;
+      }
+
+      img.support:active, img.support:focus, img.support:hover {
+       -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+      
+      .login_menu{
+          background-color: #fcc633;
+          color: #55554d;
+          border:none;
+          border-radius: 2px;
+      }
+      .login_menu:hover{
+          -moz-filter: grayscale(80%);
+        filter: grayscale(80%);
+        -webkit-filter: grayscale(80%);
+        -webkit-transition: 0.2s ease-in;
+        -moz-transition: 0.2s ease-in;
+        -ms-transition: 0.2s ease-in;
+        -o-transition: 0.2s ease-in;
+        transition: 0.2s ease-in;
+      }
+
+       /*Profile Card about us */
+       .profile-card-5{
+          margin-top:20px;
+          background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgb(250, 250, 250));
+          border: 0px;
+          filter: drop-shadow(2px 2px 8px rgb(245, 243, 234));
+          border-radius: 8px 8px 8px 8px;
+      }
+      /* .profile-card-5 .btn{
+          border-radius:8px;
+          text-transform:uppercase;
+          font-size:12px;
+          padding:7px 20px;
+      } */
+      .profile-card-5 .card-img-block {
+          width: 91%;
+          margin: 0 auto;
+          position: relative;
+          padding-top: 20px;
+          padding-bottom: 8px
+          
+          
+      }
+      .profile-card-5 .card-img-block img{
+        
+        /* -webkit-filter: drop-shadow(5px 5px 5px #222); 
+        filter: drop-shadow(5px 5px 5px #222); */
+      }
+      .profile-card-5 h4{
+          color:#fcc633;
+          font-weight:600;
+      }
+      .profile-card-5 h6{
+          color:#fcc633;
+          font-weight:400;
+      }
+
+      .profile-card-5 p{
+          font-size:14px;
+          font-weight:400;
+         
+      }
+
+      .wa-btn {
+        transition: all .25s ease-in-out;
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        z-index: 2;
+        display: inline-flex;
+        
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+        margin: 0 1.2em 1.2em 0;
+        border-radius: 50%;
+        padding: .8em;
+        width: 65px;
+        height: 65px;
+        background-color: #25D366;
+        color: white;
+        
+      }
+
+      /* event page */
+      .row > .card .list-inline-item {
+        color: #e2cf75;
+        font-size: 14px;
+      }
+      .row > .card .badge {
+        background: #e2cf75;
+      }
+      .row > .date_holder {
+        width: 15%; 
+        background-color: #d3b12a;
+        border-radius: 8px 0px 0px 8px;
+        font-size: 11px;
+        padding-bottom: 5px;
+        text-align: left;
+        color: #ffffff;
+      }
+      .row > .detail_holder {
+        width: 60%; 
+        background-color: #242021;
+        color: #ffffff;
+      }
+      .row > .location_holder {
+        width: 25%; 
+        background-color: #DCDCDC;
+        border-radius: 0px 8px 8px 0px;
+        color: #242021;
+      }
+      .row > .card {
+        background: #242021;
+      }
+
+      .footer{
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        left: 0;
+        right: 0;
+      }
+
+
+    </style>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <div style=" position: relative; min-height: 100vh;">
+      <div style="padding-bottom: 17.5rem ">
+            <section class="section-nav" >
+      
+      <nav class="navbar navbar-expand-lg navbar-dark fixed">
+        <div class="container">
+          <a class="navbar-brand" href="https://pundiku.net"><img src="https://pundiku.net/images/logo/logo-white.png" class="support" alt="pinjaman online" style="width:8em"></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net"  style="text-shadow: 0 0 2px #000;"><i class="fa fa-home"  ></i> Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/peminjam"  style="text-shadow: 0 0 2px #000;" >Peminjam</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/pendana"  style="text-shadow: 0 0 2px #000;" >Pendana</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/event"  style="text-shadow: 0 0 2px #000;" >Event</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/keuangan"  style="text-shadow: 0 0 2px #000;" >Keuangan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/kontak" style="text-shadow: 0 0 2px #000;">Kontak</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://pundiku.net/about" style="text-shadow: 0 0 2px #000;">Tentang Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link login_menu" href="https://pundiku.net/login"><i class="fa fa-lock"></i> Login</a>
+                
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+        <div class="container pb-5 pt-5">
+          <div class="row">
+            <div class="col-lg-8 offset-md-2 text-center text-white">
+              <h1 class="mb-5" style="font-weight: 700; text-shadow: 3px 3px 5px rgba(1,2,1,0.58);">Laporan Keuangan <br />Pundiku</h1>
+              
+            </div>
+          </div>
+        </div>
+
+    </section>
+    <section>
+      <div class="container px-8 ">
+        <div class="row py-5">
+          <div class="col-lg-8 offset-md-2 text-center">
+            <h2 class="py-3">Laporan Keuangan Tahun 2020</h2>
+            <a href="https://drive.google.com/file/d/1-xf0nbhuKfwanPrdjijfL8N2TWcKxl_D/view?usp=sharing"><button class="btn btn-gold ">Download</button></a>
+          </div>
+        </div>
+
+      </div>
+          
+    </section>
+
+
+   
+
+
+      </div>
+    
+    <a class="wa-btn hide text-white p-2"  onclick="contact_wa()" target="_app">
+      <i class="fab fa-whatsapp fa-3x text-white"  aria-hidden="true"></i>
+     
+    </a>
+    
+    
+    
+    <section class="bg-black pt-4 pb-1 footer" style="background-color:#161616; ">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <ul class="list-inline text-center">
+              
+              <li class="list-inline-item text-center">
+                  <small class="text-center text-white d-block">Anggota dari:</small>
+                  <a href="https://afpi.or.id/" target="_blank">
+                    <img src="https://pundiku.net/images/afpi-text-white.png" class="support mt-1" alt="pundiku terdaftar afpi, pundiku afpi, afpi" style="height:50px; width:auto;">
+                  </a>
+                  <a href="https://pse.kominfo.go.id/sistem/1498" target="_blank">
+                    <img src="https://pundiku.net/images/kominfo.png" class="support mt-1" alt="bank online, online money lending, solusi modal usaha" style="max-width:50px;">
+                  </a>
+              </li>
+              <li class="list-inline-item text-center">
+                <small class="text-center text-white d-block">Tersertifikasi oleh:</small>
+                <a href="https://verifeyedirectory.bsigroup.com/Profile/PT_PUN-0047802290-000" target="_blank">
+                  <img src="https://pundiku.net/images/27001-white.png" class="support mt-1" alt="pundiku terdaftar afpi, pundiku afpi, afpi" style="height:50px; width:auto;">
+                </a>
+            </li>
+            </ul>
+          </div>
+          <div class="col-lg-12">
+            <ul class="list-inline text-center mt-5 p-0 small text-white">
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net" class="text-white">Home</a> 
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/faq" class="text-white">FAQ</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/knowledge" class="text-white">Knowledge Base</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/documents/syarat-ketentuan-pundiku.pdf" class="text-white" target="_blank">Syarat & Ketentuan</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/disclaimer" class="text-white">Disclaimer</a>
+              </li>
+              <li class="list-inline-item text-center">
+                  <a href="https://pundiku.net/kontak" class="text-white">Hubungi Kami</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+          
+    </section>
+    <footer class="p-3 text-center footer" >
+        <p class="small p-0 m-0">Copyright ©2021 Pundiku - PT. PUNDIKU MITRA SEJAHTERA. All Rights Reserved</p>
+    </footer>
+  </div>
+    <div class="modal fade" id="simulationModal" tabindex="-1" role="dialog">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Simulasi</h5><button type="button" class="close" id="simulationClose"><span aria-hidden="true">&times;</span></button></div>
+          <div id="modalContent"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="cautionModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true" style="z-index: 999999;" data-backdrop="static" data-keyboard="false">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" style="text-align: center; font-weight: bold; font-size:20px"><i class="fa fa-warning" style="color: orange;"></i> Informasi</h4>
+            
+          </div>
+          <div class="modal-body form">
+            <h4 class="text-center" style="margin-bottom: 20px; margin-top: 10px; font-size: 17px">
+                Mohon maaf sementara sistem di non aktifkan, untuk mengikuti proses pendaftaran di OJK. Terima kasih
+            </h4>
+          </div>
+          <div class="modal-footer" id="footer" style="">
+            <!-- <button type="button" id="btnSave" data-dismiss="modal" class="btn btn-gold"><i class="fa fa-times"></i> Close</button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    <script src="https://pundiku.net/assets/vendor/popper/popper.min.js"></script>
+    <script src="https://pundiku.net/assets/vendor/bootstrap/bootstrap.min.js"></script>
+    
+    <script src="https://pundiku.net/assets/vendor/pace/pace.min.js"></script>
+    
+    <script src="https://pundiku.net/assets/vendor/maskmoney/maskmoney.min.js"></script>
+    <script>
+      $(document).ready( function () {
+                    $('#simulationInvest').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "https://pundiku.net/simulation/invest",
+            data: { amount: $("#amountInvest").val(), risk: $("#riskInvest").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationInvest').html('Mohon menunggu...');        
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationInvest').html('SIMULASI'); 
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationBorrow').on('click', function() {
+        
+            $.ajax({
+            type: "POST",
+            url: "https://pundiku.net/simulation/borrow",
+            data: { amount: $("#amountBorrow").val(), period: $("#periodBorrow").val() },
+            dataType: "html",
+            beforeSend: function() { 
+              $("#modalContent").html('');
+              $('#simulationBorrow').html('Mohon menunggu...');       
+            },
+            complete: function() {         
+              
+            },
+            success: function(html){
+              $("#modalContent").html(html);
+              $('#simulationModal').modal('show');
+              $('#simulationBorrow').html('SIMULASI');
+            } 
+            });
+        
+            return false;     
+          });
+
+          $('#simulationClose').on('click', function() {
+              $("#simulationModal").modal('hide');
+          });
+
+          $('.rupiah').maskMoney({thousands:'.',precision:0});
+
+          $('#formLogin').submit(function(){return false;});
+          $('.form-control').prop('disabled', false);
+          $('.form-control').prop('readonly', false);
+
+          $(".input_login").change(function(){
+            $(this).parent().removeClass('has-error');
+            $(this).next().empty();
+          });
+
+          $('.modal').on('hidden.bs.modal', function () {
+            $('body').css('padding-right','0');
+            $('#formLogin')[0].reset();
+            $('.form-control').prop('disabled', false);
+            $('.form-control').prop('readonly', false);
+          })
+      });
+
+      //function floating button Whatsapp
+      function contact_wa(){
+       var msg = 'https://api.whatsapp.com/send?phone=6282146129107&text=Hi Kak&source=&data=&app_absent='
+      //  var msg = 'https://wa.me/+6282146129107';
+        // window.location.href = msg;
+        window.open(
+          msg,
+          '_blank' // <- This is what makes it open in a new window.
+        );
+      }
+    </script>
+      </body>
+</html>

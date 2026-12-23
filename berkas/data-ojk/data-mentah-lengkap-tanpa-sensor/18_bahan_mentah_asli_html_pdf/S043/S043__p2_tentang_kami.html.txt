@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="id"><head>
+		<meta charset="UTF-8">
+		<link rel="icon" type="image/svg+xml" href="/favico.svg">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Tentang Kami - KlikA2C</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Geist:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+		<script src="/liveness-sdk/builder.js"></script>
+		<script type="module" crossorigin="" src="/assets/index-C5mkn8SP.js"></script>
+	<link rel="modulepreload" as="script" crossorigin="" href="/assets/bootstrap-0Lrgbhpa.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/routes-WikN0R9P.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/LandingPages--jeLVBNA.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/purify.es-CNqF_6DN.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/index-C5mkn8SP.js"><link rel="stylesheet" crossorigin="" href="/assets/LandingPages-BbNIz2kv.css"><meta name="description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."><meta property="og:title" content="Tentang Kami - KlikA2C"><meta property="og:description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."></head>
+
+	<body>
+		<div id="root"><div class="landing-site"><a href="#landing-main" class="lp-skip">Lewati ke konten</a><header class="lp-header"><div class="lp-container lp-header-inner"><a aria-label="KlikA2C Beranda" href="/" data-discover="true"><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-primary.png"></a><button class="lp-menu-toggle" aria-label="Menu navigasi" aria-expanded="false" aria-controls="landing-navigation">Menu ☰</button><nav id="landing-navigation" aria-label="Navigasi utama" class=""><a href="/lender" data-discover="true">Pemberi Pinjaman</a><a href="/borrower" data-discover="true">Penerima Pinjaman</a><a aria-current="page" href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/hubungi-kami" data-discover="true">Hubungi Kami</a><a class="lp-auth-button" href="/auth/login">Masuk / Daftar</a></nav><div class="lp-tkb" role="region" aria-label="Indikator TKP" aria-busy="false"><span class="lp-tkb-label">Lancar</span><strong>89,44%</strong><div class="lp-tkb-dots"><button aria-label="Tampilkan Lancar" aria-pressed="true"></button><button aria-label="Tampilkan Dalam Perhatian Khusus" aria-pressed="false"></button><button aria-label="Tampilkan Kurang Lancar" aria-pressed="false"></button><button aria-label="Tampilkan Diragukan" aria-pressed="false"></button><button aria-label="Tampilkan Macet" aria-pressed="false"></button></div></div></div></header><main id="landing-main" tabindex="-1"><div class="lp-about"><div class=""><section class="section-tentang-kami w-100" id="home">
+      <div class="container pb-4">
+        <img class="top-left-position d-none d-md-block custom-big-curve-desktop" src="/landing-assets/images/big-curve.svg" alt="curve-image">
+        <div class="top-left-position d-block d-md-none custom-big-curve-mobile"></div>
+        <div class="row">
+          <div class="col-12 p-0 m-0 breadcrumb-tentang-kami">
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/">Beranda</a></li>
+                <li class="breadcrumb-item active">
+                  <a href="#">Tentang Kami</a>
+                </li>
+              </ol>
+            </nav>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6 text-center d-block d-md-none">
+            <img src="/landing-assets/images/tentang-kami-klika2c-1.png" class="image-loan-investment">
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6 p-0">
+            <div class="col-sm-12 col-md-12 col-lg-12">
+              <div class="title-heading mt-0">
+                <h1 class="lp-about-title">Tentang Kami</h1>
+                <p class="heading-borrower mb-3 d-none d-md-block">
+                  KlikA2C adalah platform digital yang menjembatani pemberi dan
+                  penerima pinjaman
+                </p>
+                <p class="heading-borrower mb-3 d-block d-md-none">
+                  Bersama Mitra Membangun UMKM Indonesia
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-12 col-md-12 col-9">
+              <p>
+                <strong class="text-small-mobile">PT Aman Cermat Cepat (KlikA2C) Berizin dan Diawasi Oleh:<br>Otoritas
+                  Jasa Keuangan (OJK)</strong>
+              </p>
+              <p class="tx-12">Anggota:</p>
+              <img src="/landing-assets/images/afpi_new_logo.png" alt="AFPI" style="max-width:50%">
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6 text-center d-none d-md-block">
+            <img src="/landing-assets/images/tentang-kami-klika2c-1.png" class="image-loan-investment">
+          </div>
+        </div>
+
+      </div>
+    </section>
+</div></div><section class="lp-section lp-financial-section" aria-label="Laporan Keuangan"><div class="lp-container"><h2>Statistik KlikA2C</h2><div class="lp-financial-summary"><div><p>Lancar</p><strong>89,44%</strong></div><div><p>Dalam Perhatian Khusus</p><strong>0,67%</strong></div><div><p>Kurang Lancar</p><strong>2,42%</strong></div><div><p>Diragukan</p><strong>3,48%</strong></div><div><p>Macet</p><strong>3,99%</strong></div><div><p>Total Outstanding Pinjaman <abbr title="Total nominal pinjaman yang masih berjalan">ⓘ</abbr></p><strong>Rp&nbsp;52.316.319.585,03</strong></div></div><div class="lp-financial-panel"><div class="lp-stat-tabs lp-financial-tabs" role="tablist" aria-label="Tahun laporan"><button type="button" role="tab" id="financial-tab-0" aria-selected="true" tabindex="0" aria-controls="financial-report-panel">2025</button><button type="button" role="tab" id="financial-tab-1" aria-selected="false" tabindex="-1" aria-controls="financial-report-panel">2024</button><button type="button" role="tab" id="financial-tab-2" aria-selected="false" tabindex="-1" aria-controls="financial-report-panel">2023</button><button type="button" role="tab" id="financial-tab-3" aria-selected="false" tabindex="-1" aria-controls="financial-report-panel">2022</button><button type="button" role="tab" id="financial-tab-4" aria-selected="false" tabindex="-1" aria-controls="financial-report-panel">2021</button><button type="button" role="tab" id="financial-tab-5" aria-selected="false" tabindex="-1" aria-controls="financial-report-panel">2020</button></div><div role="tabpanel" id="financial-report-panel" aria-labelledby="financial-tab-0"><p class="lp-financial-unit-note">Angka dalam jutaan rupiah.</p><div class="lp-financial-cards"><article class="lp-financial-card"><h3>Laporan Posisi Keuangan <span>(dalam jutaan rupiah)</span></h3><p class="lp-financial-date">Pada Tanggal 31 Desember 2025</p><div class="lp-financial-columns"><dl class="lp-financial-figures"><div><dt>Aset lancar</dt><dd>11.200</dd></div><div><dt>Aset tidak lancar</dt><dd>8.202</dd></div><div class="lp-financial-total"><dt>Total aset</dt><dd>19.402</dd></div><div class="lp-financial-total"><dt>Ekuitas</dt><dd>16.366</dd></div></dl><dl class="lp-financial-figures"><div><dt>Liabilitas jangka pendek</dt><dd>772</dd></div><div><dt>Liabilitas jangka panjang</dt><dd>2.264</dd></div><div class="lp-financial-total"><dt>Total liabilitas</dt><dd>3.036</dd></div><div class="lp-financial-total"><dt>Total liabilitas dan ekuitas</dt><dd>19.402</dd></div></dl></div></article><article class="lp-financial-card"><h3>Laporan Laba Rugi <span>(dalam jutaan rupiah)</span></h3><p class="lp-financial-date">Pada Tahun yang Berakhir Pada Tanggal 31 Desember 2025</p><div class="lp-financial-columns"><dl class="lp-financial-figures"><div><dt>Pendapatan neto</dt><dd>2.784</dd></div><div><dt>Beban penjualan</dt><dd>(90)</dd></div><div><dt>Beban umum dan administrasi</dt><dd>(15.777)</dd></div><div class="lp-financial-total"><dt>Rugi bruto</dt><dd>(13.083)</dd></div><div><dt>Beban keuangan</dt><dd>(3)</dd></div><div><dt>Pendapatan lain-lain</dt><dd>1.025</dd></div></dl><dl class="lp-financial-figures"><div class="lp-financial-total"><dt>Rugi sebelum pajak</dt><dd>(12.061)</dd></div><div><dt>Beban pajak</dt><dd>226</dd></div><div class="lp-financial-total"><dt>Rugi tahun berjalan</dt><dd>(11.835)</dd></div><div><dt>Rugi komprehensif lain</dt><dd>(51)</dd></div><div class="lp-financial-total"><dt>Rugi komprehensif</dt><dd>(11.886)</dd></div></dl></div></article></div><div class="lp-financial-card lp-audit-opinion"><h4>Opini Audit 2025</h4><p>Kami telah mengaudit laporan keuangan PT AMAN CERMAT CEPAT (Entitas), yang terdiri dari laporan posisi keuangan tanggal 31 December 2025, serta laporan laba rugi dan penghasilan komprehensif lain, laporan perubahan ekuitas, dan laporan arus kas untuk tahun yang berakhir pada tanggal tersebut, serta catatan atas laporan keuangan, termasuk informasi kebijakan akuntansi material. Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material, posisi keuangan Entitas tanggal 31 Desember 2025, serta kinerja keuangan dan arus kasnya untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntansi Keuangan di Indonesia.</p></div></div></div><div class="lp-stat-panel"><div class="lp-stat-tabs" role="tablist" aria-label="Periode statistik"><button type="button" role="tab" id="stat-tab-month" aria-selected="true" aria-controls="stat-period-panel" tabindex="0">Per Akhir Bulan Lalu</button><button type="button" role="tab" id="stat-tab-year" aria-selected="false" aria-controls="stat-period-panel" tabindex="-1">Tahun Berjalan</button><button type="button" role="tab" id="stat-tab-all" aria-selected="false" aria-controls="stat-period-panel" tabindex="-1">Sejak Didirikan</button></div><div role="tabpanel" id="stat-period-panel" aria-labelledby="stat-tab-month"><div class="lp-stat-totals"><div><p>Total Pinjaman Tersalurkan</p><strong>Rp&nbsp;47.727.220.000</strong></div><div><p>Jumlah Pinjaman Tersalurkan</p><strong>55</strong></div></div><div class="lp-stat-detail-cards"><article><p>Jumlah Pendana</p><strong>9</strong></article><article><p>Jumlah Peminjam</p><strong>20</strong></article><article><p>Nilai Pengembalian</p><div><small>mulai dari</small><strong>12,17%</strong><span> flat per tahun</span></div></article></div></div></div><p class="lp-about-statistics-note">Data per 19 Desember 2026.</p></div></section><div class="lp-about"><div class="">
+<section class="home-borrower-bg-2 bg-half-0" style="width:100%; overflow-x:hidden">
+      <div class="container mx-0 p-0">
+        <img class="top-left-position d-none d-md-block latar-belakang-custom-vector" src="/landing-assets/images/latar-belakang-circle-vector.svg" alt="vector">
+        <div class="lp-background-intro">
+          <div class="lp-intro-video-column">
+            <a class="lp-intro-video" href="https://www.youtube.com/watch?v=bwmLK2qWvR8" target="_blank" rel="noopener noreferrer" aria-label="Tonton video pengenalan KlikA2C (dibuka di tab baru)">
+              <span class="lp-intro-thumbnail">
+                <img src="/landing-assets/images/icon-introduction-video.png" alt="Video pengenalan KlikA2C" loading="lazy">
+                <span class="lp-intro-play" aria-hidden="true"></span>
+              </span>
+              <span class="lp-intro-video-caption">Tonton video pengenalan ↗</span>
+            </a>
+          </div>
+          <div class="lp-intro-copy">
+            <div class="title-heading">
+              <p class="heading">Latar Belakang Berdirinya KlikA2C</p>
+              <ul>
+                <li>
+                  UMKM sulit berkembang karena tidak bisa memperoleh kredit
+                  usaha
+                </li>
+                <li>
+                  Bank memiliki suku bunga rendah tetapi proses lebih memakan
+                  waktu dan minimum pinjaman lebih tinggi
+                </li>
+                <li>Suku bunga dari pemberi pinjaman lain bisa mencapai 60%</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row about-us-download-bg h-100 vw-100 mx-0">
+          <div class="mt-5 pt-3 title-heading text-center d-none d-md-block">
+            <p class="heading text-white">
+              Cara Kerja KlikA2C
+            </p>
+            <div class="row text-center pt-5 mt-5 mx-5">
+              <div class="col-12 col-md-3 col-lg-3">
+                <div class="row">
+                  <div class="col-12">
+                    <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-1.png">
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <p class="para-desc text-white">
+
+                      <strong>Pemberi Pinjaman</strong>
+                    </p>
+                    <ol class="text-white text-left">
+                      <li>
+                        Menyediakan dana di platform KlikA2C
+                      </li>
+                      <li>
+                        Menentukan sendiri kepada Penerima Pinjaman yang mana,
+                        dananya akan disalurkan
+                      </li>
+                      <li>
+                        Menanggung resiko kredit dan kerugian jika ada
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+                <span class="arrows">
+                  <img src="/landing-assets/images/arrow-tentang-kami-1.png" alt="arrow-2" class="arrow-short-width">
+                </span>
+              </div>
+              <div class="col-12 col-md-3 col-lg-3">
+                <div class="row">
+                  <div class="col-12">
+                    <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-2.png">
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <p class="para-desc text-white">
+
+                      <strong>KlikA2C</strong>
+                    </p>
+                    <ol class="text-white text-left">
+                      <li>
+                        Menyediakan platform bagi Pemberi Pinjaman, Peminjam dan
+                        Mitra.
+                      </li>
+                      <li>
+                        Melakukan KYC dan verifikasi data terhadap Pemberi
+                        Pinjaman dan Peminjam
+                      </li>
+                      <li>
+                        Melakukan penilaian kredit terhadap Peminjam
+                      </li>
+                      <li>
+                        Melakukan penagihan terhadap Peminjam, sesuai dengan
+                        aturan yang berlaku
+                      </li>
+                      <li>
+                        Menyimpan dokumen/administrasi terkait seluruh proses
+                        terkait
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+                <span class="arrows">
+                  <img src="/landing-assets/images/arrow-tentang-kami-1.png" alt="arrow-2" class="arrow-short-width">
+                </span>
+              </div>
+              <div class="col-12 col-md-3 col-lg-3">
+                <div class="row">
+                  <div class="col-12">
+                    <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-3.png">
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <p class="para-desc text-white">
+                      <strong>Peminjam</strong>
+                    </p>
+                    <ol class="text-white text-left">
+                      <li>
+                        Mendaftarkan diri sebagai Peminjam, dengan memberikan
+                        kelengkapan data yang diperlukan
+                      </li>
+                      <li>
+                        Mengajukan pinjaman dan melakukan tanda tangan digital
+                        atas Perjanjian Pinjaman
+                      </li>
+                      <li>
+                        Bertanggung jawab atas pembayaran tepat waktu
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+                <span class="arrows">
+                  <img src="/landing-assets/images/arrow-tentang-kami-1.png" alt="arrow-2" class="arrow-short-width">
+                </span>
+              </div>
+              <div class="col-12 col-md-3 col-lg-3">
+                <div class="row">
+                  <div class="col-12">
+                    <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-3.png">
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <p class="para-desc text-white">
+
+                      <strong>Mitra</strong>
+                    </p>
+                    <ol class="text-white text-left">
+                      <li>
+                        Mendaftarkan diri sebagai Mitra
+                      </li>
+                      <li>
+                        Bersama dengan KlikA2C mengembangkan usaha Mitra dan
+                        UMKM terkait
+                      </li>
+                      <li>
+                        Peran lainnya ditentukan kemudian, sesuai dengan
+                        kesepakatan antara KlikA2C dengan Mitra
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="title-heading d-block d-md-none">
+            <p class="heading text-white mx-3 mt-4">
+              Cara Kerja KlikA2C
+            </p>
+            <div class="row">
+              <div class="col-1 col-md-1 col-lg-1 display-arrow-mobile" style="border-right: 1px solid white; transform: translateY(10%);">
+                <p class="text-right top-right-position text-white" style="transform: translate(98%, -53%)">
+                  →
+                </p>
+                <p class="text-right bottom-right-position text-white" style="transform: translate(98%, 112%)">
+                  →
+                </p>
+              </div>
+              <div class="col-11 px-3 mx-0">
+                <div class="col-12 col-md-3 col-lg-3">
+                  <div class="row">
+                    <div class="col-3">
+                      <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-1.png">
+                    </div>
+                    <div class="col-9 px-4">
+                      <p class="para-desc text-white">
+
+                        <strong>Pemberi Pinjaman</strong>
+                      </p>
+                      <ol class="text-white pl-3">
+                        <li>
+                          Menyediakan dana di platform KlikA2C
+                        </li>
+                        <li>
+                          Menentukan sendiri kepada Penerima Pinjaman yang mana,
+                          dananya akan disalurkan
+                        </li>
+                        <li>
+                          Menanggung resiko kredit dan kerugian jika ada
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-1 col-md-1 col-lg-1 display-arrow-mobile" style="border-right: 1px solid white; transform: translateY(9%);">
+                <p class="text-right top-right-position text-white" style="transform: translate(98%, -52%)">
+                  →
+                </p>
+                <p class="text-right bottom-right-position text-white" style="transform: translate(98%, 112%)">
+                  →
+                </p>
+              </div>
+              <div class="col-11 px-3 mx-0">
+                <div class="col-12 col-md-3 col-lg-3">
+                  <div class="row">
+                    <div class="col-3">
+                      <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-2.png">
+                    </div>
+                    <div class="col-9 px-4">
+                      <p class="para-desc text-white">
+
+                        <strong>KlikA2C</strong>
+                      </p>
+                      <ol class="text-white pl-3">
+                        <li>
+                          Menyediakan platform bagi Pemberi Pinjaman, Peminjam
+                          dan Mitra.
+                        </li>
+                        <li>
+                          Melakukan KYC dan verifikasi data terhadap Pemberi
+                          Pinjaman dan Peminjam
+                        </li>
+                        <li>
+                          Melakukan penilaian kredit terhadap Peminjam
+                        </li>
+                        <li>
+                          Melakukan penagihan terhadap Peminjam, sesuai dengan
+                          aturan yang berlaku
+                        </li>
+                        <li>
+                          Menyimpan dokumen/administrasi terkait seluruh proses
+                          terkait
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-1 col-md-1 col-lg-1 display-arrow-mobile" style="border-right: 1px solid white; transform: translateY(15%);">
+                <p class="text-right top-right-position text-white" style="transform: translate(98%, -53%)">
+                  →
+                </p>
+                <p class="text-right bottom-right-position text-white" style="transform: translate(98%, 111%)">
+                  →
+                </p>
+              </div>
+              <div class="col-11 px-3 mx-0">
+                <div class="col-12 col-md-3 col-lg-3">
+                  <div class="row">
+                    <div class="col-3">
+                      <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-3.png">
+                    </div>
+                    <div class="col-9 px-4">
+                      <p class="para-desc text-white">
+                        <strong>Peminjam</strong>
+                      </p>
+                      <ol class="text-white pl-3">
+                        <li>
+                          Mendaftarkan diri sebagai Peminjam, dengan memberikan
+                          kelengkapan data yang diperlukan
+                        </li>
+                        <li>
+                          Mengajukan pinjaman dan melakukan tanda tangan digital
+                          atas Perjanjian Pinjaman
+                        </li>
+                        <li>
+                          Bertanggung jawab atas pembayaran tepat waktu
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-1 col-md-1 col-lg-1 mt-5 pl-3"></div>
+              <div class="col-11 px-3 mx-0">
+                <div class="col-12 col-md-3 col-lg-3">
+                  <div class="row">
+                    <div class="col-3">
+                      <img src="/landing-assets/images/icon/tentang-kami-klika2c-icon-3.png">
+                    </div>
+                    <div class="col-9 px-4">
+                      <p class="para-desc text-white">
+
+                        <strong>Mitra</strong>
+                      </p>
+                      <ol class="text-white pl-3">
+                        <li>
+                          Mendaftarkan diri sebagai Mitra
+                        </li>
+                        <li>
+                          Bersama dengan KlikA2C mengembangkan usaha Mitra dan
+                          UMKM terkait
+                        </li>
+                        <li>
+                          Peran lainnya ditentukan kemudian, sesuai dengan
+                          kesepakatan antara KlikA2C dengan Mitra
+                        </li>
+                      </ol>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section></div></div><section class="lp-section lp-directors"><div class="lp-container"><h2>Dewan Komisaris &amp; Direksi</h2><div class="lp-cards"><article class="lp-director"><img alt="R. Ananda Hamid" loading="lazy" src="/landing-assets/images/management/nanda.jpg"><h3>R. Ananda Hamid</h3><p>Commisioner</p></article><article class="lp-director"><img alt="Yogi Romadhan" loading="lazy" src="/landing-assets/images/management/yogi-romadhan.png"><h3>Yogi Romadhan</h3><p>Business Director</p></article><article class="lp-director"><img alt="Angela Oetama" loading="lazy" src="/landing-assets/images/management/angela-oetama.jpg"><h3>Angela Oetama</h3><p>Operational Director</p></article></div><h2 class="lp-shareholder-title">Pemegang Saham</h2><div class="lp-shareholders"><div><span>ICS Direct Lending Strategic Fund Pte Ltd</span><meter min="0" max="100" value="83.1" aria-label="ICS Direct Lending Strategic Fund Pte Ltd"></meter><strong>83.1%</strong></div><div><span>Peter Djatmiko</span><meter min="0" max="100" value="8.5" aria-label="Peter Djatmiko"></meter><strong>8.5%</strong></div><div><span>PT. Penta Widjaja Investindo</span><meter min="0" max="100" value="3.4" aria-label="PT. Penta Widjaja Investindo"></meter><strong>3.4%</strong></div><div><span>PT. Praba Cipta Sarana</span><meter min="0" max="100" value="3.1" aria-label="PT. Praba Cipta Sarana"></meter><strong>3.1%</strong></div><div><span>PT. Simian Technologies</span><meter min="0" max="100" value="1.9" aria-label="PT. Simian Technologies"></meter><strong>1.9%</strong></div></div></div></section></main><footer class="lp-footer"><div class="lp-container"><div class="lp-footer-grid"><div><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-white.png"><p>PT Aman Cermat Cepat</p><p>Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Jakarta 10220 – Indonesia</p><a href="mailto:support@klika2c.com">support@klika2c.com</a></div><nav aria-label="Informasi"><a href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/cara-bayar" data-discover="true">Cara Bayar</a><a href="/hubungi-kami" data-discover="true">Bantuan</a><a href="/wbs" data-discover="true">Whistleblowing</a><a href="/landing-assets/documents/RIPLAY.pdf">RIPLAY</a></nav><nav aria-label="Kebijakan"><a href="/syarat-ketentuan" data-discover="true">Syarat dan Ketentuan</a><a href="/kebijakan-privasi" data-discover="true">Kebijakan Privasi</a><button>Pengumuman &amp; risiko</button></nav></div><p class="lp-copyright">Copyright KlikA2C 2026</p></div></footer><a class="lp-whatsapp" href="https://wa.me/628113035555" target="_blank" rel="noopener noreferrer" aria-label="Hubungi CS KlikA2C melalui WhatsApp"><img alt="" src="/landing-assets/images/whatsapp-new.png"></a><dialog id="lp-disclaimer" class="lp-dialog" aria-labelledby="lp-disclaimer-title"><img alt="" width="64" src="/landing-assets/images/warning-icon.png"><h2 id="lp-disclaimer-title">Pengumuman</h2><div class=""><p>
+                  KlikA2C adalah penyelenggara layan pendanaan bersama berbasis teknologi yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan ("OJK") berdasarkan surat izin usaha Nomor KEP-87/D.05/2019 pada tanggal 30 September 2019.
+                  <br>
+                  Hati - hati terhadap akun atau aplikasi palsu yang memakai nama Klika2c atau menawarkan fasilitas pinjaman atas nama KlikA2C. KlikA2C tidak bertanggung jawab baik secara langsung maupun tidak langsung atas kerugian atau dampak yang ditimbulkan baik materi maupun non materi terkait setiap tindakan penipuan, pencatutan nama atau sebagai akibat dari transaksi yang dilakukan.
+                  <br>
+                  Cek kebenaran informasi yang kamu terima melalui kontak resmi kami :
+                  <br>
+                  </p><ul>
+                    <li>Nomor Telpon: +62811303555 / +6281585630323</li>
+                    <li>Email : support@klika2c.com</li>
+                  </ul>
+                <p></p>
+                <p class="font-weight-bold text-center">"HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERHUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI"</p></div><button class="lp-button">Saya mengerti</button></dialog></div></div>
+	<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c1cdfaf93efd8c',t:'MTc5NzYzNTA0NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c1cdfaf93efd8c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+
+</body></html>

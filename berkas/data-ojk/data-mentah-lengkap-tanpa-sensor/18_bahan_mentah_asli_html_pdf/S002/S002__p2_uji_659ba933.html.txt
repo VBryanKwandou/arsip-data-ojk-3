@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://restock.id/about","20210116035048","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1610769048");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+    <meta charset="UTF-8">
+    <meta name="description" content="Restock ID">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Restock ID - Grow Together</title>
+    <meta name="csrf-token" content="wwcNB7xnKak8kstQ0VDhrJNHdgix6b7z79z0TAOC">
+
+    <link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20210116035048cs_/https://restock.id/assets/frontend/css/style.css">
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://web.archive.org/web/20210116035048js_/https://www.googletagmanager.com/gtag/js?id=UA-168993456-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-168993456-1');
+    </script>
+    :
+
+</head>
+<body>
+
+
+<!-- Main Header -->
+
+<nav id="navigation" class="site-header navigation navigation-justified header--sticky">
+    <div class="container-fluid px-5">
+        <div class="navigation-header">
+            <div class="navigation-logo">
+                <a href="https://web.archive.org/web/20210116035048/https://restock.id/">
+                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/restock-small.png" alt="logo">
+                </a>
+            </div>
+            <div class="navigation-button-toggler">
+                <i class="hamburger-icon"></i>
+            </div>
+        </div>
+        <div class="navigation-body">
+            <div class="navigation-body-header">
+                <div class="navigation-logo">
+                    <a href="https://web.archive.org/web/20210116035048/https://restock.id/">
+                        <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/restock-small.png" alt="logo">
+                    </a>
+                </div>
+                <span class="navigation-body-close-button">&#10005;</span>
+            </div>
+            <ul class="navigation-menu">
+                <li class="navigation-item">
+                    <a class="navigation-link" href="https://web.archive.org/web/20210116035048/https://restock.id/lender/product">Pemberi Pembiayaan</a>
+                    <ul class="navigation-dropdown">
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/lender/product">Produk Pembiayaan</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/lender/product#schema">Skema</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/lender/product#simulation">Simulasi Pembiayaan</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="navigation-item">
+                    <a class="navigation-link" href="https://web.archive.org/web/20210116035048/https://restock.id/borrower/product">Penerima Pembiayaan</a>
+                    <ul class="navigation-dropdown">
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/borrower/product">Produk Pembiayaan</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/borrower/product#schema">Skema</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/borrower/product#simulation">Simulasi Pembiayaan</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="navigation-item">
+                    <a class="navigation-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure">Cara Kerja</a>
+                    <ul class="navigation-dropdown">
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure">P2P Lending</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure#how-to-work">Cara Kerja Restock</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure#credit">Penilaian Kredit</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure#margin">Tingkat Bunga</a>
+                        </li>
+                        <li class="navigation-dropdown-item">
+                            <a class="navigation-dropdown-link" href="https://web.archive.org/web/20210116035048/https://restock.id/procedure#risk">Risiko</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="navigation-item">
+                    <a class="navigation-link" href="https://web.archive.org/web/20210116035048/https://blog.restock.id/" target="_blank" rel="noopener noreferrer nofollow">
+                        Blog
+                    </a>
+                </li>
+                <li class="navigation-item">
+                    <a class="navigation-link" href="https://web.archive.org/web/20210116035048/https://restock.id/about">
+                        Tentang Kami
+                    </a>
+                </li>
+            </ul>
+            <div class="navigation-body-section navigation-additional-menu">
+                <span class="crumina-button button--green button--xs" data-toggle="modal" data-target="#tkbPopup">TKB90 : 100%</span>
+                                                        <span class="crumina-button button--primary button--xs" data-toggle="modal" data-target="#userMenuPopup">MASUK</span>
+                                                </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ... end Main Header -->
+
+
+<!-- Popup Search -->
+
+<div class="modal fade window-popup popup-search" id="popupSearch" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="modal-close-btn-wrapper">
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+                                <svg class="crumina-icon">
+                                    <use xlink:href="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/sprite/icons.svg#icon-close"></use>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="navigation-search-popup">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-8 col-md-12 col-sm-12 col-xs-12 m-auto">
+                                <h2 class="fw-medium text-white">Apa yang akan Anda cari?</h2>
+                                <form class="search-popup-form">
+                                    <div class="input-btn--inline">
+                                        <input class="input--dark" type="text" placeholder="Ketik topik yang ingin Anda cari">
+                                        <button type="button" class="crumina-button button--primary button--l">CARI</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ... end Popup Search -->
+
+
+<!-- User Menu Popup -->
+
+<div class="modal fade window-popup user-menu-popup" id="userMenuPopup" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <div class="modal-close-btn-wrapper">
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+                                <svg class="crumina-icon">
+                                    <use xlink:href="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/sprite/icons.svg#icon-close"></use>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="user-menu">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 m-auto">
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/" class="site-logo">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/restock-small.png" alt="logo" width="185">
+                                </a>
+                                <form class="sign-in-form" action="https://web.archive.org/web/20210116035048/https://restock.id/login" method="POST" id="formModalLogin">
+                                    <h6 class="text-white">MASUK KE AKUN ANDA</h6>
+                                    <div class="form-item">
+                                        <input name="email" class="input--grey input--squared" type="text" autocomplete="email" placeholder="Alamat E-mail">
+                                    </div>
+                                    <div class="form-item">
+                                        <div class="input-btn--inline">
+                                            <input name="password" class="input--grey input--squared input-password" type="password" autocomplete="current-password" placeholder="Kata Sandi">
+                                            <button type="button" class="crumina-button button--grey button--with-icon button--icon--subscribe btn-password-toggle">
+                                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewbox="0 0 24 24" version="1.1" class="crumina-icon">
+                                                    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                                        <rect x="0" y="0" width="24" height="24"/>
+                                                        <path d="M3,12 C3,12 5.45454545,6 12,6 C16.9090909,6 21,12 21,12 C21,12 16.9090909,18 12,18 C5.45454545,18 3,12 3,12 Z" fill="#01babd" fill-rule="nonzero" opacity="0.4"/>
+                                                        <path d="M12,15 C10.3431458,15 9,13.6568542 9,12 C9,10.3431458 10.3431458,9 12,9 C13.6568542,9 15,10.3431458 15,12 C15,13.6568542 13.6568542,15 12,15 Z" fill="#01babd" opacity="1"/>
+                                                    </g>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="form-item">
+                                        <div class="remember-wrapper text-white">
+                                            <div class="checkbox">
+                                                <label>
+                                                    <input type="checkbox" name="remember">
+                                                    Ingat Saya
+                                                </label>
+                                            </div>
+                                                                                            <a class="" href="https://web.archive.org/web/20210116035048/https://restock.id/password/reset">
+                                                    Lupa Kata Sandi
+                                                </a>
+                                                                                    </div>
+                                    </div>
+                                    <div class="form-item">
+                                        <button type="submit" class="crumina-button button--primary button--l w-100">Masuk</button>
+                                    </div>
+                                </form>
+
+                                <p class="text-white fw-medium">Belum memiliki Akun?</p>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/register" class="crumina-button button--grey button--l button--bordered w-100">BUAT AKUN</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ... end User Menu Popup -->
+
+<div class="modal fade window-popup" id="tkbPopup" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+
+                <div class="text-center my-3">
+                    <img class="ojk" src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/partner/ojk.png" alt="Logo OJK">
+                </div>
+
+                <h6 class="mb-3 text-center">
+                    Tingkat Keberhasilan Penyelesaian Kewajiban Pinjam Meminjam <br>
+                    oleh Restock
+                </h6>
+
+                <p>
+                    Dalam rangka mematuhi prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan
+                    Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi
+                    Informasi, Restock sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi
+                    wajib mempublikasikan tingkat keberhasilan dalam memfasilitasi penyelesaian kewajiban pinjam meminjam
+                    antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung
+                    sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”) pada laman utama Restock. Semakin tinggi
+                    persentase TKB90 yang tertera, semakin baik pula penyelenggaraan pinjam meminjam yang dilaksanakan
+                    oleh Restock.
+                </p>
+                <p>
+                    Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+                </p>
+
+                <table width="100%" class="mt-5">
+                    <tr>
+                        <td colspan="3" class="text-center font-weight-bold">
+                            TKB90 = 100% - TWP90
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="text-center fs-14 pt-5"><i>Outstanding</i> wanprestasi di atas 90 hari</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td class="text-right pr-3 font-weight-bold">
+                            TWP90 =
+                        </td>
+                        <td style="vertical-align: bottom;">
+                            <hr style="border-top: 2px solid;">
+                        </td>
+                        <td class="text-left pl-3">
+                            x 100 %
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td class="text-center fs-14">Total <i>Outstanding</i></td>
+                        <td></td>
+                    </tr>
+                </table>
+                <p class="mt-5">
+                    <b>TKB90</b> adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P) lending
+                    dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari
+                    terhitung sejak jatuh tempo.
+                </p>
+                <p>
+                    <b>TWP90</b> adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera
+                    dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="main-content-wrapper">
+
+    
+    <section class="crumina-stunning-header stunning-header-bg2 pb60">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 mt-5">
+                    <h1 class="page-title text-white">
+                        Tentang Kami
+                    </h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="crumina-breadcrumbs breadcrumbs--blue">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <ul class="breadcrumbs">
+                        <li class="breadcrumbs-item">
+                            <a href="https://web.archive.org/web/20210116035048/https://restock.id/">Beranda</a>
+                        </li>
+                        <li class="breadcrumbs-item active">
+                            <span>Tentang Kami</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="bg-grey">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-12 my-5 text-center">
+                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/restock-small.png" style="width: 250px" alt="Logo Restock">
+                </div>
+                <div class="col-md-12 mb-5 p-5" style="background: #fff; border-radius: 5px;">
+                    <h3 class="text-center">Tentang Restock</h3>
+                    <p class="text-justify">
+                        <b class="c-primary">RESTOCK</b> adalah <i>peer-to-peer lending</i> platform di Indonesia yang menghubungkan pelaku UMKM yang
+                        membutuhkan Pembiayaan untuk mengembangkan usaha dengan kumpulan Pemberi Pembiayaan yang memiliki
+                        dana lebih untuk membiayai usaha tersebut.<b class="c-primary">RESTOCK</b> hadir sebagai profesional di pasar teknologi finansial di Indonesia dengan menyediakan
+                        pembiayaan bagi UMKM dengan memanfaatkan aset dan inventori usaha sebagai jaminan. <b class="c-primary">RESTOCK</b> juga
+                        membuka peluang pemberian pembiayaan kepada masyarakat Indonesia untuk memperoleh hasil yang
+                        menarik dan sepadan dengan risiko yang ada.
+                    </p>
+                    <p class="text-justify">
+                        <b class="c-primary">RESTOCK</b> dibangun oleh orang-orang yang telah berpengalaman secara profesional dalam dunia finansial
+                        dan teknologi. Melalui semangat <i>“Grow Together"</i>, <b class="c-primary">RESTOCK</b> berusaha mengambil peran untuk mendorong
+                        pengembangan UMKM di Indonesia yang menguntungkan bagi pelaku usaha dan kumpulan pemberi pembiayaan
+                        yang mendukungnya. <b class="c-primary">RESTOCK</b> berkomitmen untuk ikut mengembangkan industri lewat pembiayaan yang efisien, dengan
+                        membangun ekosistem terpercaya antara Pemberi Pembiayaan, Penerima Pembiayaan, serta mitra kami:
+                        para penyedia teknologi dan pusat pergudangan di seluruh Indonesia.
+                    </p>
+                </div>
+                <div class="col-md-12 mb-5 p-5" style="background: #fff; border-radius: 5px;">
+                    <h3 class="text-center">Tim Kami</h3>
+                    <h5>Anggota Direksi</h5>
+                    <div class="row director">
+
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/farid.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Muhammad Farid Andika</b>
+                                    <p>Chief Executive Officer</p>
+                                </div>
+                                <p class="description">
+                                    Muhammad Farid Andika (Warga Negara Indonesia) merupakan Direktur Utama
+                        yang memimpin pengurusan atas seluruh kegiatan usaha Restock. Sebelum
+                        mendirikan Restock, Farid Menyelesaikan Pendidikan S1 jurusan Akuntansi di
+                        Fakultas Ekonomi Universitas Indonesia pada tahun 2010. Mempunyai Sertifikasi
+                        Fintech P2P Lending pada tahun 2019 dan sertifikasi Wakil Manager Investasi pada
+                        tahun 2013. Berpengalaman lebih dari 10 tahun di dunia perbankan, ritel dan
+                        konsultasi keuangan.
+                                </p>
+                            </div>
+
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/rega.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Rega Prasidhagiwa Sardjono</b>
+                                    <p>Chief Sales Officer</p>
+                                </div>
+                                <p class="description">
+                                    Rega Prasidhagiwa Sardjono, warga negara Indonesia, berdomisili di DKI Jakarta.
+                        Menyelesaikan Pendidikan S1 jurusan Teknik Industri di Institut Teknologi Bandung
+                        dan menyelesaikan pendidikan S2 jurusan Master of Business Administration di
+                        Babson College, Massachusetts pada tahun 2018. Berpengalaman lebih dari 5 tahun
+                        dalam bidang kreatif, perbankan, ritel dan UMKM.
+                                </p>
+                            </div>
+
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/audi.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Muhammad Audi Vialdo</b>
+                                    <p>Chief Risk Officer</p>
+                                </div>
+                                <p class="description">
+                                    Muhammad Audi Vialdo, warga negara Indonesia, berdomisili di DKI
+                        Jakarta. Menyelesaikan Pendidikan S1 jurusan Ekonomi di Universitas Indonesia
+                        pada tahun 2013 dan menyelesaikan pendidikan S2 jurusan Master of Science, Sport
+                        Management di Coventry University, United Kingdom pada tahun 2019.
+                        Mempunyai Sertifikasi Fintech P2P Lending pada tahun 2020 dan sertifikasi
+                        Manajemen Resiko Level 1 pada tahun 2017. Berpengalaman dalam bidang
+                        perbankan, khususnya analisa resiko.
+                                </p>
+                            </div>
+
+                        
+                    </div>
+
+                    <h5>Dewan Komisaris</h5>
+                    <div class="row director">
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/fuddy.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Fuddy Heruzady</b>
+                                    <p>Chairman</p>
+                                </div>
+                                <p class="description">
+                                    Fuddy Heruzady, warga negara Indonesia, berdomisili di DKI
+                        Jakarta. Menyelesaikan Pendidikan S1 di Universiti Utara Malaysia pada tahun 2005
+                        dan menyelesaikan pendidikan S2 di Bournemouth University, United Kingdom
+                        pada tahun 2015. Mempunyai Sertifikasi Manajemen Resiko Level 2 pada tahun
+                        2020. Berpengalaman lebih dari 15 tahun di bidang Perbankan dan Jasa Keuangan.
+                                </p>
+                            </div>
+
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/tiar.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Tiar Nabilla Karbala</b>
+                                    <p>Commisioner</p>
+                                </div>
+                                <p class="description">
+                                    Tiar Nabilla Karbala, warga negara Indonesia, berdomisili di DKI
+                        Jakarta. Menyelesaikan Pendidikan S1 jurusan Business and Mangement di Institut
+                        Teknologi Bandung pada tahun 2011 dan menyelesaikan pendidikan S2 jurusan
+                        Accounting, Organization and Institution di London School of Economic and Political
+                        Science, United Kingdom pada tahun 2013. Mempunyai Sertifikasi Fund Manager
+                        pada tahun 2013 dan Sertifikasi General Management Program pada tahun 2019.
+                        Berpengalaman dalam menjalankan bisnis usaha yang berkaitan dengan
+                        managemen perusahaan.
+                                </p>
+                            </div>
+
+                        
+                            <div class="col-md-4 list-director">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/bod.jpg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Moehammad Ichsan</b>
+                                    <p>Commisioner</p>
+                                </div>
+                                <p class="description">
+                                    Moehammad Ichsan, warga negara Indonesia, berdomisili di DKI
+                        Jakarta. Menyelesaikan Pendidikan S1 jurusan Ilmu Komputer di Universitas
+                        Indonesia pada tahun 2010. Mempunyai Sertifikasi Fintech P2P Lending pada tahun
+                        2019 dan Sertifikasi pendidikan keahlian Ilmu Komputer, yaitu Java Programmer
+                        dan <i>Platform as a Service</i>. Berpengalaman dalam menjalankan bisnis usaha yang
+                        berkaitan dengan aplikasi dan program komputer.
+                                </p>
+                            </div>
+
+                                            </div>
+
+                    <h5>Pemegang Saham</h5>
+                    <div class="row director">
+                        <div class="col-md-2">
+                        </div>
+                        
+                            <div class="col-md-4 list-director text-center">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/farid.jpeg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Muhammad Farid Andika</b>
+                                </div>
+                            </div>
+
+                        
+                            <div class="col-md-4 list-director text-center">
+                                <div class="thumbnail">
+                                    <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/about/cia.jpg" alt="">
+                                </div>
+                                <div class="title">
+                                    <b>Cerita Investasi Amanah Pte. Ltd.</b>
+                                </div>
+                            </div>
+
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="medium-section-padding" id="disclaimer">
+    <div class="container">
+        <div class="row">
+            <div class="block-border-linear-gradient">
+                <div class="block-border-linear-gradient-top"></div>
+                <div class="block-border-linear-gradient-right"></div>
+                <div class="block-border-linear-gradient-bottom"></div>
+                <div class="block-border-linear-gradient-left"></div>
+            </div>
+            <div class="col-md-12">
+                <h6> <i>Disclaimer</i> Resiko :</h6>
+                <ol class="text-justify">
+                    <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                    <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                    <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk <i>smartphone</i> atau telepon seluler), perangkat keras (<i>hardware</i>) maupun lunak (<i>software</i>), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                    <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                    <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman</li>
+                    <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial</li>
+                    <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                    <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                    <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui <i>escrow account</i> dan <i>virtual account</i> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <style>
+        .director .list-director {
+            position: relative;
+            cursor: pointer;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        .director .list-director .thumbnail {
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+            transition: all 0.3s ease-in-out;
+        }
+        .director .list-director .thumbnail img {
+            border-radius: 50%;
+            height: 307px;
+        }
+        .director .list-director .thumbnail .company {
+            border-radius: 0%;
+        }
+        .director .list-director .title {
+            margin-top: 15px;
+            text-align: center;
+        }
+        .director .list-director .description {
+            height: 0;
+            position: absolute;
+            bottom: -30px;
+            transition: all 0.3s ease-in-out;
+            border-radius: 5px;
+            margin: 0 15px 0 0;
+            padding: 15px;
+        }
+        .director .list-director:hover .description {
+            height: 100%;
+            overflow: auto;
+            bottom: 0;
+            background-color: var(--primary-accent-color);
+            color: #fff;
+        }
+    </style>
+
+
+</div>
+
+
+
+<!-- Footer -->
+
+<footer id="site-footer" class="footer footer--dark footer--with-decoration">
+
+    <div class="footer-content">
+        <div class="container">
+            <div class="row justify-content-between">
+
+                <div class="col-lg-2 col-md-6 col-sm-12 col-xs-12 mb-4 mb-lg-0">
+                    <div class="widget widget_links">
+                        <h5 class="widget-title">
+                            Produk
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/lender/product">
+                                    Pemberi Pembiayaan
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/borrower/product">
+                                    Penerima Pembiayaan
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-sm-12 col-xs-12 mb-4 mb-lg-0">
+                    <div class="widget widget_links">
+                        <h5 class="widget-title">
+                            Dukungan
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/faq">
+                                    FAQ
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/contact">
+                                    Hubungi Kami
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-sm-12 col-xs-12 mb-4 mb-lg-0">
+                    <div class="widget widget_links">
+                        <h5 class="widget-title">
+                            Perusahaan
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/about">
+                                    Tentang Kami
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/event">
+                                    Kalender Kegiatan
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-sm-12 col-xs-12 mb-4 mb-lg-0 px-lg-0">
+                    <div class="widget widget_links">
+                        <h5 class="widget-title">
+                            Legal
+                        </h5>
+                        <ul>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/legal/terms">
+                                    Ketentuan Penggunaan
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/legal/complaint">
+                                    Ketentuan Layanan Pengaduan Pengguna
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/legal/privacy">
+                                    Kebijakan Privasi
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/legal/cookie">
+                                    Kebijakan Cookie
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://restock.id/legal/privy">
+                                    Kebijakan PrivyID
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-0 mb-lg-0">
+                    <div class="widget w-info">
+                        <a href="" class="site-logo">
+                            <img src="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/images/logos/restock-small.png" alt="Restock" width="185">
+                        </a>
+                        <p>
+                            (021) 5794 1845 <br>
+                            Senin - Jumat 10.00 - 18.00 WIB <br>
+                            admin@restock.id
+                        </p>
+                        <ul class="socials">
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://www.facebook.com/id.restock">
+                                    <picture>
+                                        <source type="image/webp" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-srcset="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/social/facebook.svg">
+                                        <img class="crumina-icon lazyload" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://web.archive.org/web/20210116035048/https://restock.id/assets/frontend/svg-icons/social/facebook.svg" alt="facebook">
+                                    </picture>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://www.instagram.com/id.restock/">
+                                    <picture>
+                                        <source type="image/webp" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-srcset="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/social/instagram.svg">
+                                        <img class="crumina-icon lazyload" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://web.archive.org/web/20210116035048/https://restock.id/assets/frontend/svg-icons/social/instagram.svg" alt="twitter">
+                                    </picture>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://web.archive.org/web/20210116035048/https://www.linkedin.com/company/restockid/">
+                                    <picture>
+                                        <source type="image/webp" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-srcset="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/social/linkedin.svg">
+                                        <img class="crumina-icon lazyload" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://web.archive.org/web/20210116035048/https://restock.id/assets/frontend/svg-icons/social/linkedin.svg" alt="twitter">
+                                    </picture>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sub-footer bg-black">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 text-center mb-0 mb-lg-0">
+                    <div class="copyright">
+                        <span>Copyright © 2020 <a href=""><b>Restock.ID</b></a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a class="back-to-top" href="#">
+        <svg class="crumina-icon">
+            <use xlink:href="https://web.archive.org/web/20210116035048im_/https://restock.id/assets/frontend/svg-icons/sprite/icons.svg#icon-triangle-arrow-top"></use>
+        </svg>
+    </a>
+</footer>
+
+<!-- ... end Footer -->
+
+<script src="https://web.archive.org/web/20210116035048js_/https://restock.id/assets/frontend/js/vendor.js"></script>
+
+<script type="text/javascript">
+
+    if ('loading' in HTMLImageElement.prototype) {
+        const images = document.querySelectorAll('img[loading="lazy"]');
+        images.forEach(img => {
+            img.src = img.dataset.src;
+        });
+    }
+
+    let baseUrl = 'https://web.archive.org/web/20210116035048/https://restock.id/';
+
+</script>
+
+<script src="https://web.archive.org/web/20210116035048js_/https://restock.id/assets/frontend/js/main.js"></script>
+<script src="https://web.archive.org/web/20210116035048js_/https://restock.id/assets/frontend/js/script.js"></script>
+
+
+<link href="https://web.archive.org/web/20210116035048cs_/https://fonts.googleapis.com/css?family=Montserrat:300,400,700&amp;display=swap" rel="stylesheet">
+
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 03:50:48 Jan 16, 2021 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:18:47 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.54
+  exclusion.robots: 0.042
+  exclusion.robots.policy: 0.029
+  esindex: 0.01
+  cdx.remote: 8.506
+  LoadShardBlock: 289.864 (3)
+  PetaboxLoader3.datanode: 177.262 (4)
+  Locations.resolve: 279.446 (2)
+  load_resource: 273.586
+-->

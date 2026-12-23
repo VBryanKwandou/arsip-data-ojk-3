@@ -1,0 +1,2055 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="https://alamisharia.co.id/wp-content/themes/alami/images/logo/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://alamisharia.co.id/wp-content/themes/alami/images/logo/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://alamisharia.co.id/wp-content/themes/alami/images/logo/favicon/favicon-16x16.png">
+    <link rel="manifest" href="https://alamisharia.co.id/wp-content/themes/alami/images/logo/favicon/site.webmanifest">
+    <link rel="mask-icon" href="https://alamisharia.co.id/wp-content/themes/alami/images/logo/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="google-site-verification" content="iMW37KUxVX0trJK4ktufkKEKa5askyABiD3opBcqNQM" />
+    <script type="text/javascript">
+(()=>{var e={};e.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(e){if("object"==typeof window)return window}}(),function(n){let{ampUrl:t,isCustomizePreview:r,isAmpDevMode:o,noampQueryVarName:s,noampQueryVarValue:i,disabledStorageKey:a,mobileUserAgents:c,regexRegex:d}=n;if("undefined"==typeof sessionStorage)return;const g=new RegExp(d);if(!c.some((e=>{const n=e.match(g);return!(!n||!new RegExp(n[1],n[2]).test(navigator.userAgent))||navigator.userAgent.includes(e)})))return;e.g.addEventListener("DOMContentLoaded",(()=>{const e=document.getElementById("amp-mobile-version-switcher");if(!e)return;e.hidden=!1;const n=e.querySelector("a[href]");n&&n.addEventListener("click",(()=>{sessionStorage.removeItem(a)}))}));const u=o&&["paired-browsing-non-amp","paired-browsing-amp"].includes(window.name);if(sessionStorage.getItem(a)||r||u)return;const m=new URL(location.href),h=new URL(t);h.hash=m.hash,m.searchParams.has(s)&&i===m.searchParams.get(s)?sessionStorage.setItem(a,"1"):h.href!==m.href&&(window.stop(),location.replace(h.href))}({"ampUrl":"https:\/\/alamisharia.co.id\/blogs\/tentang-alami\/alami-resmi-berizin-dan-diawasi-oleh-ojk\/?amp","noampQueryVarName":"noamp","noampQueryVarValue":"mobile","disabledStorageKey":"amp_mobile_redirect_disabled","mobileUserAgents":["Mobile","Android","Silk\/","Kindle","BlackBerry","Opera Mini","Opera Mobi"],"regexRegex":"^\\/((?:.|\n)+)\\/([i]*)$","isCustomizePreview":false,"isAmpDevMode":false})})();
+</script>
+<link rel="alternate" hreflang="id" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" />
+<link rel="alternate" hreflang="x-default" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" />
+
+<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+<meta name="description" content="Alhamdulillah, ALAMI mendapatkan tanda resmi berizin sebagai fintech P2P syariah dari OJK. Apa arti ALAMI resmi berizin? Bagaimana prosesnya?"/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia" />
+<meta property="og:description" content="Alhamdulillah, ALAMI mendapatkan tanda resmi berizin sebagai fintech P2P syariah dari OJK. Apa arti ALAMI resmi berizin? Bagaimana prosesnya?" />
+<meta property="og:url" content="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" />
+<meta property="og:site_name" content="ALAMI Sharia" />
+<meta property="article:tag" content="#HijrahFinansial" />
+<meta property="article:section" content="Tentang ALAMI" />
+<meta property="og:updated_time" content="2021-06-08T15:01:55+07:00" />
+<meta property="og:image" content="https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png" />
+<meta property="og:image:secure_url" content="https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="675" />
+<meta property="og:image:alt" content="ALAMI Resmi Berizin" />
+<meta property="og:image:type" content="image/png" />
+<meta property="article:published_time" content="2020-06-03T17:37:31+07:00" />
+<meta property="article:modified_time" content="2021-06-08T15:01:55+07:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia" />
+<meta name="twitter:description" content="Alhamdulillah, ALAMI mendapatkan tanda resmi berizin sebagai fintech P2P syariah dari OJK. Apa arti ALAMI resmi berizin? Bagaimana prosesnya?" />
+<meta name="twitter:image" content="https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png" />
+<meta name="twitter:label1" content="Ditulis oleh" />
+<meta name="twitter:data1" content="Melita Rahmalia" />
+<meta name="twitter:label2" content="Waktunya membaca" />
+<meta name="twitter:data2" content="8 menit" />
+<script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Place","@id":"https://alamisharia.co.id/#place","address":{"@type":"PostalAddress","streetAddress":"Plaza 89 Lantai 12, Kav.X7, Jalan Haji R. Rasuna Said No. 6, RT.2/RW.5, Karet Kuningan","addressRegion":"Jakarta Selatan, DKI Jakarta","postalCode":"12920","addressCountry":"Indonesia"}},{"@type":["FinancialService","Organization"],"@id":"https://alamisharia.co.id/#organization","name":"PT. ALAMI Teknologi Sharia","url":"https://alamisharia.co.id/id/","address":{"@type":"PostalAddress","streetAddress":"Plaza 89 Lantai 12, Kav.X7, Jalan Haji R. Rasuna Said No. 6, RT.2/RW.5, Karet Kuningan","addressRegion":"Jakarta Selatan, DKI Jakarta","postalCode":"12920","addressCountry":"Indonesia"},"logo":{"@type":"ImageObject","@id":"https://alamisharia.co.id/#logo","url":"https://alamisharia.co.id/wp-content/uploads/2021/02/alami-sharia-icon.png","contentUrl":"https://alamisharia.co.id/wp-content/uploads/2021/02/alami-sharia-icon.png","caption":"PT. ALAMI Teknologi Sharia","inLanguage":"id","width":"74","height":"78"},"openingHours":["Monday,Tuesday,Wednesday,Thursday 09:00-17:00"],"location":{"@id":"https://alamisharia.co.id/#place"},"image":{"@id":"https://alamisharia.co.id/#logo"},"telephone":"+6221 31116191"},{"@type":"WebSite","@id":"https://alamisharia.co.id/#website","url":"https://alamisharia.co.id","name":"PT. ALAMI Teknologi Sharia","publisher":{"@id":"https://alamisharia.co.id/#organization"},"inLanguage":"id"},{"@type":"ImageObject","@id":"https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png","url":"https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png","width":"1200","height":"675","inLanguage":"id"},{"@type":"WebPage","@id":"https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#webpage","url":"https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/","name":"ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia","datePublished":"2020-06-03T17:37:31+07:00","dateModified":"2021-06-08T15:01:55+07:00","isPartOf":{"@id":"https://alamisharia.co.id/#website"},"primaryImageOfPage":{"@id":"https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png"},"inLanguage":"id"},{"@type":"Person","@id":"https://alamisharia.co.id/author/mrahmalia/","name":"Melita Rahmalia","url":"https://alamisharia.co.id/author/mrahmalia/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/f632752e31b8f65344a52ddaeedfd73e?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/f632752e31b8f65344a52ddaeedfd73e?s=96&amp;d=mm&amp;r=g","caption":"Melita Rahmalia","inLanguage":"id"},"worksFor":{"@id":"https://alamisharia.co.id/#organization"}},{"@type":"BlogPosting","headline":"ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia","keywords":"ALAMI Resmi Berizin","datePublished":"2020-06-03T17:37:31+07:00","dateModified":"2021-06-08T15:01:55+07:00","articleSection":"Tentang ALAMI","author":{"@id":"https://alamisharia.co.id/author/mrahmalia/","name":"Melita Rahmalia"},"publisher":{"@id":"https://alamisharia.co.id/#organization"},"description":"Alhamdulillah, ALAMI mendapatkan tanda resmi berizin sebagai fintech P2P syariah dari OJK. Apa arti ALAMI resmi berizin? Bagaimana prosesnya?","name":"ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan - ALAMI Sharia","@id":"https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#richSnippet","isPartOf":{"@id":"https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#webpage"},"image":{"@id":"https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png"},"inLanguage":"id","mainEntityOfPage":{"@id":"https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#webpage"}}]}</script>
+<!-- /Plugin WordPress Rank Math SEO -->
+
+<link rel='dns-prefetch' href='//static.zdassets.com' />
+<link rel='dns-prefetch' href='//stats.wp.com' />
+<script type="text/javascript">
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/alamisharia.co.id\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.2.2"}};
+/*! This file is auto-generated */
+!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){p.clearRect(0,0,i.width,i.height),p.fillText(e,0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(t,0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(p&&p.fillText)switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s("\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!s("\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!s("\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!s("\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff","\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(e=t.source||{}).concatemoji?c(e.concatemoji):e.wpemoji&&e.twemoji&&(c(e.twemoji),c(e.wpemoji)))}(window,document,window._wpemojiSettings);
+</script>
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 0.07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css' href='https://alamisharia.co.id/wp-includes/css/dist/block-library/style.min.css?ver=6.2.2' type='text/css' media='all' />
+<style id='wp-block-library-inline-css' type='text/css'>
+.has-text-align-justify{text-align:justify;}
+</style>
+<link rel='stylesheet' id='gutenberg-pdfjs-css' href='https://alamisharia.co.id/wp-content/plugins/pdfjs-viewer-shortcode/inc/../blocks/dist/style.css?ver=2.0.0' type='text/css' media='all' />
+<style id='safe-svg-svg-icon-style-inline-css' type='text/css'>
+.safe-svg-cover .safe-svg-inside{display:inline-block;max-width:100%}.safe-svg-cover svg{height:100%;max-height:100%;max-width:100%;width:100%}
+
+</style>
+<link rel='stylesheet' id='jetpack-videopress-video-block-view-css' href='https://alamisharia.co.id/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-videopress/build/block-editor/blocks/video/view.css?minify=false&#038;ver=34ae973733627b74a14e' type='text/css' media='all' />
+<link rel='stylesheet' id='classic-theme-styles-css' href='https://alamisharia.co.id/wp-includes/css/classic-themes.min.css?ver=6.2.2' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');--wp--preset--duotone--midnight: url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='wpml-blocks-css' href='https://alamisharia.co.id/wp-content/plugins/sitepress-multilingual-cms/dist/css/blocks/styles.css?ver=4.6.3' type='text/css' media='all' />
+<link rel='stylesheet' id='ald-styles-css' href='https://alamisharia.co.id/wp-content/plugins/ajax-load-more-anything/css/ald-styles.css?ver=2.4.4' type='text/css' media='all' />
+<style id='if-so-public-dummy-inline-css' type='text/css'>
+        .lds-dual-ring {
+          display: inline-block;
+          width: 16px;
+          height: 16px;
+        }
+        .lds-dual-ring:after {
+          content: " ";
+          display: block;
+          width: 16px;
+          height: 16px;
+          margin: 0px;
+          border-radius: 50%;
+          border: 3px solid #000;
+          border-color: #000 transparent #000 transparent;
+          animation: lds-dual-ring 1.2s linear infinite;
+        }
+        @keyframes lds-dual-ring {
+          0% {
+            transform: rotate(0deg);
+          }
+          100% {
+            transform: rotate(360deg);
+          }
+        }
+        /*loader 2*/
+        .ifso-logo-loader {
+            font-size: 20px;
+            width: 64px;
+            font-family: sans-serif;
+            position: relative;
+            height: auto;
+            font-weight: 800;
+        }
+        .ifso-logo-loader:before {
+            content: '';
+            position: absolute;
+            left: 30%;
+            top: 36%;
+            width: 14px;
+            height: 22px;
+            clip-path: polygon(100% 50%, 0 0, 0 100%);
+            background: #fd5b56;
+            animation: spinAndMoveArrow 2s infinite;
+            height: 9px;
+            width: 7px;
+        }
+        .ifso-logo-loader:after {
+            content: "If So";
+            word-spacing: 12px;
+        }
+        @keyframes spinAndMoveArrow {
+                40% {
+                    transform: rotate(360deg);
+                }
+    
+                60% {
+                    transform: translateX(-5px);
+                }
+    
+                80% {
+                    transform: translateX(5px);
+                }
+    
+                100% {
+                    transform: translateX(0);
+                }
+        }
+        /*Loader 3 - default content*/
+        .ifso-default-content-loader{
+            display:inline-block;
+        }
+        
+</style>
+<link rel='stylesheet' id='wp-ulike-css' href='https://alamisharia.co.id/wp-content/plugins/wp-ulike/assets/css/wp-ulike.min.css?ver=4.6.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wpg-main-style-css' href='https://alamisharia.co.id/wp-content/plugins/wp_glossary/assets/css/style.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='wpdiscuz-frontend-css-css' href='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/themes/default/style.css?ver=7.6.1' type='text/css' media='all' />
+<style id='wpdiscuz-frontend-css-inline-css' type='text/css'>
+ #wpdcom .wpd-blog-administrator .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-administrator .wpd-comment-author, #wpdcom .wpd-blog-administrator .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-1 .wpd-comment .wpd-blog-administrator .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment.wpd-reply .wpd-comment-wrap.wpd-blog-administrator{border-left:3px solid #00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-administrator .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-administrator .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom.wpd-layout-3 .wpd-reply .wpd-blog-administrator .wpd-comment-right{border-left:1px solid #00B38F}#wpdcom .wpd-blog-editor .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-editor .wpd-comment-author, #wpdcom .wpd-blog-editor .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-1 .wpd-comment .wpd-blog-editor .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment.wpd-reply .wpd-comment-wrap.wpd-blog-editor{border-left:3px solid #00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-editor .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-editor .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom.wpd-layout-3 .wpd-reply .wpd-blog-editor .wpd-comment-right{border-left:1px solid #00B38F}#wpdcom .wpd-blog-author .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-author .wpd-comment-author, #wpdcom .wpd-blog-author .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-1 .wpd-comment .wpd-blog-author .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-author .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-author .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom.wpd-layout-3 .wpd-reply .wpd-blog-author .wpd-comment-right{border-left:1px solid #00B38F}#wpdcom .wpd-blog-contributor .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-contributor .wpd-comment-author, #wpdcom .wpd-blog-contributor .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-1 .wpd-comment .wpd-blog-contributor .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-contributor .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-contributor .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom.wpd-layout-3 .wpd-reply .wpd-blog-contributor .wpd-comment-right{border-left:1px solid #00B38F}#wpdcom .wpd-blog-subscriber .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-subscriber .wpd-comment-author, #wpdcom .wpd-blog-subscriber .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-subscriber .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-subscriber .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom .wpd-blog-post_author .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-post_author .wpd-comment-author, #wpdcom .wpd-blog-post_author .wpd-comment-author a{color:#00B38F}#wpdcom .wpd-blog-post_author .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-1 .wpd-comment .wpd-blog-post_author .wpd-avatar img{border-color:#00B38F}#wpdcom.wpd-layout-2 .wpd-comment.wpd-reply .wpd-comment-wrap.wpd-blog-post_author{border-left:3px solid #00B38F}#wpdcom.wpd-layout-2 .wpd-comment .wpd-blog-post_author .wpd-avatar img{border-bottom-color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-post_author .wpd-comment-subheader{border-top:1px dashed #00B38F}#wpdcom.wpd-layout-3 .wpd-reply .wpd-blog-post_author .wpd-comment-right{border-left:1px solid #00B38F}#wpdcom .wpd-blog-guest .wpd-comment-label{color:#ffffff;background-color:#00B38F;border:none}#wpdcom .wpd-blog-guest .wpd-comment-author, #wpdcom .wpd-blog-guest .wpd-comment-author a{color:#00B38F}#wpdcom.wpd-layout-3 .wpd-blog-guest .wpd-comment-subheader{border-top:1px dashed #00B38F}#comments, #respond, .comments-area, #wpdcom{}#wpdcom .ql-editor > *{color:#777777}#wpdcom .ql-editor::before{}#wpdcom .ql-toolbar{border:1px solid #DDDDDD;border-top:none}#wpdcom .ql-container{border:1px solid #DDDDDD;border-bottom:none}#wpdcom .wpd-form-row .wpdiscuz-item input[type="text"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="email"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="url"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="color"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="date"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="datetime"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="datetime-local"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="month"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="number"], #wpdcom .wpd-form-row .wpdiscuz-item input[type="time"], #wpdcom textarea, #wpdcom select{border:1px solid #DDDDDD;color:#777777}#wpdcom .wpd-form-row .wpdiscuz-item textarea{border:1px solid #DDDDDD}#wpdcom input::placeholder, #wpdcom textarea::placeholder, #wpdcom input::-moz-placeholder, #wpdcom textarea::-webkit-input-placeholder{}#wpdcom .wpd-comment-text{color:#777777}#wpdcom .wpd-thread-head .wpd-thread-info{border-bottom:2px solid #00B38F}#wpdcom .wpd-thread-head .wpd-thread-info.wpd-reviews-tab svg{fill:#00B38F}#wpdcom .wpd-thread-head .wpdiscuz-user-settings{border-bottom:2px solid #00B38F}#wpdcom .wpd-thread-head .wpdiscuz-user-settings:hover{color:#00B38F}#wpdcom .wpd-comment .wpd-follow-link:hover{color:#00B38F}#wpdcom .wpd-comment-status .wpd-sticky{color:#00B38F}#wpdcom .wpd-thread-filter .wpdf-active{color:#00B38F;border-bottom-color:#00B38F}#wpdcom .wpd-comment-info-bar{border:1px dashed #33c3a6;background:#e6f8f4}#wpdcom .wpd-comment-info-bar .wpd-current-view i{color:#00B38F}#wpdcom .wpd-filter-view-all:hover{background:#00B38F}#wpdcom .wpdiscuz-item .wpdiscuz-rating > label{color:#DDDDDD}#wpdcom .wpdiscuz-item .wpdiscuz-rating:not(:checked) > label:hover, .wpdiscuz-rating:not(:checked) > label:hover ~ label{}#wpdcom .wpdiscuz-item .wpdiscuz-rating > input ~ label:hover, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:not(:checked) ~ label:hover ~ label, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:not(:checked) ~ label:hover ~ label{color:#FFED85}#wpdcom .wpdiscuz-item .wpdiscuz-rating > input:checked ~ label:hover, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:checked ~ label:hover, #wpdcom .wpdiscuz-item .wpdiscuz-rating > label:hover ~ input:checked ~ label, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:checked + label:hover ~ label, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:checked ~ label:hover ~ label, .wpd-custom-field .wcf-active-star, #wpdcom .wpdiscuz-item .wpdiscuz-rating > input:checked ~ label{color:#FFD700}#wpd-post-rating .wpd-rating-wrap .wpd-rating-stars svg .wpd-star{fill:#DDDDDD}#wpd-post-rating .wpd-rating-wrap .wpd-rating-stars svg .wpd-active{fill:#FFD700}#wpd-post-rating .wpd-rating-wrap .wpd-rate-starts svg .wpd-star{fill:#DDDDDD}#wpd-post-rating .wpd-rating-wrap .wpd-rate-starts:hover svg .wpd-star{fill:#FFED85}#wpd-post-rating.wpd-not-rated .wpd-rating-wrap .wpd-rate-starts svg:hover ~ svg .wpd-star{fill:#DDDDDD}.wpdiscuz-post-rating-wrap .wpd-rating .wpd-rating-wrap .wpd-rating-stars svg .wpd-star{fill:#DDDDDD}.wpdiscuz-post-rating-wrap .wpd-rating .wpd-rating-wrap .wpd-rating-stars svg .wpd-active{fill:#FFD700}#wpdcom .wpd-comment .wpd-follow-active{color:#ff7a00}#wpdcom .page-numbers{color:#555;border:#555 1px solid}#wpdcom span.current{background:#555}#wpdcom.wpd-layout-1 .wpd-new-loaded-comment > .wpd-comment-wrap > .wpd-comment-right{background:#FFFAD6}#wpdcom.wpd-layout-2 .wpd-new-loaded-comment.wpd-comment > .wpd-comment-wrap > .wpd-comment-right{background:#FFFAD6}#wpdcom.wpd-layout-2 .wpd-new-loaded-comment.wpd-comment.wpd-reply > .wpd-comment-wrap > .wpd-comment-right{background:transparent}#wpdcom.wpd-layout-2 .wpd-new-loaded-comment.wpd-comment.wpd-reply > .wpd-comment-wrap{background:#FFFAD6}#wpdcom.wpd-layout-3 .wpd-new-loaded-comment.wpd-comment > .wpd-comment-wrap > .wpd-comment-right{background:#FFFAD6}#wpdcom .wpd-follow:hover i, #wpdcom .wpd-unfollow:hover i, #wpdcom .wpd-comment .wpd-follow-active:hover i{color:#00B38F}#wpdcom .wpdiscuz-readmore{cursor:pointer;color:#00B38F}.wpd-custom-field .wcf-pasiv-star, #wpcomm .wpdiscuz-item .wpdiscuz-rating > label{color:#DDDDDD}.wpd-wrapper .wpd-list-item.wpd-active{border-top:3px solid #00B38F}#wpdcom.wpd-layout-2 .wpd-comment.wpd-reply.wpd-unapproved-comment .wpd-comment-wrap{border-left:3px solid #FFFAD6}#wpdcom.wpd-layout-3 .wpd-comment.wpd-reply.wpd-unapproved-comment .wpd-comment-right{border-left:1px solid #FFFAD6}#wpdcom .wpd-prim-button{background-color:#07B290;color:#FFFFFF}#wpdcom .wpd_label__check i.wpdicon-on{color:#07B290;border:1px solid #83d9c8}#wpd-bubble-wrapper #wpd-bubble-all-comments-count{color:#1DB99A}#wpd-bubble-wrapper > div{background-color:#1DB99A}#wpd-bubble-wrapper > #wpd-bubble #wpd-bubble-add-message{background-color:#1DB99A}#wpd-bubble-wrapper > #wpd-bubble #wpd-bubble-add-message::before{border-left-color:#1DB99A;border-right-color:#1DB99A}#wpd-bubble-wrapper.wpd-right-corner > #wpd-bubble #wpd-bubble-add-message::before{border-left-color:#1DB99A;border-right-color:#1DB99A}.wpd-inline-icon-wrapper path.wpd-inline-icon-first{fill:#1DB99A}.wpd-inline-icon-count{background-color:#1DB99A}.wpd-inline-icon-count::before{border-right-color:#1DB99A}.wpd-inline-form-wrapper::before{border-bottom-color:#1DB99A}.wpd-inline-form-question{background-color:#1DB99A}.wpd-inline-form{background-color:#1DB99A}.wpd-last-inline-comments-wrapper{border-color:#1DB99A}.wpd-last-inline-comments-wrapper::before{border-bottom-color:#1DB99A}.wpd-last-inline-comments-wrapper .wpd-view-all-inline-comments{background:#1DB99A}.wpd-last-inline-comments-wrapper .wpd-view-all-inline-comments:hover,.wpd-last-inline-comments-wrapper .wpd-view-all-inline-comments:active,.wpd-last-inline-comments-wrapper .wpd-view-all-inline-comments:focus{background-color:#1DB99A}#wpdcom .ql-snow .ql-tooltip[data-mode="link"]::before{content:"Enter link:"}#wpdcom .ql-snow .ql-tooltip.ql-editing a.ql-action::after{content:"Save"}.comments-area{width:auto}
+</style>
+<link rel='stylesheet' id='wpdiscuz-fa-css' href='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/assets/third-party/font-awesome-5.13.0/css/fa.min.css?ver=7.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wpdiscuz-combo-css-css' href='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/assets/css/wpdiscuz-combo.min.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='ez-toc-css' href='https://alamisharia.co.id/wp-content/plugins/easy-table-of-contents/assets/css/screen.min.css?ver=2.0.50' type='text/css' media='all' />
+<style id='ez-toc-inline-css' type='text/css'>
+div#ez-toc-container p.ez-toc-title {font-size: 120%;}div#ez-toc-container p.ez-toc-title {font-weight: 500;}div#ez-toc-container ul li {font-size: 95%;}div#ez-toc-container nav ul ul li ul li {font-size: 90%!important;}
+.ez-toc-container-direction {direction: ltr;}.ez-toc-counter ul{counter-reset: item ;}.ez-toc-counter nav ul li a::before {content: counters(item, ".", decimal) ". ";display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em; float: left;}.ez-toc-widget-direction {direction: ltr;}.ez-toc-widget-container ul{counter-reset: item ;}.ez-toc-widget-container nav ul li a::before {content: counters(item, ".", decimal) ". ";display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em; float: left;}
+</style>
+<link rel='stylesheet' id='wp-ulike-pro-css' href='https://alamisharia.co.id/wp-content/plugins/wp-ulike-pro/public/assets/css/wp-ulike-pro.min.css?ver=1.7.0' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css' href='https://alamisharia.co.id/wp-content/themes/alami/style.css?ver=0.23101500%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='general-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/general.min.css?ver=0.23103500%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='aos-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/aos.css?ver=0.23105300%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='abtesting-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/abtesting.min.css?ver=0.23113000%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='alami-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/alami.min.css?ver=0.23114100%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='custom-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/custom.css?ver=0.23115200%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='blog-css' href='https://alamisharia.co.id/wp-content/themes/alami/css/blog.min.css?ver=0.23118700%201686392322' type='text/css' media='all' />
+<link rel='stylesheet' id='jetpack_css-css' href='https://alamisharia.co.id/wp-content/plugins/jetpack/css/jetpack.css?ver=12.2' type='text/css' media='all' />
+<script type='text/javascript' src='https://alamisharia.co.id/wp-includes/js/jquery/jquery.min.js?ver=3.6.4' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0' id='jquery-migrate-js'></script>
+<script type='text/javascript' id='wpml-cookie-js-extra'>
+/* <![CDATA[ */
+var wpml_cookies = {"wp-wpml_current_language":{"value":"id","expires":1,"path":"\/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"id","expires":1,"path":"\/"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=4.6.3' id='wpml-cookie-js'></script>
+<script type='text/javascript' id='if-so-js-before'>
+    var nonce = "20f7dd3fff";
+    var ajaxurl = "https://alamisharia.co.id/wp-admin/admin-ajax.php";
+    var ifso_page_url = "https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/";
+    var isAnalyticsOn = true;
+    var isPageVisitedOn = 0;
+    var isVisitCountEnabled = 1;
+    var referrer_for_pageload = document.referrer;
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/if-so/public/js/if-so-public.js?ver=1.6.1.2' id='if-so-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/stop-user-enumeration/frontend/js/frontend.js?ver=1.4.7' id='stop-user-enumeration-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/wp_glossary/assets/js/mixitup.min.js?ver=6.2.2' id='wpg-mixitup-script-js'></script>
+<script type='text/javascript' id='wpg-main-script-js-extra'>
+/* <![CDATA[ */
+var wpg = {"animation":"1","is_tooltip":"","tooltip_theme":"default","tooltip_animation":"fade","tooltip_position":"bottom","tooltip_is_arrow":"","tooltip_min_width":"250","tooltip_max_width":"334","tooltip_speed":"350","tooltip_delay":"200","tooltip_is_touch_devices":"1"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/wp_glossary/assets/js/scripts.js?ver=6.2.2' id='wpg-main-script-js'></script>
+<script type='text/javascript' id='ez-toc-scroll-scriptjs-js-after'>
+jQuery(document).ready(function(){document.querySelectorAll(".ez-toc-section").forEach(t=>{t.setAttribute("ez-toc-data-id","#"+decodeURI(t.getAttribute("id")))}),jQuery("a.ez-toc-link").click(function(){let t=jQuery(this).attr("href"),e=jQuery("#wpadminbar"),i=0;30>30&&(i=30),e.length&&(i+=e.height()),jQuery('[ez-toc-data-id="'+decodeURI(t)+'"]').length>0&&(i=jQuery('[ez-toc-data-id="'+decodeURI(t)+'"]').offset().top-i),jQuery("html, body").animate({scrollTop:i},500)})});
+</script>
+<link rel='shortlink' href='https://alamisharia.co.id/?p=2443' />
+<link rel="alternate" type="application/json+oembed" href="https://alamisharia.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Falamisharia.co.id%2Fblogs%2Ftentang-alami%2Falami-resmi-berizin-dan-diawasi-oleh-ojk%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://alamisharia.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Falamisharia.co.id%2Fblogs%2Ftentang-alami%2Falami-resmi-berizin-dan-diawasi-oleh-ojk%2F&#038;format=xml" />
+<meta name="generator" content="WPML ver:4.6.3 stt:1,25;" />
+	<style type="text/css">
+		.loadMore__selector .loadMore__item,.FAQLoadMore__selector .FAQLoadMore__item,.loadMore__selector-mendatang .loadMore__item-mendatang,.loadMore__selector-terdahulu .loadMore__item-terdahulu{
+			display: none;
+		}
+
+		.btn.loadMoreBtn {
+    color: #333333;
+    text-align: center;
+}
+
+.btn.loadMoreBtn:hover {
+    text-decoration: none;
+}
+	</style>
+<script language="javascript" type="text/javascript">
+			 var style = document.createElement("style");
+			 style.type = "text/css";
+			 style.id = "antiClickjack";
+			 if ("cssText" in style){
+			   style.cssText = "body{display:none !important;}";
+			 }else{
+			   style.innerHTML = "body{display:none !important;}";
+			}
+			document.getElementsByTagName("head")[0].appendChild(style);
+
+			if (top === self) {
+			 var antiClickjack = document.getElementById("antiClickjack");
+			 antiClickjack.parentNode.removeChild(antiClickjack);
+			} else {
+			 top.location = self.location;
+			}
+		  </script><style type="text/css">
+				.wpg-list-filter a {
+					color:#33658a;
+					;
+				}
+			
+				.wpg-list-filter a.active, .wpg-list-filter a:hover, .wpg-list-filter a:focus, .wpg-list-filter a:active  {
+					color:#33658a;
+				}
+			
+				.wpg-list-block h3 {
+					background-color:#ffffff;
+					color:#33658a;
+					font-size:38px;
+				}
+			
+				.wpg-list-item a {
+					color:#33658a;
+					font-size:14px;
+				}
+			
+				.wpg-list-item a:hover, .wpg-list-item a:focus, .wpg-list-item a:active  {
+					color:#33658a;
+				}
+			
+				.tooltipster-base {
+					background-color:#ffffff;
+					border-color:#ffffff;
+				}
+			
+				.tooltipster-base .wpg-tooltip-title {
+					color:#33658a;
+				}
+			
+				.tooltipster-base .wpg-tooltip-content, .tooltipster-base .wpg-tooltip-content p {
+					color:#43494e;
+				}
+			
+				.tooltipster-base a {
+					color:#33658a;
+				}
+			</style><link rel="alternate" type="text/html" media="only screen and (max-width: 640px)" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/?amp">	<style>img#wpstats{display:none}</style>
+				<script>
+			document.documentElement.className = document.documentElement.className.replace( 'no-js', 'js' );
+		</script>
+				<style>
+			.no-js img.lazyload { display: none; }
+			figure.wp-block-image img.lazyloading { min-width: 150px; }
+							.lazyload, .lazyloading { opacity: 0; }
+				.lazyloaded {
+					opacity: 1;
+					transition: opacity 200ms;
+					transition-delay: 0ms;
+				}
+					</style>
+		<link rel="amphtml" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/?amp"><style>#amp-mobile-version-switcher{left:0;position:absolute;width:100%;z-index:100}#amp-mobile-version-switcher>a{background-color:#444;border:0;color:#eaeaea;display:block;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;font-size:16px;font-weight:600;padding:15px 0;text-align:center;-webkit-text-decoration:none;text-decoration:none}#amp-mobile-version-switcher>a:active,#amp-mobile-version-switcher>a:focus,#amp-mobile-version-switcher>a:hover{-webkit-text-decoration:underline;text-decoration:underline}</style><style type="text/css">.ulp-form{max-width:480px!important;}</style>    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P68F6QM');</script>
+<!-- End Google Tag Manager -->    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:3173700,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe 
+height="0" width="0" style="display:none;visibility:hidden" data-src="https://www.googletagmanager.com/ns.html?id=GTM-P68F6QM" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <div class="pages blog blog-single">
+
+            
+        <header>
+
+            <!-- Modal Tooltip -->
+<div class="modal fade tkb90-modal" id="modalTooltip" tabindex="-1" role="dialog" aria-labelledby="modalTooltipTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">
+                    TKB
+                </h5>
+            </div>
+            <div class="modal-body">
+                <!-- <p class="text-center"><span class="tertiary"><strong>TKB90</strong></span> adalah tingkat <strong>keberhasilan</strong> penyelenggara fintech peer-to-peer <strong>(ALAMI)</strong> dalam menfasilitasi <strong>penyelesaian kewajiban pinjam meminjam</strong> dalam jangka waktu sampai dengan <strong>90 hari sejak jatuh tempo.</strong></p> -->
+                <p class="text-center"><span class="tertiary"><strong>TKB Total</strong></span> adalah nilai keberhasilan <strong>penyelesaian kewajiban pembiayaan</strong> dalam jangka waktu sampai dengan <strong>90 hari sejak jatuh tempo</strong> dibandingkan dengan <strong>total nilai penyaluran pembiayaan yang berhasil disalurkan.</strong></p>
+                <button class="tkb90-modal-close" data-dismiss="modal" aria-label="Close">
+                    Mengerti                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Pop Up Menu -->
+<div class="modal" id="mobileMenu" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="container modal-header-container">
+                    <ul class="navbar-nav text-right">
+                        <div class="mobileMenu-logo">
+                            <img  alt="Logo ALAMI" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/alami.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </div>
+                        <div class="close-modal" data-dismiss="modal" aria-label="Close">
+                            <img  alt="close modal" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/close-modal.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </div>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="container mobileMenu-container">
+                    <div class="wrapper-nav-mobile">
+                        <ul class="nav-mobile-main">
+                            <li class="tab">
+                                <input id="tab1" class="input-collapse" type="checkbox">
+                                <label class="menu-title" for="tab1">
+                                    Jadi Pendana                                    <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </label>
+                                <div class="content">
+                                    <a href="https://alamisharia.co.id/pendanaan/">
+                                        Info Pendanaan                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/blogs/promo/">
+                                        Promosi                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="tab">
+                                <input id="tab2" class="input-collapse" type="checkbox">
+                                <label class="menu-title" for="tab2">
+                                    Jadi Penerima Pendanaan                                    <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </label>
+                                <div class="content">
+                                    <a href="https://alamisharia.co.id/pembiayaan/">
+                                        Info Pembiayaan                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/invoice-financing/">
+                                        <em>Invoice Financing</em>
+                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/purchase-order-financing/">
+                                        <em>Purchase Order Financing</em>
+                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/community-based-financing/">
+                                        <em>Community-Based Financing</em>
+                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="tab">
+                                <input id="tab3" class="input-collapse" type="checkbox">
+                                <label class="menu-title" for="tab3">
+                                    Tentang Kami                                    <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </label>
+                                <div class="content">
+                                    <a href="https://alamisharia.co.id/tentang-alami/">
+                                        Tentang ALAMI                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/karir/">
+                                        Karir                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/press/">
+                                        Press                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/laporan-keuangan/">
+                                        Laporan Keuangan                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/impact-report/impact-report-2021/">
+                                        Impact Report                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/">
+                                        ARQAM                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                    <a href="https://alamisharia.co.id/institute">
+                                        ALAMI Institute
+                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="tab">
+                                <label class="menu-title">
+                                    <a class="single-link" href="https://alamisharia.co.id/blog/">
+                                        Blog                                        <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </label>
+                            </li>
+                            <li class="tab">
+                                <input id="tab4" class="input-collapse" type="checkbox">
+                                <label class="menu-title" for="tab4">
+                                    Bantuan                                    <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </label>
+                                <div class="content">
+                                    <a href="https://alamisharia.co.id/bantuan/">
+                                        Hubungi Kami                                        <img  alt="arrow icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/arrow-top-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </div>
+                            </li>
+                                                        <li class="tab language-tab">
+                                <input id="languageTab" class="input-collapse-language" type="checkbox">
+                                <label class="menu-title" for="languageTab">
+                                    Bahasa                                    <img  alt="icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/angle-right-gray.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </label>
+                                <div class="content-language">
+                                    <div class="language-header">
+                                        <div class="container language-header-container">
+                                            <ul class="navbar-nav text-right">
+                                                <div class="mobileMenu-logo">
+                                                    <img  alt="Logo ALAMI" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/alami.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                </div>
+                                                <label class="language-close" for="languageTab">
+                                                    <img  alt="close modal" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/close-modal.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                </label>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                                                    <div id="formLanguageSwitcher" data-url="">
+                                        <label for="language-id">
+                                            <input id="language-id" class="input-language-select" type="radio" value="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" checked>
+                                            <div class="language-text">
+                                                <img  alt="id flag" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/id.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                <span>Bahasa Indonesia</span>
+                                            </div>
+                                            <img   alt="check icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/check-line.svg" class="check-line lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                        </label>
+                                        <label for="language-en">
+                                            <input id="language-en" class="input-language-select" type="radio" value="https://alamisharia.co.id/en/" >
+                                            <div class="language-text">
+                                                <img  alt="en flag" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                <span>English</span>
+                                            </div>
+                                            <img   alt="check icon" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/check-line.svg" class="check-line lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                        </label>
+                                        <button id="languageSwitchBtn" class="language-submit" type="submit">Pilih Bahasa</button>
+                                    </div>
+                                    
+                                </div>
+                            </li>
+                                                    </ul>
+                        <div class="mobileMenu-footer">
+                            <div class="authCTA">
+                                <a class="authCTA-btn authCTA-signin" target="_blank" rel="nofollow" href="https://p2p.alamisharia.co.id/">Masuk</a>
+                                <a class="authCTA-btn authCTA-signup" target="_blank" rel="nofollow" href="https://p2p.alamisharia.co.id/register">Daftar</a>
+                            </div>
+                            <ul class="mobileMenu-social">
+                                <li class="social-item">
+                                    <a href="https://www.instagram.com/alamisharia" target="_blank" class="text-decoration-none">
+                                        <img   alt="instagram" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/instagram-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </li>
+                                <li class="social-item">
+                                    <a href="https://www.facebook.com/alamisharia/" target="_blank" class="text-decoration-none">
+                                        <img   alt="facebook" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/facebook-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </li>
+                                <li class="social-item">
+                                    <a href="https://www.youtube.com/channel/UCRzMaXeWQphTxZCwZinbXmg" target="_blank" class="text-decoration-none">
+                                        <img   alt="youtube" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/youtube-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </li>
+                                <li class="social-item">
+                                    <a href="https://www.linkedin.com/company/alamisharia" target="_blank" class="text-decoration-none">
+                                        <img   alt="linkedin" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/linkedin-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="master-header">
+    <div class="bottom-header scroll-down">
+        <div class="container bottom-wrapper">
+            <div class="item-nav d-flex justify-content-md-between align-items-md-center position-relative">
+                <div class="authority-logo">
+                    <img 
+                        srcset="https://alamisharia.co.id/wp-content/themes/alami/images/logo/navbar-institution@3x.png 1000w"
+                         
+                        alt="institution" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/navbar-institution.webp" data-sizes="(max-width: 1000px) 100vw, 1000px" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                </div>
+                <ul class="nav">
+                    <li class="nav-item d-flex align-items-center tkb90-nav">
+                        <a class="tkb90 nav-link d-flex align-items-center" href="javascript:void()" data-toggle="modal" data-target="#modalTooltip">
+                            <!-- <div class="tkb90-item">
+                                TKB90 <span class="primary">96,78%</span>
+                            </div> -->
+                            <div class="tkb90-item">
+                                TKB Total <span class="primary">99,56%</span>
+                                <div class="d-inline-block">
+                                    <img  alt="information white"  data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/information-primary.svg" class="ml-1 icon-tooltip lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                                        <li class="nav-item dropdown dropdown-hover d-none d-lg-block languageSwitcher">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center text-white" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/"><img  height="12" alt="id" width="18" data-src="https://alamisharia.co.id/wp-content/plugins/sitepress-multilingual-cms/res/flags/id.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />id</a>                        <div class="dropdown-menu dropdown-locale" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item flag-select" href="https://alamisharia.co.id/en/"><img  height="12" alt="en" width="18" data-src="https://alamisharia.co.id/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />en</a>                        </div>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+    <div class="top-header scroll-down" id="navbar-master">
+        <div class="container master-top">
+            <div class="wrapper-logo">
+                <a href="https://alamisharia.co.id/" class="text-decoration-none nav-brand">
+                    <img   alt="ALAMI Fintech Sharia" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/alami.svg" class="alami-logo lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                </a>
+            </div>
+            <ul class="navbar-nav mx-auto d-none d-xl-flex">
+                <li class="nav-item dropdown dropdown-hover active">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false">
+                        Jadi Pendana                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="https://alamisharia.co.id/pendanaan/">Info Pendanaan</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/blogs/promo/">Promosi</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown dropdown-hover">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false">
+                        Jadi Penerima Pendanaan                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="https://alamisharia.co.id/pembiayaan/">Info Pembiayaan</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/invoice-financing/"><em>Invoice Financing</em></a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/purchase-order-financing/"><em>Purchase Order Financing</em></a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/community-based-financing/"><em>Community-Based Financing</em></a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown dropdown-hover active">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" href="#" aria-haspopup="true" aria-expanded="false">
+                        Tentang Kami                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="https://alamisharia.co.id/tentang-alami/">Tentang ALAMI</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/karir/">Karir</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/press/">Press</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/laporan-keuangan/">Laporan Keuangan</a>
+                        <a class="dropdown-item" href="https://alamisharia.co.id/impact-report/impact-report-2021/"><em>Impact Report</em></a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://alamisharia.co.id/blog/">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://alamisharia.co.id/bantuan/">Bantuan</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav d-none d-xl-flex auth__wrapper">
+                <a rel="nofollow" href="https://p2p.alamisharia.co.id/" target="_blank" class="log-in-btn" id="btnMasuk">Masuk</a>
+            </ul>
+            <ul class="navbar-nav d-flex d-xl-none">
+                <li class="d-flex">
+                    <a class="mobile-tkb d-flex" href="#" data-toggle="modal" data-target="#modalTooltip">
+                        <!-- <div class="d-flex flex-column align-items-center mobile-tkb-item">
+                            <span class="mobile-tkb-title">TKB90</span>
+                            <span class="primary mobile-tkb-value"><strong>96,78%</strong></span>
+                        </div> -->
+                        <div class="d-flex align-items-center mobile-tkb-item">
+                            <div>
+                                <span class="mobile-tkb-title">TKB Total</span>
+                                <span class="primary mobile-tkb-value"><strong>99,56%</strong></span>
+                            </div>
+                            <div class="d-inline-flex">
+                                <img  alt="information white"  data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/information-primary.svg" class="ml-1 icon-tooltip lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <div class="hamburger hamburger--slider js-hamburger" data-toggle="modal" data-target="#mobileMenu">
+                    <img  alt="ALAMI Mobile Menu" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/mobile-menu.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                </div>
+            </ul>
+        </div>
+    </div>
+    
+</div>
+        </header>
+
+        <div class="wrapper-btn-fixed">
+    <!-- <a href="https://api.whatsapp.com/send?phone=628111619161&amp;text=Assalamualaikum%20Mina!%20Aku%20ada%20pertanyaan%20nih,%20boleh%20dibantu%3F"
+        target="_blank" class="btn btn-full-additional mr-2 mt-3 mt-xl-0">
+        <img   alt="WhatsApp" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/whatsapp-logo%20white.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        <span class="d-none d-xl-inline-block">Chat</span>
+    </a> -->
+    <button id="btnTop" class="btn-rounded">
+    <img  alt="top-arrow"  data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/top-arrow.svg" class="img-top-master lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+    </button>
+</div>
+        <main id="main-master">
+            
+            <nav class="blog-nav">
+    <ul class="navbar-nav mx-auto">
+        <li class="nav-item ">
+            <a class="nav-link" href="https://alamisharia.co.id/blog/">
+                Blog            </a>
+        </li>
+
+        <!-- desktop -->
+        <li class="nav-item  dropdown dropdown-hover d-none d-sm-block">
+            <a class="nav-link dropdown-toggle" href="" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                #HijrahFinansial            </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+
+            
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/lifestyle/" title="Lifestyle">Lifestyle</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/bisnis/" title="Bisnis">Bisnis</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/promo/" title="Promo">Promo</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/ekonomi-syariah/" title="Ekonomi Syariah">Ekonomi Syariah</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/inspirasi/" title="Inspirasi">Inspirasi</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/momen/" title="Momen">Momen</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/tentang-alami/" title="Tentang ALAMI">Tentang ALAMI</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/tips/" title="Tips">Tips</a>
+                                    </div>
+        </li>
+        <!-- mobile -->
+        <li class="nav-item  d-block d-sm-none">
+            <a class="nav-link collapse-nav" href="javascript:void(0)" data-target="#collapseNav" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapseNav">
+                #HijrahFinansial            </a>
+            <div class="collapse blogNav__collapse" id="collapseNav">
+                <a class="dropdown-item" href="" title="Hijrah Finansial">Semua Artikel</a>
+            
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/lifestyle/" title="Lifestyle">Lifestyle</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/bisnis/" title="Bisnis">Bisnis</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/promo/" title="Promo">Promo</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/ekonomi-syariah/" title="Ekonomi Syariah">Ekonomi Syariah</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/inspirasi/" title="Inspirasi">Inspirasi</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/momen/" title="Momen">Momen</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/tentang-alami/" title="Tentang ALAMI">Tentang ALAMI</a>
+                        
+                            <a class="dropdown-item" href="https://alamisharia.co.id/blogs/tips/" title="Tips">Tips</a>
+                                    </div>
+        </li>
+
+
+        <li class="nav-item ">
+            <a class="nav-link" href="https://alamisharia.co.id/kamus-keuangan-syariah/">
+                Kamus Keuangan            </a>
+        </li>
+        <li class="nav-item ">
+            <a class="nav-link" href="https://alamisharia.co.id/download/">
+                Download            </a>
+        </li>
+        <li class="nav-item ml-auto d-none d-sm-block">
+            <a id="searchTrigger" class="nav-link" href="javascript:void(0);" data-toggle="modal" data-target="#searchModal">
+                Search                <img  alt="search" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/search.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<div class="modal fade" id="searchModal" tabindex="-1" role="dialog" aria-labelledby="searchModal" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+                <div class="container">
+                    <h2 class="searchModal__text d-none d-sm-block">
+                        Tekan "Esc" untuk Menutup                     </h2>
+                    <div class="searchModal__form">
+                        <form action="https://alamisharia.co.id/" method="GET" class="searchInput">
+    <div class="searchInput__input">
+        <input type="search" name="s" placeholder="Pencarian" value="" autocomplete="off">
+    </div>
+    <div class="searchInput__submit">
+        <button type="submit">
+            <img  alt="search blog" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/search-blog.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        </button>
+    </div>
+</form>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="container breadcrumbs"><ul class="breadcrumbs-list"><li class="breadcrumbs-item"><a href="https://alamisharia.co.id/" rel="v:url" property="v:title">Beranda</a></li><li class="breadcrumbs-item"><a rel="v:url" property="v:title" href="https://alamisharia.co.id/blogs/">#HijrahFinansial</a></li><li class="breadcrumbs-item"><a rel="v:url" property="v:title" href="https://alamisharia.co.id/blogs/tentang-alami/">Tentang ALAMI</a></li><li class="breadcrumbs-item current">ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan</li></ul></div><!-- .breadcrumbs -->
+            <div class="container mobile-search">
+    <div class="mobileSearch d-sm-none">
+        <form action="https://alamisharia.co.id/" method="GET" class="searchInput">
+    <div class="searchInput__input">
+        <input type="search" name="s" placeholder="Pencarian" value="" autocomplete="off">
+    </div>
+    <div class="searchInput__submit">
+        <button type="submit">
+            <img  alt="search blog" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/search-blog.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        </button>
+    </div>
+</form>    </div>
+</div>                
+            <section class="blogPost">
+                <div class="container">
+                    <div class="row">
+                        
+                        <!-- Mainbar -->
+                        <div class="col-sm-8 blogPost__mainbar">
+                            <div class="row main-content">
+                                <div class="col-12">
+
+                                                                        
+                                        <div class="blogPost__img">
+                                            <img width="1200" height="675" src="https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png" class="disable-lazy wp-post-image" alt="" decoding="async" srcset="https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1.png 1200w, https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1-300x169.png 300w, https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1-1024x576.png 1024w, https://alamisharia.co.id/wp-content/uploads/2020/06/ALAMI-Berizin-1-768x432.png 768w" sizes="(max-width: 1200px) 100vw, 1200px" />                                        </div>
+                                        <div class="blogPost__content">
+                                            <div class="published-info">
+                                                <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                <span class="published-date">03/06/2020 - </span>
+                                                <span class="published-read-time"><span class="span-reading-time rt-reading-time"><span class="rt-label rt-prefix"></span> <span class="rt-time"> 6</span> <span class="rt-label rt-postfix"></span></span> Min Read</span>
+                                            </div>
+                                            <h1 class="blogPost__title">
+                                                ALAMI Resmi Berizin dan Diawasi oleh Otoritas Jasa Keuangan                                            </h1>
+                                            
+<p>Alhamdulilah, setelah berhasil melewati proses yang panjang untuk memenuhi berbagai ketentuan yang sangat komprehensif, ALAMI menerima kabar gembira dari Otoritas Jasa Keuangan (OJK). Lewat Surat Keputusan OJK nomor: KEP-21/D.05/2020 yang dikeluarkan tepatnya pada tanggal 27 Mei 2020, PT Alami Fintek Sharia ditetapkan resmi berizin penuh dan diawasi langsung oleh OJK sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi atau <em>Peer</em>&#8211;<em>to</em>&#8211;<em>Peer</em> <em>Financing</em> (<em>P2P</em> <em>Financing</em>). ALAMI menjadi penyelenggara <em>P2P</em> <em>Financing</em> berbasis syariah kedua yang menerima izin penuh dari OJK. Selain itu, diungkapkan oleh <strong>Dima</strong> <strong>Djani</strong>, <strong>CEO dan</strong> <strong>Founder</strong> <strong>ALAMI</strong>, ALAMI juga merupakan salah satu penyelenggara <em>P2P</em> <em>financing</em> yang mendapatkan tanda berizin yang tercepat, yaitu hanya berselang satu tahun dari peraihan tanda Terdaftar dan Diawasi oleh OJK.</p>
+
+
+
+<div id="ez-toc-container" class="ez-toc-v2_0_50 counter-hierarchy ez-toc-counter ez-toc-grey ez-toc-container-direction">
+<div class="ez-toc-title-container">
+<p class="ez-toc-title">Daftar Isi</p>
+<span class="ez-toc-title-toggle"><a href="#" class="ez-toc-pull-right ez-toc-btn ez-toc-btn-xs ez-toc-btn-default ez-toc-toggle" aria-label="Toggle Table of Content" role="button"><label for="item-64844e039b360" aria-hidden="true"><span style="display: flex;align-items: center;width: 35px;height: 30px;justify-content: center;direction:ltr;"><svg style="fill: #999;color:#999" xmlns="http://www.w3.org/2000/svg" class="list-377408" width="20px" height="20px" viewBox="0 0 24 24" fill="none"><path d="M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z" fill="currentColor"></path></svg><svg style="fill: #999;color:#999" class="arrow-unsorted-368013" xmlns="http://www.w3.org/2000/svg" width="10px" height="10px" viewBox="0 0 24 24" version="1.2" baseProfile="tiny"><path d="M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z"/></svg></span></label><input  type="checkbox" id="item-64844e039b360"></a></span></div>
+<nav><ul class='ez-toc-list ez-toc-list-level-1 ' ><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-1" href="#Perbedaan_ALAMI_Resmi_Berizin_dan_Terdaftar" title="Perbedaan ALAMI Resmi Berizin dan Terdaftar">Perbedaan ALAMI Resmi Berizin dan Terdaftar</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-2" href="#Pentingnya_Tanda_ALAMI_Resmi_Berizin_Di_Tengah_Maraknya_Fintech_P2P_Illegal" title="Pentingnya Tanda ALAMI Resmi Berizin Di Tengah Maraknya Fintech P2P Illegal">Pentingnya Tanda ALAMI Resmi Berizin Di Tengah Maraknya Fintech P2P Illegal</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-3" href="#Perjuangan_ALAMI_Squad_Meraih_Tanda_ALAMI_Resmi_Berizin" title="Perjuangan ALAMI Squad Meraih Tanda ALAMI Resmi Berizin">Perjuangan ALAMI Squad Meraih Tanda ALAMI Resmi Berizin</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-4" href="#Mempertahankan_Tanda_ALAMI_Resmi_Berizin_dari_OJK" title="Mempertahankan Tanda ALAMI Resmi Berizin dari OJK">Mempertahankan Tanda ALAMI Resmi Berizin dari OJK</a></li><li class='ez-toc-page-1 ez-toc-heading-level-2'><a class="ez-toc-link ez-toc-heading-5" href="#What%E2%80%99s_Next_Setelah_ALAMI_Resmi_Berizin" title="What’s Next Setelah ALAMI Resmi Berizin? ">What’s Next Setelah ALAMI Resmi Berizin? </a></li></ul></nav></div>
+<h2 class="wp-block-heading"><span class="ez-toc-section" id="Perbedaan_ALAMI_Resmi_Berizin_dan_Terdaftar"></span><strong>Perbedaan ALAMI Resmi Berizin dan Terdaftar</strong><span class="ez-toc-section-end"></span></h2>
+
+
+
+<p>Perolehan tanda berizin dari OJK dalam waktu satu tahun setelah resmi terdaftar, menunjukkan komitmen ALAMI untuk serius membangun dan memajukan industri keuangan syariah di Indonesia. Untuk mendapatkan tanda berizin tersebut, ALAMI harus memenuhi berbagai macam persyaratan yang sangat komprehensif guna memastikan tata kelola yang baik dalam perusahaan. Secara umum, persyaratan tersebut terdiri dari persyaratan administratif, kesiapan teknologi dan proses bisnis yang telah sesuai dengan peraturan-peraturan yang berlaku.</p>
+
+
+
+<p>Aspek-aspek peraturan yang telah ditentukan, misalnya adalah sebagai berikut:</p>
+
+
+
+<ul><li>Aspek kelembagaan, seperti: kelengkapan legalitas perusahaan, rencana kerja perusahaan, SOP Pengaduan Pengguna, Laporan Tahunan Perusahaan, mitigasi resiko dan tata kelola sistem teknologi informasi;</li><li>Aspek Administrasi, seperti: Pernyataan tanggung jawab terhadap hak dan kewajiban perusahaan, bukti kesiapan dan keahlian sumber daya manusia, bukti keamanan komponen sistem teknologi informasi, bukti pemenuhan Standar Prosedur Operasional dan keamanan sistem informasi;</li><li>Aspek Kerjasama dengan Pihak Ketiga, seperti: kerjasama pembukaan layanan Escrow Account &amp; Virtual Account, kesepakatan tanda tangan elektronik, kerjasama dengan Lembaga Pengelola Informasi yang telah berizin di OJK, kerjasama dengan Asuransi Keuangan, kerjasama dengan Penyelenggara Industri Jasa Keuangan;</li><li>Aspek-Aspek Lainnya, seperti: Standar Prosedur Operasional terkait program anti pencucian uang dan pencegahan pendanaan terorisme, rencana program literasi dan inklusi keuangan, bukti keanggotaan dan rekomendasi Asosiasi yang ditunjuk OJK, dan keterhubungan dengan Pusat Data Fintech Lending Indonesia (Pusdafil) dan Fintech Data Centre (FDC).</li></ul>
+
+
+
+<p>Selain itu, ALAMI juga harus melewati proses:</p>
+
+
+
+<ul><li>Live Demo untuk mempresentasikan model bisnis dan mensimulasikan sistem elektronik yang dimiliki guna memastikan kelayakan platform sehingga dapat dimanfaatkan secara aman oleh Pengguna.</li><li>Site Visit &amp; Penilaian Kesesuaian, dimana OJK memeriksa kesiapan operasional perusahaan, serta melakukan penilaian dan uji kesesuaian terhadap seluruh aspek yang harus dipenuhi oleh ALAMI.</li></ul>
+
+
+
+<p>Maka, pencapaian status ini menjadi bukti komitmen ALAMI untuk mematuhi semua peraturan regulator dan kemampuan untuk amanah dalam menjalankan profesionalisme operasional bisnis dengan baik.</p>
+
+
+
+<p>Ditegaskan oleh <strong>Harza</strong> <strong>Sandityo</strong>, <strong>Chief</strong> <strong>Operations</strong> <strong>Officer</strong> (<strong>COO</strong>) dan <strong>Co</strong>&#8211;<strong>Founder</strong> <strong>ALAMI</strong>, “mempunyai tanda berizin lebih memberikan validasi kepada ALAMI sebagai sebuah perusahaan, khususnya dalam menjalankan kegiatan sebagai penyelenggara <em>P2P</em> <em>financing</em> di Indonesia.”</p>
+
+
+
+<h2 class="wp-block-heading"><span class="ez-toc-section" id="Pentingnya_Tanda_ALAMI_Resmi_Berizin_Di_Tengah_Maraknya_Fintech_P2P_Illegal"></span><strong>Pentingnya Tanda ALAMI Resmi Berizin Di Tengah Maraknya Fintech P2P Illegal</strong><span class="ez-toc-section-end"></span></h2>
+
+
+
+<p>Syarat dan ketentuan ketat yang telah diterapkan oleh OJK bermaksud untuk melindungi konsumen layanan keuangan berbasis teknologi informasi. Di tengah maraknya fintech P2P illegal yang membuat banyak masyarakat resah, ketentuan tanda Terdaftar dan Berizin dari OJK memudahkan masyarakat Indonesia dalam memilih penyelenggara yang dapat dipercaya.</p>
+
+
+
+<p>Cukup hanya dengan memeriksa di situs <a href="https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Default.aspx" target="_blank" rel="noreferrer noopener">OJK</a>, mereka bisa mengetahui apakah standar operasional yang dijalankan oleh suatu bisnis fintech P2P sudah sesuai dengan yang ditetapkan regulator. Tanda Terdaftar dan Berizin dari OJK menjamin hal tersebut, dan OJK secara berkala terus mempublikasi daftar penyelenggara fintech P2P yang telah Terdaftar dan Berizin.</p>
+
+
+
+<p>Fintech P2P yang sudah mendapatkan tanda Terdaftar dan Berizin juga terus diawasi secara ketat oleh OJK. Semua penyelenggara harus memastikan bahwa tidak ada ketentuan yang dilanggar dan terus memberikan laporan berkala kepada OJK, mulai dari bulanan sampai tahunan, untuk memastikan bahwa semua aspek operasional bisnis dan kepatuhan berjalan lancar dan terealisasi. Jika sampai banyak pelanggaran, bukan tidak mungkin tanda ini akan dicabut oleh OJK.</p>
+
+
+
+<p>Maka, perjalanan ALAMI untuk membuktikan kepercayaan masyarakat dan industri masih panjang.</p>
+
+
+
+<p>“Setelah mendapatkan tanda ALAMI resmi berizin dari OJK, kita justru harus bisa membuktikan bahwa ALAMI dapat mencapai tujuan bisnis lebih cepat, lebih dipercaya oleh <em>stakeholders</em>, dan memberikan dampak positif yang lebih besar untuk industri,” ujar <strong>Bembi</strong> <strong>Juniar</strong>, <strong>Chief</strong> <strong>Business</strong> <strong>Officer</strong> (<strong>CBO</strong>) <strong>dan</strong> <strong>Co</strong>&#8211;<strong>Founder</strong> <strong>ALAMI</strong>.</p>
+
+
+
+<p>Selain itu, bukan hanya tanda berizin dari OJK yang harus diperhatikan oleh ALAMI. Ditambahkan oleh Harza, sebagai salah satu fintech P2P syariah yang mendapatkan tanda berizin dari OJK, ALAMI juga memikul amanah besar lainnya. “Selain harus menjaga amanah sebagai fintech P2P, karena kita juga merupakan representasi fintech syariah di Indonesia, maka kita harus menjaga kepatuhan syariah juga.”</p>
+
+
+
+<h2 class="wp-block-heading"><span class="ez-toc-section" id="Perjuangan_ALAMI_Squad_Meraih_Tanda_ALAMI_Resmi_Berizin"></span><strong>Perjuangan ALAMI Squad Meraih Tanda ALAMI Resmi Berizin</strong><span class="ez-toc-section-end"></span></h2>
+
+
+
+<div class="wp-block-image"><figure class="aligncenter size-large is-resized"><img decoding="async"  alt="ALAMI Squad berusaha keras agar mendapatkan tanda ALAMI resmi berizin"  width="696" height="392" data-src="https://alamisharia.co.id/wp-content/uploads/2021/06/Alami-Berizin-2.png" class="wp-image-2450 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><figcaption><em>ALAMI Squad mengerahkan semua tenaga untuk mendapatkan tanda ALAMI resmi berizin dari OJK.</em></figcaption></figure></div>
+
+
+
+<p>Tim ALAMI, yang biasa disebut ALAMI Squad, memulai proses perizinan pada bulan Desember 2019. Bersamaan dengan proses perizinan tersebut, ALAMI juga mengajukan permintaan perubahan permodalan kepada OJK. Jika perubahan permodalan belum dapat disetujui OJK, maka tanda berizin pun belum bisa dikeluarkan oleh OJK. Alhamdulilah, perubahan permodalan berhasil mendapatkan persetujuan sekitar bulan April 2020.</p>
+
+
+
+<p>“Awalnya, kita menargetkan untuk masuk di <em>batch</em> selanjutnya, karena merasa kapasitas kita masih jauh untuk mengejar perizinan di <em>batch</em> ini. Namun, kita sempat bertemu dengan tim dari OJK untuk konsultasi. Hasil diskusinya, OJK justru mendorong kita untuk maju di <em>batch</em> ini, karena menilai sistem kita sudah cukup siap untuk mengajukan perizinan,” ujar <strong>Mutia</strong> <strong>Azizah</strong> <strong>Karim</strong>, <strong>Legal</strong> <strong>Manager</strong> <strong>ALAMI</strong>, yang merupakan salah satu <em>main</em> <em>PIC</em> untuk proses perizinan OJK.</p>
+
+
+
+<p>Mendapatkan tanda ALAMI resmi berizin dari OJK adalah sebuah proses yang melibatkan semua bagian dari ALAMI Squad, mulai dari C-level, Information Technology, Operasional, Risk Management, Legal and Compliance, Business, Product, sampai Marketing Communication, dan membutuhkan kontribusi yang besar dari masing-masing bagian.</p>
+
+
+
+<p>“Proses yang diperiksa oleh OJK benar-benar menyeluruh. Karena kita punya target dan dorongan tersendiri agar semua <em>requirements</em> bisa cepat terpenuhi dengan sebaik-baiknya, maka dibutuhkan keterlibatan dari semua tim dan juga <em>extra</em> <em>effort</em> yang cukup signifikan. Misalnya, untuk melakukan Live Demo, tim IT kita benar-benar mengejar dan berusaha keras supaya semua infrastruktur sudah terintegrasi dengan baik, agar menghasilkan sistem yang memiliki ‘<em>seamless</em> <em>integration’</em> sesuai dengan kemauan OJK. Alhamdulillah, dengan tekad kuat dan kerjasama team, di revisi pertama kami langsung mendapat persetujuan untuk sistem dari OJK. Contoh lain, di proses dokumentasi, begitu banyak dokumen yang diminta oleh OJK. Bahkan ketika kita merasa sudah sangat detail dan mencukupi, ternyata ketika OJK melakukan <em>site</em> <em>visit</em>, masih ada banyak lagi daftar &nbsp;dokumen yang harus dipenuhi,” ungkap Mutia.&nbsp;</p>
+
+
+
+<p>Hal tersebut juga diamini oleh <strong>Arief</strong> <strong>Setiabudi</strong>, <strong>Chief</strong> <strong>Information</strong> <strong>Officer</strong> <strong>ALAMI</strong> yang memimpin tim IT selama proses perizinan.</p>
+
+
+
+<p>“Perjuangan mendapatkan tanda ALAMI resmi berizin merupakan salah satu tantangan yang harus dilalui. Namun, dengan adanya tantangan tersebut, dan emban tanggung jawab yang lebih, maka budaya kerja ALAMI pun juga lebih terbangun. Tim menjadi lebih solid dan saling memperkuat satu sama lain. Kami menyadari, bahwa ada beberapa hal yang tidak akan mungkin bisa dicapai kalau hanya dikerjakan secara individu. Tapi, ternyata mampu dilewati jika dilakukan bersama dengan tim. Dari proses itu juga terlihat bahwa visi yang telah dititipkan oleh <em>founders</em> telah tersampaikan dengan baik ke semua dan visi tersebut telah menjadi visi dari setiap personil ALAMI juga.”</p>
+
+
+
+<h2 class="wp-block-heading"><span class="ez-toc-section" id="Mempertahankan_Tanda_ALAMI_Resmi_Berizin_dari_OJK"></span><strong>Mempertahankan Tanda ALAMI Resmi Berizin dari OJK</strong><span class="ez-toc-section-end"></span></h2>
+
+
+
+<p>ALAMI sangat menyadari bahwa tanda berizin dari OJK merupakan tanggungjawab dan amanah yang harus dijaga. Selain itu, dengan adanya tanda berizin, “ALAMI harus dapat semakin menjaga kepatuhan terhadap peraturan dan menjalankan bisnis secara <em>prudent</em> (terpercaya) dan <em>vigilant</em> (berhati-hati) terutama di masa sulit seperti saat ini,” ungkap Harza.</p>
+
+
+
+<p>Dijelaskan lebih lanjut oleh Mutia, bahwa justru tingkat kepatuhan yang harus dilakukan ALAMI menjadi lebih ketat setelah mendapatkan tanda berizin.</p>
+
+
+
+<p>“Tentunya, kita harus mempertahankan dan bertanggungjawab dengan status berizin kita. Ini bisa dilakukan dengan terus menjaga kredibilitas kita di masyarakat dan terus <em>comply</em> dengan aturan-aturan dari OJK dan menjaga komunikasi agar tidak ada inovasi kita yang &#8216;keluar jalur&#8217; dari ketentuan OJK. Kita justru harus 100% <em>comply</em> dengan peraturan yang ada. Karena ada beberapa tanggung jawab yang memang dibebankan untuk penyelenggara yang telah memiliki izin, misalnya penyampaian laporan berkala bulanan dan tahunan. Kalau kita melakukan pelanggaran atas POJK tersebut, maka izin kita bisa dicabut. Jadi memang harus lebih <em>aware</em> dari sisi kepatuhannya,” ujarnya.</p>
+
+
+
+<h2 class="wp-block-heading"><span class="ez-toc-section" id="What%E2%80%99s_Next_Setelah_ALAMI_Resmi_Berizin"></span><strong><em>What’s Next</em> Setelah ALAMI Resmi Berizin? </strong><span class="ez-toc-section-end"></span></h2>
+
+
+
+<p>Dengan adanya tanda ALAMI resmi berizin, ALAMI ingin memberikan pengalaman yang lebih aman, nyaman, dan meyakinkan untuk semua pengguna dalam melakukan transaksi di platform ALAMI.</p>
+
+
+
+<p>&#8220;Kami selalu berkomitmen untuk dapat memberikan layanan keuangan yang lebih baik lagi, terutama dengan meningkatkan layanan teknologi yang dapat mempermudah dari sisi pemberi pembiayaan dan juga penerima pembiayaan, serta selalu menjaga kualitas pembiayaan, transparansi dan keadilan sesuai dengan nilai-nilai Islam,” ujar Bembi.</p>
+
+
+
+<p>ALAMI akan terus meningkatkan kerjasama dengan institusi-institusi keuangan dalam memajukan industri keuangan syariah dan tentunya juga meningkatkan pelayanan kepada pengguna dengan mengoptimalkan <em>user experience</em> yang diterapkan kepada platform ALAMI dan juga meluncurkan <em>mobile application</em> dalam waktu dekat ini guna mendekatkan diri dengan pengguna.</p>
+
+
+
+<p>Sampai dengan Mei 2020 ini, ALAMI telah berhasil melakukan penyaluran pembiayaan sampai dengan kurang lebih Rp 150 M dengan tingkat <em>Non</em> <em>Performing</em> <em>Financing</em> (NPF) 0 % atau Tingkat Keberhasilan (TKB90) masih 100%.</p>
+
+
+
+<p>&nbsp;ALAMI juga akan terus mengutamakan kepatuhan terhadap regulator serta nilai kemaslahatan bagi pihak-pihak yang terlibat sebagai amanat para <em>stakeholder</em> yang dipegang teguh.</p>
+
+
+
+<p>“Untuk menjaga kepercayaan, ALAMI siap melaksanakan kewajiban untuk keterbukaan informasi terkait pelaksanaan bisnis melalui penyampaian laporan berkala kepada regulator,” ungkap Dima.</p>
+
+
+
+<p>Selanjutnya, Harza menyatakan bahwa ALAMI masih berharap untuk terus meluaskan jangkauannya. “Semoga ALAMI kedepannya bisa semakin meluaskan jangkauan agar dapat digunakan lebih luas oleh masyarakat di Indonesia, dengan tetap menjaga seluruh aspek-aspek risiko, kepatuhan dan tentunya kesyariahan” ujarnya.</p>
+
+
+
+<p>Tentunya, perjalanan ALAMI masih panjang. Namun, ALAMI sangat bersyukur dan mengapresiasi semua dukungan yang telah diberikan hingga saat ini dari berbagai pihak. Pencapaian tanda berizin dari OJK ini adalah juga merupakan pencapaian semua pihak yang terlibat dengan ALAMI, bukan hanya dari ALAMI Squad tapi juga termasuk semua investor dan pengguna platform ALAMI baik pendana maupun penerima pembiayaan ALAMI. Doakan ALAMI supaya bisa terus berkontribusi positif dalam menggaungkan ekonomi syariah di Indonesia dan dunia, ya!</p>
+
+
+
+<p><strong><em>Ingin ikut mendukung ALAMI berkontribusi untuk kemajuan ekonomi syariah? ALAMI menyediakan platform peer-to-peer financing syariah di Indonesia yang mempertemukan UKM dengan pemberi pembiayaan. Teknologi kami menganalisa ratusan data untuk menghasilkan pembiayaan yang memiliki kualitas dan kredibilitas yang baik. </em></strong><a href="https://p2p.alamisharia.co.id/register/funder" target="_blank" rel="noreferrer noopener"><strong><em>Daftar</em></strong></a><strong><em> sekarang untuk menjadi pendana ALAMI dan nikmati kemudahan proses pembiayaan syariah yang lebih efisien, akurat dan transparan.</em></strong></p>
+                                        </div>
+
+                                                                                <div class="blogPost__author">
+                                            <div class="author-img">
+                                                <img alt=''  data-srcset='https://secure.gravatar.com/avatar/f632752e31b8f65344a52ddaeedfd73e?s=192&#038;d=mm&#038;r=g 2x'  height='96' width='96' decoding='async' data-src='https://secure.gravatar.com/avatar/f632752e31b8f65344a52ddaeedfd73e?s=96&#038;d=mm&#038;r=g' class='avatar avatar-96 photo lazyload' src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==' />                                            </div>
+                                            <div class="author-desc">
+                                                <h4 class="author-name">Melita Rahmalia</h4>
+                                                <span class="author-info">Content Manager at ALAMI</span>
+                                                <p class="d-none d-sm-block">Being able to be part of a teamwork to spread more adoption of Islamic finance in the country is a privilege I'm really grateful for. In my spare time, I try to strike that elusive balance between social time and solitude time.</p>
+                                            </div>
+                                            <p class="d-block d-sm-none author-mobile-desc">Being able to be part of a teamwork to spread more adoption of Islamic finance in the country is a privilege I'm really grateful for. In my spare time, I try to strike that elusive balance between social time and solitude time.</p>
+                                        </div>
+                                        
+                                        <div class="blogPost__interaction">
+                                            <button class="blogComment__btn" type="button" data-toggle="collapse" data-target="#commentCollapse" aria-expanded="false" aria-controls="collapseExample">
+                                                <img  alt="Comment icons" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/comment.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                                <span>
+                                                    Leave Comment
+                                                </span>
+                                            </button>
+
+                                            		<div class="wpulike wpulike-robeen  wpulike-is-pro" ><div class="wp_ulike_general_class wp_ulike_is_not_liked"><button type="button"
+					aria-label="Like Button"
+					data-ulike-id="2443"
+					data-ulike-nonce="7c1f61c50e"
+					data-ulike-type="post"
+					data-ulike-template="wpulike-robeen"
+					data-ulike-display-likers="0"
+					data-ulike-likers-style="popover"
+					class="wp_ulike_btn wp_ulike_put_image wp_post_btn_2443"></button><span class="count-box wp_ulike_counter_up" data-ulike-counter-value="+1"></span>			</div></div>
+	                                        </div>
+                                            
+                                        <div class="collapse" id="commentCollapse">
+                                    
+                                                <div class="wpdiscuz_top_clearing"></div>
+    <div id='comments' class='comments-area'><div id='respond' style='width: 0;height: 0;clear: both;margin: 0;padding: 0;'></div>    <div id="wpdcom" class="wpdiscuz_unauth wpd-default wpd-layout-1 wpd-comments-open">
+                    <div class="wc_social_plugin_wrapper">
+                            </div>
+            <div class="wpd-form-wrap">
+                <div class="wpd-form-head">
+                                            <div class="wpd-sbs-toggle">
+                            <i class="far fa-envelope"></i> <span class="wpd-sbs-title">Subscribe</span> <i class="fas fa-caret-down"></i>
+                        </div>
+                                            <div class="wpd-auth">
+                                                <div class="wpd-login">
+                                                    </div>
+                    </div>
+                </div>
+                                                    <div class="wpdiscuz-subscribe-bar wpdiscuz-hidden">
+                                                    <form action="https://alamisharia.co.id/wp-admin/admin-ajax.php?action=wpdAddSubscription" method="post" id="wpdiscuz-subscribe-form">
+                                <div class="wpdiscuz-subscribe-form-intro">Notify of </div>
+                                <div class="wpdiscuz-subscribe-form-option" style="width:40%;">
+                                    <select class="wpdiscuz_select" name="wpdiscuzSubscriptionType" >
+                                                                                    <option value="post">new follow-up comments</option>
+                                                                                                                                <option value="all_comment" >new replies to my comments</option>
+                                                                                </select>
+                                </div>
+                                                                    <div class="wpdiscuz-item wpdiscuz-subscribe-form-email">
+                                        <input  class="email" type="email" name="wpdiscuzSubscriptionEmail" required="required" value="" placeholder="Email"/>
+                                    </div>
+                                                                    <div class="wpdiscuz-subscribe-form-button">
+                                    <input id="wpdiscuz_subscription_button" class="wpd-prim-button wpd_not_clicked" type="submit" value="&rsaquo;" name="wpdiscuz_subscription_button" />
+                                </div> 
+                                <input type="hidden" id="wpdiscuz_subscribe_form_nonce" name="wpdiscuz_subscribe_form_nonce" value="bf8312bc8a" /><input type="hidden" name="_wp_http_referer" value="/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/" />                            </form>
+                                                </div>
+                            <div class="wpd-form wpd-form-wrapper wpd-main-form-wrapper" id='wpd-main-form-wrapper-0_0'>
+						                <form  method="post" enctype="multipart/form-data" data-uploading="false" class="wpd_comm_form wpd_main_comm_form"                >
+					                    <div class="wpd-field-comment">
+                        <div class="wpdiscuz-item wc-field-textarea">
+                            <div class="wpdiscuz-textarea-wrap ">
+																	                                    <div class="wpd-avatar">
+										<img alt='guest'  data-srcset='https://secure.gravatar.com/avatar/?s=112&#038;d=mm&#038;r=g 2x'  height='56' width='56' decoding='async' data-src='https://secure.gravatar.com/avatar/?s=56&#038;d=mm&#038;r=g' class='avatar avatar-56 photo avatar-default lazyload' src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==' />                                    </div>
+									            <div id="wpd-editor-wraper-0_0" style="display: none;">
+                <div id="wpd-editor-char-counter-0_0"
+                     class="wpd-editor-char-counter"></div>
+                <label style="display: none;" for="wc-textarea-0_0">Label</label>
+                <textarea id="wc-textarea-0_0" name="wc_comment"
+                          class="wc_comment wpd-field"></textarea>
+                <div id="wpd-editor-0_0"></div>
+				        <div id="wpd-editor-toolbar-0_0">
+			                <button title="Bold"
+                        class="ql-bold"  ></button>
+				                <button title="Italic"
+                        class="ql-italic"  ></button>
+				                <button title="Underline"
+                        class="ql-underline"  ></button>
+				                <button title="Strike"
+                        class="ql-strike"  ></button>
+				                <button title="Ordered List"
+                        class="ql-list" value='ordered' ></button>
+				                <button title="Unordered List"
+                        class="ql-list" value='bullet' ></button>
+				                <button title="Blockquote"
+                        class="ql-blockquote"  ></button>
+				                <button title="Code Block"
+                        class="ql-code-block"  ></button>
+				                <button title="Link"
+                        class="ql-link"  ></button>
+				                <button title="Source Code"
+                        class="ql-sourcecode"  data-wpde_button_name='sourcecode'>{}</button>
+				                <button title="Spoiler"
+                        class="ql-spoiler"  data-wpde_button_name='spoiler'>[+]</button>
+				            <div class="wpd-editor-buttons-right">
+				            </div>
+        </div>
+		            </div>
+			                            </div>
+                        </div>
+                    </div>
+                    <div class="wpd-form-foot" style='display:none;'>
+                        <div class="wpdiscuz-textarea-foot">
+							                            <div class="wpdiscuz-button-actions"></div>
+                        </div>
+						        <div class="wpd-form-row">
+                    <div class="wpd-form-col-left">
+                        <div class="wpdiscuz-item wc_name-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i class="fas fa-user"></i></div>
+                                    <input id="wc_name-0_0" value="" required='required' aria-required='true' class="wc_name wpd-field" type="text" name="wc_name" placeholder="Name*" maxlength="50" pattern='.{3,50}' title="">
+                <label for="wc_name-0_0" class="wpdlb">Name*</label>
+                            </div>
+                        <div class="wpdiscuz-item wc_email-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i class="fas fa-at"></i></div>
+                                    <input id="wc_email-0_0" value="" required='required' aria-required='true' class="wc_email wpd-field" type="email" name="wc_email" placeholder="Email*" />
+                <label for="wc_email-0_0" class="wpdlb">Email*</label>
+                            </div>
+                    </div>
+                <div class="wpd-form-col-right">
+                    <div class="wc-field-submit">
+                                            
+                                            <label class="wpd_label" wpd-tooltip="Notify of new replies to this comment">
+                            <input id="wc_notification_new_comment-0_0" class="wc_notification_new_comment-0_0 wpd_label__checkbox" value="comment" type="checkbox" name="wpdiscuz_notification_type" />
+                            <span class="wpd_label__text">
+                                <span class="wpd_label__check">
+                                    <i class="fas fa-bell wpdicon wpdicon-on"></i>
+                                    <i class="fas fa-bell-slash wpdicon wpdicon-off"></i>
+                                </span>
+                            </span>
+                        </label>
+                                                                <input id="wpd-field-submit-0_0" class="wc_comm_submit wpd_not_clicked wpd-prim-button" type="submit" name="submit" value="Post Comment" />
+        </div>
+                </div>
+                    <div class="clearfix"></div>
+        </div>
+                            </div>
+					                    <input type="hidden" class="wpdiscuz_unique_id" value="0_0"
+                           name="wpdiscuz_unique_id">
+					                </form>
+				        </div>
+		        <div id="wpdiscuz_hidden_secondary_form" style="display: none;">
+			        <div class="wpd-form wpd-form-wrapper wpd-secondary-form-wrapper" id='wpd-secondary-form-wrapper-wpdiscuzuniqueid' style='display: none;'>
+			                <div class="wpd-secondary-forms-social-content"></div>
+                <div class="clearfix"></div>
+						                <form  method="post" enctype="multipart/form-data" data-uploading="false" class="wpd_comm_form wpd-secondary-form-wrapper"                >
+					                    <div class="wpd-field-comment">
+                        <div class="wpdiscuz-item wc-field-textarea">
+                            <div class="wpdiscuz-textarea-wrap ">
+																	                                    <div class="wpd-avatar">
+										<img alt='guest'  data-srcset='https://secure.gravatar.com/avatar/?s=112&#038;d=mm&#038;r=g 2x'  height='56' width='56' decoding='async' data-src='https://secure.gravatar.com/avatar/?s=56&#038;d=mm&#038;r=g' class='avatar avatar-56 photo avatar-default lazyload' src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==' />                                    </div>
+									            <div id="wpd-editor-wraper-wpdiscuzuniqueid" style="display: none;">
+                <div id="wpd-editor-char-counter-wpdiscuzuniqueid"
+                     class="wpd-editor-char-counter"></div>
+                <label style="display: none;" for="wc-textarea-wpdiscuzuniqueid">Label</label>
+                <textarea id="wc-textarea-wpdiscuzuniqueid" name="wc_comment"
+                          class="wc_comment wpd-field"></textarea>
+                <div id="wpd-editor-wpdiscuzuniqueid"></div>
+				        <div id="wpd-editor-toolbar-wpdiscuzuniqueid">
+			                <button title="Bold"
+                        class="ql-bold"  ></button>
+				                <button title="Italic"
+                        class="ql-italic"  ></button>
+				                <button title="Underline"
+                        class="ql-underline"  ></button>
+				                <button title="Strike"
+                        class="ql-strike"  ></button>
+				                <button title="Ordered List"
+                        class="ql-list" value='ordered' ></button>
+				                <button title="Unordered List"
+                        class="ql-list" value='bullet' ></button>
+				                <button title="Blockquote"
+                        class="ql-blockquote"  ></button>
+				                <button title="Code Block"
+                        class="ql-code-block"  ></button>
+				                <button title="Link"
+                        class="ql-link"  ></button>
+				                <button title="Source Code"
+                        class="ql-sourcecode"  data-wpde_button_name='sourcecode'>{}</button>
+				                <button title="Spoiler"
+                        class="ql-spoiler"  data-wpde_button_name='spoiler'>[+]</button>
+				            <div class="wpd-editor-buttons-right">
+				            </div>
+        </div>
+		            </div>
+			                            </div>
+                        </div>
+                    </div>
+                    <div class="wpd-form-foot" style='display:none;'>
+                        <div class="wpdiscuz-textarea-foot">
+							                            <div class="wpdiscuz-button-actions"></div>
+                        </div>
+						        <div class="wpd-form-row">
+                    <div class="wpd-form-col-left">
+                        <div class="wpdiscuz-item wc_name-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i class="fas fa-user"></i></div>
+                                    <input id="wc_name-wpdiscuzuniqueid" value="" required='required' aria-required='true' class="wc_name wpd-field" type="text" name="wc_name" placeholder="Name*" maxlength="50" pattern='.{3,50}' title="">
+                <label for="wc_name-wpdiscuzuniqueid" class="wpdlb">Name*</label>
+                            </div>
+                        <div class="wpdiscuz-item wc_email-wrapper wpd-has-icon">
+                                    <div class="wpd-field-icon"><i class="fas fa-at"></i></div>
+                                    <input id="wc_email-wpdiscuzuniqueid" value="" required='required' aria-required='true' class="wc_email wpd-field" type="email" name="wc_email" placeholder="Email*" />
+                <label for="wc_email-wpdiscuzuniqueid" class="wpdlb">Email*</label>
+                            </div>
+                    </div>
+                <div class="wpd-form-col-right">
+                    <div class="wc-field-submit">
+                                            
+                                            <label class="wpd_label" wpd-tooltip="Notify of new replies to this comment">
+                            <input id="wc_notification_new_comment-wpdiscuzuniqueid" class="wc_notification_new_comment-wpdiscuzuniqueid wpd_label__checkbox" value="comment" type="checkbox" name="wpdiscuz_notification_type" />
+                            <span class="wpd_label__text">
+                                <span class="wpd_label__check">
+                                    <i class="fas fa-bell wpdicon wpdicon-on"></i>
+                                    <i class="fas fa-bell-slash wpdicon wpdicon-off"></i>
+                                </span>
+                            </span>
+                        </label>
+                                                                <input id="wpd-field-submit-wpdiscuzuniqueid" class="wc_comm_submit wpd_not_clicked wpd-prim-button" type="submit" name="submit" value="Post Comment" />
+        </div>
+                </div>
+                    <div class="clearfix"></div>
+        </div>
+                            </div>
+					                    <input type="hidden" class="wpdiscuz_unique_id" value="wpdiscuzuniqueid"
+                           name="wpdiscuz_unique_id">
+					                </form>
+				        </div>
+		        </div>
+		            </div>
+                        <div id="wpd-threads" class="wpd-thread-wrapper">
+                <div class="wpd-thread-head">
+                    <div class="wpd-thread-info " data-comments-count="2">
+                        <span class='wpdtc' title='2'>2</span> Comments                    </div>
+                                        <div class="wpd-space"></div>
+                    <div class="wpd-thread-filter">
+                                                    <div class="wpd-filter wpdf-reacted wpd_not_clicked" wpd-tooltip="Most reacted comment"><i class="fas fa-bolt"></i></div>
+                                                        <div class="wpd-filter wpdf-hottest wpd_not_clicked" wpd-tooltip="Hottest comment thread"><i class="fas fa-fire"></i></div>
+                                                        <div class="wpd-filter wpdf-sorting">
+                                                                        <span class="wpdiscuz-sort-button wpdiscuz-date-sort-asc wpdiscuz-sort-button-active" data-sorting="oldest">Oldest</span>
+                                                                        <i class="fas fa-sort-down"></i>
+                                <div class="wpdiscuz-sort-buttons">
+                                                                            <span class="wpdiscuz-sort-button wpdiscuz-date-sort-desc" data-sorting="newest">Newest</span>
+                                                                                <span class="wpdiscuz-sort-button wpdiscuz-vote-sort-up" data-sorting="by_vote">Most Voted</span>
+                                                                        </div>
+                            </div>
+                                                </div>
+                </div>
+                <div class="wpd-comment-info-bar">
+                    <div class="wpd-current-view"><i class="fas fa-quote-left"></i> Inline Feedbacks</div>
+                    <div class="wpd-filter-view-all">View all comments</div>
+                </div>
+                                <div class="wpd-thread-list">
+                    <div id='wpd-comm-240_0' class='pingback even thread-even depth-1 wpd-comment wpd_comment_level-1'><div class="wpd-comment-wrap wpd-blog-guest">
+    <div class="wpd-comment-left ">
+    <div class="wpd-avatar ">
+    <img  width='64' height='64'  alt='trackback' data-src='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/assets/img/trackback.png' class='avatar avatar-64 photo lazyload' src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='>
+</div>
+    
+    
+</div>
+    <div id="comment-240" class="wpd-comment-right">
+    <div class="wpd-comment-header">
+    <div class="wpd-comment-author ">
+    <a href='https://alamisharia.co.id/id/hijrahfinansial/tentang-alami/yuk-ketahui-6-kelebihan-p2p-alami/' rel='noreferrer ugc' target='_blank'>P2P Lending | Yuk, Ketahui 6 Kelebihan Peer to Peer ALAMI</a>
+</div>
+    <div class="wpd-comment-date" title="April 18, 2022 9:16 pm">
+    <i class='far fa-clock' aria-hidden='true'></i>
+    1 year ago
+</div>
+    
+    <div class="wpd-comment-share wpd-hidden wpd-tooltip wpd-top">
+    <i class='fas fa-share-alt' aria-hidden='true'></i>
+    <div class="wpd-tooltip-content">
+        <a class='wc_tw' rel='noreferrer' target='_blank' href='https://twitter.com/intent/tweet?text=[&#8230;] apa arti tanda berizin dan... &url=https%3A%2F%2Falamisharia.co.id%2Fblogs%2Ftentang-alami%2Falami-resmi-berizin-dan-diawasi-oleh-ojk%2F%23comment-240' title='Share On Twitter'><i class='fab fa-twitter wpf-cta' aria-hidden='true'></i></a><a class='wc_vk' rel='noreferrer' target='_blank' href='https://vk.com/share.php?url=https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/' title='Share On VKontakte'><i class='fab fa-vk wpf-cta' aria-hidden='true'></i></a><a class='wc_ok' rel='noreferrer' target='_blank' href='https://connect.ok.ru/offer?url=https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/' title='Share On Odnoklassniki'><i class='fab fa-odnoklassniki wpf-cta' aria-hidden='true'></i></a>
+    </div>
+</div>
+    <div class="wpd-space"></div>
+    <div class="wpd-comment-link wpd-hidden">
+    <span wpd-tooltip='Comment Link' wpd-tooltip-position='left'><i class='fas fa-link' aria-hidden='true' data-wpd-clipboard='https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#comment-240'></i></span>
+</div>
+</div>
+    
+    <div class="wpd-comment-text">
+    <p>[&#8230;] apa arti tanda berizin dan diawasi oleh OJK tersebut, kamu bisa baca selengkapnya di artikel ini, [&#8230;]</p>
+
+</div>
+    <div class="wpd-comment-footer">
+    <div class="wpd-vote">
+    <div class="wpd-vote-up wpd_not_clicked">
+        <svg aria-hidden='true' focusable='false' data-prefix='fas' data-icon='plus' class='svg-inline--fa fa-plus fa-w-14' role='img' xmlns='https://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z'></path></svg>
+    </div>
+    <div class='wpd-vote-result' title='0'>0</div>
+    <div class="wpd-vote-down wpd_not_clicked">
+        <svg aria-hidden='true' focusable='false' data-prefix='fas' data-icon='minus' class='svg-inline--fa fa-minus fa-w-14' role='img' xmlns='https://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z'></path></svg>
+    </div>
+</div>
+    <div class="wpd-reply-button">
+    <svg xmlns='https://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M10 9V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z'/><path d='M0 0h24v24H0z' fill='none'/></svg>
+    <span>Reply</span>
+</div>
+    <div class="wpd-space"></div>
+    
+    
+</div>
+</div>
+</div><div id='wpdiscuz_form_anchor-240_0'></div></div><div id='wpd-comm-245_0' class='pingback odd alt thread-odd thread-alt depth-1 wpd-comment wpd_comment_level-1'><div class="wpd-comment-wrap wpd-blog-guest">
+    <div class="wpd-comment-left ">
+    <div class="wpd-avatar ">
+    <img  width='64' height='64'  alt='trackback' data-src='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/assets/img/trackback.png' class='avatar avatar-64 photo lazyload' src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='>
+</div>
+    
+    
+</div>
+    <div id="comment-245" class="wpd-comment-right">
+    <div class="wpd-comment-header">
+    <div class="wpd-comment-author ">
+    <a href='https://alamisharia.co.id/id/hijrahfinansial/tentang-alami/menerapkan-smki-berbasis-iso-27001/' rel='noreferrer ugc' target='_blank'>Mengawal Sistem Manajemen Keamanan Informasi ISO 27001</a>
+</div>
+    <div class="wpd-comment-date" title="April 18, 2022 11:32 pm">
+    <i class='far fa-clock' aria-hidden='true'></i>
+    1 year ago
+</div>
+    
+    <div class="wpd-comment-share wpd-hidden wpd-tooltip wpd-top">
+    <i class='fas fa-share-alt' aria-hidden='true'></i>
+    <div class="wpd-tooltip-content">
+        <a class='wc_tw' rel='noreferrer' target='_blank' href='https://twitter.com/intent/tweet?text=[&#8230;] yang diterapkan oleh Otori... &url=https%3A%2F%2Falamisharia.co.id%2Fblogs%2Ftentang-alami%2Falami-resmi-berizin-dan-diawasi-oleh-ojk%2F%23comment-245' title='Share On Twitter'><i class='fab fa-twitter wpf-cta' aria-hidden='true'></i></a><a class='wc_vk' rel='noreferrer' target='_blank' href='https://vk.com/share.php?url=https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/' title='Share On VKontakte'><i class='fab fa-vk wpf-cta' aria-hidden='true'></i></a><a class='wc_ok' rel='noreferrer' target='_blank' href='https://connect.ok.ru/offer?url=https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/' title='Share On Odnoklassniki'><i class='fab fa-odnoklassniki wpf-cta' aria-hidden='true'></i></a>
+    </div>
+</div>
+    <div class="wpd-space"></div>
+    <div class="wpd-comment-link wpd-hidden">
+    <span wpd-tooltip='Comment Link' wpd-tooltip-position='left'><i class='fas fa-link' aria-hidden='true' data-wpd-clipboard='https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/#comment-245'></i></span>
+</div>
+</div>
+    
+    <div class="wpd-comment-text">
+    <p>[&#8230;] yang diterapkan oleh Otoritas Jasa Keuangan (OJK) ketika ALAMI memulai proses mendapatkan tanda Berizin dari OJK, setelah sebelumnya mendapatkan status Terdaftar di [&#8230;]</p>
+
+</div>
+    <div class="wpd-comment-footer">
+    <div class="wpd-vote">
+    <div class="wpd-vote-up wpd_not_clicked">
+        <svg aria-hidden='true' focusable='false' data-prefix='fas' data-icon='plus' class='svg-inline--fa fa-plus fa-w-14' role='img' xmlns='https://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z'></path></svg>
+    </div>
+    <div class='wpd-vote-result' title='0'>0</div>
+    <div class="wpd-vote-down wpd_not_clicked">
+        <svg aria-hidden='true' focusable='false' data-prefix='fas' data-icon='minus' class='svg-inline--fa fa-minus fa-w-14' role='img' xmlns='https://www.w3.org/2000/svg' viewBox='0 0 448 512'><path d='M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z'></path></svg>
+    </div>
+</div>
+    <div class="wpd-reply-button">
+    <svg xmlns='https://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M10 9V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z'/><path d='M0 0h24v24H0z' fill='none'/></svg>
+    <span>Reply</span>
+</div>
+    <div class="wpd-space"></div>
+    
+    
+</div>
+</div>
+</div><div id='wpdiscuz_form_anchor-245_0'></div></div><!-- // From wpDiscuz's Caches // -->                    <div class="wpdiscuz-comment-pagination">
+                                            </div>
+                </div>
+            </div>
+                </div>
+        </div>
+    <div id="wpdiscuz-loading-bar" class="wpdiscuz-loading-bar-unauth"></div>
+    <div id="wpdiscuz-comment-message" class="wpdiscuz-comment-message-unauth"></div>
+    
+                                        </div>
+
+                                        
+                                                                        </div>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar -->
+                        <div class="col-sm-4 blogPost__sidebar">
+                            <!-- Latest Article -->
+                            
+    <div class="latestArticle">
+        <h3 class="latestArticle__name">
+            Artikel Terbaru        </h3>
+        <div class="latestArticle__list">
+
+        
+            <!-- Latest Article Item -->
+            <div class="latestArticle__item">
+                <div class="latestArticle__img">
+                    <a href="https://alamisharia.co.id/blogs/bisnis/tips-memilih-vendor-supplier/" title="Pengertian Vendor dan Bedanya dengan Supplier">
+                        <img width="1200" height="675"   alt="perbedaan vendor dan supplier" decoding="async" data-srcset="https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.png 1200w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-300x169.png 300w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-1024x576.png 1024w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-768x432.png 768w"  data-image-size="post-thumbnail" data-stateless-media-bucket="alami-wp-storage" data-stateless-media-name="2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.png" data-src="https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.png" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image wp-stateless-item lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                    </a>
+                </div>
+                <div class="latestArticle__text">
+                    <h4 class="latestArticle__title">
+                        <a href="https://alamisharia.co.id/blogs/bisnis/tips-memilih-vendor-supplier/" title="Pengertian Vendor dan Bedanya dengan Supplier">
+                            Pengertian Vendor dan Bedanya dengan Supplier                        </a>
+                    </h4>
+                    <div class="published-info">
+                        <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        <span class="published-date">08/06/2023</span>
+                    </div>
+                </div>
+            </div>
+
+    
+            <!-- Latest Article Item -->
+            <div class="latestArticle__item">
+                <div class="latestArticle__img">
+                    <a href="https://alamisharia.co.id/blogs/bisnis/mengenal-barang-inden-kerugian-keuntungan/" title="Mengenal Barang Inden: Pengertian, Kerugian dan Keuntungan Membeli Barang Inden ">
+                        <img width="1200" height="675"   alt="kerugian keuntungan barang inden" decoding="async" data-srcset="https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10.webp 1200w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10-300x169.webp 300w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10-1024x576.webp 1024w, https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10-768x432.webp 768w"  data-image-size="post-thumbnail" data-stateless-media-bucket="alami-wp-storage" data-stateless-media-name="2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10.webp" data-src="https://storage.googleapis.com/alami-wp-storage/2023/06/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-10.webp" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image wp-stateless-item lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                    </a>
+                </div>
+                <div class="latestArticle__text">
+                    <h4 class="latestArticle__title">
+                        <a href="https://alamisharia.co.id/blogs/bisnis/mengenal-barang-inden-kerugian-keuntungan/" title="Mengenal Barang Inden: Pengertian, Kerugian dan Keuntungan Membeli Barang Inden ">
+                            Mengenal Barang Inden: Pengertian, Kerugian dan Keuntungan Membeli Barang Inden                         </a>
+                    </h4>
+                    <div class="published-info">
+                        <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        <span class="published-date">08/06/2023</span>
+                    </div>
+                </div>
+            </div>
+
+    
+            <!-- Latest Article Item -->
+            <div class="latestArticle__item">
+                <div class="latestArticle__img">
+                    <a href="https://alamisharia.co.id/blogs/bisnis/pengertian-distribusi/" title="Apa yang Dimaksud Dengan Distribusi: Pengertian dan 5 Jenisnya">
+                        <img width="1200" height="675"   alt="yang dimaksud distribusi adalah" decoding="async" data-srcset="https://storage.googleapis.com/alami-wp-storage/2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.webp 1200w, https://storage.googleapis.com/alami-wp-storage/2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-300x169.webp 300w, https://storage.googleapis.com/alami-wp-storage/2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-1024x576.webp 1024w, https://storage.googleapis.com/alami-wp-storage/2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9-768x432.webp 768w"  data-image-size="post-thumbnail" data-stateless-media-bucket="alami-wp-storage" data-stateless-media-name="2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.webp" data-src="https://storage.googleapis.com/alami-wp-storage/2023/05/Simak-5-Cara-Mengatur-Keuangan-Rumah-Tangga-Agar-Tidak-Boncos-9.webp" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image wp-stateless-item lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                    </a>
+                </div>
+                <div class="latestArticle__text">
+                    <h4 class="latestArticle__title">
+                        <a href="https://alamisharia.co.id/blogs/bisnis/pengertian-distribusi/" title="Apa yang Dimaksud Dengan Distribusi: Pengertian dan 5 Jenisnya">
+                            Apa yang Dimaksud Dengan Distribusi: Pengertian dan 5 Jenisnya                        </a>
+                    </h4>
+                    <div class="published-info">
+                        <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        <span class="published-date">31/05/2023</span>
+                    </div>
+                </div>
+            </div>
+
+    
+        </div>
+    </div>
+
+                                
+                            <!-- Category Sidebar -->
+                            <div class="categorySidebar">
+    <div class="categorySidebar__title">
+        <h3>Kategori</h3>
+    </div>
+    <div class="categorySidebar__list">
+        <ul>
+        
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/lifestyle/">
+                            <span>Lifestyle</span>
+                            <span>(27)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/bisnis/">
+                            <span>Bisnis</span>
+                            <span>(62)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/promo/">
+                            <span>Promo</span>
+                            <span>(10)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/ekonomi-syariah/">
+                            <span>Ekonomi Syariah</span>
+                            <span>(104)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/inspirasi/">
+                            <span>Inspirasi</span>
+                            <span>(91)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/momen/">
+                            <span>Momen</span>
+                            <span>(43)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/tentang-alami/">
+                            <span>Tentang ALAMI</span>
+                            <span>(50)</span>
+                        </a>
+                    </li>
+                                
+                    
+                    <li>
+                        <a class="categorySidebar__link" href="https://alamisharia.co.id/blogs/tips/">
+                            <span>Tips</span>
+                            <span>(60)</span>
+                        </a>
+                    </li>
+                                
+                            </ul>
+    </div>
+</div>
+                            <!-- Related Post -->
+                            <div class="relatedPost">
+    <div class="relatedPost__list">
+
+        
+                    <h3 class="relatedPost__name">
+                        Artikel Terkait                    </h3>
+
+                    
+                    <div class="relatedPost__item">
+                        <div class="relatedPost__img">
+                            <img width="1080" height="1080"   alt="" decoding="async" data-srcset="https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE.jpg 1080w, https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE-300x300.jpg 300w, https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE-1024x1024.jpg 1024w, https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE-150x150.jpg 150w, https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE-768x768.jpg 768w"  data-image-size="post-thumbnail" data-stateless-media-bucket="alami-wp-storage" data-stateless-media-name="2023/03/ALAMI-MEI-2023-BLOG-SQUARE.jpg" data-src="https://storage.googleapis.com/alami-wp-storage/2023/03/ALAMI-MEI-2023-BLOG-SQUARE.jpg" data-sizes="(max-width: 1080px) 100vw, 1080px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image wp-stateless-item lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                        </div>
+                        <div class="relatedPost__text">
+                            <div class="published-info">
+                                <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                <span class="published-date">08/03/2023</span>
+                            </div>
+                            <h4 class="relatedPost__title">
+                                <a href="https://alamisharia.co.id/blogs/promo/mei-2023-raih-bonus-hingga-rp100rb-strong/" title="<strong>Mau Punya Penghasilan Tambahan? Yuk, Danai dan Raih Bonus Hingga Rp100rb</strong>">
+                                    <strong>Mau Punya Penghasilan Tambahan? Yuk, Danai dan Raih Bonus Hingga Rp100rb</strong>                                </a>
+                            </h4>
+                            <a href="https://alamisharia.co.id/blogs/promo/mei-2023-raih-bonus-hingga-rp100rb-strong/" class="relatedPost__btn text-right">
+                                Lanjutkan Membaca                                <img  alt="long arrow right" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/long-arrow-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                            </a>
+                        </div>
+                    </div>
+                
+                
+                    <div class="relatedPost__item">
+                        <div class="relatedPost__img">
+                            <img width="705" height="391"   alt="Reksadana Pasar Uang" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2021/07/uang-pasar.jpg 705w, https://alamisharia.co.id/wp-content/uploads/2021/07/uang-pasar-300x166.jpg 300w"  data-src="https://alamisharia.co.id/wp-content/uploads/2021/07/uang-pasar.jpg" data-sizes="(max-width: 705px) 100vw, 705px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                        </div>
+                        <div class="relatedPost__text">
+                            <div class="published-info">
+                                <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                <span class="published-date">22/07/2021</span>
+                            </div>
+                            <h4 class="relatedPost__title">
+                                <a href="https://alamisharia.co.id/blogs/mengenal-reksadana-pasar-uang-dan-untung-ruginya/" title="Mengenal Reksadana Pasar Uang dan Untung Ruginya">
+                                    Mengenal Reksadana Pasar Uang dan Untung Ruginya                                </a>
+                            </h4>
+                            <a href="https://alamisharia.co.id/blogs/mengenal-reksadana-pasar-uang-dan-untung-ruginya/" class="relatedPost__btn text-right">
+                                Lanjutkan Membaca                                <img  alt="long arrow right" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/long-arrow-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                            </a>
+                        </div>
+                    </div>
+                
+                
+                    <div class="relatedPost__item">
+                        <div class="relatedPost__img">
+                            <img width="1200" height="675"   alt="Ekonomi Syariah" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2021/04/masjid-aceh.jpg 1200w, https://alamisharia.co.id/wp-content/uploads/2021/04/masjid-aceh-300x169.jpg 300w, https://alamisharia.co.id/wp-content/uploads/2021/04/masjid-aceh-1024x576.jpg 1024w, https://alamisharia.co.id/wp-content/uploads/2021/04/masjid-aceh-768x432.jpg 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2021/04/masjid-aceh.jpg" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                        </div>
+                        <div class="relatedPost__text">
+                            <div class="published-info">
+                                <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                <span class="published-date">21/04/2021</span>
+                            </div>
+                            <h4 class="relatedPost__title">
+                                <a href="https://alamisharia.co.id/blogs/ekonomi-syariah/prinsip-prinsip-dasar-ekonomi-syariah/" title="Prinsip-Prinsip Dasar Ekonomi Syariah yang Harus Kamu Ketahui">
+                                    Prinsip-Prinsip Dasar Ekonomi Syariah yang Harus Kamu Ketahui                                </a>
+                            </h4>
+                            <a href="https://alamisharia.co.id/blogs/ekonomi-syariah/prinsip-prinsip-dasar-ekonomi-syariah/" class="relatedPost__btn text-right">
+                                Lanjutkan Membaca                                <img  alt="long arrow right" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/long-arrow-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                            </a>
+                        </div>
+                    </div>
+                
+                
+                    <div class="relatedPost__item">
+                        <div class="relatedPost__img">
+                            <img width="1200" height="675"   alt="Aplikasi P2P Lending Syariah" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2021/04/Alami-App-iOS-1.jpg 1200w, https://alamisharia.co.id/wp-content/uploads/2021/04/Alami-App-iOS-1-300x169.jpg 300w, https://alamisharia.co.id/wp-content/uploads/2021/04/Alami-App-iOS-1-1024x576.jpg 1024w, https://alamisharia.co.id/wp-content/uploads/2021/04/Alami-App-iOS-1-768x432.jpg 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2021/04/Alami-App-iOS-1.jpg" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                        </div>
+                        <div class="relatedPost__text">
+                            <div class="published-info">
+                                <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                <span class="published-date">02/04/2021</span>
+                            </div>
+                            <h4 class="relatedPost__title">
+                                <a href="https://alamisharia.co.id/blogs/aplikasi-p2p-lending-syariah-alami-di-ios/" title="Alhamdulillah, ALAMI Mobile App Kini Sudah Hadir di App Store">
+                                    Alhamdulillah, ALAMI Mobile App Kini Sudah Hadir di App Store                                </a>
+                            </h4>
+                            <a href="https://alamisharia.co.id/blogs/aplikasi-p2p-lending-syariah-alami-di-ios/" class="relatedPost__btn text-right">
+                                Lanjutkan Membaca                                <img  alt="long arrow right" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/long-arrow-right.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                            </a>
+                        </div>
+                    </div>
+                
+                    </div>
+</div>                        </div>
+                        <!--  -->
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="featuredPost">
+    <div class="featuredPost__name">
+        <h3>Artikel Pilihan</h3>
+    </div>
+    <div class="featuredPost__list">
+        
+                <div class="container featuredPost__container">
+                    <div class="row">
+                
+                        <div class="featuredPost__item">
+                            <div class="featuredPost__img">
+                                <img width="1200" height="632"   alt="" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2021/03/Alami-Androids-1.png 1200w, https://alamisharia.co.id/wp-content/uploads/2021/03/Alami-Androids-1-300x158.png 300w, https://alamisharia.co.id/wp-content/uploads/2021/03/Alami-Androids-1-1024x539.png 1024w, https://alamisharia.co.id/wp-content/uploads/2021/03/Alami-Androids-1-768x404.png 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2021/03/Alami-Androids-1.png" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                            </div>
+                            <div class="featuredPost__content">
+                                <div class="published-info d-block d-sm-none">
+                                    <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    <span class="published-date">26/03/2021</span>
+                                </div>
+                                <h3 class="featuredPost__title">
+                                    <a href="https://alamisharia.co.id/featured/fitur-aplikasi-p2p-lending-syariah-alami/" title="Ini Dia 5 Fitur Terbaru ALAMI Android Mobile App, Makin Mudah untuk Hijrah Finansial">
+                                        Ini Dia 5 Fitur Terbaru ALAMI Android Mobile App, Makin Mudah untuk Hijrah Finansial                                    </a>
+                                </h3>
+                                <div class="featuredPost__text">
+                                    Yay, kini ALAMI Android Mobile App sudah punya beberapa fitur terbaru! Fitur terbaru ini nantinya bisa memudahkan kamu dalam melakukan proses chip in, hingga mengetahui portofolio apa saja yang sudah...                                </div>
+                                <a class="featuredPost__btn" href="https://alamisharia.co.id/featured/fitur-aplikasi-p2p-lending-syariah-alami/" title="Ini Dia 5 Fitur Terbaru ALAMI Android Mobile App, Makin Mudah untuk Hijrah Finansial">
+                                    Lanjutkan Membaca                                </a>
+                            </div>
+                        </div>
+                
+                        <div class="featuredPost__item">
+                            <div class="featuredPost__img">
+                                <img width="950" height="500"   alt="Arti Kemerdekaan Finansial Seorang Muslim" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–-Arti-Kemerdekaan-Finansial-Seorang-Muslim.png 950w, https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–-Arti-Kemerdekaan-Finansial-Seorang-Muslim-300x158.png 300w, https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–-Arti-Kemerdekaan-Finansial-Seorang-Muslim-768x404.png 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–-Arti-Kemerdekaan-Finansial-Seorang-Muslim.png" data-sizes="(max-width: 950px) 100vw, 950px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                            </div>
+                            <div class="featuredPost__content">
+                                <div class="published-info d-block d-sm-none">
+                                    <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    <span class="published-date">14/08/2020</span>
+                                </div>
+                                <h3 class="featuredPost__title">
+                                    <a href="https://alamisharia.co.id/featured/arti-kemerdekaan-finansial-seorang-muslim/" title="Arti Kemerdekaan Finansial Seorang Muslim">
+                                        Arti Kemerdekaan Finansial Seorang Muslim                                    </a>
+                                </h3>
+                                <div class="featuredPost__text">
+                                    Situs keuangan boleh mendefinisikan kemerdekaan finansial dari kacamata mereka, tapi apa arti kemerdekaan finansial seorang Muslim? Arti kemerdekaan finansial seorang Muslim yang sesungguhnya adalah ketika kita bisa melaksanakan semua kewajiban...                                </div>
+                                <a class="featuredPost__btn" href="https://alamisharia.co.id/featured/arti-kemerdekaan-finansial-seorang-muslim/" title="Arti Kemerdekaan Finansial Seorang Muslim">
+                                    Lanjutkan Membaca                                </a>
+                            </div>
+                        </div>
+                
+                        <div class="featuredPost__item">
+                            <div class="featuredPost__img">
+                                <img width="1200" height="675"   alt="5 Prinsip Manajemen Keuangan Keluarga Agar Tetap Harmonis" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–5-Prinsip-Keuangan-untuk-Keharmonisan-Keluarga.jpg 1200w, https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–5-Prinsip-Keuangan-untuk-Keharmonisan-Keluarga-300x169.jpg 300w, https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–5-Prinsip-Keuangan-untuk-Keharmonisan-Keluarga-1024x576.jpg 1024w, https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–5-Prinsip-Keuangan-untuk-Keharmonisan-Keluarga-768x432.jpg 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2020/08/Blog-Banner-–5-Prinsip-Keuangan-untuk-Keharmonisan-Keluarga.jpg" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                            </div>
+                            <div class="featuredPost__content">
+                                <div class="published-info d-block d-sm-none">
+                                    <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    <span class="published-date">10/08/2020</span>
+                                </div>
+                                <h3 class="featuredPost__title">
+                                    <a href="https://alamisharia.co.id/blogs/tips/5-prinsip-manajemen-keuangan-keluarga/" title="5 Prinsip Manajemen Keuangan Keluarga Agar Tetap Harmonis">
+                                        5 Prinsip Manajemen Keuangan Keluarga Agar Tetap Harmonis                                    </a>
+                                </h3>
+                                <div class="featuredPost__text">
+                                    “Kebanyakan pasangan sebenarnya tidak butuh konselor pernikahan, tapi butuh penasihat keuangan,” begitu keyakinan dari David Bach, penulis lebih dari 10 buku keuangan (beberapa termasuk dalam New York Times Bestseller List)...                                </div>
+                                <a class="featuredPost__btn" href="https://alamisharia.co.id/blogs/tips/5-prinsip-manajemen-keuangan-keluarga/" title="5 Prinsip Manajemen Keuangan Keluarga Agar Tetap Harmonis">
+                                    Lanjutkan Membaca                                </a>
+                            </div>
+                        </div>
+                
+                        <div class="featuredPost__item">
+                            <div class="featuredPost__img">
+                                <img width="1200" height="675"   alt="Serial Love and Money Ketika Tabungan Keluarga Tergerus Habis" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2020/06/Blog-Banner-–-Love-and-Money.png 1200w, https://alamisharia.co.id/wp-content/uploads/2020/06/Blog-Banner-–-Love-and-Money-300x169.png 300w, https://alamisharia.co.id/wp-content/uploads/2020/06/Blog-Banner-–-Love-and-Money-1024x576.png 1024w, https://alamisharia.co.id/wp-content/uploads/2020/06/Blog-Banner-–-Love-and-Money-768x432.png 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2020/06/Blog-Banner-–-Love-and-Money.png" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                            </div>
+                            <div class="featuredPost__content">
+                                <div class="published-info d-block d-sm-none">
+                                    <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    <span class="published-date">05/08/2020</span>
+                                </div>
+                                <h3 class="featuredPost__title">
+                                    <a href="https://alamisharia.co.id/blogs/love-and-money-5-hikmah-ketika-tabungan-keluarga-terkuras-habis/" title="Serial Love and Money:  5 Hikmah Ketika Tabungan Keluarga Harus Terkuras Habis">
+                                        Serial Love and Money:  5 Hikmah Ketika Tabungan Keluarga Harus Terkuras Habis                                    </a>
+                                </h3>
+                                <div class="featuredPost__text">
+                                    Bagaimana sikap istri ketika bisnis suami mengalami penurunan dan tabungan keluarga harus terkuras habis? Apa sebenarnya peranan seorang istri dalam mengatur keuangan keluarga? Prinsip apa saja yang membuat seorang istri...                                </div>
+                                <a class="featuredPost__btn" href="https://alamisharia.co.id/blogs/love-and-money-5-hikmah-ketika-tabungan-keluarga-terkuras-habis/" title="Serial Love and Money:  5 Hikmah Ketika Tabungan Keluarga Harus Terkuras Habis">
+                                    Lanjutkan Membaca                                </a>
+                            </div>
+                        </div>
+                
+                        <div class="featuredPost__item">
+                            <div class="featuredPost__img">
+                                <img width="1200" height="675"   alt="Alami | Investasi Syariah" decoding="async" data-srcset="https://alamisharia.co.id/wp-content/uploads/2020/07/Blog-Banner-–-Kenyamanan-Transaksi-Investasi-Online-di-ALAMI-1.png 1200w, https://alamisharia.co.id/wp-content/uploads/2020/07/Blog-Banner-–-Kenyamanan-Transaksi-Investasi-Online-di-ALAMI-1-300x169.png 300w, https://alamisharia.co.id/wp-content/uploads/2020/07/Blog-Banner-–-Kenyamanan-Transaksi-Investasi-Online-di-ALAMI-1-1024x576.png 1024w, https://alamisharia.co.id/wp-content/uploads/2020/07/Blog-Banner-–-Kenyamanan-Transaksi-Investasi-Online-di-ALAMI-1-768x432.png 768w"  data-src="https://alamisharia.co.id/wp-content/uploads/2020/07/Blog-Banner-–-Kenyamanan-Transaksi-Investasi-Online-di-ALAMI-1.png" data-sizes="(max-width: 1200px) 100vw, 1200px" class="attachment-post-thumbnail size-post-thumbnail wp-post-image lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />                            </div>
+                            <div class="featuredPost__content">
+                                <div class="published-info d-block d-sm-none">
+                                    <img width="25" height="25"  alt="published" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/published.svg" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                                    <span class="published-date">30/07/2020</span>
+                                </div>
+                                <h3 class="featuredPost__title">
+                                    <a href="https://alamisharia.co.id/blogs/tentang-alami/kenyamanan-transaksi-investasi-syariah/" title="Ini 5 Kenyamanan Transaksi Investasi Online di ALAMI">
+                                        Ini 5 Kenyamanan Transaksi Investasi Online di ALAMI                                    </a>
+                                </h3>
+                                <div class="featuredPost__text">
+                                    Bagi pengguna layanan fintech, kenyamanan yang didapatkan saat melakukan transaksi investasi online sangat penting. Aspek user experience sangat perlu diperhatikan. Bagaimana ALAMI memberikan kenyamanan transaksi investasi syariah online untuk penggunanya?...                                </div>
+                                <a class="featuredPost__btn" href="https://alamisharia.co.id/blogs/tentang-alami/kenyamanan-transaksi-investasi-syariah/" title="Ini 5 Kenyamanan Transaksi Investasi Online di ALAMI">
+                                    Lanjutkan Membaca                                </a>
+                            </div>
+                        </div>
+                
+                    </div> <!-- row -->
+                </div > <!-- container -->
+                        </div>
+</div>                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="wave-ornament">
+    <!-- <img   alt="Wave Ornament" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/graphic/wave.svg" class="d-none d-sm-block lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+    <img   alt="Wave Ornament" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/graphic/wave-mobile.svg" class="d-block d-sm-none lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="> -->
+</section>            
+        </main>
+
+        
+            <footer class="footer-master">
+    <div class="footer-main">
+        <div class="container">
+            <div class="row text-xl-left text-center">
+                <div class="col-xl-4 text-desc">
+                    <img  alt="alami-sharia-icon"  data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/alami.svg" class="img-fluid footer-logo lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                    <h4 class="footer-company-name">PT Alami Fintek Sharia</h4>
+                    <p>Plaza 89, Kav. X7, Jln. H.R. Rasuna Said No. 6, Kel. Karet Kuningan, Kec. Setiabudi, Kota Adm. Jakarta Selatan.</p>
+                    <p class="footer-coordinat">-6.217462036738611, 106.830337</p>
+                    <a href="https://alamisharia.co.id/bantuan/#peta" class="paragraph text-decoration-none d-inline-block">Lihat Peta</a>
+                    <div class="row">
+                        <div class="col-xl-1 pr-0 d-none d-xl-block">
+                            <img src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/telephone-handle-silhouette.svg" src="#" class="img-fluid" alt="telephone-handle">
+                        </div>
+                        <div class="col-xl-11">
+                            <a href="tel:+622131116191" class="footer-tel">
+                                <h6>(+62 21) 311-161-91</h6>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <p>Senin - Minggu&nbsp;| 09:00 - 22:00 (WIB)
+                                <!-- <span class="d-block footer-except">* Terkecuali hari libur</span> -->
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-8 footer-menu">
+                    <div class="row footer-menu-row">
+                        <div class="col-xl-4 footer-menu-list">
+                            <h4>Pelajari</h4>
+                            <ul>
+                                <li><a href="https://alamisharia.co.id/tentang-alami/" class="text-decoration-none">Tentang ALAMI</a></li>
+                                <li><a href="https://alamisharia.co.id/karir/" class="text-decoration-none">Karir</a></li>
+                                <li><a href="https://alamisharia.co.id/press/" class="text-decoration-none">Press</a></li>
+                                <li><a href="https://alamisharia.co.id/laporan-keuangan/" class="text-decoration-none">Laporan Keuangan</a></li>
+                                <li><a href="https://alamisharia.co.id/impact-report/impact-report-2021/" class="text-decoration-none"><em>Impact Report</em></li>
+                            </ul>
+                        </div>
+                        <div class="col-xl-4 footer-menu-list">
+                            <h4>Pelayanan</h4>
+                            <ul> 
+                                <li><a href="https://alamisharia.co.id/pendanaan/" class="text-decoration-none">Jadi Pendana</a></li>
+                                <li><a href="https://alamisharia.co.id/pembiayaan/" class="text-decoration-none">Jadi Penerima Pendanaan</a></li>
+                                <li><a href="https://alamisharia.co.id/invoice-financing/" class="text-decoration-none"><em>Invoice Financing</em></a></li>
+                                <li><a href="https://alamisharia.co.id/purchase-order-financing/" class="text-decoration-none"><em>Purchase Order Financing</em></a></li>
+                                <li><a href="https://alamisharia.co.id/community-based-financing/" class="text-decoration-none"><em>Community-Based Financing</em></a></li>
+                            </ul>
+                        </div>
+                        <div class="col-xl-4 footer-menu-list">
+                            <h4>Butuh Bantuan?</h4>
+                            <ul>
+                                <li><a href="https://alamisharia.co.id/bantuan/" class="text-decoration-none">Bantuan</a></li>
+                                <li><a href="https://alamisharia.co.id/layanan-pengaduan/" class="text-decoration-none">Layanan Pengaduan</a></li>
+                                <li><a href="https://alamisharia.co.id/ketentuan-pengguna/" class="text-decoration-none">Syarat & Ketentuan</a></li>
+                                <li><a href="https://alamisharia.co.id/kebijakan-privasi/" class="text-decoration-none">Kebijakan Privasi</a></li>
+                                <li><a href="https://alamisharia.co.id/kebijakan-cookie/" class="text-decoration-none">Kebijakan Cookie</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row footer-bottom">
+                <div class="col-xl-4 footer-bottom-item">
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/alamisharia" target="_blank" class="text-decoration-none">
+                            <img   alt="instagram" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/instagram-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </a>
+                        <a href="https://www.facebook.com/alamisharia/" target="_blank" class="text-decoration-none">
+                            <img   alt="facebook" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/facebook-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </a>
+                        <a href="https://www.youtube.com/channel/UCRzMaXeWQphTxZCwZinbXmg" target="_blank" class="text-decoration-none">
+                            <img   alt="youtube" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/youtube-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </a>
+                        <a href="https://www.linkedin.com/company/alamisharia" target="_blank" class="text-decoration-none">
+                            <img   alt="linkedin" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/icon/linkedin-light-gray.svg" class="img-fluid lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </a>
+                    </div>
+                    <div class="footer-login">
+                                                    <a class="footer-register hover-effect" target="_blank" rel="nofollow" href="https://p2p.alamisharia.co.id/register">Daftar</a>
+                            <a class="footer-login-btn" target="_blank" rel="nofollow" href="https://p2p.alamisharia.co.id/">Masuk</a>
+                                            </div>
+                    <div class="footer-copyright">
+                        &copy; 2017 - 2023 - PT Alami Fintek Sharia. <br class="d-block d-sm-none" /> All Right Reserved.
+                    </div>
+                </div>
+
+                <div class="col-xl-8 footer-bottom-authority">
+                    <div class="row footer-bottom-authority-row">
+                        <div class="col-lg-4 footer-authority-logo registered">
+                            <h6>Terdaftar</h6>
+                            <img  alt="Institution" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/navbar-institution@3x.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </div>
+                        
+                        <div class="col-lg-4 footer-authority-logo">
+                            <h6>Bagian dari</h6>
+                            <img  alt="ALAMI Part of Authority" data-src="https://alamisharia.co.id/wp-content/themes/alami/images/logo/part-of.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-ojk">
+        <p>ALAMI Fintek Sharia telah <strong>Berizin dan Diawasi</strong> oleh Otoritas Jasa Keuangan (OJK)</p>
+    </div>
+    <div class="footer-disclaimer">
+        <div class="container">
+            <ul>
+                <li><strong>Disclaimer.</strong> Layanan Pembiayaan Berbasis Teknologi Informasi Berdasarkan Prinsip Syariah merupakan kesepakatan perdata antara Pendana dengan Penerima Pembiayaan, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                <li>Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pendana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pendana dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                <li>Pendana yang belum memiliki pengetahuan dan pengalaman terhadap layanan Pembiayaan ini, disarankan agar tidak menggunakan layanan Pembiayaan ini.</li>
+                <li>Penerima Pembiayaan wajib mempertimbangkan tingkat bagi hasil / marjin / ujrah serta biaya-biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.</li>
+                <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui oleh masyarakat luas di media sosial.</li>
+                <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pendana atau Penerima Pembiayaan.</li>
+                <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pendana maupun Penerima Pembiayaan (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pendana dan/atau Penerima Pembiayaan.</li>
+                <li>Setiap transaksi dan kegiatan pembiayaan atau pelaksanaan kesepakatan mengenai pembiayaan antara atau yang melibatkan Penyelenggara, Pendana dan/atau Penerima Pembiayaan wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+            </ul>
+        </div>
+    </div>
+</footer>        </div>
+        
+        	<script type="text/javascript">
+		(function($) {
+			'use strict';
+
+			jQuery(document).ready(function() {
+
+				var noItemMsg = "Load more button hidden because no more item to load";
+
+				//wrapper 1
+				
+																									
+					// Append the Load More Button
+					$(".loadmore-post").append('<a href="#" class="btn loadMoreBtn" id="loadMore"><span class="loadMoreBtn-label">Muat Lebih</span></a>');
+
+					// Show the initial visible items
+					$(".loadMore__selector .loadMore__item").slice(0, 6).show();
+
+					// Calculate the hidden items
+					$(document).find(".loadmore-post .ald-count").text( $(".loadMore__selector .loadMore__item:hidden").length );
+
+					// Button Click Trigger
+					$(".loadmore-post").find("#loadMore").on('click', function (e) {
+						e.preventDefault();
+
+						// Show the hidden items
+						$(".loadMore__selector .loadMore__item:hidden").slice(0, 3).slideDown();
+
+						// Hide if no more to load
+						if ( $(".loadMore__selector .loadMore__item:hidden").length == 0 ) {
+							$(this).fadeOut('slow');
+						}
+
+						// ReCalculate the hidden items
+						$(document).find(".loadmore-post .ald-count").text( $(".loadMore__selector .loadMore__item:hidden").length );
+
+					});
+
+					// Hide on initial if no div to show
+					if ( $(".loadMore__selector .loadMore__item:hidden").length == 0 ) {
+						$(".loadmore-post").find("#loadMore").fadeOut('slow');
+						console.log( noItemMsg );
+					}
+
+
+								// end wrapper 1
+
+				//wrapper 2
+				
+																									
+					// Append the Load More Button
+					$(".faq-loadmore-post").append('<a href="#" class="btn loadMoreBtn" id="loadMore"><span class="loadMoreBtn-label">Muat Lebih Banyak</span></a>');
+
+					// Show the initial visible items
+					$(".FAQLoadMore__selector .FAQLoadMore__item").slice(0, 8).show();
+
+					// Calculate the hidden items
+					$(document).find(".faq-loadmore-post .ald-count").text( $(".FAQLoadMore__selector .FAQLoadMore__item:hidden").length );
+
+					// Button Click Trigger
+					$(".faq-loadmore-post").find("#loadMore").on('click', function (e) {
+						e.preventDefault();
+
+						// Show the hidden items
+						$(".FAQLoadMore__selector .FAQLoadMore__item:hidden").slice(0, 4).slideDown();
+
+						// Hide if no more to load
+						if ( $(".FAQLoadMore__selector .FAQLoadMore__item:hidden").length == 0 ) {
+							$(this).fadeOut('slow');
+						}
+
+						// ReCalculate the hidden items
+						$(document).find(".faq-loadmore-post .ald-count").text( $(".FAQLoadMore__selector .FAQLoadMore__item:hidden").length );
+
+					});
+
+					// Hide on initial if no div to show
+					if ( $(".FAQLoadMore__selector .FAQLoadMore__item:hidden").length == 0 ) {
+						$(".faq-loadmore-post").find("#loadMore").fadeOut('slow');
+						console.log( noItemMsg );
+					}
+								// end wrapper 2
+
+				// wrapper 3
+				
+																									
+					// Append the Load More Button
+					$(".loadmore-post-mendatang").append('<a href="#" class="btn loadMoreBtn" id="loadMore"><span class="loadMoreBtn-label">Muat Lebih</span></a>');
+
+					// Show the initial visible items
+					$(".loadMore__selector-mendatang .loadMore__item-mendatang").slice(0, 3).show();
+
+					// Calculate the hidden items
+					$(document).find(".loadmore-post-mendatang .ald-count").text( $(".loadMore__selector-mendatang .loadMore__item-mendatang:hidden").length );
+
+					// Button Click Trigger
+					$(".loadmore-post-mendatang").find("#loadMore").on('click', function (e) {
+						e.preventDefault();
+
+						// Show the hidden items
+						$(".loadMore__selector-mendatang .loadMore__item-mendatang:hidden").slice(0, 3).slideDown();
+
+						// Hide if no more to load
+						if ( $(".loadMore__selector-mendatang .loadMore__item-mendatang:hidden").length == 0 ) {
+							$(this).fadeOut('slow');
+						}
+
+						// ReCalculate the hidden items
+						$(document).find(".loadmore-post-mendatang .ald-count").text( $(".loadMore__selector-mendatang .loadMore__item-mendatang:hidden").length );
+
+					});
+
+					// Hide on initial if no div to show
+					if ( $(".loadMore__selector-mendatang .loadMore__item-mendatang:hidden").length == 0 ) {
+						$(".loadmore-post-mendatang").find("#loadMore").fadeOut('slow');
+						console.log( noItemMsg );
+					}
+								// end wrapper 3
+
+				//wraper 4
+																													
+					// Append the Load More Button
+					$(".loadmore-post-terdahulu").append('<a href="#" class="btn loadMoreBtn" id="loadMore"><span class="loadMoreBtn-label">Muat Lebih</span></a>');
+
+					// Show the initial visible items
+					$(".loadMore__selector-terdahulu .loadMore__item-terdahulu").slice(0, 3).show();
+
+					// Calculate the hidden items
+					$(document).find(".loadmore-post-terdahulu .ald-count").text( $(".loadMore__selector-terdahulu .loadMore__item-terdahulu:hidden").length );
+
+					// Button Click Trigger
+					$(".loadmore-post-terdahulu").find("#loadMore").on('click', function (e) {
+						e.preventDefault();
+
+						// Show the hidden items
+						$(".loadMore__selector-terdahulu .loadMore__item-terdahulu:hidden").slice(0, 3).slideDown();
+
+						// Hide if no more to load
+						if ( $(".loadMore__selector-terdahulu .loadMore__item-terdahulu:hidden").length == 0 ) {
+							$(this).fadeOut('slow');
+						}
+
+						// ReCalculate the hidden items
+						$(document).find(".loadmore-post-terdahulu .ald-count").text( $(".loadMore__selector-terdahulu .loadMore__item-terdahulu:hidden").length );
+
+					});
+
+					// Hide on initial if no div to show
+					if ( $(".loadMore__selector-terdahulu .loadMore__item-terdahulu:hidden").length == 0 ) {
+						$(".loadmore-post-terdahulu").find("#loadMore").fadeOut('slow');
+						console.log( noItemMsg );
+					}
+								// end wrapper 4
+
+				//wrapper 5
+								// end wrapper 5
+
+				//wrapper 6
+								// end wrapper 6
+
+			});
+
+		})(jQuery);
+	</script>
+<a nofollow noindex href='javascript:void(0);' id='wpdUserContentInfoAnchor' style='display:none;' rel='#wpdUserContentInfo' data-wpd-lity>wpDiscuz</a><div id='wpdUserContentInfo' style='overflow:auto;background:#FDFDF6;padding:20px;width:600px;max-width:100%;border-radius:6px;' class='lity-hide'></div><div id='wpd-editor-source-code-wrapper-bg'></div><div id='wpd-editor-source-code-wrapper'><textarea id='wpd-editor-source-code'></textarea><button id='wpd-insert-source-code'>Insert</button><input type='hidden' id='wpd-editor-uid' /></div>		<div id="amp-mobile-version-switcher" hidden>
+			<a rel="" href="https://alamisharia.co.id/blogs/tentang-alami/alami-resmi-berizin-dan-diawasi-oleh-ojk/?amp">
+				Go to mobile version			</a>
+		</div>
+
+				<script type='text/javascript' id='ald-script-js-extra'>
+/* <![CDATA[ */
+var ald_params = {"nonce":"de8b6ab81e","ajax_url":"https:\/\/alamisharia.co.id\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/ajax-load-more-anything/js/ald-scripts.js?ver=2.4.4' id='ald-script-js'></script>
+<script type='text/javascript' id='flying-pages-js-before'>
+window.FPConfig= {
+	delay: 3600,
+	ignoreKeywords: ["\/wp-admin","\/wp-login.php","\/cart","\/checkout","add-to-cart","logout","#","?",".png",".jpeg",".jpg",".gif",".svg",".webp"],
+	maxRPS: 3,
+    hoverDelay: 50
+};
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/flying-pages/flying-pages.min.js?ver=2.4.6' id='flying-pages-js' defer></script>
+<script type='text/javascript' id='wpdiscuz-combo-js-js-extra'>
+/* <![CDATA[ */
+var wpdiscuzAjaxObj = {"wc_hide_replies_text":"Hide Replies","wc_show_replies_text":"View Replies","wc_msg_required_fields":"Please fill out required fields","wc_invalid_field":"Some of field value is invalid","wc_error_empty_text":"please fill out this field to comment","wc_error_url_text":"url is invalid","wc_error_email_text":"email address is invalid","wc_invalid_captcha":"Invalid Captcha Code","wc_login_to_vote":"You Must Be Logged In To Vote","wc_deny_voting_from_same_ip":"You are not allowed to vote for this comment","wc_self_vote":"You cannot vote for your comment","wc_vote_only_one_time":"You've already voted for this comment","wc_voting_error":"Voting Error","wc_comment_edit_not_possible":"Sorry, this comment is no longer possible to edit","wc_comment_not_updated":"Sorry, the comment was not updated","wc_comment_not_edited":"You've not made any changes","wc_msg_input_min_length":"Input is too short","wc_msg_input_max_length":"Input is too long","wc_spoiler_title":"Spoiler Title","wc_cannot_rate_again":"You cannot rate again","wc_not_allowed_to_rate":"You're not allowed to rate here","wc_follow_user":"Follow this user","wc_unfollow_user":"Unfollow this user","wc_follow_success":"You started following this comment author","wc_follow_canceled":"You stopped following this comment author.","wc_follow_email_confirm":"Please check your email and confirm the user following request.","wc_follow_email_confirm_fail":"Sorry, we couldn't send confirmation email.","wc_follow_login_to_follow":"Please login to follow users.","wc_follow_impossible":"We are sorry, but you can't follow this user.","wc_follow_not_added":"Following failed. Please try again later.","is_user_logged_in":"","commentListLoadType":"0","commentListUpdateType":"0","commentListUpdateTimer":"30","liveUpdateGuests":"0","wordpressThreadCommentsDepth":"5","wordpressIsPaginate":"0","commentTextMaxLength":"0","replyTextMaxLength":"0","commentTextMinLength":"1","replyTextMinLength":"1","storeCommenterData":"100000","socialLoginAgreementCheckbox":"1","enableFbLogin":"0","fbUseOAuth2":"0","enableFbShare":"0","facebookAppID":"","facebookUseOAuth2":"0","enableGoogleLogin":"0","googleClientID":"","googleClientSecret":"","cookiehash":"9cf31f5ba9f62ba432ec2ea19e97a3ac","isLoadOnlyParentComments":"0","scrollToComment":"1","commentFormView":"collapsed","enableDropAnimation":"1","isNativeAjaxEnabled":"1","enableBubble":"0","bubbleLiveUpdate":"0","bubbleHintTimeout":"45","bubbleHintHideTimeout":"10","cookieHideBubbleHint":"wpdiscuz_hide_bubble_hint","bubbleShowNewCommentMessage":"1","bubbleLocation":"content_left","firstLoadWithAjax":"0","wc_copied_to_clipboard":"Copied to clipboard!","inlineFeedbackAttractionType":"blink","loadRichEditor":"1","wpDiscuzReCaptchaSK":"","wpDiscuzReCaptchaTheme":"light","wpDiscuzReCaptchaVersion":"2.0","wc_captcha_show_for_guest":"0","wc_captcha_show_for_members":"0","wpDiscuzIsShowOnSubscribeForm":"0","wmuEnabled":"0","wmuInput":"wmu_files","wmuMaxFileCount":"1","wmuMaxFileSize":"2097152","wmuPostMaxSize":"8388608","wmuIsLightbox":"0","wmuMimeTypes":[],"wmuPhraseConfirmDelete":"Are you sure you want to delete this attachment?","wmuPhraseNotAllowedFile":"Not allowed file type","wmuPhraseMaxFileCount":"Maximum number of uploaded files is 1","wmuPhraseMaxFileSize":"Maximum upload file size is 2MB","wmuPhrasePostMaxSize":"Maximum post size is 8MB","wmuPhraseDoingUpload":"Uploading in progress! Please wait.","msgEmptyFile":"File is empty. Please upload something more substantial. This error could also be caused by uploads being disabled in your php.ini or by post_max_size being defined as smaller than upload_max_filesize in php.ini.","msgPostIdNotExists":"Post ID not exists","msgUploadingNotAllowed":"Sorry, uploading not allowed for this post","msgPermissionDenied":"You do not have sufficient permissions to perform this action","wmuKeyImages":"images","wmuSingleImageWidth":"auto","wmuSingleImageHeight":"200","version":"7.6.1","wc_post_id":"2443","isCookiesEnabled":"1","loadLastCommentId":"0","dataFilterCallbacks":[],"phraseFilters":[],"scrollSize":"32","is_email_field_required":"1","url":"https:\/\/alamisharia.co.id\/wp-admin\/admin-ajax.php","customAjaxUrl":"https:\/\/alamisharia.co.id\/wp-content\/plugins\/wpdiscuz\/utils\/ajax\/wpdiscuz-ajax.php","bubbleUpdateUrl":"https:\/\/alamisharia.co.id\/wp-json\/wpdiscuz\/v1\/update","restNonce":"8bae3aad28","validateNonceForGuests":""};
+var wpdiscuzUCObj = {"msgConfirmDeleteComment":"Are you sure you want to delete this comment?","msgConfirmCancelSubscription":"Are you sure you want to cancel this subscription?","msgConfirmCancelFollow":"Are you sure you want to cancel this follow?","additionalTab":"0"};
+/* ]]> */
+</script>
+<script type='text/javascript' id='wpdiscuz-combo-js-js-before'>
+        var wpdiscuzEditorOptions = {
+        modules: {
+        toolbar: "",
+        counter: {
+        uniqueID: "",
+        commentmaxcount : 0,
+        replymaxcount : 0,
+        commentmincount : 1,
+        replymincount : 1,
+        },
+                },
+        wc_be_the_first_text: "Be the First to Comment!",
+        wc_comment_join_text: "Join the discussion",
+        theme: 'snow',
+        debug: 'error'
+        };
+        
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/wpdiscuz/assets/js/wpdiscuz-combo.min.js?ver=7.6.1' id='wpdiscuz-combo-js-js'></script>
+<script type='text/javascript' id='wp-ulike-pro-js-extra'>
+/* <![CDATA[ */
+var UlikeProCommonConfig = {"AjaxUrl":"https:\/\/alamisharia.co.id\/wp-admin\/admin-ajax.php","Nonce":"1a93b7e0c4","TabSide":"top"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/wp-ulike-pro/public/assets/js/wp-ulike-pro.min.js?ver=1.7.0' id='wp-ulike-pro-js'></script>
+<script type='text/javascript' id='all-js-extra'>
+/* <![CDATA[ */
+var object_name = {"templateUrl":"https:\/\/alamisharia.co.id\/wp-content\/themes\/alami"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/all.js?ver=0.23119900%201686392322' id='all-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/abtesting.js?ver=0.23122400%201686392322' id='abtesting-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/alami.js?ver=0.23123400%201686392322' id='alami-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/platform.js?ver=0.23124400%201686392322' id='platform-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/blog.js?ver=0.23127700%201686392322' id='blog-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/aos.js?ver=0.23128900%201686392322' id='aos-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/general.js?ver=0.23129900%201686392322' id='generaljs-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/sweetalert.js?ver=0.23131000%201686392322' id='sweetalert-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/init.js?ver=0.23131900%201686392322' id='init-js'></script>
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=0c482c06-8138-40f8-923a-9012318681ff"></script><script type='text/javascript' src='https://alamisharia.co.id/wp-content/themes/alami/js/zejs.js?ver=0.23133300%201686392322' id='zejs-js'></script>
+<script type='text/javascript' id='dummy-handle-footer-js-after'>
+zE("webWidget", "setLocale", "id");
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load-native.min.js?ver=3.12.6' id='smush-lazy-load-js'></script>
+<script defer type='text/javascript' src='https://stats.wp.com/e-202323.js' id='jetpack-stats-js'></script>
+<script type='text/javascript' id='jetpack-stats-js-after'>
+_stq = window._stq || [];
+_stq.push([ "view", {v:'ext',blog:'191409946',post:'2443',tz:'7',srv:'alamisharia.co.id',j:'1:12.2'} ]);
+_stq.push([ "clickTrackerInit", "191409946", "2443" ]);
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1' id='ez-toc-js-cookie-js'></script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2' id='ez-toc-jquery-sticky-kit-js'></script>
+<script type='text/javascript' id='ez-toc-js-js-extra'>
+/* <![CDATA[ */
+var ezTOC = {"smooth_scroll":"1","visibility_hide_by_default":"","width":"auto","scroll_offset":"30","fallbackIcon":"<span style=\"display: flex;align-items: center;width: 35px;height: 30px;justify-content: center;direction:ltr;\"><svg style=\"fill: #999;color:#999\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"list-377408\" width=\"20px\" height=\"20px\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z\" fill=\"currentColor\"><\/path><\/svg><svg style=\"fill: #999;color:#999\" class=\"arrow-unsorted-368013\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"10px\" height=\"10px\" viewBox=\"0 0 24 24\" version=\"1.2\" baseProfile=\"tiny\"><path d=\"M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z\"\/><\/svg><\/span>"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://alamisharia.co.id/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.50-1686143541' id='ez-toc-js-js'></script>
+    </body>
+</html>
+<!-- Dynamic page generated in 2.167 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2023-06-10 17:18:43 -->
+
+<!-- Compression = gzip -->

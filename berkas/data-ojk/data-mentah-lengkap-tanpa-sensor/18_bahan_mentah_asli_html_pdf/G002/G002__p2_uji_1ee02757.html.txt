@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://danafix.id/privacy_policy_web","20200814143039","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1597415439");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>Privacy policy</title>
+</head>
+<body>
+<div class="container" style="max-width: 900px; margin: 0 auto;">
+<p><strong>KEBIJAKAN PRIBADI (</strong><em><strong>PRIVACY POLICY</strong></em><strong>)</strong></p>
+<p>Danafix adalah nama merek yang dimiliki/digunakan dan dioperasikan oleh PT Danafix Online Indonesia, yaitu suatu
+perseroan terbatas yang didirikan dan tunduk dan berdasarkan hukum Republik Indonesia sebagai penyedia layanan
+pinjam meminjam berbasis teknologi informasi yang menghubungkan peminjam dengan pemberi pinjaman, memfasilitasi
+proses pinjaman <em>(peer-to-peer lending)</em> dan tidak bertindak sebagai pemberi pinjaman atau penyedia
+pinjaman<strong>.</strong></p>
+<p>Anda yang mengakses Situs dan layanan lain di Danafix (di sini disebut sebagai "Anda" atau "Pengguna") diwajibkan
+untuk membaca, memahami, menyetujui, dan terikat secara keseluruhan dengan syarat-syarat berikut yang diatur
+dalam Syarat dan Ketentuan Penggunaan yang diterapkan untuk pengguna layanan Danafix (di sini disebut "<a href="https://web.archive.org/web/20200814143039/https://danafix.id/application/terms-and-conditions"><u><strong>Syarat dan Ketentuan</strong></u></a>").
+</p>
+<p><strong>Persetujuan Pengguna</strong></p>
+<p>Anda akan memberikan persetujuan untuk tindakan pengumpulan, pengolahan, analisis, dan penyaluran Data Pribadi ("<strong>Tindakan</strong>")
+untuk tidak lain dari verifikasi data, penilaian risiko, tujuan pemasaran dan pengumpulan permohonan pinjaman ("<strong>Tujuan</strong>")
+sedangkan Tindakan di atas diambil untuk meningkatkan level kecanggihan analisis atas aplikasi Pengguna dan
+dapat meningkatkan persetujuan permohonan.</p>
+<p>Anda menyetujui Kebijakan Pribadi ini, yang mencakup persetujuan penuh atas tindakan yang sedang dan mungkin
+diambil untuk pengumpulan, pemrosesan, transfer lintas batas dan penyimpanan Data Pribadi, sebagaimana
+didefinisikan lebih lanjut dalam kebijakan ini, ketika Anda mendaftar, mengakses, atau menggunakan situs
+"www.Danafix.id" ("<strong>Situs</strong>"), salah satu fitur, proses, fungsi, dan layanan terkait (secara
+bersama-sama disebut "<strong>Layanan</strong>"). Kecuali ditentukan lain dalam Kebijakan Pribadi ini, istilah
+yang digunakan dalam Kebijakan Pribadi ini memiliki arti yang sama seperti dalam Syarat dan Ketentuan ini.</p>
+<p><strong>Lingkup Penggunaan</strong></p>
+<p>Kebijakan Pribadi ini memberi tahu Anda tentang kebijakan Danafix tentang hak privasi Anda mengenai pengumpulan,
+penggunaan, penyimpanan, pemrosesan, analisis pengungkapan kami, penyaluran dan keamanan Informasi Anda (Data
+Pribadi atau Bukan-Pribadi) ketika mengakses Situs pada perangkat apa pun (termasuk perangkat ponsel)
+sebagaimana didefinisikan dalam Hukum Indonesia. Kebijakan Pribadi ini berlaku untuk semua informasi yang
+Danafix proses sehubungan dengan hubungan Anda selaku pelanggan atau pelanggan potensial dengan Danafix</p>
+<p><strong>Pengumpulan Data Pribadi atau Bukan Pribadi</strong></p>
+<p>Harap perhatikan bahwa jika Anda mengakses Situs atau Layanan Danafix sebagai pengganti dari pihak ketiga,
+seperti keluarga, teman, atau karyawan Anda, Anda harus memastikan bahwa Anda berwenang memberi Danafix Data
+Pribadi mereka. Dalam hal mengakses Situs dengan cara ini secara otomatis mengasumsikan bahwa Anda telah
+memperoleh persetujuan yang sesuai dengan hukum dari pemilik Data Pribadi dan telah memberi tahu orang tersebut
+tentang Kebijakan Pribadi ini. Anda dengan ini menyatakan dan menjamin bahwa semua keluarga, teman, atau
+karyawan Anda yang Data Pribadinya telah Anda berikan kepada Danafix, telah menyetujui penggunaan, pemrosesan,
+penyimpanan, dan/atau pengungkapan data mereka sesuai dengan kebijakan ini dan semua undang-undang yang
+berlaku.</p>
+<p>Danafix dapat meminta Anda untuk memberikan informasi pengenal pribadi tertentu yang dapat dikaitkan dengan Anda
+atau yang dapat digunakan untuk menghubungi atau mengidentifikasi Anda.</p>
+<p>Informasi yang dapat diidentifikasi secara pribadi tunduk pada, terutama, Peraturan Menteri Komunikasi dan
+Informasi No. 20 Tahun 2016 tentang Perlindungan Data Pribadi dalam Sistem Elektronik dan peraturan Data Pribadi
+terkait lainnya ("<strong>Peraturan Data Pribadi</strong>") dapat mencakup, tetapi tidak terbatas pada: a)
+informasi kontak - seperti nama lengkap Anda, nomor kontak, alamat email, alamat pos, alamat bisnis atasan dan
+atasan, dan informasi serupa lainnya; b) Informasi Keuangan - seperti perincian rekening bank lengkap dan/atau
+perincian kartu kredit; dan c) Data Pribadi lainnya - seperti tanggal lahir, jenis kelamin, kebangsaan, status
+perkawinan, dan/atau rincian KTP yang dikeluarkan pemerintah (secara bersama-sama disebut "<strong>Data
+Pribadi</strong>"). Secara pribadi, informasi yang dapat diidentifikasi tidak termasuk informasi anonim atau
+agregat dengan cara yang tidak memungkinkan untuk mengidentifikasi orang tertentu. Danafix juga mungkin
+memerlukan foto-foto Data Pribadi Anda, sebagaimana berlaku, selama proses aplikasi atau saat pinjaman masih
+aktif, untuk memverifikasi semua informasi, Anda berikan kepada Danafix.</p>
+<p>Danafix berhak, dengan memberitahukan sebelumnya kepada Anda, untuk mengubah jenis Data Pribadi yang mungkin
+perlu Anda berikan dengan menambahkan komponen baru atau menghapus komponen yang ada dari prosedur identifikasi
+yang diperlukan dari waktu ke waktu.</p>
+<p>Danafix juga dapat mengumpulkan Data Pribadi Anda dari sumber lain, seperti setiap informasi yang Anda berikan
+kepada Danafix secara langsung atau tidak langsung, termasuk informasi yang dikumpulkan yang telah Anda berikan
+kepada Danafix melalui layanan terkait lainnya, termasuk tim dukungan pelanggan Danafix.</p>
+<p>Data Bukan Pribadi mengacu pada data yang tidak dapat digunakan sendiri untuk melacak, atau mengidentifikasi
+seseorang dan tidak termasuk dan tidak terkait dengan Data Pribadi.</p>
+<p>Jika Anda memilih untuk tidak memberikan kepada Danafix Data Pribadi atau Bukan Pribadi yang Danafix butuhkan
+dari Anda, atau jika Anda menarik persetujuan Anda, kapan saja selama Anda menggunakan Layanan Danafix, untuk
+pengumpulan, pemrosesan, dan/atau penyimpanan dari setiap Data Pribadi, sebagaimana didefinisikan dalam
+Kebijakan Pribadi ini, Danafix berhak untuk menolak permintaan Anda untuk, atau kelanjutan dari, salah satu dari
+Layanan Danafix.</p>
+<p><strong>Penggunaan Data Pribadi dan BukanPribadi</strong></p>
+<p>Data Pribadi yang Danafix kumpulkan dari Anda akan digunakan untuk memungkinkan melakukan Layanan yang diminta
+dari Danafix. Danafixdapat menggunakan Data Pribadi Anda untuk:</p>
+<p>&bull; Masalah pinjaman/pengajuan</p>
+<p>&bull; Memfasilitasi penggunaan Anda atas Layanan, dan/atau akses ke pendaftaran akun Layanan Anda, jika ada;</p>
+<p>&bull; Memverifikasi identitas dan detail kontak Anda;</p>
+<p>&bull; Menyediakan Layanan Danafix ;</p>
+<p>&bull; Memproses transaksi dan mengirim pemberitahuan tentang transaksi Anda;</p>
+<p>&bull; Menghubungi Anda dan menginformasikan Anda kinerja Layanan Danafix ;</p>
+<p>&bull; Berkomunikasi dengan Anda dan memproses permintaan Anda;</p>
+<p>&bull; Menawarkan survei, promosi, dan komunikasi pemasaran;</p>
+<p>&bull; Meningkatkan Layanan Danafix ;</p>
+<p>&bull; Menyediakan layanan transfer dana elektronik dan layanan terkait;</p>
+<p>&bull; Referensi kontak pribadi untuk memverifikasi keakuratan informasi dan mengoordinasikan identitas dan
+keadaan pribadi Anda;</p>
+<p>&bull; Menanggapi segala pertanyaan, komentar, atau masalah terkait Layanan Danafix;</p>
+<p>&bull; Memberikan Dukungan Pelanggan;</p>
+<p>&bull; Mengumpulkan akun Layanan yang tidak sesuai Syarat dan Ketentuan Danafix</p>
+<p>&bull; Menggunakan hak hukum Perusahaan untuk melindungi kepentingannya;</p>
+<p>&bull; Tujuan lain yang ditentukan dan sah yang ditentukan dan dinyatakan sebelumnya, atau secepat mungkin secara
+wajar setelah pengumpulan Data Pribadi.</p>
+<p>Danafix tidak membagikan Data Pribadi Anda dengan pihak ketiga mana pun untuk tujuan bisnis mereka, seperti,
+termasuk tanpa batasan, pemasaran dan periklanan tanpa persetujuan dan otorisasi Anda, dengan sejumlah
+pengecualian yang tercantum di bagian Penyedia Layanan.</p>
+<p>Data Bukan Pribadi yang Danafix kumpulkan dari Anda akan digunakan untuk memungkinkan kami melakukan Layanan yang
+diminta dari kami. Danafix dapat menggunakan Data Bukan Pribadi Anda untuk:</p>
+<p>&bull; Analisis yang dilakukan secaraotomatis untuk meningkatkan layanan dan keamanan kami (wajib untuk operasi
+layanan);</p>
+<p>&bull; Menyediakan layanan dan produk yang dipersonalisasi;</p>
+<p>&bull; Verifikasi identitas dan detail kontak Anda;</p>
+<p><strong>Penyedia jasa</strong></p>
+<p>Danafix dapat melibatkan perusahaan dan individu lain/pihak ketiga untuk memfasilitasi Layanan Danafix, untuk
+menyediakan Layanan atas nama Danafix , untuk melakukan tindakan terkait Layanan, untuk membantu Danafix dalam
+menganalisis bagaimana Layanan Danafix digunakan, atau untuk membantu Danafix dalam pengumpulan akun nakal.</p>
+<p>Pihak ketiga ini memiliki akses ke Data Pribadi Anda hanya untuk melakukan tugas-tugas ini atas nama kami dan
+berkewajiban untuk tidak mengungkapkan, menggunakan, atau menyimpan Data Pribadi Anda untuk tujuan lain apa
+pun.</p>
+<p><strong>Berbagi Data Pribadi</strong></p>
+<p>Kami dapat membagikan Data Pribadi Anda dengan pihak ketiga, yang termasuk, tetapi tidak terbatas pada entitas
+berikut:</p>
+<p>Afiliasi dan/atau Anggota keluarga perusahaan kami termasuk anak perusahaan langsung dan tidak langsung Danafix,
+untuk membantu menyediakan Layanan yang tercantum dalam Situs, untuk membantu mendeteksi dan mencegah tindakan
+ilegal yang berpotensi dan pelanggaran kebijakan kami, dan untuk memberikan analisis data yang tepat tentang
+Pengaksesan Situs, termasuk komunikasi pemasaran;</p>
+<p>Pengadilan, pejabat pemerintah, penegak hukum, atau regulator lainnya sehubungan dengan panggilan pengadilan,
+perintah pengadilan, atau proses atau persyaratan hukum lainnya berdasarkan hukum atau peraturan yang berlaku,
+ketika kita perlu melakukannya untuk mematuhi hukum atau peraturan tersebut, atau ketika Danafix percaya, atas
+kebijakan Danafix, bahwa pengungkapan Data Pribadi diperlukan untuk mencegah kerugian fisik atau kerugian
+finansial, atau untuk melaporkan dugaan aktivitas ilegal atau menyelidiki pelanggaran terhadap Syarat dan
+Ketentuan kami;</p>
+<p>Biro kredit dan agen penagihan untuk melaporkan informasi akun, sebagaimana diizinkan oleh hukum.</p>
+<p>Dukungan pelanggan untuk tujuan layanan pelanggan;</p>
+<p>Perbankan atau mitra keuangan, sebagaimana diizinkan oleh hukum atau sebagaimana disyaratkan oleh hubungan bisnis
+kontraktual;</p>
+<p>Departemen hukum, untuk memastikan kepatuhan terhadap peraturan dan peraturan pemerintah dan untuk melindungi
+kita dari kerugian terhadap hak, properti, atau keselamatan, pengguna lain Aplikasi atau publik, sebagaimana
+disyaratkan atau diizinkan oleh hukum;</p>
+<p>Penyedia Layanan, untuk memungkinkan penyedia layanan berdasarkan kontrak dengan kami untuk mendukung operasi
+bisnis kami, seperti pencegahan penipuan, pengumpulan tagihan, pemasaran, layanan pelanggan, dan layanan
+teknologi.</p>
+<p>Harap perhatikan bahwa beberapa pihak ketiga ini mungkin berlokasi di negara lain dengan aturan dan peraturan
+berbeda tentang pemrosesan Data Pribadi. Dengan menyetujui Kebijakan Privasi ini, Anda mengakui bahwa Data
+Pribadi dapat dialihkan secara lintas batas ke negara-negara lain tunduk pada hukum dan peraturan yang berlaku
+dan Anda menyetujui transfer tersebut.</p>
+<p><strong>Pemberitahuan Khusus - Anak </strong></p>
+<p>Pengaksesan Situs tidak ditujukan untuk orang di bawah 18 tahun dan kami tidak akan mengumpulkan, menggunakan,
+menyediakan, atau memproses dalam bentuk apa pun Data Pribadi orang di bawah usia 18 dengan sengaja.</p>
+<p>Karena itu, kami juga bertanya kepada Anda, jika Anda berusia di bawah 18 tahun, jangan kirimkan Data Pribadi
+Anda kepada kami (misalnya, nama, alamat, dan alamat email Anda). Jika Anda berusia di bawah 18 tahun dan Anda
+tetap ingin mengajukan pertanyaan atau mendapatkan layanan ini dengan cara apa pun yang mengharuskan Anda untuk
+mengirimkan Data Pribadi Anda, mintalah orang tua atau wali Anda melakukannya atas nama Anda.</p>
+<p><strong>Ketepatan Data Pribadi</strong></p>
+<p>Jika Anda ingin meninjau, mengubah, atau menghapus Data Pribadi yang Anda berikan kepada Danafix, silahkan segera
+hubungi Danafix menggunakan informasi kontak Danafix yang tercantum di bawah ini.</p>
+<p><strong>Penyimpanan Data Pribadi</strong></p>
+<p>Danafix menyimpan Data Pribadi Anda selama Anda menggunakan Layanan kami, dan setelah itu, kami akan menyimpan
+Data Pribadi karena itu diperlukan dan relevan untuk Layanan kami selama 5 (lima) tahun kalender dengan tunduk
+pada peraturan perundang-undangan yang berlaku di Indonesia. Kami juga dapat menyimpan Data Pribadi untuk
+mematuhi persyaratan hukum dan peraturan, untuk mencegah penipuan, untuk menyelesaikan perselisihan dan berbagai
+masalah, dan untuk mengambil tindakan lain yang diizinkan atau disyaratkan oleh hukum dan peraturan yang berlaku
+di Indonesia. Berdasarkan kebijakan perlindungan data kami, kami akan membuang Data Pribadi dengan cara yang
+aman dan sesuai dengan hukum dan peraturan yang berlaku di Indonesia, setelah Data Pribadi tersebut tidak lagi
+diperlukan dan tidak lagi relevan untuk Layanan kami, kecuali jika hukum dan peraturan yang berlaku di Indonesia
+mensyaratkan sebaliknya , atau kecuali diminta oleh pengguna secara tertulis.</p>
+<p><strong>Keamanan</strong></p>
+<p>Keamanan Informasi Pribadi Anda adalah prioritas Danafix. Kecuali sebagaimana ditunjukkan dalam Kebijakan Privasi
+ini, kami tidak mengungkapkan Informasi Pribadi Anda kepada pihak ketiga tanpa persetujuan tertulis dari Anda.
+Selanjutnya, kami mengambil semua prosedur yang dapat diterima dan mengerahkan upaya terbaik kami untuk
+memastikan semua Informasi Pribadi yang diterima akan dirahasiakan dan aman, baik <em>online</em> atau <em>offline</em>.
+Kami melindungi Informasi Pribadi Anda menggunakan berbagai langkah keamanan teknis dan administratif untuk
+mengurangi risiko kehilangan, penyalahgunaan, akses tidak sah, pengungkapan, dan perubahan. Kami dapat
+menggunakan dan mengubah dari waktu ke waktu berbagai tindakan pengamanan, saat teknologi baru tersedia, yang
+sesuai, seperti <em>firewall</em> dan enkripsi data, kontrol akses ke pusat data. Semua transfer data diamankan
+dan dienkripsi.</p>
+<p><strong>Kerahasiaan Pengguna</strong></p>
+<p>Untuk semakin mengamankan privasi Informasi Pribadi Anda, kami sarankan untuk menjaga kerahasiaan detail akun
+Anda pada Situs setiap saat.</p>
+<p><strong>Pembaruan Kebijakan Pribadi</strong></p>
+<p>Danafix dapat mengubah Kebijakan Pribadi ini kapan saja dengan memposting versi yang direvisi pada Situs. Anda
+disarankan untuk meninjau Kebijakan Pribadi ini secara berkala untuk mendapatkan informasi terbaru. Perubahan
+pada Kebijakan Pribadi ini berlaku sejak tanggal pengiriman. Jika Danafix membuat perubahan besar pada Kebijakan
+Pribadi ini dan cara kami menggunakan Informasi Pribadi Anda, kami akan memposting perubahan ini di Situs dan
+akan melakukan yang terbaik untuk menginformasikan perubahan signifikan kepada Anda. Dengan terus menggunakan
+Layanan kami, Anda menerima dan menyetujui persyaratan terbaru dari Kebijakan Pribadi ini.</p>
+<p><strong>Pertanyaan dan Keluhan</strong></p>
+<p>Jika Anda yakin akun Anda pada Situs atau Data Pribadi Anda mungkin telah disalahgunakan atau digunakan secara
+melawan hukum, atau jika Anda yakin bahwa keamanan dan perlindungan Data Pribadi Anda masing-masing mungkin
+tidak tunduk pada kebijakan ini, Anda dapat mengajukan pertanyaan dan keluhan Anda ke Informasi Kontak di bawah
+ini dan diskusikan secara singkat masalah seperti itu, bersama dengan detail kontak Anda untuk referensi
+kami.</p>
+<p>Jika Anda tidak puas dengan cara bagaimana keluhan Anda ditangani, atau jika Anda masih percaya bahwa ada ancaman
+pelanggaran terhadap Data Pribadi Anda, Anda dapat langsung mengajukan keluhan Anda kepada otoritas pengawas
+setempat yang tunduk pada hukum dan peraturan yang berlaku di Indonesia.</p>
+<p><strong>Kontak Kami</strong></p>
+<p>Jika Anda memiliki pertanyaan atau masalah mengenai Kebijakan Pribadi ini, atau jika Anda ingin menanyakan atau
+meminta informasi mengenai segala hal yang berkaitan dengan pemrosesan Data Pribadi Anda masing-masing, Anda
+dapat menghubungi Danafix melalui informasi berikut:</p>
+<table width="221" cellspacing="0" cellpadding="1">
+<tbody>
+<tr>
+<td width="104">
+<p>Email:</p>
+</td>
+<td width="113">
+<p><a href="/web/20200814143039/https://danafix.id/cdn-cgi/l/email-protection#442d2a222b0420252a25222d3c6a2d20"><u><span class="__cf_email__" data-cfemail="ff96919990bf9b9e919e999687d1969b">[email&#160;protected]</span></u></a></p>
+</td>
+</tr>
+<tr>
+<td width="104">
+<p>Nomor Kontak:</p>
+</td>
+<td width="113">
+<p><a href="https://web.archive.org/web/20200814143039/tel:+622128565213"><u>+6221-28565213</u></a></p>
+</td>
+</tr>
+<tr>
+<td width="104">&nbsp;</td>
+<td width="113">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p>PT Danafix Online Indonesia - terdaftar dan diawasi Otoritas Jasa Keuangan (OJK).</p>
+</div>
+<script data-cfasync="false" src="/web/20200814143039js_/https://danafix.id/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html><!--
+     FILE ARCHIVED ON 14:30:39 Aug 14, 2020 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:30:00 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.489
+  exclusion.robots: 0.039
+  exclusion.robots.policy: 0.028
+  esindex: 0.008
+  cdx.remote: 14.673
+  LoadShardBlock: 884.914 (3)
+  PetaboxLoader3.datanode: 103.617 (4)
+  Locations.resolve: 134.326 (2)
+  load_resource: 115.438
+-->

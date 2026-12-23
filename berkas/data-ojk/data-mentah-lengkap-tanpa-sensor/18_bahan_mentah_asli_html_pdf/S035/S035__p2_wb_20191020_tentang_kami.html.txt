@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html oncontextmenu="return false">
+
+<head>
+
+    <noscript>
+        This page needs JavaScript activated to work.
+        <style>div { display:none; }</style>
+    </noscript>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Lahan Sikam</title>
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Acme">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:400,500,700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Alfa+Slab+One">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Anaheim">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700,900">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,400,500">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Condensed">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Box-panels.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Box-panels.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Carousel-Hero.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Contact-Form-Clean.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Footer-Dark.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/css/swiper.min.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Login-Form-Clean.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Map-Clean.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Navigation-Clean.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pretty-Table.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pretty-Product-List.css">
+    <link rel="stylesheet" href="https://daneden.github.io/animate.css/animate.min.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pretty-Table.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pricing-Tables.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pricing-Tables.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pricing-Table-Style-01.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Pricing-Table-Style-01.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Product-Details.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Registration-Form-with-Photo.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Simple-Slider.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/styles.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Tabbed-Panel.css">
+    <link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/assets/css/Team-Clean.css">
+
+<link href="https://lahansikam.co.id/stylesheets/style_new.css" rel="stylesheet" type="text/css">
+<link href="https://lahansikam.co.id/stylesheets/style.css" rel="stylesheet" type="text/css">
+
+
+<!--<script type="text/javascript" src="https://lahansikam.co.id/stylesheets/lahansikam.js"charset="UTF-8"></script>-->
+
+<!--Grafik Chart-->
+<script src="https://lahansikam.co.id/stylesheets/js/jquery-1.9.1.min.js" type="text/javascript"></script>
+<script src="https://lahansikam.co.id/stylesheets/js/highcharts.js" type="text/javascript"></script>
+<script src="https://lahansikam.co.id/stylesheets/js/exporting.js" type="text/javascript"></script>
+<!--End-->
+
+<!--datepicker-->
+<link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/datepicker/bootstrap.min.css"/>
+<link rel="stylesheet" href="https://lahansikam.co.id/stylesheets/datepicker/bootstrap-datepicker3.css"/>
+<!--datepicker-->
+
+<script src="https://lahansikam.co.id/stylesheets/datepicker/jquery-3.3.1.min.js"></script>
+<script src="https://lahansikam.co.id/stylesheets/datepicker/bootstrap.js"></script>
+<script src="https://lahansikam.co.id/stylesheets/datepicker/bootstrap-datepicker.js"></script>
+
+</head>
+
+<body style="background-color:rgb(255,255,255);height:auto;min-height:500px;">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-133161435-1"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'UA-133161435-1');
+</script>
+<div class="container-fluid d-flex justify-content-center" style="width:100%;background-color:#333333;padding-top:15px;padding-bottom:15px;"><img src="https://lahansikam.co.id/stylesheets/assets/img/Asset 1xxxhdpi.png" height="100" style="padding:0;margin:10px;"></div>
+
+    <div></div>
+    <nav class="navbar navbar-light navbar-expand-md sticky-top" style="background-color:#FAAF40;">
+        <div class="container-fluid"><button class="navbar-toggler" data-toggle="collapse" data-target="#navcol-1"><span class="sr-only">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navcol-1" style="height:40px;">
+                <ul class="nav navbar-nav mx-auto">
+                    <li class="nav-item" role="presentation"><a class="nav-link active" href="https://lahansikam.co.id/" style="padding:8px 20px;font-family:Lato, sans-serif;font-weight:bold;font-style:normal;font-size:14px;">HOME</a></li>
+                    <!--<li class="nav-item" role="presentation"><a class="nav-link" href="https://lahansikam.co.id/menu_pendana/cara_pendanaan" style="padding:8px 20px;font-family:Lato, sans-serif;font-size:14px;font-style:normal;font-weight:bold;">PRODUK LAYANAN</a></li>-->
+                    <li class="dropdown"><a class="dropdown-toggle nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" href="#" style="font-family:Lato, sans-serif;font-size:14px;padding:8px 20px;font-weight:bold;">PRODUK LAYANAN&nbsp;</a>
+                        <div class="dropdown-menu" role="menu" style="background-color:#73747a;color:#eeeeee;">
+                            <a class="dropdown-item bg-secondary" role="presentation" href="https://lahansikam.co.id/menu_pendana/project_umkm" style="color:#eeeeee;background-color:#333333;">Pendanaan UMKM</a>
+                            <a class="dropdown-item bg-secondary" role="presentation" href="https://lahansikam.co.id/menu_pendana/project_pertanian" style="color:#eeeeee;background-color:#333333;">Pendanaan Pertanian</a>
+                            <a class="dropdown-item bg-secondary" role="presentation" href="https://lahansikam.co.id/menu_pendana/gajianduluan" style="color:#eeeeee;background-color:#333333;">Pembiayaan Karyawan</a>
+                        </div>
+                    </li>
+                    <li class="nav-item" role="presentation"><a class="nav-link d-sm-block" href="https://lahansikam.co.id/menu_pendana/list_project" style="padding:8px 20px;font-family:Lato, sans-serif;font-size:14px;font-weight:bold;">MULAI PENDANAAN</a></li>
+                    <li class="nav-item" role="presentation"><a class="nav-link" href="https://lahansikam.co.id/menu_pendana/tentang_kami" style="padding:8px 20px;font-family:Lato, sans-serif;font-size:14px;font-weight:bold;">TENTANG KAMI</a></li>
+                    <li class="dropdown"><a class="dropdown-toggle nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" href="#" style="font-family:Lato, sans-serif;font-size:14px;padding:8px 20px;font-weight:bold;">MEMBER&nbsp;</a>
+                        <div class="dropdown-menu"
+                            role="menu" style="background-color:#73747a;color:#eeeeee;"><a class="dropdown-item bg-secondary" role="presentation" href="https://lahansikam.co.id/menu_pendana/login" style="color:#eeeeee;background-color:#333333;">Masuk</a><a class="dropdown-item bg-secondary" role="presentation" href="https://lahansikam.co.id/menu_pendana/daftar" style="color:#eeeeee;background-color:#333333;">Daftar Baru</a></div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div style="background-color:#00bce2;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12" style="margin-top:70px;margin-bottom:11px;">
+                    <h1 style="font-family:Lato, sans-serif;color:rgb(255,255,255);font-weight:bold;font-size:20px;">Tentang Lahan Sikam</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container" style="width:100%;max-width:100%;"><span>&nbsp;</span></div>
+    <div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" style="padding-right:0px;padding-left:20px;"><img class="d-flex justify-content-center flex-nowrap" src="https://lahansikam.co.id/stylesheets/assets/img/homeAsset 3xxxhdpi.png" width="350px" style="width:95%;"><span>&nbsp;</span>
+                    <p class="text-left" style="font-size:14px;margin-right:12px;">Berdiri sejak <strong>17 Februari 2018 </strong>(berdasarkan <strong>Akta&nbsp;Pendirian No. 01 </strong>yang ditandatangani dihadapan Notaris <strong>Merlia Diazendika SH., M.Kn</strong>), Lahan Sikam hadir sebagai perusahaan fintech
+                        (financial technology) dibidang peer to peer lending yang fokus di daerah.<br><br> Kami berusaha mempertemukan Pelaku Usaha &amp; Petani potensial didaerah dengan para Pendana lokal maupun kota-kota besar dan sekitarnya.<br><br>                        Bertujuan menghadirkan solusi pembiayaan bagi pelaku usaha dan pertanian dengan cara yang mudah dan aman, dan juga turut serta menciptakan peluang sekaligus panggilan bagi para Pendana untuk membangun ekonomi daerah.<br></p>
+                </div>
+                <div class="col-md-4" style="padding-right:0px;padding-left:20px;">
+                    <p class="text-left" style="font-size:14px;margin-right:12px;">Dengan banyaknya kesempatan menarik dan menguntungkan bagi Pelaku Usaha, Petani &amp; Pendana, kami mengajak segenap pihak mampu menunjukkan eksistensi dan kontribusinya terhadap pembangunan yang terjadi didaerah melalui platform Lahan
+                        Sikam.<br><br> Layanan Jasa Keuangan <strong>PT. Lampung Berkah&nbsp;Financial Teknologi </strong>secara hukum dan peraturan pemerintah yang berlaku sudah terdaftar pada&nbsp;<strong>Kementrian Teknologi dan Informasi&nbsp;</strong>dengan
+                        nomor&nbsp;<strong>00955/DJAI.PSE/05/2018&nbsp;</strong>dan status badan hukum kami terdaftar juga di&nbsp;<strong>Kementrian Hukum dan HAM&nbsp;</strong>dengan nomor&nbsp;<strong>AHV-0029601.AH.01.11 Tahun 2018&nbsp;</strong>dengan
+                        jenis usaha Badan Hukum Perseroan.<br><br> Kami juga telah terdaftar dan diawasi oleh&nbsp;<strong>Lembaga Otaritas Jasa Keuangan (OJK)&nbsp;</strong>dengan nomor <strong>S-113/NB.213/2018 </strong>pada tanggal<br><strong>21 Desember 2018</strong>,
+                        sebagai&nbsp;<strong>Penyelengara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi </strong>dengan kegiatan yang telah mengikuti dan mengacu pada ketentuan&nbsp;<strong>POJK 77 Tahun 2016.</strong><br></p>
+                </div>
+                <div class="col-md-4" style="padding-right:0px;padding-left:20px;"><img class="d-flex justify-content-center flex-nowrap" src="https://lahansikam.co.id/stylesheets/assets/img/visi-misi.png" width="100%" style="width:100%;"><span>&nbsp;</span>
+                    <p class="text-left" style="font-size:14px;margin-right:12px;"><strong>Visi</strong><br><br> Menjadi jalan bagi pelaku usaha dan petani untuk tumbuh mandiri dengan melibatkan sebanyak- banyaknya mitra strategis.<br><br> <strong>Misi</strong><br><br> Mengedukasi para Pelaku Usaha &amp; Petani untuk
+                        lebih cermat dalam mengelola usahanya.<br><br> Membuka akses bagi Pelaku Usaha &amp; Petani untuk mendapatkan mitra strategis melalui platform berbasis teknologi.<br><br> Memberi kemudahan pemilik modal dalam menempatkan pendanaan
+                        sekaligus membuka jalan untuk berbuat baik bagi sesama.<br></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--<div style="background-color:#FAAF40;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12" style="margin-top:70px;margin-bottom:11px;">
+                    <h1 style="font-family:Lato, sans-serif;color:rgb(255,255,255);font-weight:bold;font-size:20px;">Team Kami</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="team-clean">
+        <div class="container">
+            <div class="intro"></div>
+            <div class="row people">
+                <div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/images/lahansikam/team/founder_small.jpg">
+                    <h3 class="name" style="font-family:Lato, sans-serif;font-size:22px;">Firmansyah</h3>
+                    <p class="title">Founder / business head</p>
+                    <p class="description" style="font-family:Lato, sans-serif;font-size:14px;text-align:justify;">Memiliki pengalaman lebih dari 16 tahun di Perbankan dan lembaga Keuangan, dengan berbagai posisi termasuk Head of Mass Market Business di BFI Finance (BFI Finance: 2016-2018), Regional Business Leader DKI Banten , Deputy Regional Business Leader Medan 3 & Nangroe Aceh Darusalam ,serta beberapa posisi strategis lainnya (BTPN: 2008 - 2016).<br /><br />
+                    Sangat mengenal bisnis pembiayaan khususnya di segment Mass Market (Meliputi Petani dan pelaku usaha Mikro, Kecil dan menengah) dari mulai siklus bisnis hingga profil resiko di segment mass market, sehingga memutuskan untuk focus membangun Platform digital yang bisa mempertemukan petani dan pelaku usaha dengan Pendana yang tertarik dan terpanggil untuk bersama meningkatkan usaha serta kesejahtraan petani dan pelaku usaha di daerah.</p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>
+                <!--<div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/images/lahansikam/team/dodi.jpg">
+                    <h3 class="name" style="font-family:Lato, sans-serif;font-size:22px;">TBA</h3>
+                    <p class="title">Co-founder</p>
+                    <p class="description" style="font-size:14px;font-family:Lato, sans-serif;text-align:justify;">Berpengalaman sebagai Design Grafis Professional, jasanya sering digunakan oleh berbagai perusahaan besar untuk memperkuat brand melalui Digital Promotion diantaranya BTPN, INAcraft, BPD Jambi, dan BFI Finance.<br /><br />
+                    Saat ini fokus mengawal Platform Lahan Sikam agar lebih mudah digunakan baik oleh Relasi maupun Investor Online.</p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>
+                <div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/assets/img/Man-01.png">
+                    <h3 class="name" style="font-family:Lato, sans-serif;font-size:22px;">TBA</h3>
+                    <p class="title">co-founder</p>
+                    <p class="description" style="font-size:14px;font-family:Lato, sans-serif;text-align:justify;">Aenean tortor est, vulputate quis leo in, vehicula rhoncus lacus. Praesent aliquam in tellus eu gravida. Aliquam varius finibus est, et interdum justo suscipit id. Etiam dictum feugiat tellus, a semper massa. </p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>--
+            </div>
+            <div class="row people">
+                <div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/images/lahansikam/team/dodi.jpg">
+                    <h3 class="name" style="font-family:Lato, sans-serif;font-size:22px;">Dody Setiyawan</h3>
+                    <p class="title">Co-founder</p>
+                    <p class="description" style="font-size:14px;font-family:Lato, sans-serif;text-align:justify;">Berpengalaman sebagai Design Grafis Professional, jasanya sering digunakan oleh berbagai perusahaan besar untuk memperkuat brand melalui Digital Promotion diantaranya BTPN, INAcraft, BPD Jambi, dan BFI Finance.<br /><br />
+                    Saat ini fokus mengawal Platform Lahan Sikam agar lebih mudah digunakan baik oleh Relasi maupun Investor Online.</p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>
+                <div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/images/lahansikam/team/rian.jpg">
+                    <h3 class="name" style="font-family:Lato, sans-serif;font-size:22px;">Rian Herlambang</h3>
+                    <p class="title">Operational Head</p>
+                    <p class="description" style="font-size:14px;font-family:Lato, sans-serif;text-align:justify;">Memiliki banyak pengalaman dibidang pengembangan IT di beberapa perusahaan, termasuk Siemens Indonesia, Telkom dan beberapa perusahaan besar lain.<br /><br />
+                    Berbekal pengalaman dibidang operasional dan bisnis perbankan dengan jabatan terakhir sebagai Area Business Support BTPN Area lampung, fokus mengawal security system Lahan Sikam sehingga setiap Relasi dan Investor selalu nyaman bertransaksi di Lahan Sikam.</p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>
+                <div class="col-md-6 col-lg-4 item"><img class="rounded-circle" src="https://lahansikam.co.id/stylesheets/images/lahansikam/team/juan_small.jpg">
+                    <h3 class="name" style="font-size:22px;font-family:Lato, sans-serif;">Juan Prasetio</h3>
+                    <p class="title">web development</p>
+                    <p class="description" style="font-size:14px;font-family:Lato, sans-serif;text-align:justify;">Lulusan program studi Sistem Informasi di salah satu Perguruan Tinggi swasta di Lampung. Berbekal pengalaman sebagai Asisten Dosen dibidang pemrograman kemudian mulai terjun ke dunia kerja dibeberapa bidang pekerjaan, diantaranya 1 tahun sebagai Tenaga Pengajar freelance dibidang pemrograman pada Lembaga Pendidikan swasta di Lampung, 3 tahun sebagai IT Staff pada PT. Lampung Media Grafika (Tribun Lampung) dan 5 tahun sebagai Area Quality Assurance pada Bank BTPN.</p>
+                    <div class="social"><a href="#"><i class="fa fa-facebook-official"></i></a><a href="#"><i class="fa fa-twitter"></i></a><a href="#"><i class="fa fa-instagram"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </div>-->
+    <div class="container">
+        <div class="row"></div>
+    </div>
+
+
+    <div class="footer-dark">
+        <footer style="font-family:Lato, sans-serif;margin-bottom:23px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12 col-md-4 col-lg-4 col-xl-4 item" style="min-width:30%;">
+                        <h3>Tautan :</h3>
+                        <ul>
+                            <li><a href="https://lahansikam.co.id/">- HOME</a></li>
+                            <li><a href="https://lahansikam.co.id/menu_pendana/faq">- FAQ</a></li>
+                            <li><a href="https://lahansikam.co.id/menu_pendana/syarat_ketentuan">- Syarat &amp; Ketentuan</a></li>
+                            <li><a href="https://lahansikam.co.id/menu_pendana/kontak">- Kontak Kami</a></li>
+                            <li><a href="https://lahansikam.co.id/menu_pendana/info">- Info</a></li>
+                            <li><a href="https://lahansikam.co.id/menu_pendana/informasi">- Keterbukaan Informasi</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-12 col-md-4 col-lg-4 col-xl-4 item" style="min-width:30%;">
+                        <h3>Alamat :</h3>
+                        <ul>
+                            <li><a href="#">PT. Lampung Berkah Finansial Teknologi</a></li>
+                            <li><a href="#">Komplek Ruko Lafintek</a></li>
+                            <li><a href="#">Jln. Ratu Dibalau No. 152 A</a></li>
+                            <li><a href="#">Tanjung Senang</a></li>
+                            <li><a href="#">Bandar Lampung, 35136</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-12 col-md-4 col-lg-4 col-xl-4 item text" style="margin-bottom:0px;min-width:30%;">
+                        <h3>Berlangganan</h3>
+                        <p style="font-size:14px;">Dapatkan informasi dan berita terkini mengenai perkembangan Lahan Sikam</p><button class="btn btn-dark btn-block d-flex justify-content-center align-items-center align-content-center align-self-center" type="submit" style="padding-left:34px;padding-bottom:19px;padding-right:28px;padding-top:9px;margin-top:6px;font-size:16px;height:45px;background-color:#27a049;color:#eeeeee;font-family:Roboto, sans-serif;font-weight:normal;">BERLANGGANAN</button></div>
+                </div>
+            </div>
+        </footer>
+        <div role="tablist" id="accordion-1" style="background-color:rgb(40,45,50);">
+            <div class="card" style="background-color:rgb(40,45,50);">
+                <div class="card-header" role="tab">
+                    <h5 class="mb-0"><a class="d-flex justify-content-center" data-toggle="collapse" aria-expanded="true" aria-controls="accordion-1 .item-1" href="div#accordion-1 .item-1" style="color:rgb(255,255,255);">Perhatian</h5>
+                    <div class="row">
+                        <div class="col d-flex justify-content-center align-items-center"><img class="d-flex align-items-center" src="https://lahansikam.co.id/stylesheets/assets/img/Down Arrow-01.png" style="width:20px;margin-top:8px;"></div>
+                    </div></a>
+                </div>
+                <div class="collapse item-1" role="tabpanel" data-parent="#accordion-1" style="background-color:rgb(40,45,50);padding-left:10px;">
+                    <div class="card-body">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-12" style="font-family:Lato, sans-serif;width:100%;padding-right:0px;padding-left:0px;">
+                                    <ol style="color:rgb(255,255,255);font-family:Lato, sans-serif;font-size:14px;padding-left:0px;text-align:justify;">
+                                        <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                                        <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                                        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                                        <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                                        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                                        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                                        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                                        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                                    </ol>
+                                    <ol style="font-size:14px;padding-left:0px;text-align:justify;font-family:Lato, sans-serif;width:100%;padding-right:0px;padding-left:0px;">
+                                    <br /><br /><br /><b>PT. Lampung Berkah Finansial Teknologi</b> (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing  sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.
+                                    <br /><br />Isi dan materi yang tersedia pada situs <b><i>www.lahansikam.co.id</i></b> dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+                                    <br />Pendanaan dan pinjaman yang ditempatkan di rekening <b><i>www.lahansikam.co.id</i></b> adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div style="background-color:#282d32;"></div>
+    <!--<script src="https://lahansikam.co.id/stylesheets/assets/js/jquery.min.js"></script>
+    <script src="https://lahansikam.co.id/stylesheets/assets/bootstrap/js/bootstrap.min.js"></script>-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/js/swiper.jquery.min.js"></script>
+    <script src="https://lahansikam.co.id/stylesheets/assets/js/Pricing-Tables.js"></script>
+    <script src="https://lahansikam.co.id/stylesheets/assets/js/Pricing-Tables.js"></script>
+    <script src="https://lahansikam.co.id/stylesheets/assets/js/Simple-Slider.js"></script>
+    <script type="text/javascript" src="https://lahansikam.co.id/stylesheets/lahansikam.js"charset="UTF-8"></script>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+     var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+     s1.async=true;
+     s1.src='https://embed.tawk.to/5ae6b4845f7cdf4f0533b92c/default';
+     s1.charset='UTF-8';
+     s1.setAttribute('crossorigin','*');
+     s0.parentNode.insertBefore(s1,s0);
+     })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+
+</html>

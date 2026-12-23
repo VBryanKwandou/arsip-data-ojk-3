@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF8F5">
+  <title>Halaman tidak ditemukan | Newall Network</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <style>
+    @font-face { font-family: "Inter"; src: url("/fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 24px 20px; background: #FAF8F5; color: #0F1013; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(100%, 34rem); }
+    .k { margin: 0 0 12px; font-size: 0.9375rem; font-weight: 700; color: #B83A0C; }
+    h1 { margin: 0 0 14px; font-size: clamp(2rem, 1.4rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800; }
+    p { margin: 0 0 28px; font-size: 1.0625rem; line-height: 1.65; color: #585C66; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; }
+    a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.25rem; border-radius: 12px; border: 1.5px solid transparent; font-size: 1rem; font-weight: 700; text-decoration: none; color: #0F1013; background: #FF5B1F; }
+    a.o { background: #fff; border-color: #CCC6BA; }
+    a:focus-visible { outline: 2px solid #0F1013; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="k">404</p>
+    <h1>Halaman ini tidak ada</h1>
+    <p>Alamatnya mungkin salah ketik, atau halamannya sudah dipindah<br><span lang="en">This page does not exist</span></p>
+    <nav>
+      <a href="/">Ke beranda</a>
+      <a class="o" href="/en/" lang="en">English home</a>
+    </nav>
+  </main>
+
+
+</body></html>

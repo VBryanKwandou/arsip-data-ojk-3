@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/base.css">
+  <!-- <link rel="stylesheet" href="css/blog.css"> -->
+  <link rel="stylesheet" href="css/governance.css">
+  <link rel=" icon" type="image/x-icon" href="images/favicon.png">
+  <title>FinPlus</title>
+  <script src="https://cdn.jsdelivr.net/npm/vue@2"></script>
+</head>
+
+<body>
+  <div class="m-governance" id="app">
+    <header class="hd">
+      <div class="wrap">
+        <div class="logo" style="padding-left: 8px;">
+          <img src="images/logo.png">
+        </div>
+        <!-- <div class="tkb">
+          <span class="tkbVal">TKB90=100%</span>
+        </div> -->
+        <nav class="nav" id="nav">
+          <a class="item" href="./index.html">BERANDA</a>
+          <a class="item" href="./about.html">TENTANG KAMI</a>
+          <a class="item" href="./panduan_pengaduan.pdf">PANDUAN</a>
+          <a class="item" href="./blog.html">BLOG</a>
+          <a class="item active" href="./governance.html">TATA KELOLA</a>
+        </nav>
+      </div>
+    </header>
+    <section class="bd">
+      <div class="title"><h2>Pedoman Tata Kelola Perusahaan &amp; Kode Etik</h2></div>
+      <!-- <div class="list-box"></div> -->
+      <section id="gcg" class="cardview active" style="max-width: 640px">
+        <h2>Pedoman Good Corporate Governance (GCG)</h2>
+        <p><strong>Pendahuluan:</strong> GCG adalah sistem yang mengatur dan mengendalikan perusahaan agar menciptakan nilai tambah bagi seluruh pemangku kepentingan.</p>
+        <p><strong>Tujuan:</strong> Mewujudkan tata kelola perusahaan yang sehat, transparan, dan akuntabel.</p>
+        <p><strong>Prinsip-Prinsip GCG:</strong></p>
+        <ul>
+          <li>Transparansi</li>
+          <li>Akuntabilitas</li>
+          <li>Responsibilitas</li>
+          <li>Independensi</li>
+          <li>Kewajaran dan Kesetaraan</li>
+        </ul>
+        <p><strong>Struktur GCG:</strong> Terdiri dari Rapat Umum Pemegang Saham, Direksi, dan Dewan Komisaris, serta unit-unit pendukung seperti audit internal dan kepatuhan.</p>
+      </section>
+
+      <section id="kodeEtik" class="cardview active" style="max-width: 640px">
+        <h2>Kode Etik</h2>
+        <p><strong>Pendahuluan:</strong> Kode Etik menetapkan nilai-nilai, norma, dan standar perilaku dalam menjalankan aktivitas usaha.</p>
+        <p><strong>Nilai-Nilai Perusahaan:</strong></p>
+        <ul>
+          <li>Integritas</li>
+          <li>Profesionalisme</li>
+          <li>Inovasi</li>
+          <li>Orientasi pada pelanggan</li>
+          <li>Kerja sama tim</li>
+        </ul>
+        <p><strong>Kewajiban Pegawai:</strong> Menjaga kerahasiaan informasi, menghindari konflik kepentingan, dan menjunjung etika kerja.</p>
+        <p><strong>Penerapan dan Penegakan:</strong> Diterapkan dalam seluruh kegiatan operasional dan menjadi dasar evaluasi kinerja perilaku.</p>
+      </section>
+      <article class="extra" id="extra">
+        <!-- <div class="shuiyin"></div> -->
+        <div class="wrap">
+          <div class="left abbreve">
+            <div class="logo"><img src="images/RBT.png"></div>
+            <p class="subtitle">PT. Rezeki Bersama Teknologi</p>
+            <br/>
+            <br/>
+            <div class="logo"><img src="images/finplus-white.png"></div>
+            <p class="subtitle">&nbsp;&nbsp;&nbsp;&nbsp;Berizin dan diawasi OJK&nbsp;&nbsp;&nbsp;&nbsp;</p>
+          </div>
+          <div class="contract">
+            <div class="item">
+              <p style="font-weight: 800"><b>Alamat</b></p>
+              Menara Dea Tower I 8th floor Suite 803 Jalan Mega Kuningan Kav. E4.3 No. 1-2, RT.5/RW.2, Kuningan,
+              Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950
+            </div>
+            <div class="item">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2672018290027!2d106.8219081647692!3d-6.228460295491355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e4a175a33f%3A0xc96c83f443f46e81!2sDea%20Tower%2C%20Jl.%20Mega%20Kuningan%20Barat%20No.1%2C%20RT.5%2FRW.2%2C%20Kuningan%2C%20East%20Kuningan%2C%20Setiabudi%2C%20South%20Jakarta%20City%2C%20Jakarta%2012950%2C%20Indonesia!5e0!3m2!1sen!2shk!4v1658471258711!5m2!1sen!2shk"
+                width="350" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="item">
+              <p style="font-weight: 800"><b>Informasi & Layanan</b></p>
+              <p><span>Telepon : 021-5761001</span></p>
+            </div>
+            <div class="item">
+              <p style="font-weight: 800"><b>Keluhan & Pengaduan</b></p>
+              <p><span>Whatsapp : 0813-3377-1109</span></p>
+              <p><span>Email：support@rbt.id</span></p>
+            </div>
+          </div>
+          <div class="link-box">
+            <ul class="sign left">
+              <li class="item">
+                <img src="images/sign-kominfo.png" />
+              </li>
+              <li class="item">
+                <img src="images/sign-afpi.png" />
+              </li>
+            </ul>
+            <ul class="link left">
+              <!-- <li class="item">
+                <img src="images/facebook-icon.png" />
+              </li>
+              <li class="item">
+                <img src="images/linkedin-icon.png" />
+              </li>
+              <li class="item">
+                <img src="images/twitter-icon.png" />
+              </li> -->
+              <li class="item">
+                <a href="https://www.instagram.com/finplusid"><img src="images/ins-icon.png" /></a>
+              </li>
+              <li class="item">
+                <img src="images/gp-icon.png" />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+    <footer class="ft">
+      <section class="notice">
+        <div class="wrap">
+          <h2>PERHATIAN</h2>
+          <ul class="list">
+            <li class="item">1. <p>Layanan Pendanaan Berbasis Teknologi Informasi merupakan kesepakatan perdata
+                antara Pemberi Pendanaan dengan Penerima Pendanaan, sehingga segala risiko yang timbul dari kesepakatan
+                tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+            </li>
+            <li class="item">2. <p>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pendanaan. Tidak ada
+                lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p>
+            </li>
+            <li class="item">3. <p>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pendanaan
+                dan/atau Penerima Pendanaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data
+                pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk
+                smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen
+                elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan
+                memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan
+                sebelum memperoleh persetujuan yang dimaksud.</p>
+            </li>
+            <li class="item">4. <p>Pemberi Pendanaan yang belum memiliki pengetahuan dan pengalaman pendanaan,
+                disarankan untuk tidak menggunakan layanan FinPlus ini.</p>
+            </li>
+            <li class="item">5. <p>Penerima Pendanaan harus mempertimbangkan tingkat bunga pendanaan dan biaya lainnya
+                sesuai dengan kemampuan dalam melunasi pendanaan.</p>
+            </li>
+            <li class="item">6. <p>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui
+                masyarakat luas di media sosial.</p>
+            </li>
+            <li class="item">7. <p>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi
+                Pemberi Pendanaan atau Penerima Pendanaan.</p>
+            </li>
+            <li class="item">8. <p>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas
+                setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pendanaan maupun Penerima Pendanaan
+                (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun
+                kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “FinPlus”) dengan Pemberi Pendanaan
+                dan/atau Penerima Pendanaan.</p>
+            </li>
+            <li class="item">9. <p>Setiap transaksi dan kegiatan pendanaan atau pelaksanaan kesepakatan mengenai
+                pendanaan antara atau yang melibatkan FinPlus, Pemberi Pendanaan dan/atau Penerima Pendanaan wajib
+                dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan
+                Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pendanaan Uang Berbasis Teknologi
+                Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah
+                terjadinya pelanggaran hukum oleh FinPlus sehingga FinPlus wajib menanggung ganti rugi yang diderita
+                oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa
+                mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <div class="copy-right">
+        <div class="wrap">
+          <div class="left">
+            <img src="images/ft-logo.png">
+            @ {{ currentYear }} PT Rezeki Bersama Teknologi
+          </div>
+          <div class="right">
+            <a href="register.html">Syarat dan Ketentuan</a>
+            <a href="privacy.html">Kebijakan Privasi</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <div class="mask">
+    <div class="close-icon"></div>
+    <div class="mask-content">
+      <div class="article-content">
+        <div class="content-title"></div>
+        <div class="content-info"></div>
+        <div class="content-detail"></div>
+      </div>
+    </div>
+  </div>
+</body>
+<script src="js/jquery-3.6.3.js"></script>
+<script>
+  const articleList = [
+    {
+      title: 'FINPLUS HADIR BERSAMA AFPI MEMBERIKAN EDUKASI DI FINTECH EXHIBITION SAMARINDA 2019',
+      date: 'Samarinda, 3 September 2019',
+      imgUrl: './images/blog_img_1.jpg',
+      content: [
+        ' Otoritas Jasa Keuangan (OJK) Bersama Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) menggelar Fintech Days 2019 di Samarinda. Acara ini berlangsung sejak 3 sampai 5 September 2019 dengan tujuan untuk memberikan pemahaman manfaat financial technology (fintech) lending beserta dengan manfaat dan resiko bagi peminjam dan pemberi pendanaan.',
+        'FinPlus berpartisipasi dalam acara Fintech Exhibition dan Fintech Days 2019 di Samarinda untuk memberikan edukasi kepada masyarakat mengenai manfaat dan cara menggunakan pendanaan dari berbagai alternatif pendanaan terutama bagi usaha mikro dan kecil. Peserta kegiatan ini adalah pelaku industri UMKM, koperasi, industri jasa keuangan, dan pelaku industri jasa keuangan di Samarinda. Juga hadir kalangan mahasiswa, dosen, dan peneliti, pemerintah daerah/dinas daerah, dan masyarakat umum.',
+        'Dengan adanya kegiatan edukasi offline ini, FinPlus dapat memberikan tutorial secara langsung kepada pengunjung booth melalui aplikasi FinPlus di Playstore. Banyak sekali pengunjung yang masih awam dengan penggunaan fintech. Pengguna diharapkan dapat memahami manfaat dan risiko dan memaksimalkan manfaat yang ditawarkan Fintech P2P Lending. Setiap platform memiliki produk dan keunggulan yang berbeda-beda.',
+        'Acara ini menjadi medium yang tepat bagi platform Fintech P2P Lending untuk memperkenalkan produk yang ditawarkan. Sehingga masyarakat dapat lebih mudah memilih platform yang sesuai dengan kebutuhan dan kondisi finansial masing-masing setelah paham mengenai platform tersebut.'
+      ]
+    },
+    {
+      title: 'FINPLUS DUKUNG OJK DALAM SOSIALISASI DAN EDUKASI REVOLUSI INDUSTRI 4.0 DI TARAKAN, KALIMANTAN UTARA',
+      date: 'Tarakan, 10 Oktober 2019',
+      imgUrl: './images/blog_img_2.jpg',
+      content: [
+        'Pada tanggal 10 Oktober 2019 telah dilaksanakan kegiatan seminar nasional OJK Goes To Campus bertema Revolusi Industri 4.0 dan Fintech Lending: Peluang dan Tantangan di Dunia Kampus di Universitas Borneo, Tarakan, Kalimantan Utara. Tujuan dari acara ini yaitu memberikan pemahaman kepada para mahasiswa terkait fintech lending dan ekonomi digital untuk meningkatkan literasi keuangan serta menyebarkan semangat revolusi keuangan berbasis digital 4.0 kepada masyarakat Tarakan khususnya Mahasiswa.',
+        'FinPlus hadir dalam mendukung OJK memberikan sosialisasi fintech lending kepada masyarakat dan mahasiswa di Tarakan. Keberadaan industri fintech ini tentu ada resiko. Seperti adanya pihak lain memanfaatkan dan mengganggu yaitu fintech lending ilegal. Oleh karena itu OJK bersama fintech-fintech legal dan terdaftar di OJK hadir di Tarakan untuk memperkenalkan kepada masyarakat dengan menggunakan fintech lending legal dalam kebutuhan pendanaan mereka.',
+        'ehadiran beberapa fintech lending dalam acara Revolusi Industri 4.0 dan Fintech Lending: Peluang dan Tantangan di Dunia Kampus menjadi bukti akan komitmen untuk terus mengedukasi dan berkolaborasi dengan pelaku bisnis di Indonesia, tak terkecuali Kota Tarakan. Atas pertumbuhan ekonomi di kota ini sejalan dengan pertumbuhan UMKM dan menjadi menjadi peluang untuk pengenalan alternatif pendanaan baru khususnya melalui fintech. Fintech lending membuka kesempatan bagi masyarakat untuk menjadi pemberi pendanaan sebagai salah satu alternatif pendanaan bagi UMKM.',
+        'Di sisi lain melalui fintech lending dapat membantu UMKM yang underserved dan unbankable untuk mendapatkan sumber pembiayaan modal usaha yang lebih cepat dan mudah untuk kelancaran bisnisnya. Kami juga berharap hadirnya fintech lending dapat membangun perekonomian yang lebih maju untuk seluruh masyarakat Kalimantan Utara.'
+      ]
+    },
+    {
+      title: 'KOLABORASI FINTECH DALAM MENDUKUNG USAHA MIKRO KECIL MENENGAH (UMKM) DI KEPULAUAN SERIBU',
+      date: 'Jakarta, 23 Agustus 2019',
+      imgUrl: './images/blog_img_3.jpg',
+      content: [
+        'Pemain fintech lending di Indonesia, FinPlus, Saya Modalin, dan Digilend berkolaborasi dalam menghadirkan acara sosialisasi pada Jumat, 23 Agustus 2019 di Pulau Tidung, Kepulauan Seribu, Kota Jakarta. Acara ini bertujuan untuk memberikan edukasi kepada masyarakat pelaku Usaha Mikro Kecil Menengah (UMKM) dalam memilih pendanaan online yang ramah konsumen.',
+        'Shintya Maulida  dari FinPlus mengatakan, “Melalui acara sosialisasi ini kami berharap masyarakat dapat memahami peran positif fintech di Indonesia. Dengan adanya fintech lending sebagai platform guna memberikan kesempatan bagi seluruh masyarakat di Kepulauan Tidung memiliki akses keuangan yang lebih cepat. Fintech dapat memfasilitasi pendanaan masyarakat dari kebutuhan pribadi, hingga kebutuhan untuk modal usaha.”',
+        'Peningkatan akses internet di Indonesia serta kemajuan industri digital juga berdampak positif kepada bisnis UMKM. Kesulitan UMKM dalam mendapatkan layanan keuangan dari lembaga formal melatarbelakangi FinPlus untuk berinovasi melalui produknya dalam pendanaan bagi UMKM dalam mengembangkan usahanya.',
+        'Lebih dari 10 tahun Kepulauan Tidung sudah menjadi destinasi wisata unggulan, banyak sekali UMKM seperti pedagang kerajinan, makanan, souvenir maupun nelayan yang membutuhkan dana cepat, tapi terkadang mereka belum terlayani dari lembaga keuangan formal, dalam hal ini Fintech sangat membantu pendanaan khususnya untuk kalangan UMKM yang tidak dilayani oleh Lembaga keuangan formal, bagi Lembaga keuangan formal tidak mudah memberikan UMKM akses dana, karena harus menjaga prinsip kehati-hatian dalam analisa kreditnya. Untuk itu, diperlukan industri jasa keuangan yang bisa lebih fleksibel dan mampu memfasilitasi UMKM ini seperti salah satunya adalah fintech lending.',
+        'Dalam sosialisasi ini dihimbau masyarakat untuk lebih pintar dalam memilih fintech legal dan ramah konsumen, Namun dengan munculnya fintech lending ilegal masyarakat di minta lebih waspada, dan disarankan agar menggunakan fintech lending yang telah terdaftar di Otoritas Jasa Keuangan (OJK), OJK memberikan informasi yang akurat dan update untuk list fintech yang telah terdaftar, caranya masyarakat dapat check melalui website OJK di www.ojk.go.id untuk mengidentifikasi legalitas fintech sebelum mengajukan pendanaan.'
+      ]
+    }
+  ]
+
+  new Vue({
+    el: "#app",
+    data: {
+      currentYear: new Date().getFullYear(),
+    },
+    created(){
+    },
+    methods: {
+    }
+  });
+</script>
+
+</html>

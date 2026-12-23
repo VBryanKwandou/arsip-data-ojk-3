@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, target-densitydpi=medium-dpi">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <title>Danamerdeka</title>
+    <link rel="shortcut icon" type="image/x-icon" href="https://danamerdeka.co.id/assets/img/favicon.ico">
+
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CVarela+Round" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link type="text/css" rel="stylesheet" href="https://danamerdeka.co.id/assets/css/bootstrap.min.css">
+
+    <!-- Owl Carousel -->
+    <link type="text/css" rel="stylesheet" href="https://danamerdeka.co.id/assets/css/owl.carousel.css">
+    <link type="text/css" rel="stylesheet" href="https://danamerdeka.co.id/assets/css/owl.theme.default.css">
+
+    <!-- Magnific Popup -->
+    <link type="text/css" rel="stylesheet" href="https://danamerdeka.co.id/assets/css/magnific-popup.css">
+
+    <!-- Font Awesome Icon -->
+    <link rel="stylesheet" href="https://danamerdeka.co.id/assets/css/font-awesome.min.css">
+
+    <!-- Custom stlylesheet -->
+    <link type="text/css" rel="stylesheet" href="https://danamerdeka.co.id/assets/css/style.css">
+
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="home">
+        <!-- Background Image -->
+        <div class="bg-img" style="background-image: url('https://danamerdeka.co.id/assets/img/background1.jpg');">
+            <div class="overlay"></div>
+        </div>
+        <!-- /Background Image -->
+
+        <!-- Nav -->
+        <nav id="nav" class="navbar nav-transparent">
+            <div class="container">
+
+                <div class="navbar-header">
+                    <!-- Logo -->
+                    <div class="navbar-brand">
+                        <a href="https://danamerdeka.co.id">
+                            <img class="logo" src="https://danamerdeka.co.id/assets/img/logo.png" alt="logo">
+                            <img class="logo-alt" src="https://danamerdeka.co.id/assets/img/logo-alt.png" alt="logo">
+                        </a>
+                    </div>
+                    <!-- /Logo -->
+
+                    <!-- Collapse nav button -->
+                    <div id="xNav" class="nav-collapse">
+                        <span></span>
+                    </div>
+                    <!-- /Collapse nav button -->
+                </div>
+                <!--  Main navigation  -->
+                <ul class="main-nav nav navbar-nav navbar-right">
+					<li><a href="https://danamerdeka.co.id">Beranda</a></li>
+
+					<li><a href="https://pemodal.danamerdeka.co.id">Pendana</a></li>
+					<li><a href="https://peminjam.danamerdeka.co.id">Peminjam</a></li>
+
+					<li><a href="https://danamerdeka.co.id/event">Agenda Event</a></li>
+					<li><a href="https://danamerdeka.co.id/about">Tentang Kami</a></li>
+					<li><a href="https://danamerdeka.co.id/faq">Bantuan</a></li>
+					<li><a href="https://danamerdeka.co.id/whistleblowing">Whistleblowing</a></li>
+					<li><a href="#" class="nav-kualitas-dana" onclick="openTKBModal(); return false;">Kualitas Pendanaan <sup>ⓘ</sup></a></li>
+
+				</ul>
+
+<!-- Sticky Warning Bar -->
+<style>body { padding-bottom: 62px; }</style>
+<div id="warning-bar" style="position:fixed;bottom:0;left:0;right:0;z-index:9999;background:linear-gradient(90deg,#0d1f5e 0%,#1148a0 100%);display:flex;align-items:center;padding:10px 24px;gap:14px;">
+    <p style="margin:0 auto;color:#fff;font-size:13px;line-height:1.5;text-align:center;">
+        ⚠ HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG.
+        JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.
+    </p>
+</div>
+                <!-- /Main navigation -->
+            </div>
+        </nav>
+        <!-- /Nav -->
+
+        <!-- home wrapper -->
+        <br><br><br><br>
+        <div class="container">
+            <div class="row">
+
+                <!-- home content -->
+                <div class="home">
+                    <div class="content">
+                        <img class="home-img" src="https://danamerdeka.co.id/assets/img/home-img21.png" alt="body-01">
+                        <div id="learn-more">
+                            <button class="main-btn btn-color">Selengkapnya</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- /home content -->
+
+            </div>
+        </div>
+        <!-- /home wrapper -->
+    </header>
+    <!-- /Header -->
+    <!-- First Investor Landing page -->
+
+    <section>
+        <div class="row">
+            <div class="col-md-12 visi-them">
+                <div class="col-md-2">
+                </div>
+                <div class="col-md-1">
+                    <p class="visi-header">VISI</p>
+                </div>
+                <div class="col-md-3">
+                    <p class="line">&nbsp;</p>
+                </div>
+                <div class="col-md-5">
+                    <p class="text-misi">
+                        <br \="">
+                        Menjadi Penyelenggara yang dapat diandalkan dalam pembiayaan dengan membantu pelaku UMKM berkembang sesuai dengan perkembangan jaman.
+                    </p>
+                    <p>
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-12 misi-them">
+                <div class="col-md-2">
+                </div>
+                <div class="col-md-1">
+                    <p class="visi-header">Misi</p>
+                </div>
+                <div class="col-md-3">
+                    <p class="line">&nbsp;</p>
+                </div>
+                <div class="col-md-5">
+                    <ul>
+                        <li class="dot2">
+                            <p>Memberikan pelayanan yang berkualitas, transparan, dan dapat dipercaya dalam pinjaman P2P</p>
+                        </li>
+                        <li class="dot2">
+                            <p>BerPartisipasi dalam inklusi keuangan di Indonesia dengan memberikan pembiayaan untuk pelaku UMKM</p>
+                        </li>
+                        <li class="dot2">
+                            <p>Menciptakan hubungan saling menguntungkan bagi Mitra, Pendana dan Peminjam</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="row">
+            <div class="col-md-2">
+            </div>
+            <div class="col-md-8" align="center">
+                <p class="komitmen">KOMITMEN DANAMERDEKA</p>
+                <p class="title-komitmen">
+                    Energik, Bersahabat dan Berpengalaman
+                </p>
+                <p class="text-komitmen">
+                    Tim Danamerdeka terdiri dari profesional dengan beragam latar belakang bidang usaha, terutama di bidang perbankan, pembiayaan dan industri keuangan lainnya.<br>
+                </p>
+
+                <p class="title-komitmen">
+                    Pengelolaan Resiko yang Cermat dan Dapat Diukur
+                </p>
+                <p class="text-komitmen">
+                    Danamerdeka melakukan kegiatan pinjam meminjam secara hati-hati dan teliti, dengan demikian resiko dapat diukur dan diminimalisasi, juga mengikuti dan menyesuaikan tata kelola perusahaan.<br>
+                </p>
+
+                <p class="title-komitmen">
+                    Teknologi yang Mudah Digunakan
+                </p>
+                <p class="text-komitmen">
+                    Danamerdeka mengembangkan teknologi yang mudah dipahami dan digunakan oleh kalangan manapun. Dengan demikian, diharapkan teknologi tidak lagi menjadi hambatan bagi para pelaku usaha mikro, kecil dan menengah (UMKM).<br>
+                </p>
+            </div>
+            <div class="col-md-2">
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section">
+        <div class="container">
+            <div class="team-section-header">
+                <h2 class="team-section-title">TIM DANAMERDEKA</h2>
+            </div>
+            <div class="team-list">
+                
+                <div class="team-item">
+                    <div class="team-item-photo-wrap">
+                        <img src="https://danamerdeka.co.id/assets/images/djonigunawan.png" alt="Djoni Gunawan">
+                    </div>
+                    <div class="team-item-body">
+                        <span class="team-card-badge team-badge-gold">Komisaris Utama</span>
+                        <h4 class="team-card-name">Djoni Gunawan</h4>
+                        <p class="team-card-bio">
+                            Warga negara Indonesia, lahir di Jakarta, 12 Januari 1962.
+                            Menyelesaikan pendidikan formal pada tahun 1989 fakultas ekonomi-management di Universitas Katholik Atma Jaya Jakarta. Telah mengikuti beberapa pelatihan serta seminar perbankan dibidang perkreditan.
+                            Memulai karier sebagai staf Sales &amp; Marketing di PT. SANJAYA SAKTI - SANYO di Tahun 1986.
+                            Memulai karir di bidang perbankan di PT. Lippobank Tbk sebagai Account Officer pada tahun 1989, dan selanjutnya sebagai Kepala Bagian Kredit, Pemimpin Cabang, KanWil Kalimantan, Indonesia Timur, Jawa Barat dan posisi terakhir menjabat sebagai Support Manager Divisi MSME Kantor Pusat PT. Bank CIMB Niaga Tbk sampai dengan tahun 2016.
+                            Pada tahun 2017 bergabung dengan Bank Mitraniaga sebagai Pimpinan Divisi Retail di kantor pusat.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-item">
+                    <div class="team-item-photo-wrap">
+                        <img src="https://danamerdeka.co.id/assets/images/prionald.jpg" alt="Prionald Kornelius Effendi">
+                    </div>
+                    <div class="team-item-body">
+                        <span class="team-card-badge team-badge-blue">Direktur Utama</span>
+                        <h4 class="team-card-name">Prionald Kornelius Effendi</h4>
+                        <p class="team-card-bio">
+                            Memiliki pengalaman selama lebih dari 7 tahun di bidang Perbankan. Prionald ditunjuk menjadi Direktur Utama PT Intekno Raya sejak awal tahun 2020. Selama di dunia Perbankan, beliau memiliki pengalaman pada beberapa lending segment — mulai dari Operational Admin Credit, Retail Banking, SME Banking, hingga Corporate Banking.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-item">
+                    <div class="team-item-photo-wrap">
+                        <img src="https://danamerdeka.co.id/assets/images/ryo.jpg" alt="Ryo">
+                    </div>
+                    <div class="team-item-body">
+                        <span class="team-card-badge team-badge-blue">Direktur</span>
+                        <h4 class="team-card-name">Ryo</h4>
+                        <p class="team-card-bio">
+                            Memiliki pengalaman lebih dari 7 tahun di bidang IT. Memulai karir di perusahaan startup online streaming, kemudian melanjutkan karir di salah satu perusahaan consumer goods terbesar di Indonesia. Berpengalaman sebagai programmer web, Android, SAP ABAP/BASIS, DBA (MySQL, PostgreSQL, GreenPlum, Oracle, IBM DB2), serta infrastruktur server fisik, virtualisasi, dan cloud.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pemegang-section">
+        <div class="container">
+            <div class="team-section-header">
+                <h2 class="team-section-title">PEMEGANG SAHAM</h2>
+            </div>
+            <div class="row justify-content-center pemegang-row">
+                <div class="col-md-3 pemegang-col">
+                    <div class="pemegang-card">
+                        <div class="pemegang-icon">🏢</div>
+                        <p class="pemegang-name">PT. Matra Jaya Mas</p>
+                    </div>
+                </div>
+                <div class="col-md-3 pemegang-col">
+                    <div class="pemegang-card">
+                        <div class="pemegang-icon">🏢</div>
+                        <p class="pemegang-name">PT. Matra Sumber Harapan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="doc-section">
+        <div class="container">
+            <div class="row doc-section-row">
+                
+                <div class="col-md-6 doc-col">
+                    <div class="doc-card-wrap">
+                        <div class="doc-card-header">
+                            <span class="doc-icon">📄</span>
+                            <h4>LAPORAN KEUANGAN</h4>
+                        </div>
+                        <div class="doc-card-body">
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/1" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2020</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 01 Jul 2021</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/2" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2021</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 28 Apr 2022</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/3" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2022</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 28 Apr 2023</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/4" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2023</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 29 Apr 2024</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/5" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2024</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 06 Oct 2025</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/6" target="_blank">
+                                <span class="doc-item-icon">📄</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Laporan Keuangan Audited Tahun 2025</span>
+                                                                        <span class="doc-item-date">Tanggal Publikasi: 29 Jun 2026</span>
+                                                                    </span>
+                                <span class="doc-item-btn">Unduh</span>
+                            </a>
+                                                    </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-6 doc-col">
+                    <div class="doc-card-wrap">
+                        <div class="doc-card-header doc-card-header--red">
+                            <span class="doc-icon">📋</span>
+                            <h4>LAPORAN PENGADUAN KONSUMEN</h4>
+                        </div>
+                        <div class="doc-card-body">
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/7" target="_blank">
+                                <span class="doc-item-icon">📋</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Tahun 2023</span>
+                                                                    </span>
+                                <span class="doc-item-btn doc-item-btn--red">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/8" target="_blank">
+                                <span class="doc-item-icon">📋</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Tahun 2024</span>
+                                                                    </span>
+                                <span class="doc-item-btn doc-item-btn--red">Unduh</span>
+                            </a>
+                                                        <a class="doc-item" href="https://danamerdeka.co.id/dokumen/9" target="_blank">
+                                <span class="doc-item-icon">📋</span>
+                                <span class="doc-item-info">
+                                    <span class="doc-item-title">Tahun 2025</span>
+                                                                    </span>
+                                <span class="doc-item-btn doc-item-btn--red">Unduh</span>
+                            </a>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <div id="portfolio" class="section md-padding bg-white">
+
+        <!-- Container -->
+        <div class="container">
+
+            <!-- Row -->
+            <div class="row">
+                <!-- /Section header -->
+                <!-- Work -->
+                <div class="”kotak-dis”" style="”text-align:" -webkit-auto;”="">
+                    <h3>PERHATIAN:</h3>
+                    <ol>
+                        <li>Danamerdeka merupakan Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) dan hanya sebatas Pihak yang menyediakan Layanan, selaku penghubung atau fasilitator antara Penerima Dana dengan Pemberi Dana. Oleh karena itu, segala risiko dan tanggung jawab sehubungan dengan Pinjaman ditanggung sepenuhnya oleh masing-masing Pemberi Dana dan Penerima Dana.</li>
+                        <li>Pemberi Dana sudah mengetahui dan menanggung sepenuhnya risiko gagal bayar atas pemberian Fasilitas Pinjaman.</li>
+                        <li>Danamerdeka dapat dan berhak meminta, menyimpan, mengumpulkan, memproses, mengungkapkan, melakukan verifikasi, pemeriksaan, penelaahan, penilaian dan pengkinian atas setiap informasi termasuk namun tidak terbatas pada Data Pribadi yang Anda berikan atau yang diperoleh dari pihak lain, termasuk untuk bekerja sama dengan pihak ketiga untuk melakukan penilaian atas kelayakan permohonan Fasilitas Pinjaman, penilaian kredit (<i>credit assessment</i>) dan profil Anda, pemeriksaan latar belakang, riwayat dan status kredit Anda, pemeriksaan penipuan, serta pemeriksaan lainnya yang diperlukan sesuai kebijakan Kami.</li>
+                        <li>Pemberi Dana wajib mempelajari pengetahuan dasar mengenai Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) sebelum memberikan Pinjaman. </li>
+                        <li>Penerima Dana sudah mengetahui, mempertimbangkan dan menyetujui segala tingkat bunga dan biaya yang berlaku sesuai dengan kemampuan dalam melunasi Pinjaman</li>
+                        <li>Setiap kecurangan dan tindakan ilegal akan dilaporkan sepenuhnya kepada OJK dan masyarakat luas sesuai Hukum yang berlaku.</li>
+                        <li>Pengguna wajib mendapatkan saran dari profesional mengenai produk dan/atau jasa sebelum memutuskan untuk mengikatkan diri baik sebagai Pemberi Dana maupun Penerima Dana. Pengguna wajib mempelajari, mempertimbangkan serta memahami produk dan/atau jasa yang sesuai dengan Anda.</li>
+                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Dana dan/atau Penerima Dana.</li>
+                        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Dana, dan/atau Penerima Dana wajib dilakukan melalui <i>escrow account</i> dan <i>virtual account</i> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata. PT Intekno Raya merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan <i>interfacing</i> sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini. Isi dan materi yang tersedia pada situs Danamerdeka dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainnya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif. Pendanaan dan pinjaman yang dilakukan melalui rekening Danamerdeka tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</li>
+
+                    </ol>
+                    <br>
+                    <p>
+                        PT Intekno Raya (“Danamerdeka”) telah terdaftar dan berizin di Otoritas Jasa Keuangan (“OJK”) sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi ("LPBBTI") dengan Surat Tanda Bukti Berizin dari OJK Nomor KEP-48/D.05/2020 tanggal 16 Oktober 2020 sehingga pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi.
+                    </p>
+                </div>
+                <!-- /Work -->
+            </div>
+            <!-- /Row -->
+        </div>
+        <!-- /Container -->
+    </div>
+    <!-- /Portfolio -->
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-dark">
+    <div class="row justify-content-center">
+        <div class="col-md-3 footer-img" align="center">
+            <br>
+            <img src="https://danamerdeka.co.id/assets/img/logo-alt2.png" alt="logo" width="40%">
+            <p>Telah Berizin dan Diawasi oleh: <br>
+                <b style="font-size: 18pt;">Otoritas Jasa Keuangan</b>
+            </p>
+        </div>
+        <div class="col-md-6 footer-img" align="center">
+            <img src="https://danamerdeka.co.id/assets/img/kan.png" alt="Komite Akreditasi Nasional" width="35%">
+        </div>
+        <div class="col-md-3 footer-img" align="center">
+            <br>
+            <a href="https://afpi.or.id/profilemember/danamerdeka"><img width="35%" src="https://danamerdeka.co.id/assets/images/logo_afpi_pindar.png" alt="logo"></a>
+            <br>
+        </div>
+    </div>
+</footer>    <!-- /Footer -->
+
+    <!-- Back to top -->
+    <div id="back-to-top"></div>
+    <!-- /Back to top -->
+
+    <!-- Preloader -->
+    <div id="preloader" style="display: none;">
+        <div class="preloader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <!-- /Preloader -->
+
+    <!-- jQuery Plugins -->
+    <script type="text/javascript" src="https://danamerdeka.co.id/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://danamerdeka.co.id/assets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://danamerdeka.co.id/assets/js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="https://danamerdeka.co.id/assets/js/jquery.magnific-popup.js"></script>
+    <script type="text/javascript" src="https://danamerdeka.co.id/assets/js/main.js"></script>
+
+
+
+
+
+<style>
+    #nav.navbar {
+        border: none;
+        border-radius: 0;
+        margin-bottom: 0px;
+        left: 0;
+        right: 0;
+        padding: 0px 0px;
+        position: fixed;
+    }
+
+    #nav.fixed-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        padding: 0px 0px;
+        background-color: #FFF !important;
+        border-bottom: 1px solid #EEE;
+    }
+
+    @media only screen and (max-width: 991px) {
+        #berubah {
+            color: red;
+            margin-left: 5px;
+            margin-top: 0px;
+            margin-top: 10%;
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .main-nav {
+            position: absolute;
+            right: 0;
+            height: calc(100vh - 80px);
+            -webkit-box-shadow: 0px 80px 0px 0px #1C1D21;
+            box-shadow: 0px 80px 0px 0px #1C1D21;
+            max-width: 250px;
+            width: 0%;
+            -webkit-transform: translateX(100%);
+            -ms-transform: translateX(100%);
+            transform: translateX(100%);
+            margin: 0;
+            overflow-y: auto;
+            background: #1C1D21;
+            -webkit-transition: 0.2s all;
+            transition: 0.2s all;
+        }
+
+        .nav-collapse span,
+        .nav-collapse span:before,
+        .nav-collapse span:after {
+            height: 4px;
+            background: black;
+            -webkit-transition: 0.2s all;
+            transition: 0.2s all;
+        }
+
+    }
+
+    @media only screen and (max-width: 767px) {
+        #nav.open .main-nav {
+            -webkit-transform: translateX(0%);
+            -ms-transform: translateX(0%);
+            transform: translateX(0%);
+            width: 100%;
+            line-height: 2;
+            padding: 20px;
+            height: auto;
+            margin-top: 60px;
+        }
+
+        @media only screen and (max-width: 320px) {
+
+            .footer-logo li {
+                display: inline-block;
+                margin-left: auto;
+                margin-right: auto;
+                margin-bottom: 13px;
+            }
+        }
+
+        @media only screen and (max-width: 480px) {
+
+            .footer-logo li {
+                display: inline-block;
+                margin-left: auto;
+                margin-right: auto;
+                margin-bottom: 13px;
+            }
+
+            #tes {
+                width: auto;
+                position: relative;
+                overflow-x: hidden;
+
+            }
+        }
+    }
+</style>
+</body></html>

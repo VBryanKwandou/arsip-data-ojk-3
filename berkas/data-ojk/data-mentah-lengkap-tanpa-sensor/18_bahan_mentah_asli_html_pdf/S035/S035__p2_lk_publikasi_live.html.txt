@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en" class="js no-touch cssanimations csstransitions"><head>
+	<link rel="shortcut icon" type="image/png" href="https://lahansikam.co.id/assets/frontend/images/favicon.png">
+    <title>Laporan Keuangan - Lahansikam.co.id</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+	<meta property="og:type" content="article">
+    	<meta property="og:site_name" content="Lahan Sikam">
+    	<meta property="og:title" content="Laporan Keuangan">
+    	<meta property="og:image" content="">
+    	<meta property="og:description" content=" Website Resmi Lahan Sikam">
+    	<meta property="og:url" content="https://lahansikam.co.id/informasi/publikasi/laporan-keuangan">
+    	
+    	<meta property="og:image:type" content="image/jpeg">
+    	<meta property="og:image:width" content="650">
+    	<meta property="og:image:height" content="366">
+		
+		<meta name="robots" content="index, follow">
+		<meta name="googlebot-news" content="index, follow">
+		<meta name="googlebot" content="index, follow">
+        <meta name="articleid" content="7181610">
+        <meta name="articletype" content="singlepage">
+        <meta name="articlehoax" content="default">
+        <meta name="createdate" content="">
+        <meta name="publishdate" content="">
+        <meta name="contenttype" content="singlepagenews">
+        <meta name="platform" content="desktop">
+		
+		<meta name="keywords" content="pinjaman,umkm,online,cepat,lampung">
+		
+   
+    <link href="https://lahansikam.co.id/assets/frontend/css/themify-icons.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/flaticon.css" rel="stylesheet">
+	<link href="https://lahansikam.co.id/assets/frontend/css/font-awesome-pro.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://lahansikam.co.id/assets/frontend/font-awesome/6.4.2/css/all.min.css">
+	<link href="https://lahansikam.co.id/assets/frontend/fonts/uicons/css/uicons-solid-rounded.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/animate.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.carousel.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick-theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/swiper.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.transitions.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/jquery.fancybox.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/odometer-theme-default.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/component.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/typography.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/aos.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/sass/style.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/master.css" rel="stylesheet">
+	
+    <link href="https://lahansikam.co.id/assets/frontend/css/responsive.css" rel="stylesheet">
+	
+	<iframe id="pxcelframe" title="pxcelframe" src="//t.sharethis.com/a/t_.htm?ver=1.2168.23443&amp;cid=c010&amp;cls=B#cid=c010&amp;cls=B&amp;dmn=lahansikam.co.id&amp;rnd=1797950583626&amp;tt=t.dhj&amp;dhjLcy=239&amp;lbl=pxcel&amp;flbl=pxcel&amp;ll=d&amp;ver=1.2168.23443&amp;ell=d&amp;cck=__stid&amp;pn=%2Finformasi%2Fpublikasi%2Flaporan-keuangan&amp;qs=na&amp;rdn=lahansikam.co.id&amp;rpn=%2Finformasi%2Fpublikasi%2Flaporan-keuangan&amp;rqs=na&amp;ipaddr=MTgyLjI1My45MC4xMzI%3D&amp;cc=ID&amp;cont=AS&amp;rc=JK" style="display: none;"></iframe><script src="https://embed.tawk.to/_s/v4/app/6b288af4cb9/js/twk-main.js" charset="UTF-8" type="module" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-3FP90VE7LJ&amp;cx=c&amp;gtm=4e6ch0h2"></script><script async="" src="https://buttons-config.sharethis.com/js/65b9babb2bb34700194aa469.js"></script><script async="" src="https://embed.tawk.to/5f574d30f0e7167d000e563d/default" charset="UTF-8" crossorigin="*"></script><script src="https://lahansikam.co.id/assets/frontend/js/jquery.min.js"></script>
+	<script src="https://lahansikam.co.id/assets/dashboard/js/vendor/notifications/sweet_alert.min.js"></script>
+	<script>
+		var BaseUrl = "https://lahansikam.co.id";
+		var STAT = {"tkb90":"84.57%","os":"Rp. 39,150,268,830","dana_tersalurkan":"Rp. 548,306,446,508","jumlah_penyaluran":"8,345 Pendanaan","jumlah_penerima_dana":"8,345 Pendanaan","jumlah_pemberi_dana":"8,345 Pendanaan"};
+		var ServUrl = "https://apiuat.lahansikam.co.id";
+		// let ServUrl = 'https://dev.lahansikam.co.id';
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+                vars[key] = value.replace(/\+/g, ' ').replace(/\#/g, ' ');
+            });
+            return vars;
+        }
+	</script>
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-133161435-1" type="text/javascript"></script>
+	<script type="text/javascript">
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-133161435-1');
+	</script>
+	<script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=65b9babb2bb34700194aa469&amp;product=sticky-share-buttons&amp;source=platform" async="async"></script>
+	<meta name="csrf-token" content="1nmhomGeUqE3c2CTT4S6L6boF3Pga2NCznlMRcQW">
+	<script type="text/javascript">
+		var Tawk_API = Tawk_API || {},
+			Tawk_LoadStart = new Date();
+		(function() {
+			var s1 = document.createElement("script"),
+				s0 = document.getElementsByTagName("script")[0];
+			s1.async = true;
+			s1.src = 'https://embed.tawk.to/5f574d30f0e7167d000e563d/default';
+			s1.charset = 'UTF-8';
+			s1.setAttribute('crossorigin', '*');
+			s0.parentNode.insertBefore(s1, s0);
+		})();
+	</script>
+<style type="text/css">.fancybox-margin{margin-right:15px;}</style><style type="text/css">#st-2 {
+  font-family: "Helvetica Neue", Verdana, Helvetica, Arial, sans-serif;;
+  transition: all 0.2s ease-in;
+  backface-visibility: hidden;
+  display: block;
+  position: fixed;
+  opacity: 1;
+  text-align: left;
+  top: 160px;
+  z-index: 94034;
+}
+#st-2.st-left {
+  left: 0px;
+}
+#st-2.st-hidden.st-left {
+  left: -48px;
+}
+#st-2.st-hidden {
+  width: 96px;
+}
+#st-2.st-preview {
+  display: none!important;
+  opacity: 0!important;
+}
+#st-2 > div {
+  clear: left;
+  float: left;
+}
+#st-2 .st-btn {
+  box-sizing: border-box;
+  transition: all 0.2s ease-in;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  font-size: NaNpx;
+  height: 48px;
+  line-height: 24px;
+  margin-bottom: 0;
+  opacity: 1;
+  overflow: hidden;
+  padding: 12px;
+  position: relative;
+  text-align: left;
+  top: 0;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 48px;
+}
+#st-2 .st-btn.st-first {
+  border-top: none;
+  border-top-right-radius: 4px;
+}
+#st-2 .st-btn.st-last {
+  border-bottom: none;
+  border-bottom-right-radius: 4px;
+}
+#st-2 .st-btn > svg, #st-2 .st-btn > img {
+  transition: all 0.2s ease-in;
+  height: 24px;
+  margin-left: 0;
+  vertical-align: top;
+  width: 24px;
+}
+#st-2 .st-btn > span {
+  transition: all 0.2s ease-in;
+  color: #fff;
+  display: inline-block;
+  font-weight: 500;
+  left: -35px;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  padding: 0 6px;
+  position: relative;
+  vertical-align: top;
+  filter: alpha(opacity=0);
+}
+#st-2 .st-btn.st-hide-label > span {
+  display: none !important;
+}
+#st-2 .st-total {
+  transition: all 0.2s ease-in;
+  background: #fff;
+  color: #555;
+  display: inline-block;
+  font-weight: 500;
+  line-height: 18px;
+  margin-right: 0;
+  min-height: 34px;
+  max-width: 80px;
+  opacity: 1;
+  padding: 4px 0;
+  text-align: center;
+  width: 48px;
+}
+#st-2 .st-total.st-hidden {
+  display: none;
+}
+#st-2 .st-total > span {
+  display: block;
+  font-size: 18px;
+  line-height: 21px;
+  padding: 0;
+}
+#st-2 .st-total > span.st-shares {
+  font-size: 11px;
+  line-height: 11px;
+}
+#st-2 .st-toggle {
+  left: -48px;
+  transition: all 0.2s ease-in;
+  background: #ccc;
+  border-bottom-right-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 24px;
+  line-height: 24px;
+  position: relative;
+  text-align: center;
+  width: 48px;
+}
+#st-2.st-hidden .st-toggle {
+  border-top-right-radius: 4px;
+}
+#st-2.st-left .st-toggle .st-left {
+  display: inline-block;
+}
+#st-2.st-left.st-hidden .st-toggle .st-left {
+  display: none;
+}
+#st-2.st-left .st-toggle .st-right {
+  display: none;
+}
+#st-2.st-left.st-hidden .st-toggle .st-right {
+  display: inline-block;
+}#st-2:hover .st-toggle {
+  left: 0;
+}
+#st-2.st-hidden:hover .st-toggle {
+  left: 48px;
+}
+#st-2.st-toggleable:hover .st-btn.st-last {
+  border-bottom-right-radius: 0;
+}
+#st-2.st-toggleable:hover .st-btn.st-last:hover {
+  border-bottom-right-radius: 4px;
+}
+#st-2 .st-btn:hover {
+  border-bottom-right-radius: 4px;
+  border-top-right-radius: 4px;
+}
+#st-2.st-has-labels .st-btn:hover {
+  width: 120px;
+}
+#st-2:not(.st-has-labels) .st-btn:hover {
+  width: 62px;
+}
+#st-2 .st-btn.st-hide-label:hover {
+  width: 62px;
+}
+#st-2 .st-btn:hover > svg, #st-2 .st-btn:hover > img {
+  margin-left: 5px;
+}
+#st-2 .st-btn:hover > span {
+  opacity: 1;
+  display: inline-block;
+  left: 0;
+  filter: alpha(opacity=100);
+}
+@media (max-width: 1024px) {
+  #st-2 .st-btn:hover > svg {
+    margin-left: 0;
+  }
+  #st-2 .st-btn:hover > span {
+    display: none;
+  }
+}@media (max-width: 1024px) {
+  #st-2 {
+  bottom: 0;
+  display: flex;
+  left: 0;
+  right: 0;
+  top: auto;
+  width: 100%;
+}
+#st-2.st-hidden {
+  bottom: -48px;
+  width: 100%;
+}
+#st-2.st-hidden.st-left {
+  left: 0;
+}
+#st-2.st-hidden.st-right {
+  right: 0;
+}
+#st-2 > div {
+  clear: none;
+  flex: 1;
+  float: none;
+}
+#st-2 .st-total {
+  background: #fff;
+  padding: 6px 8px;
+}
+#st-2 .st-btn {
+  border-radius: 0 !important;
+  text-align: center;
+  width: auto;
+}
+#st-2 .st-btn > span {
+  display: none;
+}
+#st-2 .st-toggle {
+  display: none;
+}body { padding-bottom: 48px; }
+}#st-2 .st-btn[data-network='facebook'] {
+  background-color: #4267B2
+}
+#st-2 .st-btn[data-network='facebook'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='facebook'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='facebook'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='twitter'] {
+  background-color: #000000
+}
+#st-2 .st-btn[data-network='twitter'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='twitter'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='twitter'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='email'] {
+  background-color: #7d7d7d
+}
+#st-2 .st-btn[data-network='email'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='email'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='email'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='whatsapp'] {
+  background-color: #25d366
+}
+#st-2 .st-btn[data-network='whatsapp'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='whatsapp'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='whatsapp'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='linkedin'] {
+  background-color: #0077b5
+}
+#st-2 .st-btn[data-network='linkedin'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='linkedin'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='linkedin'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='sharethis'] {
+  background-color: #95D03A
+}
+#st-2 .st-btn[data-network='sharethis'] img {
+  filter: 
+}
+#st-2 .st-btn[data-network='sharethis'] > span {
+  color: #fff
+}
+#st-2 .st-btn[data-network='sharethis'] > svg {
+  fill: #fff;
+}
+#st-2 .st-btn[data-network='snapchat'] > span {
+  color: #333};
+}#st-2 .st-btn[data-network='copy']:hover {
+  width: max-content;
+}</style><link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous" data-tawk-font-preconnect=""><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" data-tawk-font-preconnect=""><style type="text/css">#tOk8sj4iOJ-6XeDxaxZdGA {outline:none !important;
+visibility:visible !important;
+resize:none !important;
+box-shadow:none !important;
+overflow:visible !important;
+background:none !important;
+opacity:1 !important;
+filter:alpha(opacity=100) !important;
+-ms-filter:progid:DXImageTransform.Microsoft.Alpha(Opacity 1}) !important;
+-mz-opacity:1 !important;
+-khtml-opacity:1 !important;
+top:auto !important;
+right:0px !important;
+bottom:0px !important;
+left:auto !important;
+position:fixed !important;
+border:0 !important;
+min-height:0px  !important;
+min-width:0px  !important;
+max-height:none  !important;
+max-width:none  !important;
+padding:0px !important;
+margin:0px !important;
+-moz-transition-property:none !important;
+-webkit-transition-property:none !important;
+-o-transition-property:none !important;
+transition-property:none !important;
+transform:none !important;
+-webkit-transform:none !important;
+-ms-transform:none !important;
+width:auto !important;
+height:auto  !important;
+display:none !important;
+z-index:2000000000 !important;
+background-color:transparent !important;
+cursor:none !important;
+float:none !important;
+border-radius:unset !important;
+pointer-events:auto !important;
+clip:auto !important;
+color-scheme:light !important;}</style></head>
+
+<body data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0">
+
+    <!-- start page-wrapper -->
+    <div class="page-wrapper">
+        <!-- start preloader -->
+
+<!-- Start header -->
+        <header id="header" class="wpo-site-header">
+            <div class="topbar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-10 col-md-10 col-sm-12 col-12">
+                             <div class="contact-intro mb-2">
+                                <ul>
+                                    <li class="update d-none d-sm-block"><span><i class="fi flaticon-megaphone"></i> Pengumuman</span></li>
+                                    <li>Waspada penipuan yang mengatasnamakan Lahansikam! Kami tidak memiliki Aplikasi untuk Peminjam dan Pendanaan !</li>
+                                </ul>
+                            </div> 
+                        </div>
+                        <div class="col col-lg-2 col-md-2 col-sm-12 col-12">
+                            <div class="contact-info fw-bold">
+                                <ul id="tkb_all">
+                                    <li><h5><a href="#">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">84.57%</span></h5></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- end topbar -->
+            <nav class="navigation navbar navbar-expand-lg navbar-light mb-2 shadow-sm bg-body rounded original">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-3 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="https://lahansikam.co.id"><img style="max-width:300px; max-height:65px" src="https://lahansikam.co.id/assets/images/web/1704870620logo.jpg" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+									<li><a class="" href="https://lahansikam.co.id">Beranda</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pendanaan">Pendanaan</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pinjaman">Pinjaman</a></li>
+									<li><a class="" href="https://lahansikam.co.id/blog">Blog &amp; News</a></li>
+									<li><a class="" href="https://lahansikam.co.id/karir">Karir</a></li>	
+									<li class="menu-item-has-children">
+										<a class="" href="#">Tentang Kami</a>
+										<ul class="sub-menu">
+                                            <li><a href="https://lahansikam.co.id/about">Manajemen</a></li>
+                                            <li><a href="https://lahansikam.co.id/sejarah">Sejarah Berdiri</a></li>
+                                            
+                                        </ul>
+									</li>                                   
+                                </ul>
+                            </div><!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-2 d-none d-sm-block">
+                            <div class="header-right">
+                                
+								<div class="btn-group">
+								  <a type="button" class="btn consulting9 text-light fw-bold px-5" id="dropdownMenuClickable" data-bs-toggle="dropdown" aria-expanded="false">
+									Masuk
+								  </a>
+									<ul class="dropdown-menu px-2" style="width: 180px" aria-labelledby="dropdownMenuClickable">
+										<li><h6 class="dropdown-header mb-2 font-12 text-success text-uppercase">Pilih masuk sebagai</h6></li>
+									  <li><a class="btn btn-outline-secondary text-dark font-13 weight-600 px-1 col-12 py-2" href="https://pendana.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pendanaan</a></li>
+									   <li><hr class="dropdown-divider mb-2"></li>
+									  <li class="mb-1"><a class="btn btn-outline-secondary text-dark font-13 weight-600  col-12 py-2" href="https://relasi.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pinjaman</a></li>
+									</ul>
+								</div>
+                                    
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav><nav class="navigation navbar navbar-expand-lg navbar-light mb-2 shadow-sm bg-body rounded sticky-header">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-3 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="https://lahansikam.co.id"><img style="max-width:300px; max-height:65px" src="https://lahansikam.co.id/assets/images/web/1704870620logo.jpg" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+									<li><a class="" href="https://lahansikam.co.id">Beranda</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pendanaan">Pendanaan</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pinjaman">Pinjaman</a></li>
+									<li><a class="" href="https://lahansikam.co.id/blog">Blog &amp; News</a></li>
+									<li><a class="" href="https://lahansikam.co.id/karir">Karir</a></li>	
+									<li class="menu-item-has-children">
+										<a class="" href="#">Tentang Kami</a>
+										<ul class="sub-menu">
+                                            <li><a href="https://lahansikam.co.id/about">Manajemen</a></li>
+                                            <li><a href="https://lahansikam.co.id/sejarah">Sejarah Berdiri</a></li>
+                                            
+                                        </ul>
+									</li>                                   
+                                </ul>
+                            </div><!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-2 d-none d-sm-block">
+                            <div class="header-right">
+                                
+								<div class="btn-group">
+								  <a type="button" class="btn consulting9 text-light fw-bold px-5" id="dropdownMenuClickable" data-bs-toggle="dropdown" aria-expanded="false">
+									Masuk
+								  </a>
+									<ul class="dropdown-menu px-2" style="width: 180px" aria-labelledby="dropdownMenuClickable">
+										<li><h6 class="dropdown-header mb-2 font-12 text-success text-uppercase">Pilih masuk sebagai</h6></li>
+									  <li><a class="btn btn-outline-secondary text-dark font-13 weight-600 px-1 col-12 py-2" href="https://pendana.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pendanaan</a></li>
+									   <li><hr class="dropdown-divider mb-2"></li>
+									  <li class="mb-1"><a class="btn btn-outline-secondary text-dark font-13 weight-600  col-12 py-2" href="https://relasi.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pinjaman</a></li>
+									</ul>
+								</div>
+                                    
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav>
+        </header>
+        <!-- end of header --> 
+ 
+
+<div class="service15-section-area section-padding6">
+ <div class="container">
+		<div class="row">
+			<div class="col col-lg-12">
+				<nav class="margin-b30" style="--bs-breadcrumb-divider: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='currentColor'/%3E%3C/svg%3E&quot;);" aria-label="breadcrumb">
+				  <ol class="breadcrumb font-ks font-14">
+					<li class="breadcrumb-item text-muted"><a class="text-muted" href="https://lahansikam.co.id">Beranda</a></li>
+					<li class="breadcrumb-item text-muted"><a class="active" href="#">Informasi</a></li>
+					<li class="breadcrumb-item text-muted"><a class="active" href="#">Laporan Keuangan</a></li>
+					
+				  </ol>
+				</nav> 
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-lg-6 m-auto">
+				<div class="client10-header text-center margin-b60">
+					<h1 class="font-30 lineh-54 weight-600 colorhp3 margin-b24s">Laporan Pernyataan Keuangan <br>
+					<span class="color-24 fw-bold">Lahan Sikam</span></h1>
+				</div>
+			</div>
+		</div>
+        <div class="row d-xl-flex justify-content-xl-center people text-center" style="padding-top: 0px;">
+            <div class="col-md-6 col-lg-4 offset-lg-0 mb-4 item aos-init aos-animate" data-aos="slide-up" data-aos-duration="400" data-aos-once="true">
+                <div class="card card-body pt-4">
+                    <h3 class="fw-bold" style="font-size: 20px;font-family: Barlow, sans-serif;">Periode 2019</h3>
+                    <p class="title" style="color: #0072c6;">AUDITED</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 5px;color: #222222;">Oleh :&nbsp;</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">Kantor Akuntan Publik</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;font-weight: bold;">AMACHI ARIFIN MARDANI &amp; MULIADI</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">No. KEP-1492/KM.1/2012</p>
+                    <p class="description mb-3" style="font-family: Barlow, sans-serif;font-size: 13px;color: #222222;"><strong>Opini</strong> Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2019, Serta kinerja keuangan dan arus kas untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntasi Keuangan Indonesia.</p>
+					<a target="_blank" href="https://lahansikam.co.id/assets/documents/report/2019_AUDITED.pdf"><img src="https://lahansikam.co.id/assets/frontend/images/pdf-icon.png" style="width: 100px;"></a>
+                    <p class="title" style="margin-top: 10px;color: #222222;">preview</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 offset-lg-0 mb-4 item aos-init aos-animate" data-aos="slide-up" data-aos-duration="400" data-aos-once="true">
+                <div class="card card-body pt-4">
+                    <h3 class="fw-bold" style="font-size: 20px;font-family: Barlow, sans-serif;">Periode 2020</h3>
+                    <p class="title" style="color: #0072c6;">AUDITED</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 5px;color: #222222;">Oleh :&nbsp;</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">Kantor Akuntan Publik</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;font-weight: bold;">AMACHI ARIFIN MARDANI &amp; MULIADI</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">No. KEP-1492/KM.1/2012</p>
+                    <p class="description mb-3" style="font-family: Barlow, sans-serif;font-size: 13px;color: #222222;"><strong>Opini</strong>&nbsp;Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2020, Serta kinerja keuangan dan arus kas untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntasi Keuangan Indonesia.</p>
+					<a href="https://lahansikam.co.id/assets/documents/report/2020_AUDITED.pdf" target="_blank"><img src="https://lahansikam.co.id/assets/frontend/images/pdf-icon.png" style="width: 100px;"></a>
+                    <p class="title" style="margin-top: 10px;color: #222222;">preview</p>
+
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 offset-lg-0 mb-4 item aos-init aos-animate" data-aos="slide-up" data-aos-duration="400" data-aos-once="true">
+                <div class="card card-body pt-4">
+                    <h3 class="fw-bold" style="font-size: 20px;font-family: Barlow, sans-serif;">Periode 2021</h3>
+                    <p class="title" style="color: #0072c6;">AUDITED</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 5px;color: #222222;">Oleh :&nbsp;</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">Kantor Akuntan Publik</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;font-weight: bold;">AMACHI ARIFIN MARDANI &amp; MULIADI</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">No. KEP-1492/KM.1/2012</p>
+                    <p class="description mb-3" style="font-family: Barlow, sans-serif;font-size: 13px;color: #222222;"><strong>Opini</strong>&nbsp;Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2021, Serta kinerja keuangan dan arus kas untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntasi Keuangan Indonesia.</p>
+					<a href="https://lahansikam.co.id/assets/documents/report/2021_AUDITED.pdf" target="_blank"><img src="https://lahansikam.co.id/assets/frontend/images/pdf-icon.png" style="width: 100px;"></a>
+                    <p class="title" style="margin-top: 10px;color: #222222;">preview</p>
+
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 offset-lg-0 mb-4 item aos-init aos-animate" data-aos="slide-up" data-aos-duration="400" data-aos-once="true">
+                <div class="card card-body pt-4">
+                    <h3 class="fw-bold" style="font-size: 20px;font-family: Barlow, sans-serif;">Periode 2022</h3>
+                    <p class="title" style="color: #0072c6;">AUDITED</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 5px;color: #222222;">Oleh :&nbsp;</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">Kantor Akuntan Publik</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;font-weight: bold;">ARIFIN ANISSA MARDANI &amp; MUCHAMMAD</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">No. KEP-1492/KM.1/2012</p>
+                    <p class="description mb-3" style="font-family: Barlow, sans-serif;font-size: 13px;color: #222222;"><strong>Opini</strong>&nbsp;Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2022, Serta kinerja keuangan dan arus kas untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntasi Keuangan Indonesia.</p>
+					<a href="https://lahansikam.co.id/assets/documents/report/2022_AUDITED.pdf" target="_blank"><img src="https://lahansikam.co.id/assets/frontend/images/pdf-icon.png" style="width: 100px;"></a>
+                    <p class="title" style="margin-top: 10px;color: #222222;">preview</p>
+
+                </div>
+            </div>
+			<div class="col-md-6 col-lg-4 offset-lg-0 mb-4 item aos-init aos-animate" data-aos="slide-up" data-aos-duration="400" data-aos-once="true">
+                <div class="card card-body pt-4">
+                    <h3 class="fw-bold" style="font-size: 20px;font-family: Barlow, sans-serif;">Periode 2023</h3>
+                    <p class="title" style="color: #0072c6;">AUDITED</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 5px;color: #222222;">Oleh :&nbsp;</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">Kantor Akuntan Publik</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;font-weight: bold;">TJAHJO, MACHDJUD MODOPURO &amp; REKAN</p>
+                    <p class="description" style="font-family: Barlow, sans-serif;font-size: 13px;margin-bottom: 0px;margin-top: 0px;color: #222222;">No. KEP-1021/KMK.17/1998</p>
+                    <p class="description mb-3" style="font-family: Barlow, sans-serif;font-size: 13px;color: #222222;"><strong>Opini</strong>&nbsp;Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2023, Serta kinerja keuangan dan arus kas untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntasi Keuangan Indonesia.</p>
+					<a href="https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf" target="_blank"><img src="https://lahansikam.co.id/assets/frontend/images/pdf-icon.png" style="width: 100px;"></a>
+                    <p class="title" style="margin-top: 10px;color: #222222;">preview</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>		 
+
+
+<!--===== SERVICE STARTS=======-->
+<div class="service7-section-area section-padding" id="disclmair">
+
+  <img src="https://lahansikam.co.id/assets/frontend/images/elementor/elementor45.png" alt="" class="elementors11">
+  <div class="container">
+    <div class="row">
+			  <div class="col-lg-12 ">
+			  <button type="button" onclick="document.getElementById('disclmair').style.display='none'" class="btn-close float-end" aria-label="Close"></button>
+			  
+			  <div class="m-auto">
+				<div class="testimonial10-header margin-b30">
+				<span class="trusts font-18 lineh-16 font-nunito weight-600 text-danger d-inline-block"><i class="fa-solid fa-triangle-exclamation me-2"></i> PERHATIAN</span>
+				</div>
+			  </div>
+			  </div>
+			</div>
+
+    <div class="row">
+      <div class="col-lg-6 col-md-6">
+        <table class="font-13 weight-700 text-dark" cellpadding="0" cellspacing="0">
+		  <tbody>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pe-2">1.
+				<!-- -->
+			  </td>
+			  <td class="top">Layanan Pendanaan Bersama Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Dana dengan Penerima Dana, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">2.</td>
+			  <td class="pt-1">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">3.</td>
+			  <td class="pt-1">Penyelenggara Pembiayaan dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">4.</td>
+			  <td class="pt-1">Pemberi Dana yang belum memiliki pengetahuan dan pengalaman dalam hal pemberian pembiayaan atau pendanaan, disarankan untuk tidak menggunakan layanan ini.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">5.</td>
+			  <td class="pt-1">Penerima Dana harus mempertimbangkan tingkat margin pendanaan dan biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">6.</td>
+			  <td class="pt-1">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</td>
+			</tr>
+		  </tbody>
+		</table>
+        
+      </div>
+
+      <div class="col-lg-6 col-md-6">
+        <table class="font-13 weight-700 text-dark" cellpadding="0" cellspacing="0">
+		  <tbody>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pe-2">7.
+				<!-- -->
+			  </td>
+			  <td class="">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">8.</td>
+			  <td class="pt-1">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Dana dan/atau Penerima Dana dan setiap kegiatan dan proses kredit yang dilakukan oleh Penyelenggara harus sesuai dengan Peraturan Otoritas Jasa Keuangan dan diawasi oleh Otoritas Jasa Keuangan.</td>
+			</tr>
+			<tr data-aos="zoom-in" data-aos-duration="1000" class="aos-init">
+			  <td valign="top" class="pt-1">9.</td>
+			  <td class="pt-1">Setiap transaksi dan kegiatan pendanaan bersama atau pelaksanaan kesepakatan mengenai pendanaan bersama antara atau yang melibatkan Penyelenggara, Pemberi Dana, dan/atau Penerima Dana wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan telah mengalami perubahan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pendanaan Bersama Berbasis Teknologi Industri dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</td>
+			</tr>
+			
+		  </tbody>
+		</table>
+		  
+      </div>
+
+	</div>
+
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <div class="homepage7all-btn margin-t32 aos-init" data-aos="fade-up" data-aos-duration="1400">
+          <a href="https://lahansikam.co.id/informasi/publikasi/risk_disclaimer" class="font-ks font-16 weight-700 color lineh-16 shedulebtn3"><i class="fa-solid fa-list-check me-2"></i>Baca Selengkapnya</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</div>
+<!--===== SERVICE END=======-->
+
+
+<!-- start of wpo-site-footer-section -->
+        <footer class="wpo-site-footer">
+            <div class="wpo-upper-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="logo widget-title">
+                                     <h3>Layanan Pengaduan</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> 157 (OJK)</a></li>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> (0721) 5617243</a></li>
+                                    <li><a href="telp:"><i class="fi-sr-circle-phone"></i> 0811-7202-500 </a></li>
+                                    <li><a href="mail:"><i class="fi fi-sr-envelope"></i> info@lahansikam.co.id</a></li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="widget-title">
+                                    <h3>Link Terkait</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://lahansikam.co.id/informasi/kebijakan-privasi">Kebijakan Privasi</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/keterbukaan_informasi">Tata Cara Mendanai</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/publikasi/laporan-keuangan">Laporan Keuangan </a></li>
+                                    <li><a href="https://lahansikam.co.id/karir">Karir</a></li>
+                                    <!-- <li><a href="https://lahansikam.co.id/faq">FAQ</a></li> -->
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                            <div class="widget tag-widget">
+                                <div class="widget-title">
+                                    <h3>Head Office </h3>
+									 
+                                </div>
+                                <ul>
+                                    <li><a href="#">Jl. Ratu Dibalau No.152A, Tanjung Senang, Kec. Tanjung Senang, Kota Bandar Lampung, Lampung 35136, Indonesia.</a></li>
+                                    <!-- <li><a href="#">Jam Layanan : Senin - Jumat (09.00-17.00 wib)</a></li> -->
+									<li></li>
+                                   
+                                    
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col col-lg-2 col-md-6 col-sm-12 col-12">
+                            <div class="widget social-widget">
+                                <div class="widget-title">
+                                    <h3>Social Media</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://facebook.com"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/1.png" alt=""></i> Facebook</a>
+                                    </li>
+                                    <li><a href=""><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/2.png" alt=""></i> Twitter</a>
+                                    </li>
+                                    <li><a href="https://instagram.com"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/3.png" alt=""></i> Instagram</a>
+                                    </li>
+                                    <li><a href="https://youtube.com"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/4.png" alt=""></i> Youtube</a>
+                                    </li> 
+									<li><a href="https://linkedin.com"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/5.png" alt=""></i> LinkedIn</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- end container -->
+            </div>
+            <div class="wpo-lower-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-xs-12">
+                            <p class="copyright"> Lahan Sikam </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end of wpo-site-footer-section -->
+    </div>
+    <!-- end of page-wrapper -->
+	
+	
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/bootstrap.bundle.min.js"></script>
+    
+	<script src="https://lahansikam.co.id/assets/frontend/js/fontawesome.js"></script>
+	<script src="https://lahansikam.co.id/assets/frontend/aos%402.3.1/dist/aos.js"></script>
+    <!-- Plugins for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/modernizr.custom.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/jquery-plugin-collection.js"></script>
+    <!-- Custom script for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/script.js"></script><a href="#" class="back-to-top"><i class="ti-arrow-up"></i></a>
+	<script>
+	
+	
+	$(window).on('load', function(event) {
+       setTimeout(function () {
+            $("#pre-load").fadeToggle();
+          }, 500);    
+          loadStatisticTkb();
+      //  aos
+      AOS.init();
+
+    });
+		
+	function loadStatisticTkb(){
+	if (STAT.tkb90) {
+		$('.tkb_90').html(STAT.tkb90);
+		$('#tkb_all span').text(STAT.tkb90);
+	}
+	$.ajax({
+			data: {},
+			url: ServUrl+"/api_frontend/tkb",
+			crossDomain: true,
+			method: 'GET',
+			complete: function(response){ 				
+				if(response.status == 200){
+					var item = response.responseJSON.data;
+					item.tkb90 = STAT.tkb90 || item.tkb90;
+					$('.tkb_90').html(item.tkb90);
+					var html ='';
+					html	+='<b>TKB60 : '+item.tkb60+'<br>';
+					html	+='TKB30 : '+item.tkb30+'<br>';
+					html	+='TKB0 &nbsp;&nbsp;: '+item.tkb0+'</b>';
+					
+					$('#tkb_all').html('<li><h5><a href="#" data-bs-html="true" data-bs-toggle="popover" data-bs-container="body" data-bs-trigger="focus" title="TKB Lahan Sikam" data-bs-content="'+html+'">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">'+item.tkb90+'</span></h5></li>')
+					var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+					var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+					  return new bootstrap.Popover(popoverTriggerEl, { html : true })
+					})
+
+				}	
+			},
+			dataType:'json'
+		})
+		
+	};
+	
+	// testimonial
+		$('.testimonial10-owlcarousel').owlCarousel({
+		  loop:true,
+		  margin:30,
+		  nav:true,
+		  dots:false,
+		  navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+		  items: 10,
+		  smartSpeed:1300,
+		  responsiveClass:true,
+		  responsive:{
+			  0:{
+				  items:1,
+				  nav:true,
+			   
+				  
+			  },
+			  600:{
+				  items:2,
+			  },
+			  1000:{
+				  items:3,
+			  }
+		  }
+		});
+		
+		if ($(".partners-slider").length) {
+        $(".partners-slider").owlCarousel({
+            autoplay: true,
+            smartSpeed: 300,
+            margin: 30,
+            loop: true,
+			nav:false,
+			navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+            autoplayHoverPause: true,
+            dots: false,
+            responsive: {
+                0: {
+                    items: 1,
+					nav:false,
+                },
+
+                550: {
+                    items: 3
+                },
+
+                992: {
+                    items: 4
+                },
+
+                1200: {
+                    items: 5
+                }
+            }
+        });
+    }
+	</script>
+
+
+
+
+
+
+ 
+<div id="st-2" class=" st-sticky-share-buttons st-left st-toggleable st-has-labels "><div class="st-btn st-first" data-network="facebook" style="display: inline-block;">
+  <img alt="facebook sharing button" src="https://platform-cdn.sharethis.com/img/facebook.svg">
+  <span class="st-label">Share</span>
+</div><div class="st-btn" data-network="twitter" style="display: inline-block;">
+  <img alt="twitter sharing button" src="https://platform-cdn.sharethis.com/img/twitter.svg">
+  <span class="st-label">Post</span>
+</div><div class="st-btn" data-network="email" style="display: inline-block;">
+  <img alt="email sharing button" src="https://platform-cdn.sharethis.com/img/email.svg">
+  <span class="st-label">Email</span>
+</div><div class="st-btn" data-network="whatsapp" style="display: inline-block;">
+  <img alt="whatsapp sharing button" src="https://platform-cdn.sharethis.com/img/whatsapp.svg">
+  <span class="st-label">Share</span>
+</div><div class="st-btn" data-network="linkedin" style="display: inline-block;">
+  <img alt="linkedin sharing button" src="https://platform-cdn.sharethis.com/img/linkedin.svg">
+  <span class="st-label">Share</span>
+</div><div class="st-btn st-last" data-network="sharethis" style="display: inline-block;">
+  <img alt="sharethis sharing button" src="https://platform-cdn.sharethis.com/img/sharethis.svg">
+  <span class="st-label">Share</span>
+</div><div class="st-toggle">
+  <div class="st-left">
+    <img alt="arrow_left sharing button" src="https://platform-cdn.sharethis.com/img/arrow_left.svg">
+  </div>
+  <div class="st-right">
+    <img alt="arrow_right sharing button" src="https://platform-cdn.sharethis.com/img/arrow_right.svg">
+  </div>
+</div></div><div id="tOk8sj4iOJ-6XeDxaxZdGA" style="display: block !important;"><div id="min-widget" data-v-app=""><iframe id="tbMbubcMjRIpkV9ww0ys_U" src="about:blank" title="Widget chat" frameborder="0" scrolling="no" width="64px" height="60px" class="" referrerpolicy="no-referrer-when-downgrade" style="outline: none !important; visibility: visible !important; resize: none !important; box-shadow: none !important; overflow: visible !important; background: none !important; opacity: 1 !important; inset: auto 20px 20px auto !important; position: fixed !important; border: 0px !important; min-height: 60px !important; min-width: 64px !important; max-height: 60px !important; max-width: 64px !important; padding: 0px !important; margin: 0px !important; transition-property: none !important; transform: none !important; width: 64px !important; height: 60px !important; display: block !important; z-index: 1000003 !important; cursor: none !important; float: none !important; border-radius: unset !important; pointer-events: auto !important; clip: auto !important; color-scheme: light !important;"></iframe></div><div id="max-widget"></div><div id="branding-widget" data-v-app=""><iframe id="t06r3-VYjR6ZO1mZCVH80K" src="about:blank" title="Kunjungi tawk.to" frameborder="0" scrolling="no" height="30px" class="" referrerpolicy="no-referrer-when-downgrade" style="outline: none !important; visibility: visible !important; resize: none !important; box-shadow: none !important; overflow: visible !important; background: none !important; opacity: 1 !important; inset: auto 20px 30px auto !important; position: fixed !important; border: 0px !important; min-height: 45px !important; min-width: 350px !important; max-height: 45px !important; max-width: 350px !important; padding: 0px !important; margin: 0px !important; transition-property: none !important; transform: none !important; width: 350px !important; height: 45px !important; display: none !important; z-index: 1000002 !important; cursor: none !important; float: none !important; border-radius: unset !important; pointer-events: auto !important; clip: auto !important; color-scheme: light !important;"></iframe></div><div id="message-preview" data-v-app=""><iframe id="tZEvQBp6mMmG9PySx9Bmg-" src="about:blank" title="Widget chat" frameborder="0" scrolling="no" width="360px" height="545px" class="" referrerpolicy="no-referrer-when-downgrade" style="bottom: 90px; outline: none !important; visibility: hidden !important; resize: none !important; box-shadow: none !important; overflow: visible !important; background: none !important; opacity: 1 !important; top: auto !important; right: 20px !important; left: auto !important; position: fixed !important; border: 0px !important; min-height: 545px !important; min-width: 360px !important; max-height: 545px !important; max-width: 360px !important; padding: 0px !important; margin: 0px !important; transition-property: none !important; transform: none !important; width: 360px !important; height: 545px !important; display: none !important; z-index: auto !important; cursor: none !important; float: none !important; border-radius: unset !important; pointer-events: auto !important; clip: auto !important; color-scheme: light !important;"></iframe></div><div id="chat-bubble" data-v-app=""><iframe id="tUtqUzk-pWyBkoDpbf71pU" src="about:blank" title="Widget chat" frameborder="0" scrolling="no" width="124px" height="95px" class="" referrerpolicy="no-referrer-when-downgrade" style="transform: rotate(0deg) translateZ(0px); transform-origin: 0px center; outline: none !important; visibility: visible !important; resize: none !important; box-shadow: none !important; overflow: visible !important; background: none !important; opacity: 1 !important; inset: auto 0px 30px auto !important; position: fixed !important; border: 0px !important; min-height: 95px !important; min-width: 124px !important; max-height: 95px !important; max-width: 124px !important; padding: 0px !important; margin: 0px !important; transition-property: none !important; width: 124px !important; height: 95px !important; display: block !important; z-index: 1000004 !important; cursor: none !important; float: none !important; border-radius: unset !important; pointer-events: auto !important; clip: auto !important; color-scheme: light !important;"></iframe></div></div></body></html>

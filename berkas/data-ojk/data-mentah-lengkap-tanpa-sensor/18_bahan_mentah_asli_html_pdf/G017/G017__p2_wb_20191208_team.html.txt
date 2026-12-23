@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Solusi Pendanaan untuk Rakyat Indonesia" />
+    <meta name="keywords"
+          content="pinjam,pinjamkan,pinjam meminjam,peer to peer landing,fintek,p2p,investasi,pinjaman,pembiayaan,syariah"/>
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
+    <title>Pinjamkan</title>
+    <link rel="icon" href="./assets/Logo-KAN.png" type="image/x-icon" />
+    <link rel="stylesheet" type="text/css" href="css/semantic.min.css">
+    <!--<link rel="stylesheet" href="./css/reset.css" type="text/css" />-->
+    <link rel="stylesheet" href="./css/style.css" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div>
+    <ul class="container">
+        <li class="flex-item">
+            <div class="svg-container">
+                <object type="image/svg+xml" data="./assets/Logo%20Pinjamkan%201logo.svg"
+                        width="11%" height="11%" class="svg-content">
+                </object>
+            </div>
+        </li>
+        <li class="flex-item"></li>
+        <li class="flex-item flex-item-font-2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="text-decoration:none" href="index.html">Beranda</a></li>
+        <li class="flex-item">
+            <ul class="container">
+                <li class="flex-item-font-2"><a style="text-decoration:none" href="index.html">Tentang Kami</a></li>
+                &nbsp;
+                <li class="flex-item-font-2"><a style="text-decoration:none" href="./contact.html">Hubungi Kami</a></li>
+            </ul>
+        </li>
+        <li class="flex-item">
+            <ul class="container-2">
+                <li class="flex-item-font-1">
+                    <div class="dropdown">
+                        <button class="dropbtn">Masuk&nbsp;<img src="./assets/down-arrow.svg" alt="arrow-down" style="width:10px; height:10px;"></button>
+                        <div class="dropdown-content">
+                            <a href="#">Lender</a>
+                            <a href="#">Peminjam</a>
+                        </div>
+                    </div>
+                </li>
+                &nbsp;
+                &nbsp;
+                &nbsp;
+                <li class="flex-item-font-1">
+                    <div class="dropdown">
+                        <button class="dropbtn">Daftar&nbsp;<img src="./assets/down-arrow.svg" alt="arrow-down" style="width:10px; height:10px;"></button>
+                        <div class="dropdown-content">
+                            <a href="#">Lender</a>
+                            <a href="#">Peminjam</a>
+                        </div>
+                    </div>
+                    <!--<a style="text-decoration:none" href="http://lender.pinjamkan.co.id/staging/auth/register">Daftar</a>-->
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <br>
+    <br>
+    <br>
+    <div>
+        <img src="./assets/team.svg" alt="About Us" style="width: 100%; height: auto;">
+    </div>
+    <div class="footer">
+        <div class="ui grid">
+            <div class="four column row" style="padding: 50px;">
+                <div class="column">
+                    <div class="row">
+                        <div>
+                            <span  class="flex-item-font-3">PRODUK</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"> <a href="#" class="flex-item-font-4" style="text-decoration: none;">Pinjaman Multiguna</a></span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"><a href="#" class="flex-item-font-4" style="text-decoration: none;">dengan Jaminan HP</a></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="row">
+                        <div>
+                            <span  class="flex-item-font-3">TENTANG KAMI</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"> <a href="#" class="flex-item-font-4" style="text-decoration: none;">Perusahaan</a></span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"><a href="#" class="flex-item-font-4" style="text-decoration: none;">Tim</a></span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"><a href="#" class="flex-item-font-4" style="text-decoration: none;">Partner</a></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="row">
+                        <div>
+                            <span  class="flex-item-font-3">HUBUNGI KAMI</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"> <a href="#" class="flex-item-font-4" style="text-decoration: none;">Pengaduan</a></span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-4"><a href="#" class="flex-item-font-4" style="text-decoration: none;">Blog</a></span>
+                        </div>
+                        <div style="margin-top: 25%;">
+                            <a href="#"><img src="./assets/Facebookfb.svg" alt="facebook"></a>
+                            <a href="#" style="padding-left: 7%;"><img src="./assets/LinkedInlinkedin.svg" alt="Linkedin"></a>
+                            <a href="#" style="padding-left: 7%;"><img src="./assets/Twittertwitter.svg" alt="Twitter"></a>
+                            <a href="#" style="padding-left: 7%;"><img src="./assets/Vkontaktevk.svg" alt="VK"></a>
+                            <a href="#" style="padding-left: 7%;"><img src="./assets/Vimeovimeo.svg" alt="Vimeo"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="row">
+                        <div>
+                            <span  class="flex-item-font-3">KANTOR KAMI</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-5"> PT GERAKAN DIGITAL AKSELERASI INDONESIA</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-6">Menara Mandiri 2, Lantai 16 Jl. Jend. Sudirman kav.54-55</span>
+                        </div>
+                        <div style="margin-top: 7%;">
+                            <span class="flex-item-font-5">Jakarta Selatan 12190.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="disclaimer">
+        <div class="ui grid">
+            <div class="one column row" style="padding: 110px 50px 50px 50px;">
+                <div class="column">
+                    <div class="row">
+                        <div>
+                            <span  class="flex-item-font-7">DISCLAIMER</span>
+                        </div>
+                        <div style="margin-top: 2.5%;">
+                            <span class="flex-item-font-8">
+                                1. Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                                <br>
+                                2. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                                <br>
+                                3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                                <br>
+                                4. Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+                                <br>
+                                5. Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+                                <br>
+                                6. Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                                <br>
+                                7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+                                <br>
+                                8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                                <br>
+                                9. Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@8"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script src="./js/semantic.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>

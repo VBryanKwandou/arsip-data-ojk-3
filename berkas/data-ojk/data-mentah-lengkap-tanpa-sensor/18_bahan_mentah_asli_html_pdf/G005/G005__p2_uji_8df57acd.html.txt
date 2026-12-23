@@ -1,0 +1,2207 @@
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" prefix="id_ID" lang="id_ID"> <!--<![endif]-->
+<html lang="id" class="no-js">
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://www.investree.id/en/about-us","20191214050035","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1576299635");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+    <!-- Google Tag Manager -->
+    
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://web.archive.org/web/20191214050035/https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-MPRWXZP');</script>
+        <!-- End Google Tag Manager -->
+
+            <title>Cerita tentang Perusahaan, Visi &amp; Tim Kami | Investree</title>
+    <meta charset="utf-8"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"><script type="text/javascript">(window.NREUM||(NREUM={})).loader_config={licenseKey:"fc1cd98eee",applicationID:"75640506"};window.NREUM||(NREUM={}),__nr_require=function(n,e,t){function r(t){if(!e[t]){var i=e[t]={exports:{}};n[t][0].call(i.exports,function(e){var i=n[t][1][e];return r(i||e)},i,i.exports)}return e[t].exports}if("function"==typeof __nr_require)return __nr_require;for(var i=0;i<t.length;i++)r(t[i]);return r}({1:[function(n,e,t){function r(){}function i(n,e,t){return function(){return o(n,[u.now()].concat(f(arguments)),e?null:this,t),e?void 0:this}}var o=n("handle"),a=n(4),f=n(5),c=n("ee").get("tracer"),u=n("loader"),s=NREUM;"undefined"==typeof window.newrelic&&(newrelic=s);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],d="api-",l=d+"ixn-";a(p,function(n,e){s[e]=i(d+e,!0,"api")}),s.addPageAction=i(d+"addPageAction",!0),s.setCurrentRouteName=i(d+"routeName",!0),e.exports=newrelic,s.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(n,e){var t={},r=this,i="function"==typeof e;return o(l+"tracer",[u.now(),n,t],r),function(){if(c.emit((i?"":"no-")+"fn-start",[u.now(),r,i],t),i)try{return e.apply(this,arguments)}catch(n){throw c.emit("fn-err",[arguments,this,n],t),n}finally{c.emit("fn-end",[u.now()],t)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(n,e){m[e]=i(l+e)}),newrelic.noticeError=function(n,e){"string"==typeof n&&(n=new Error(n)),o("err",[n,u.now(),!1,e])}},{}],2:[function(n,e,t){function r(n,e){var t=n.getEntries();t.forEach(function(n){"first-paint"===n.name?a("timing",["fp",Math.floor(n.startTime)]):"first-contentful-paint"===n.name&&a("timing",["fcp",Math.floor(n.startTime)])})}function i(n){if(n instanceof c&&!s){var e,t=Math.round(n.timeStamp);e=t>1e12?Date.now()-t:f.now()-t,s=!0,a("timing",["fi",t,{type:n.type,fid:e}])}}if(!("init"in NREUM&&"page_view_timing"in NREUM.init&&"enabled"in NREUM.init.page_view_timing&&NREUM.init.page_view_timing.enabled===!1)){var o,a=n("handle"),f=n("loader"),c=NREUM.o.EV;if("PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){o=new PerformanceObserver(r);try{o.observe({entryTypes:["paint"]})}catch(u){}}if("addEventListener"in document){var s=!1,p=["click","keydown","mousedown","pointerdown","touchstart"];p.forEach(function(n){document.addEventListener(n,i,!1)})}}},{}],3:[function(n,e,t){function r(n,e){if(!i)return!1;if(n!==i)return!1;if(!e)return!0;if(!o)return!1;for(var t=o.split("."),r=e.split("."),a=0;a<r.length;a++)if(r[a]!==t[a])return!1;return!0}var i=null,o=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var f=navigator.userAgent,c=f.match(a);c&&f.indexOf("Chrome")===-1&&f.indexOf("Chromium")===-1&&(i="Safari",o=c[1])}e.exports={agent:i,version:o,match:r}},{}],4:[function(n,e,t){function r(n,e){var t=[],r="",o=0;for(r in n)i.call(n,r)&&(t[o]=e(r,n[r]),o+=1);return t}var i=Object.prototype.hasOwnProperty;e.exports=r},{}],5:[function(n,e,t){function r(n,e,t){e||(e=0),"undefined"==typeof t&&(t=n?n.length:0);for(var r=-1,i=t-e||0,o=Array(i<0?0:i);++r<i;)o[r]=n[e+r];return o}e.exports=r},{}],6:[function(n,e,t){e.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(n,e,t){function r(){}function i(n){function e(n){return n&&n instanceof r?n:n?c(n,f,o):o()}function t(t,r,i,o){if(!d.aborted||o){n&&n(t,r,i);for(var a=e(i),f=v(t),c=f.length,u=0;u<c;u++)f[u].apply(a,r);var p=s[y[t]];return p&&p.push([b,t,r,a]),a}}function l(n,e){h[n]=v(n).concat(e)}function m(n,e){var t=h[n];if(t)for(var r=0;r<t.length;r++)t[r]===e&&t.splice(r,1)}function v(n){return h[n]||[]}function g(n){return p[n]=p[n]||i(t)}function w(n,e){u(n,function(n,t){e=e||"feature",y[t]=e,e in s||(s[e]=[])})}var h={},y={},b={on:l,addEventListener:l,removeEventListener:m,emit:t,get:g,listeners:v,context:e,buffer:w,abort:a,aborted:!1};return b}function o(){return new r}function a(){(s.api||s.feature)&&(d.aborted=!0,s=d.backlog={})}var f="nr@context",c=n("gos"),u=n(4),s={},p={},d=e.exports=i();d.backlog=s},{}],gos:[function(n,e,t){function r(n,e,t){if(i.call(n,e))return n[e];var r=t();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(n,e,{value:r,writable:!0,enumerable:!1}),r}catch(o){}return n[e]=r,r}var i=Object.prototype.hasOwnProperty;e.exports=r},{}],handle:[function(n,e,t){function r(n,e,t,r){i.buffer([n],r),i.emit(n,e,t)}var i=n("ee").get("handle");e.exports=r,r.ee=i},{}],id:[function(n,e,t){function r(n){var e=typeof n;return!n||"object"!==e&&"function"!==e?-1:n===window?0:a(n,o,function(){return i++})}var i=1,o="nr@id",a=n("gos");e.exports=r},{}],loader:[function(n,e,t){function r(){if(!x++){var n=E.info=NREUM.info,e=l.getElementsByTagName("script")[0];if(setTimeout(s.abort,3e4),!(n&&n.licenseKey&&n.applicationID&&e))return s.abort();u(y,function(e,t){n[e]||(n[e]=t)}),c("mark",["onload",a()+E.offset],null,"api");var t=l.createElement("script");t.src="https://"+n.agent,e.parentNode.insertBefore(t,e)}}function i(){"complete"===l.readyState&&o()}function o(){c("mark",["domContent",a()+E.offset],null,"api")}function a(){return O.exists&&performance.now?Math.round(performance.now()):(f=Math.max((new Date).getTime(),f))-E.offset}var f=(new Date).getTime(),c=n("handle"),u=n(4),s=n("ee"),p=n(3),d=window,l=d.document,m="addEventListener",v="attachEvent",g=d.XMLHttpRequest,w=g&&g.prototype;NREUM.o={ST:setTimeout,SI:d.setImmediate,CT:clearTimeout,XHR:g,REQ:d.Request,EV:d.Event,PR:d.Promise,MO:d.MutationObserver};var h=""+location,y={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-1153.min.js"},b=g&&w&&w[m]&&!/CriOS/.test(navigator.userAgent),E=e.exports={offset:f,now:a,origin:h,features:{},xhrWrappable:b,userAgent:p};n(1),n(2),l[m]?(l[m]("DOMContentLoaded",o,!1),d[m]("load",r,!1)):(l[v]("onreadystatechange",i),d[v]("onload",r)),c("mark",["firstbyte",f],null,"api");var x=0,O=n(6)},{}],"wrap-function":[function(n,e,t){function r(n){return!(n&&n instanceof Function&&n.apply&&!n[a])}var i=n("ee"),o=n(5),a="nr@original",f=Object.prototype.hasOwnProperty,c=!1;e.exports=function(n,e){function t(n,e,t,i){function nrWrapper(){var r,a,f,c;try{a=this,r=o(arguments),f="function"==typeof t?t(r,a):t||{}}catch(u){d([u,"",[r,a,i],f])}s(e+"start",[r,a,i],f);try{return c=n.apply(a,r)}catch(p){throw s(e+"err",[r,a,p],f),p}finally{s(e+"end",[r,a,c],f)}}return r(n)?n:(e||(e=""),nrWrapper[a]=n,p(n,nrWrapper),nrWrapper)}function u(n,e,i,o){i||(i="");var a,f,c,u="-"===i.charAt(0);for(c=0;c<e.length;c++)f=e[c],a=n[f],r(a)||(n[f]=t(a,u?f+i:i,o,f))}function s(t,r,i){if(!c||e){var o=c;c=!0;try{n.emit(t,r,i,e)}catch(a){d([a,t,r,i])}c=o}}function p(n,e){if(Object.defineProperty&&Object.keys)try{var t=Object.keys(n);return t.forEach(function(t){Object.defineProperty(e,t,{get:function(){return n[t]},set:function(e){return n[t]=e,e}})}),e}catch(r){d([r])}for(var i in n)f.call(n,i)&&(e[i]=n[i]);return e}function d(e){try{n.emit("internal-error",e)}catch(t){}}return n||(n=i),t.inPlace=u,t.flag=a,t}},{}]},{},["loader"]);</script>
+    <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <!-- META TAGS FOR SEO -->
+    <meta name="description" content="Investree adalah pionir penyedia layanan Peer-to-Peer Lending Marketplace di Indonesia, solusi pinjam meminjam efektif, aman, dan transparan — saatnya mengenal kami lebih jauh!">
+    <meta name="keywords" content="peer-to-peer,peer-to-peer lending,investasi aman,investasi menguntungkan,investree,investree radhika jaya,investor,borrower,pinjaman,layanan p2p,layanan p2p lending,layanan peer to peer,p2p lending">
+    <meta name="author" content="Lingkar9">
+
+    <!-- META GOOGLE ANALYTIC WWW -->
+    <meta name="google-site-verification" content="3vHV6JlRQHyel91Udg_mDZ7koTczKRMYXUPZbvI6q6c"/>
+
+    <!-- CSRF Token -->
+    <meta content="authenticity_token" name="csrf-param"/>
+    <meta content="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr" name="csrf-token"/>
+
+    <!-- META TAG OG -->
+    <meta content="Cerita tentang Perusahaan, Visi &amp; Tim Kami | Investree" property="og:title">
+    <meta content="id_ID" property="og:locale">
+    <meta content="website" property="og:type">
+    <meta content="Investree adalah pionir penyedia layanan Peer-to-Peer Lending Marketplace di Indonesia, solusi pinjam meminjam efektif, aman, dan transparan — saatnya mengenal kami lebih jauh!" property="og:description">
+    <meta content="peer-to-peer,peer-to-peer lending,investasi aman,investasi menguntungkan,investree,investree radhika jaya,investor,borrower,pinjaman,layanan p2p,layanan p2p lending,layanan peer to peer,p2p lending" property="og:keywords">
+    <meta content="https://web.archive.org/web/20191214050035/https://investree.id/" property="og:url">
+    <meta content="Investree" property="og:site_name">
+    <meta content="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/logo/investree_main_logo.png" property="og:image">
+
+    <!-- META TAG LINK -->
+    <link rel="alternate" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/about-us" hreflang="x-default"/>
+    <link rel="alternate" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/about-us" hreflang="id-id"/>
+
+    <!--favicon icon-->
+    <link rel="icon" type="image/png" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon.png">
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon_144.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon_114.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon_72.png">
+    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon_57.png">
+    <link rel="shortcut icon" href="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/icons/favicon.ico">
+
+    <!--common style-->
+    <link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic" rel="stylesheet" type="text/css">
+    <link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Custom Styles -->
+            <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/app.min.css?v=3.31.2" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/style.min.css?v=3.31.2" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/css/new_index_page.min.css?v=3.31.2" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/foundation-icons.min.css" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/rangeslider.min.css" type="text/css">
+                <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/plugins/sweetalert/sweetalert.min.css" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/plugins/datepicker/datepicker.min.css" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/plugins/fancybox/fancybox.min.css" type="text/css">
+        <link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/plugins/select2/newselect2.min.css" type="text/css">
+            <link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191214050035cs_/https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/css/swiper.min.css">
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/jquery.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/rangeslider.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/sweetalert/sweetalert.js"></script>
+    
+    <!-- swiper -->
+
+    <script type="text/javascript" src="https://web.archive.org/web/20191214050035js_/https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/js/swiper.min.js"></script>
+
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/en/javascript-lang/EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr/frontend"></script>
+
+    
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe sandbox="allow-pointer-lock allow-same-origin allow-scripts" src="https://web.archive.org/web/20191214050035if_/https://www.googletagmanager.com/ns.html?id=GTM-MPRWXZP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <noscript>
+        <style type="text/css" media="screen">
+        #tb-preloader{display:none;}
+        .wrapper{display:none;}
+        </style>
+        <div style="z-index:9999;width:100%;background:#fff;" class="text-center m-top-20">
+            <h2>Untuk fungsi penuh situs ini perlu mengaktifkan JavaScript.<br>Berikut adalah petunjuk cara mengaktifkan JavaScript di browser web Anda.</h2>
+            <img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/active_javascript_en.png" alt="How to enable javascript">
+        </div>
+    </noscript>
+
+            <div id="loader-wrapper">
+    <div id="fountainG">
+    	<div id="fountainG_1" class="fountainG"></div>
+    	<div id="fountainG_2" class="fountainG"></div>
+    	<div id="fountainG_3" class="fountainG"></div>
+    	<div id="fountainG_4" class="fountainG"></div>
+    	<div id="fountainG_5" class="fountainG"></div>
+    	<div id="fountainG_6" class="fountainG"></div>
+    	<div id="fountainG_7" class="fountainG"></div>
+    	<div id="fountainG_8" class="fountainG"></div>
+    </div>
+</div>        <!-- If user is accessing our reksadana page, then show them the reksadana header -->
+            <!-- If user is accessing our main page, then show them the main header -->
+        <header class="header">
+    	<div class="tkb90-info-blue"> 
+		<div class="tkb90-info-white"> 
+			<a style="font-size:15px;" data-open="popup-tkb-info" data-tipe="TKB90 Information" class="clearfix dropdown pointer"><span style="color:#154276; font-weight: 900;">TKB90 = </span> <span style="color:#73AB28; font-weight: 900;"> 99.21 % </span> &nbsp; <i class="fa fa-info-circle" aria-hidden="true" style="color:#73AB28;"></i>
+			<div class="dropdown-content tkb90-info-green"><p>TKB90 is a measure of the success rate of fintech-peer-to-peer (P2P) lending providers in facilitating the settlement of loan lending obligations within a period of up to 90 days from the due date.</p>
+</div>
+			</a>  
+		</div>
+	</div>
+        <div class="row">
+                <div class="small-6 medium-2 columns">
+                <a id="header-a-logo" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en"><img class="site-logo" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/logo.png" alt="Investree"></a>
+            </div>
+        <div class="medium-1 no-padding columns logo_OJK show-for-medium" style="">
+            <a id="header-a-ojk" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en"><p><img alt="" class="site-logo" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/xmc4-1561350131-ojk-logo-e.png" style="max-width:150% !important; width: 151px; height: auto;margin-top:-11px;"/></p>
+</a>
+        </div>
+        <div class="small-6 medium-9 columns text-right no-padding">
+            <ul class="menu show-for-large" style="margin-left:-100px;">
+                <!-- Home -->
+                <li><a id="header-a-home" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en" class="">Home</a></li>
+                <!-- Home -->
+
+                <!-- Funding -->
+                <li id="header-li-funding">
+                    <div class="dropdown pointer" align="left">
+                        Funding
+                        <div class="dropdown-content">
+                            <a id="header-a-tenang-pendanaan" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/invest" class=""> About Funding</a>
+                            <a id="header-a-sbn" href="https://web.archive.org/web/20191214050035/https://sbn.investree.id/" class="">SBN</a>
+                                                        <a id="header-a-reksa-dana" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/reksadana" class="">Reksa Dana</a>
+                                                    </div>
+                    </div>
+                </li>
+                <!-- Funding -->
+
+                <!-- Loans -->
+                <li id="header-li-loans">
+                    <div class="dropdown pointer" align="left">
+                        Loans
+                        <div class="dropdown-content">
+                            <a id="header-a-invoice-financing" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/invoice-financing">Invoice Financing</a>
+                            <a id="header-a-buyer-financing" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/buyer-financing">Buyer Financing</a>
+                            <a id="header-a-online-seler-financing" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/online-seller-financing">Online Seller Financing</a>
+                                                            <a id="header-a-wctl" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/working-capital-term-loan">Working Capital Term Loan</a>
+                                                                                </div>
+                    </div>
+                </li>
+                <!-- Loans -->
+
+                <!-- Syariah -->
+                <li id="header-li-syariah">
+                    <div class="dropdown pointer" align="left">
+                        Sharia
+                        <div class="dropdown-content">
+                            <a id="header-a-pendanaan-syariah" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah">Sharia Funding</a>
+                            <a id="header-a-pembiayaan-usaha-syariah" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah/invoice">Sharia Invoice Financing</a>
+                            <a id="header-a-online-seler-financing-syariah" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah/online-seller-financing">Sharia Online Seller Financing</a>
+                        </div>
+                    </div>
+                </li>
+                <!-- Syariah -->
+
+                <!-- FAQ -->
+                <li id="header-li-faq">
+                    <div class="dropdown pointer" align="left">
+                        FAQ
+                        <div class="dropdown-content">
+                            <a id="header-a-faq" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/general-faq">General FAQ</a>
+                            <a id="header-a-faq-pendanaan" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/invest/faq">Funding FAQ</a>
+                            <a id="header-a-faq-invoice-financing" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/pinjaman-bisnis-faq">Invoice Financing FAQ</a>
+                            <a id="header-a-faq-buyer-financing" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/buyer-loan/pinjaman-buyer-faq">FAQ Buyer Financing</a>
+                            <a id="header-a-faq-pembiayaan-syariah" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/general-faq-syariah"><p>Sharia Business Financing FAQ</p>
+</a>
+                                                            <a id="header-a-faq-wctl" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/working-capital-term-loan-faq">Working Capital Term Loan FAQ</a>
+                                                                                </div>
+                    </div>
+                </li>
+                <!-- FAQ -->
+
+                <!-- How it Works -->
+                <li id="header-li-cara-kerja">
+                    <div class="dropdown pointer" align="left">
+                        How It Works
+                        <div class="dropdown-content">
+                            <a id="header-a-p2p-lending" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works">P2P Lending</a>
+                            <a id="header-a-investree-rate-fee" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/interest-rate-fee">Interest Rates and Fees</a>
+                            <a id="header-a-know-your-risk" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/know-your-risk">Know Your Risks</a>
+                        </div>
+                    </div>
+                </li>
+                <!-- How it Works -->
+
+                <!-- About Us -->
+                <li id="header-li-about-us">
+                    <div class="dropdown pointer" align="left">
+                        About Us
+                        <div class="dropdown-content">
+                            <a id="header-a-about-us" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/about-us">Company Profile</a>
+                                                        <a id="header-a-media" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/media">Media</a>
+                            <a id="header-a-press-release" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/press-release">Press Releases</a>
+                            <a id="header-a-blog" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/blog">Blog</a>
+                                                        <a id="header-a-career" href="https://web.archive.org/web/20191214050035/http://career.investree.id/">Careers</a>
+                            <a id="header-a-contact-us" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/contact">Contact Us</a>
+                        </div>
+                    </div>
+                </li>
+                <!-- About Us -->
+
+                                <li><a id="header-a-login" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login" class="button button--grey button--small">Sign In</a></li>
+                
+                                <li id="header-li-lang-choice" style="margin: 0;">
+                    <div class="dropdown pointer" align="left">
+                        <a id="header-a-en" href="#" style="border-left: solid 1px #ddd;padding-left: 10px; padding-right: 10px;"><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/blank.gif" class="flag flag-en" alt="Indonesia"> EN</a>
+                        <div class="dropdown-content">
+                                                                                <a id="header-a-Indonesia" href="https://web.archive.org/web/20191214050035/https://www.investree.id/id/about-us"><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/blank.gif" class="flag flag-id" alt="Indonesia"> Indonesia</a>
+                                                                                                                                </div>
+                    </div>
+                </li>
+                
+            </ul>
+
+                        <ul class="menu hide-for-large">
+                <li><a id="header-a-masuk" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login" class="button button--grey button--small">Sign In</a></li>
+                <li><a href="javascript:;" class="burger" id="js-toggle"><span></span></a></li>
+            </ul>
+            
+            
+            
+        </div>
+            </div>
+</header>
+
+<div id="submenu" class="submenu hide-for-large">
+    <div class="row" class="submenu">
+      <div class="small-12 medium-12 large-12 columns">
+        <div class="row">
+        <!-- Home -->
+        <ul class="home_submenu" style="">
+            <li><a id="header-a-home-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en">Home</a></li>
+        </ul>
+        <!-- Home -->
+
+          <ul class="accordion" data-accordion data-accordion data-allow-all-closed="true" style="background-color:#f7f9fa;margin-bottom:10px;">
+            <!-- Funding -->
+            <li id="header-li-funding-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+              <a id="header-a-funding-mobile" href="#" class="accordion-title" style="padding:0px;">Funding</a>
+              <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+                <ul style="list-style:none;">
+                  <li class="list_isi"><a id="header-a-sbn-mobile" href="https://web.archive.org/web/20191214050035/https://sbn.investree.id/">SBN</a></li>
+                                    <li class="list_isi"><a id="header-a-reksadana-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/reksadana">Reksa Dana</a></li>
+                                 </ul>
+              </div>
+            </li>
+            <!-- Funding -->
+
+            <!-- Loans -->
+            <li id="header-li-loans-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+              <a id="header-a-pinjaman-mobile" href="#" class="accordion-title" style="padding:0px;">Loans</a>
+              <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+                <ul style="list-style:none;">
+                  <li class="list_isi"><a id="header-a-pinjaman-invoice-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/invoice-financing">Invoice Financing</a></li>
+                  <li class="list_isi"><a id="header-a-buyer-financing-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/buyer-financing">Buyer Financing</a>
+                            </li>
+                  <li class="list_isi"><a id="header-a-pinjaman-osf-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/business-loan/online-seller-financing">Online Seller Financing</a></li>
+                                 </ul>
+              </div>
+            </li>
+            <!-- Loans -->
+
+            <!-- Syariah -->
+            <li id="header-li-syariah-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+              <a id="header-a-syariah-mobile" href="#" class="accordion-title" style="padding:0px;">Sharia</a>
+              <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+                <ul style="list-style:none;">
+                                        <li class="list_isi"><a id="header-a-syariah-lending-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah">Sharia Funding</a></li>
+                      <li class="list_isi"><a id="header-a-invoice-syariah-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah/invoice">Sharia Invoice Financing</a></li>
+                      <li class="list_isi"><a id="header-a-osf-syariah-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/syariah/online-seller-financing">Sharia Online Seller Financing</a></li>
+                                 </ul>
+              </div>
+            </li>
+            <!-- Syariah -->
+
+            <!-- How it Works -->
+            <li id="header-li-how-it-works-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+              <a id="header-a-how-it-works-mobile" href="#" class="accordion-title" style="padding:0px;">How it Works</a>
+              <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+                <ul style="list-style:none;">
+                  <li class="list_isi"><a id="header-a-p2p-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works">P2P Lending</a></li>
+                  <li class="list_isi"><a id="header-a-interset-rate-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/interest-rate-fee">Interest Rates and Fees</a></li>
+                  <li class="list_isi"><a id="header-a-financing-risk-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/how-it-works/know-your-risk">Know Your Risks</a></li>
+                </ul>
+              </div>
+            </li>
+            <!-- How it Works -->
+
+            <!-- About Us -->
+            <li id="header-li-about-us-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+              <a id="header-a-about-mobile" href="#" class="accordion-title" style="padding:0px;">About Us</a>
+              <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+                <ul style="list-style:none;">
+                  <li class="list_isi"><a id="header-a-compro-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/about-us">Company Profile</a></li>
+                                    <li class="list_isi"><a id="header-a-media-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/media">Media</a></li>
+                  <li class="list_isi"><a id="header-a-press-release-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/press-release">Press Releases</a></li>
+                  <li class="list_isi"><a id="header-a-blog-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/blog">Blog</a></li>
+                                    <li class="list_isi"><a id="header-a-career-mobile" href="https://web.archive.org/web/20191214050035/https://career.investree.id/">Careers</a></li>
+                  <li class="list_isi"><a id="header-a-contact-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/contact">Contact Us</a></li>
+               </ul>
+              </div>
+            </li>
+            <!-- About Us -->
+
+                <li id="header-li-lang-choice-mobile" class="accordion-item" data-accordion-item style="padding:10px; 20px">
+          <a id="header-a-lang-en-mobile" href="#" class="accordion-title" style="padding:0px;"><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/blank.gif" class="flag flag-en" alt="Indonesia"> EN</a>
+          <div class="accordion-content" data-tab-content style="background-color:#f7f9fa ;">
+            <ul style="list-style:none;">
+                                                        <li class="list_isi"><a id="header-a-lang-Indonesia-mobile" href="https://web.archive.org/web/20191214050035/https://www.investree.id/id/about-us"><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/blank.gif" class="flag flag-id" alt="Indonesia"> Indonesia</a></li>
+                                                                                   </ul>
+          </div>
+        </li>
+        
+          </ul>
+
+         
+      </div>
+      </div>
+    </div>
+</div>
+    
+    <main class="">
+  
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/app.css?v=1.0" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/style.css?v=1.0" rel="stylesheet" type="text/css"/><!-- content -->
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/app.css?v=1.0" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/style.css?v=1.0" rel="stylesheet" type="text/css"/><!-- content -->
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/app.css?v=1.0" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/new_css/style.css?v=1.0" rel="stylesheet" type="text/css"/><!-- content --><!-- <div class="masthead" style="background-image:url('https://www.investree.id/assets/frontend/img/hero-about.jpg')"> </div> -->
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic,700,700italic" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://investree.id/assets/frontend/new_css/app.css?v=2.1.14" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://investree.id/assets/frontend/new_css/style.css?v=2.1.14" rel="stylesheet" type="text/css"/><!-- content --><!-- <div class="masthead" style="background-image:url('https://www.investree.id/assets/frontend/img/hero-about.jpg')"> </div> -->
+<link href="https://web.archive.org/web/20191214050035cs_/https://investree.id/assets/frontend/new_css/teamcss.css?v=2.1.14" rel="stylesheet" type="text/css"/>
+<link href="https://web.archive.org/web/20191214050035cs_/https://investree.id/assets/frontend/new_css/aboutus_css.css?v=2.1.14" rel="stylesheet" type="text/css"/><!-- <div class="masthead" style="background-image:url('http://localhost/investree-dev/assets/frontend/img/hires/AboutUsOK1.jpg')"> -->
+<div class="masthead" style="background-image:url('https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/hires/AboutUsOK1.jpg')">
+<div class="masthead__caption row">
+<div class="small-12 medium-12 large-8 columns">
+<h1 style="line-height: 1.2; font-weight: bold; color: white;">Our Story</h1>
+
+<h3 style="color: white;">Pioneering the&nbsp;peer-to-peer lending marketplace&nbsp;in&nbsp;Indonesia. Time to get to know us better!</h3>
+</div>
+</div>
+</div>
+
+<div class="row">
+<div class="tabsy">
+<div class="tab-2 tab2-1">
+<h6>&nbsp;</h6>
+
+<h6 class="toggle-tab2-1"><label for="tab2-1">About Investree</label></h6>
+<input checked="checked" id="tab2-1" name="tabs-two" type="radio"/>
+<div class="transition-support show">
+<div class="text-center">
+<h3 class="title" style="margin:0; padding:0;">What is Investree?</h3>
+</div>
+
+<div class="section">
+<div class="row columns">
+<div class="small-12 medium-12 large-12 columns">
+<div class="f-18 text-center">
+<p style="font-size:18px;"><span style="font-size: 18px; text-align: center;">Investree is an Indonesian financial technology firm with a simple mission: to act as an online marketplace which enables people with financing needs to meet with people open to lending out their money. Not only do we improve Lender&#39;s returns, we also make credit much more accessible and within reach to Borrowers.</span></p>
+
+<p style="font-size:18px;"><strong class="blue" style="font-size: 18px; text-align: center;">We are driving financial inclusion through the digital space.</strong></p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section section--blue f-24 text-center">
+<div class="row columns">
+<div class="small-12 medium-12 large-12 columns">
+<p style="font-size:24px;"><em style="color: rgb(255, 255, 255); font-size: 24px; text-align: center; background-color: rgb(8, 50, 99);">Indonesia is a massive market yet provides only limited access to financing. Why not offer something different?</em></p>
+</div>
+</div>
+</div>
+
+<div class="section  clearfix">
+<div class="row columns">
+<div class="small-12 medium-12 large-12 columns">
+<h3 class="title">Achieve Your Financial Goals in Much Smarter Ways</h3>
+
+<div class="f-16">
+<p align="justify" style="font-size:16px;"><span style="font-size: 16px; text-align: justify;">Indonesia is a big nation; a country endowed with highly promising economic potential, supported by an enormous population largely of productive age. Unfortunately, due to financial disintermediation, financial inclusion in the country has so far not yet even begun to function effectively. A large number of individuals and business actors still face difficulty in obtaining financial access, mainly in terms of information and regulation.</span></p>
+</div>
+
+<p align="justify" style="font-size:16px;"><span style="font-size: 16px; text-align: justify;">In response to these problems, Investree is working to develop smarter modes of access in financial services for Indonesia. By linking Lenders who want to help with lending and Borrowers looking to obtain credit online, we make lending and borrowing activities more accessible on both sides of the equation. Not stopping there, we also offer attractive returns for Lenders and competitive interest loans for Borrowers.</span></p>
+
+<p align="justify" style="font-size:16px;"><span style="font-size: 16px; text-align: justify;">As a pioneering company, we serve to instill and strengthen our working principles based on values of integrity, innovation and professionalism in order to benefit stakeholders under the banner of the sharing economy &mdash;a socio-economic system that converts personal resources into opportunities for sharing. By providing and applying for loans through Investree, people can help each other achieve financial goals while simultaneously empowering the economy for the good of Indonesian society.</span></p>
+
+<p style="font-size:16px;">Regards,</p>
+
+<p><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/ubs5-1497576231-signature.png" style="width: 194px; height: 31px;"/></p>
+
+<hr/>
+<h3 class="title m-bottom-40 text-center">Where do we make our profits?</h3>
+
+<div class="text-center m-bottom-40">
+<p><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/cf56-1541145172-p2p-market.png" style="max-width: 737px; width: 100%; height: auto;"/></p>
+</div>
+
+<p align="justify" style="font-size:16px;"><span style="font-size: 16px; text-align: justify;">In line with Investree&#39;s goals of ensuring openness, security and ease of access, we feel absolutely no need to hide anything, which includes information on our firm&#39;s profits. As part of the wider process, we charge Borrowers low and transparent fees on their credit allowing them access to competitive interest rates. In addition, we also do not charge Lenders additional fees on the loans they provide.</span></p>
+
+<p align="justify" style="font-size:16px;"><span style="font-size: 16px; text-align: justify;">The Borrower&#39;s fee is derived from the marginal difference between the amount paid by the Borrower and the amount of profit due to the Lender, and is called the&nbsp;</span><strong style="font-size: 16px; text-align: justify;">origination fee</strong><span style="font-size: 16px; text-align: justify;">. This fee is included in the interest rate earned by the Borrower meaning the entire structure is free of any hidden charges.</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="tab-2 tab2-2">
+<h6>&nbsp;</h6>
+
+<h6 class="toggle-tab2-2"><label for="tab2-2">Investree Team</label></h6>
+<input id="tab2-2" name="tabs-two" type="radio"/>
+<div class="transition-support hide"><!-- judul dan opening sentences -->
+<div class="text-center columns">
+<h3 class="title">Meet Our Team</h3>
+
+<div class="row columns">
+<p style="text-align:center;font-size:16pt;">Here is the team of professionals behind the scenes at Investree, ready and on call to help Borrowers and Lenders come together to colloborate through our mutually profitable peer-to-peer lending network.</p>
+
+<p>&nbsp;</p>
+</div>
+</div>
+<!-- isi --><!-- <div class="row"> -->
+
+<h3 class="title">Advisor Team</h3>
+
+<hr style="border-top:5px solid #8CC63E; width:10%;margin-left:5px;"/>
+<div class="row">
+<div class="small-12">
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/wkdg-1571372006-inv-1-1-.jpg" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/alz4-1571372032-invv-3-1-.jpg" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Muliaman Darmansyah Hadad is a former Deputy Governor of Bank Indonesia and former Chairman of the Board of Commissioners of the Financial Services Authority. Currently, he serves as Ambassador Extraordinary and Plenipotentiary for Switzerland and Liechtenstein. In addition to his official duties, he is also active in some profession related organizations, such as the Association of Indonesian Economics Graduate (ISEI), Indonesian Risk Professionals Association (IRPA), and Indonesian Banking Development Institution (LPPI). Previously, he served as Chairman of Sharia Economic Society (MES) for 3 periods from 2008 to 2017. His contribution to Indonesian economy is exceptional.<br><br> He has officially joined Senior Advisor Investree. With his in-depth knowledge and mature experience in economics and financial for decades, he will share advice on business strategy especially related to regulation and business expansion at Investree.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/dbei-1571371440-inv-3.jpg" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/uxeq-1571371462-invv-1.jpg" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>AH Azharuddin Lathif currently serves as Director of the Sharia Supervisory Board &ndash; The Indonesian Council of Ulama (DSN-MUI) Institute, Consultant in Legal Consultation and Legal Aid Institute (LKBH) of Sharia Faculty and Law of Syarif Hidayatullah UIN Jakarta, and Arbitrators in National Sharia Arbitration Board (Basyarnas) MUI. He is also a former Secretary of the Capital Market Division of the DSN-MUI Daily Committee (BPH) for the period of 2015 - 2017. Having completed his undergraduate and post-graduate studies in law, economics, and sharia, he now dedicates his time and effort in working to develop the concept of sharia in Indonesia.<br><br/>
+He has officially joined as Investree Technical Advisor of Sharia Business appointed by DSN-MUI based on Recommendation Letter of Appointment of Sharia Expert Team Number U-492/DSN-MUI/VIII/2017. As a Sharia Expert Team at Investree, AH Azharuddin Lathif provides advice and guidance to Investree Syariah in conducting business in accordance with sharia principles.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/rdjk-1571371402-inv-2.jpg" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/xeh2-1571371492-invv-2.jpg" style=""/></div>
+
+<div class="overlay1" id="style-1" style="width:">
+<div align="left" class="text">
+<p>Muhammad Suaidy currently serves as a member of the Sharia Supervisory Board, the Community Economic Empowerment Commission (KPEU) Indonesian Council of Ulema (MUI), Expert Members of the Republic of Indonesia House of Representatives - Commission IV, Executive Director &amp; Deputy Chairman of the Indonesian Moslem Merchants Association (ISMI). He completed his Master Degree in Management at IPWI and has working background as an entrepreneur in various industries, particularly in sharia businesses. Suaidy is also an avid author with many published several books.<br/>
+<br/>
+Suaidy has officially joined as Sharia Business Technical Advisor in Investree on 24 January 2019 based on National Sharia Board - Indonesian Council of Ulema (DSN - MUI)&#39;s Recommendation Letter for Appointment of Sharia Expert Team Number U-088/DSN-MUI/I/2019.&nbsp;&nbsp;Together with AH Azharuddin Lathif as part of Sharia Expert Team in Investree, Suaidy will provide advice and guidance to Investree Syariah in conducting and developing business in accordance with sharia principles.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<h3 class="title">&nbsp;</h3>
+
+<h3 class="title">Board of Commisioners</h3>
+
+<hr style="border-top:5px solid #8CC63E; width:10%;margin-left:5px;"/>
+<div class="row">
+<div class="small-12">
+<div class="small-12 medium-6 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/cbkx-1556779140-commisione.png" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/cbkx-1556779140-commisione.png" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Completed his education at the Faculty of Economics, University of Indonesia (BBA) and University of Buffalo School of Management, The State University of New York (MBA), Eri became a senior finance with 24 years of experience in the investment banking industry and private equity. He was a Country Manager/Executive Director at Natixis, Partner at Saratoga Investama Sedaya, and Senior Advisor for SGD 300 Million South East Asia PE Fund with Dymon Asia Capital (Singapore) which focused on SME investment in Indonesia. Now serves as Managing Partner at Kejora Ventures, which is also one of the Series A and B Series Investree investors.</p>
+
+<p>As an optimistic figure for economic development, Eri feels that fintech-marketplace lending has bright prospect in Indonesia and Southeast Asia. Especially in providing easy, fast and convenient access to finance for SMEs and the wider community. By bringing a myriad of professional experience, Eri joins Investree to realize this, including financial inclusiveness.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-6 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/mjk8-1556780981-commisione.png" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/mjk8-1556780981-commisione.png" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>A professional banker with high level of education, entitled his International Baccalaureate from United World College of the Atlantic, Wales, United Kingdom, Master of Science in Economics from Erasmus Universiteit Rotterdam, the Netherlands, also his Master in Business Research and Doctoral in Business Administration from The University of Western Australia Business School has extensive experience in banking and financial industry. Since 1994, Amir has a very accomplished career in many strategic positions in several prominent global companies such as; British Gas PLC, Bakrie Finance Corporation, AAA Securities, Deutsche Bank AG, Nomura Singapore Ltd, and his latest position was Head of Indonesia &ndash; Wealth Management di Sumitomo Mitsui Banking Corporation in Singapore.<br/>
+<br/>
+He has been known as a patron of humanitarian, it is his dream to establish something that would help people more developed in an economy. Through his educational background and working experience, he has learned how to make ways to support individual and small-medium enterprise to grow, which eventually become Investree, as a pioneer and leading peer-to-peer lending in Indonesia.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<h3 class="title">&nbsp;</h3>
+
+<h3 class="title">Board of Directors</h3>
+
+<hr style="border-top:5px solid #8CC63E; width:10%;margin-left:5px;"/>
+<div class="row">
+<div class="small-12">
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/0col-1556780365-board-of-d.png" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/0col-1556780365-board-of-d.png" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Having graduated from the University of Indonesia Faculty of Economics, and thereafter earning his MBA from the Rotterdam School of Management at Erasmus University, Adrian started his career as a Management Trainee at Citibank, before proceeding to manage Islamic Finance at Standard Chartered, Saadiq, Dubai, UAE. Eventually, he became Head of the Sharia Division at Bank Permata, and finally prior to his present job, he worked as the Director for Retail Banking at Bank Muamalat.Throughout the past 20 years in both local and international banking, Adrian has been busy building business models for banking companies within the conventional sphere in areas such as sharia finance and SME platforms, as well as in microfinance and e-banking in the retail sector.<br/>
+<br/>
+His experience working for leading financial institutions has made Adrian see at first hand the many Indonesians who are still having difficulty in obtaining access to finance. Arising from these observations, the idea emerged to build a digital platform connecting Borrowers and Lenders which was to be named Investree.</p>
+
+<p>&nbsp;</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/2whv-1556780387-board-of-d.png" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/2whv-1556780387-board-of-d.png" style=""/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>After finishing his undergraduate education at the University of Michigan, Ann Arbor, Dickie began his career as a Database Administrator in California before returning to Indonesia to become Regional Content Manager at Lycos Asia. Dickie became Head of the e-Channels Portal at AstraWorld responsible for managing automotive customer web content and operations for the entire Astra Group, and then went on to help build a premium SMS system for Telkomsel. Aside from working hand-on in operations, Dickie also became a Technical Advisor to several large companies, including Purple Analytics Asia Pte. Ltd. as Head of Business Development (formerly SPSS Indonesia).<br/>
+<br/>
+Working in the IT world for the last 15 years has pushed Dickie towards embracing new challenges: finding and determining technological positions in running businesses. Relying on his expertise in maximizing the role of the Internet in creating markets, Dickie joined Investree to help add sophistication to financing activities in Indonesia to conversely make them simpler and easier to engage.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/w5gr-1556780399-board-of-d.png" style=""/> <img alt="" class="imghover2" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/w5gr-1556780399-board-of-d.png" style=""/></div>
+
+<div class="overlay1" id="style-1" style="width:">
+<div align="left" class="text">
+<p>Completing his bachelor&#39;s degree at the Faculty of Economics, University of Indonesia, and his MBA in Finance at IPMI Business School, Ade has been in the banking world since 2002. With great interest in the sharia banking industry and financial technology, Ade began his career at PermataBank as Management Trainee until his last position as Vice President - Head of Sharia Product Development. Then moved to Bank Muamalat as Product Manager and Bank Maybank Syariah Indonesia as Product Specialist.<br/>
+<br/>
+Prior to becoming Chief Operations Officer at Investree, Ade held a crucial position at the Bank Tabungan Pensiunan Nasional (BTPN) Syariah as Senior Vice President - Head of Incubation Management. Ade saw that large segments of society, especially SMEs, continue to be deemed unfit to draw on banking facilities or in other words as unbankable. This was despite a considerable number of those SMEs having fully legitimate business models. Relying on his experience as a banker and his interest in technology, Ade joined Investree in order to support government programs aimed towards attaining greater financial inclusion and advancing the cause of SMEs in Indonesia.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- </div> --><!-- </div> --><!-- <div class="row"> -->
+
+<h3 class="title">&nbsp;</h3>
+
+<h3 class="title">Management Team</h3>
+
+<hr style="border-top:5px solid #8CC63E; width:10%;margin-left:5px;"/>
+<div class="row">
+<div class="small-12">
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/oa3o-1555922621-investree-.png"/><img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/8k3s-1555922631-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Having finished his education in Assumption University, Manila, Philippines, Amalia started her career as a professional as MIS Analyst in Citibank Indonesia, then she continued her career in several other global companies, namely; John Clement Consultant Indonesia, HSBC, Maybank Indonesia, and her last position in banking before joining Investree was in Bank Danamon Indonesia as Business Development Head &ndash; Self Employed Mass Market. From the beginning, Amalia put interest in developing lending products with technology based, which is one of the reasons she wanted to join financial technology industry to grow small medium enterprise in Indonesia. Joining Investree&rsquo;s management team, she brought her experience in consumer, retail, and micro for more than 12 years to elevate our products and services through risk mitigation aspects.</p>
+</div>
+</div>
+</div>
+
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/ths3-1555922440-investree-.png"/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/wuqy-1555922453-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Having experience in the Islamic banking world for more than 10 years, Arief began his career at Bank Muamalat as Funding Account Manager to be Team Leader of Syndication. After that, Arief, who is also a lecturer in Sharia Financing and Banking Courses at ABFII Perbanas, moved to Bank Tabungan Pensiunan Negara (BTPN) Syariah as Financing &amp; Other Product Development Head. According to him, the niche of the Islamic market in Indonesia is still very broad so it must be utilized by the fintech industry and platforms such as Investree in order to help embody real financial inclusion. Hence, he moved to Investree and became Sharia Head to participate in fostering a better sharia economy in the country.</p>
+</div>
+</div>
+</div>
+
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/naht-1555921052-investree-.png" style=""/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/znoc-1555922365-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>This alumnus of Management Studies from Atma Jaya Catholic University has a great interest in finance as well as building and maintaining relationships with others. It is not surprising that since the beginning of her career, Nova has taken the front desk position such as SME Account Officer at Bank Central Asia and Relationship Manager - Commercial Banking at Standard Chartered Bank.<br/>
+<br/>
+First joined in Investree as Sr. Relationship Manager and Partnership Manager, Nova now serves as Head of Online Marketplace Alliances which has a lot to do with e-commerce partners. At Investree, Nova sees a promising future by looking at the rapidly expanding digital and financial technologies.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px; background: #f2f2f2;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/oabk-1555922601-investree-.png"/><img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/98gm-1555922611-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Salman started his career in the banking world about 20 years ago by joining Citibank, dealing with a number of divisions as a Relationship Manager in charge of institutional clients such as bank financial institutions, state-owned enterprises, and private national companies. In his last position, Salman served as Senior Vice President. His expertise in corporations and investment banking was developed from his experience working at Credit Suisse where his last position was as a Director in its Investment Banking Department,and as Executive Director for Investment Banking at UBS. Relying on his network, the Trisakti University Accounting graduate joined Investree to expand his business reach as well as to play a role in maximizing the function of P2P lending for society at large.</p>
+</div>
+</div>
+</div>
+
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/ocj2-1555922494-investree-.png"/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/zdg6-1555922505-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>After finishing his Bachelor&#39;s degree at the Faculty of Economics, University of Indonesia and his MBA in Finance at the University of San Francisco, Adria started his career in the financial world by becoming a Business Analyst at Pacific Gas &amp; Elector Co., San Francisco. On his return to Indonesia, he became Senior Manager - Business Development and Corporate Finance at Medco Group and later moved to Vamesa Group as Managing Director &amp; CFO.<br/>
+<br/>
+His interest in the fintech industry and in leveraging P2P lending made Adria eager to be part of Investree, contributing towards realization of the goal of achieving greater financial inclusion in Indonesia through the digital space.</p>
+</div>
+</div>
+</div>
+
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/oqqi-1555922386-investree-.png"/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/xpt7-1555922402-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Fery started his career in banking as a Strategic Partnership Marketing Officer at HSBC, handling retail, personal loans and credit cards. While there, he won the Sales Championship - Regional Consumer. Thereafter, Fery held the position of Sales Manager, Bank at Work at CIMB Niaga and finally as Senior Relationship Manager, Business Banking at Emirates Islamic Bank, Dubai - prior to his current role - focusing heavily on the concept of sharia finance.<br/>
+<br/>
+For Fery, alumnus of the University of Indonesia Faculty of Economics (undergraduate) and IPMI Business School (Masters), joining Investree presents unique challenges in proving that P2P lending can indeed offer a excellent alternative that can help advance SMEs in Indonesia.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="small-12 medium-4 columns" style="padding:0px; margin:0px;">
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/0lvx-1555922551-investree-.png"/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/nou3-1555922589-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>Starting her career with Indosat in Marketing Communications over nearly 10 years and eventually sat as Department Head of Digital Marketing, Vari embarked on a long journey across many industries with companies ranging from domestic conglomerates to multinationals, including among them Philips Indonesia, where she was Country Internet Manager. Also a travel-blogger and part-time lecturer, her relationship with the financial world eventually deepened after working at Citibank Indonesia as Head of Marketing Communications for retail businesses, then at MNC Bank as Group Head Marketing Communications. Having witnessed the rapid development of fintech and P2P lending in recent times, Vari joined Investree to help raise the public profile of both these emerging fields, aimng for greater consumer recognition and thereby wider utilization.</p>
+</div>
+</div>
+</div>
+
+<div class="container" style="width:100%;">
+<div class="img-hover"><img alt="" class="imghover3" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/1dbl-1555922471-investree-.png" style=""/> <img alt="" class="imghover4" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/awil-1555922480-team-for-w.png"/></div>
+
+<div class="overlay1" id="style-1">
+<div align="left" class="text">
+<p>As a graduate of the Bina Nusantara Faculty of Computer Science, Danang was always interested in technology, but instead chose to work in the financial sector. Starting his career as a Project Coordinator at Citibank, Danang then held a Business Analyst position with Manulife Financial, before becoming Senior Manager - Business &amp; Product Development at CIMB Niaga, and later Division Head for Mobile Accounts at CIMB Niaga Corporate Partnerships.<br/>
+<br/>
+Now at Investree, Danang is finally realizing his dream of breathing life into a prosperous economy for SMEs in Indonesia by enabling easy, fast and secure processes in finance, bolstered by the support of cutting-edge technology, in line with what has been his passion for so long.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- </div> --><br/>
+<br/>
+&nbsp;</div>
+</div>
+</div>
+
+</main>
+
+    <footer class="footer">
+<div class="row">
+<div class="small-12 medium-12 large-7 columns m-bottom-15"><a class="button button--white button--rightspace button--smallfull" href="https://web.archive.org/web/20191214050035/https://www.investree.id/how-it-works/general-faq" id="footer-button-faq">Bantuan</a> <a class="button button--white button--rightspace button--smallfull" href="https://web.archive.org/web/20191214050035/https://www.investree.id/contact" id="footer-button-contact">Hubungi Kami</a></div>
+
+<div class="small-12 medium-12 large-5 columns">
+<div align="center"><a href="layanan-pengaduan-investree" id="layanan2"><img src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/images/layanan2.png" width="500"/> </a></div>
+<br></div>
+
+<hr/>
+<div class="small-6 columns">
+<p id="footer-p-disclaimer"><em>DISCLAIMER</em> RISIKO:</p>
+
+<ol>
+	<li id="footer-li-1">Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+	<li id="footer-li-2">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+	<li id="footer-li-3">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna (&quot;Pemanfaatan Data&quot;) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras <em>(hardware)</em> maupun lunak <em>(software)</em>, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+	<li id="footer-li-4">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+	<li id="footer-li-5">Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+	<li id="footer-li-6">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+	<li id="footer-li-7">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+	<li id="footer-li-8">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+	<li id="footer-li-9">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui <em>escrow account</em> dan <em>virtual account</em> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+</ol>
+</div>
+
+<div class="small-6 columns">
+<p class="desclaim" id="footer-p-1">PT Investree Radhika Jaya (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan&nbsp;<em style="box-sizing: border-box;">interfacing&nbsp;</em> sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p>
+
+<p class="desclaim" id="footer-p-2">Isi dan materi yang tersedia pada situs <strong>investree.id</strong> dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p>
+
+<p class="desclaim" id="footer-p-3">Pendanaan dan pinjaman yang ditempatkan di rekening Investree adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+</div>
+
+<hr/>
+<div class="medium-6 columns footer__socmed  medium-push-6 medium-text-right">
+<h6 id="footer-h6-1">Temukan kami di media sosial</h6>
+
+<ul class="socmed__list">
+	<li id="footer-li-10"><a href="https://web.archive.org/web/20191214050035/https://www.linkedin.com/company/investree" id="footer-a-linkedin" rel="noopener noreferrer" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+	<li id="footer-li-11"><a href="https://web.archive.org/web/20191214050035/https://www.instagram.com/investree.id/" id="footer-a-instagram" rel="noopener noreferrer" target="_blank"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+	<li id="footer-li-12"><a href="https://web.archive.org/web/20191214050035/https://twitter.com/investreeID" id="footer-a-twitter" rel="noopener noreferrer" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+	<li id="footer-li-13"><a href="https://web.archive.org/web/20191214050035/https://www.facebook.com/InvestreeID/" id="footer-a-facebook" rel="noopener noreferrer" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+</ul>
+
+<ul class="footer__menu">
+	<li id="footer-li-14"><a href="https://web.archive.org/web/20191214050035/https://www.investree.id/term-of-use" id="footer-a-sk">Syarat &amp; Ketentuan</a></li>
+	<li id="footer-li-15"><a href="https://web.archive.org/web/20191214050035/https://www.investree.id/cookie-policy" id="footer-a-cookie">Kebijakan Cookie</a></li>
+	<li id="footer-li-16"><a href="https://web.archive.org/web/20191214050035/https://www.investree.id/privacy-policy" id="footer-a-privacy">Kebijakan Privasi</a></li>
+</ul>
+</div>
+
+<div class="medium-6 columns medium-pull-6"><a class="show-for-medium" href="/web/20191214050035/https://www.investree.id/" id="footer-a-logo"><img alt="investree" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/frontend/img/logo-mono.png"/></a> <br> <span class="footer__copyright" id="footer-span-copy">&copy; 2019&nbsp;PT Investree Radhika Jaya. All Rights Reserved.</span></div>
+</div>
+</footer>
+
+
+
+
+            <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/jquery.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/app.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/foundation.min.js"></script>
+            <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/slick/slick.min.js"></script>
+        <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/slider-slick/app.js"></script>
+        <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/jquery.validate.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/jquery.steps.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://code.jquery.com/ui/1.10.3/jquery-ui.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/intlTelInput.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/register.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/sweetalert/sweetalert.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/datepicker/datepicker.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/fancybox/fancybox.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/timeago/jquery-timeago.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/accounting/accounting.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/select2/select2.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/mask/jquery.maskedinput.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/fingerprint2.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/main.js?v=3.31.2"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/plugins/jquery-number/jquery.number.min.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/js/imagesloaded.js"></script>
+    <script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/lender/jquery.mask.js"></script>
+    	<script>
+        // $('.currency').keydown(function(){
+        //   $(this).number( true, 0, ',', '.' );
+        // });
+        $('input.currency').mask('000.000.000.000', {reverse: true});
+            </script>
+
+	<script type="text/javascript">
+		$(document).foundation();
+  </script>
+                            <div class="reveal" id="reg-investor" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22"><p>Sign Up | <strong>LENDER</strong>&nbsp;</p></h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="2">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation *</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control"><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password  *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">
+                    <input id="agreement" type="checkbox" name="rd_agree_subscribe" required="required">
+                    <label for="agreement">&nbsp;&nbsp;I allowed Investree&nbsp;to send me informations via email.
+</label>
+                </div>
+                <div class="check-wrapper">
+                    <input id="agreement2" type="checkbox" name="rd_agree_privacy" required="required">
+                    <label for="agreement2">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy </a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions </a></label> <br>
+                </div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+               Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+        <div class="reveal" id="reg-investor-syariah" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Syariah financing funding Register</h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">   
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="2">     
+        <input type="hidden" name="syariah" value="true">                         
+                   
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control"><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>        
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+                 
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">                    
+                    <input id="agreement_syariah" type="checkbox" name="rd_agree_subscribe" required="required">
+                    <label for="agreement_syariah">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">                    
+                    <input id="agreement2_syariah" type="checkbox" name="rd_agree_privacy" required="required">
+                    <label for="agreement2_syariah">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions</a></label><br>
+                </div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>        <div class="reveal" id="reg-personal" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Personal Loan Register</h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">   
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="3">                                         
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control"><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>        
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="6">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+                 
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="8">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">                    
+                    <input id="agreement_pl" type="checkbox" name="rd_agree_subscribe">
+                    <label for="agreement_pl">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">                    
+                    <input id="agreement_pl2" type="checkbox" name="rd_agree_privacy">
+                    <label for="agreement_pl2">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions</a></label> <br>
+                </div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>        <div class="reveal" id="reg-bisnis" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Business Loan Register</h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="1">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control" required><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>
+				<div class="row form-fieldset">
+            <div class="medium-3 columns">
+              <label for="middle-label" class="medium-text-right middle">Company Type*</label>
+            </div>
+            <div class="medium-9 columns">
+    			<select name="rd_company_type">
+    				<option value="">Choose Company Type</option>
+    				    					<option value="1" data-initial="PT">Perseroan Terbatas (PT)</option>
+    				    					<option value="2" data-initial="CV">Persekutuan Komanditer (CV)</option>
+    				    			</select>
+            </div>
+        </div>
+		<div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Company<br>Name*</label>
+            </div>
+			<div class="medium-9 columns">
+				<div class="input-group m-bottom-0">
+						<span class="input-group-label init"></span>
+						<input name="rd_company_name" class="input-group-field required" type="text" name="rd_company_name" placeholder="Company Name" maxlength="50" required>
+				</div>
+			</div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small> 
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">
+                    <input id="agreement_pb" type="checkbox" name="rd_agree_subscribe" required="required">
+                    <label for="agreement_pb">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">
+                    <input id="agreement_pb2" type="checkbox" name="rd_agree_privacy" required="required">
+                    <label for="agreement_pb2">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions</a></label> <br>
+                </div>
+            </div> 
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+<script>
+	$('[name="rd_company_type"]').change(function(){
+      var initial = $('[name="rd_company_type"] option:selected').attr('data-initial');
+      $('.init').text(initial);
+	});
+</script>
+        <div class="reveal" id="reg-bisnis-syariah" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Syariah Business Financing Register</h1> 
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="1">
+        <input type="hidden" name="syariah" value="true">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control" required><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>
+				<div class="row form-fieldset">
+            <div class="medium-3 columns">
+              <label for="middle-label" class="medium-text-right middle">Company Type*</label>
+            </div>
+            <div class="medium-9 columns">
+    			<select name="rd_company_type">
+    				<option value="">Choose Company Type</option>
+    				    					<option value="1" data-initial="PT">Perseroan Terbatas (PT)</option>
+    				    					<option value="2" data-initial="CV">Persekutuan Komanditer (CV)</option>
+    				    			</select>
+            </div>
+        </div>
+				<div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Company<br>Name*</label>
+            </div>
+						<div class="medium-9 columns">
+							<div class="input-group m-bottom-0">
+									<span class="input-group-label init"></span>
+									<input name="rd_company_name" class="input-group-field required" type="text" name="rd_company_name" placeholder="Company Name" maxlength="50" required>
+							</div>
+						</div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">
+                    <input id="agreement_syariah_pb" type="checkbox" name="rd_agree_subscribe" required="required">
+                    <label for="agreement_syariah_pb">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">
+                    <input id="agreement_syariah_pb2" type="checkbox" name="rd_agree_privacy" required="required">
+                    <label for="agreement_syariah_pb2">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy </a>  &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions </a></label>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+<script>
+	$('[name="rd_company_type"]').change(function(){
+      var initial = $('[name="rd_company_type"] option:selected').attr('data-initial');
+      $('.init').text(initial);
+	});
+</script>
+        <div class="reveal" id="reg-referrer" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Referrer Register</h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doreg" method="post" ajax-form="true">   
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="4">                                         
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control"><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>        
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" placeholder="Mobile Number " required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+                 
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password *</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password " required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">                    
+                    <input id="agreement_rf" type="checkbox" name="rd_agree_subscribe">
+                    <label for="agreement_rf">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">                    
+                    <input id="agreement_rf2" type="checkbox" name="rd_agree_privacy">
+                    <label for="agreement_rf2">&nbsp;&nbsp;I have read and hereby agree with <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Privacy Policy</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Term and Conditions</a></label> <br>
+                </div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Create Account</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Already Have an Account? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>        <div class="reveal" id="popup-tkb-info" data-reveal data-close-on-click="true" data-animation-in="slide-in-down"> 
+	
+<div class="section_">
+<div class="row">
+<div class="small-12 medium-12 large-12 columns text-justify">
+<center><img alt="" src="https://web.archive.org/web/20191214050035im_/https://www.investree.id/assets/uploader/ckeditor/dd2u-1556101642-ojk-logo.png" style="width: 230px; height: 93px;"/></center>
+
+<center>&nbsp;</center>
+
+<p><strong>Lending and Borrowing Liabilities Settlement Success Rate by Investree</strong></p>
+
+<p>In order to comply with the principle of transparency in accordance with the provisions of Article 29 letter a of the Financial Services Authority of Indonesia (OJK) Regulation Number 77/POJK.01/ 2016 concerning Information Technology Based Lending and Borrowing Services, Investree as an Information Technology-Based Money Lending and Borrowing Service Provider must publish the level of success in facilitating settlement lending and borrowing obligations between Borrower and Lender within a period of up to 90 days from the maturity date (&quot;Success Rate 90 or TKB90&quot;) on our main page. The higher the percentage of TKB90 listed, the better the lending and operations carried out by the Investree.</p>
+
+<p>The calculation formula used to determine TKB90 as follows:</p>
+
+<center>
+<table border="0" cellpadding="0" cellspacing="0" style="width: 100%;border-collapse: unset !important;">
+	<tbody>
+		<tr>
+			<td colspan="3" style="padding:0px 0px;font-size:1.2em;">
+			<center><strong>TKB90 = 100% - TWP90</strong></center>
+			</td>
+		</tr>
+		<tr>
+			<td style="padding:0px 0px">&nbsp;</td>
+			<td style="padding:0px 0px">&nbsp;</td>
+			<td style="padding:0px 0px">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="padding:0px 0px">&nbsp;</td>
+			<td style="padding:0px 0px;font-size:0.8em;">
+			<center><span style="display: none;">&nbsp;</span>Outstanding of default loan above 90 days<span style="display: none;">&nbsp;</span></center>
+			</td>
+			<td style="padding:0px 0px">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="padding:0px 0px;font-size:0.9em;">
+			<center><strong>TWP90 =</strong></center>
+			</td>
+			<td style="padding:0px 0px">
+			<hr style="display: block;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid #BBB;
+    margin: 1em 0;
+    padding: 0;"/></td>
+			<td style="padding:0px 0px;font-size:0.8em;">
+			<center>x 100 %</center>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="3" style="padding:0px 0px;font-size:0.8em;">
+			<center>Overall outstanding</center>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</center>
+
+<p><strong>TKB90</strong> is a measure of the success rate of fintech-peer-to-peer (P2P) lending providers in facilitating the settlement of loan lending obligations within a period of up to 90 days from the due date.</p>
+
+<p><strong>TWP90</strong> is a measure of the default level of settlement of the loans stated in the agreement in 90 days from the due date.</p>
+</div>
+</div>
+</div>
+
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button> 
+</div>        <div class="reveal" id="reg-ecommerce" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Pendaftaran Online Seller Financing</h1>
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/doRegEcom" method="post" ajax-form="true">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="rd_customer_type" value="1">
+        <input type="hidden" name="registrasi_ecommerce" value="true">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control reg-ecommerce_salutation-dropdown" required><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input class="reg-ecommerce_full-name-input" type="text" name="rd_full_name" placeholder="Full Name" required maxlength="120">
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input class="reg-ecommerce_email-input" type="email" name="rd_email_address" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input class="reg-ecommerce_mobile_input" type="text" name="rd_mobile_number" placeholder="Mobile Number" required minlength="10">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input class="reg-ecommerce_password" type="password" name="rd_upasswd" placeholder="Password" required minlength="8">
+            </div>
+        </div>
+        <div class="row m-bottom-10 pass_checker" style="display: none;">
+             <div class="medium-3 columns">
+
+             </div>
+             <div class="medium-9 columns">
+                 <small class="red">Password must be consist of at least 8 characters, contain at least 1 uppercase letter, 1 lowercase letter, and 1 number</small>
+             </div>
+        </div>
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input class="reg-ecommerce_confirm-password" type="password" name="confirm_password" placeholder="Confirm Password" required minlength="6">
+            </div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">
+                    <input class="reg-ecommerce_agreement-pb-ecom" id="agreement_pb_ecom" type="checkbox" name="rd_agree_subscribe" required="required">
+                    <label for="agreement_pb_ecom">&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">
+                    <input class="reg-ecommerce_agreement-pb2-ecom" id="agreement_pb2_ecom" type="checkbox" name="rd_agree_privacy" required="required">
+                    <label for="agreement_pb2_ecom">&nbsp;&nbsp;Saya telah membaca dan saya setuju dengan <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Kebijakan Privasi</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Syarat Ketentuan</a></label> <br>
+                </div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading reg-ecommerce_submit">Buat Akun</button>
+            </div>
+            <div class="medium-6 columns medium-text-right">
+                Sudah punya akun? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue reg-ecommerce_login">Login</strong></a>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+<script>
+	$('[name="rd_company_type"]').change(function(){
+      var initial = $('[name="rd_company_type"] option:selected').attr('data-initial');
+      $('.init').text(initial);
+	});
+</script>
+        <div class="reveal" id="form-pendaftaran" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+  <div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Pendaftaran Reseller Financing</h1>
+        </div>
+  </div>
+    <form id="form_reseller" @submit="checkForm" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/reseller-financing/doRegResellerFinancing" method="post" class="form-default">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <input type="hidden" name="registrasi_ecommerce" value="true">
+        
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Salutation*</label>
+            </div>
+            <div class="medium-9 columns">
+                <select name="rd_salutation" class="form-control" v-model="salutation"><option value="" selected="selected">-- Select Salutation --</option><option value="Mr.">Mr.</option><option value="Mrs.">Mrs.</option><option value="Ms.">Ms.</option></select>
+                <label v-if="errors.salutation" class="red">{{ errors.salutation }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Full Name*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_full_name" placeholder="Full Name" maxlength="120" v-model="full_name">
+                <label v-if="errors.full_name" class="red">{{ errors.full_name }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Email Address*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_email_address" placeholder="Email Address" v-model="email">
+                <label v-if="errors.email" class="red">{{ errors.email }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Mobile Number*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="text" name="rd_mobile_number" v-on:keydown="isNumber" placeholder="Mobile Number" v-model="mobile">
+                <label v-if="errors.mobile" class="red">{{ errors.mobile }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -13px;"><hr/></div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="rd_upasswd" placeholder="Password" v-model="password">
+                <label v-if="errors.password" class="red">{{ errors.password }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="medium-3 columns">
+                <label for="middle-label" class="medium-text-right middle">Confirm Password*</label>
+            </div>
+            <div class="medium-9 columns">
+                <input type="password" name="confirm_password" placeholder="Confirm Password" v-model="confirm_password">
+                <label v-if="errors.confirm_password" class="red">{{ errors.confirm_password }}</label>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns" style="margin-top: -30px;margin-bottom: -15px;"><hr/></div>
+        </div>
+
+        <div class="row">
+            <div class="small-12 medium-12 large-12 columns">
+                <div class="check-wrapper">
+                    <input type="checkbox" name="rd_agree_subscribe" v-model="agreement1">
+                    <label>&nbsp;&nbsp;I allowed Investree to send me informations via email.</label>
+                </div>
+                <div class="check-wrapper">
+                    <input type="checkbox" name="rd_agree_privacy" v-model="agreement2">
+                    <label>&nbsp;&nbsp;Saya telah membaca dan saya setuju dengan <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/privacy-policy">Kebijakan Privasi</a> &amp; <a target="_blank" href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/term-of-use">Syarat Ketentuan</a></label>
+                </div>
+            </div>
+        </div>
+
+
+        
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button" :disabled="agreement_checked" v-if="!loading">Buat Akun</button>
+                <button class="button" disabled="disabled" v-if="loading">
+                    <div class="hollow-dots-spinner">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </button>
+                            </div>
+            <div class="medium-6 columns medium-text-right">
+                Sudah punya akun? <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/en/login"><strong class="blue">Login</strong></a>
+            </div>
+        </div>
+
+    </form>
+</div>
+<!-- css -->
+<link rel="stylesheet" href="https://web.archive.org/web/20191214050035cs_/https://www.investree.id/assets/frontend/product/reseller_financing/css/loader.min.css" type="text/css">
+
+<!-- js -->
+<script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/new_js/vue/dist/vue.min.js"></script>
+<script src="https://web.archive.org/web/20191214050035js_/https://www.investree.id/assets/frontend/product/reseller_financing/js/form_pendaftaran.vue.js"></script>        <div class="reveal" id="forget-password" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title f-22">Forgot Password</h1> 
+        </div>
+	</div>
+	<form class="form-default" action="https://web.archive.org/web/20191214050035/https://www.investree.id/en/forgotpassword" method="post" ajax-form="true">
+        <input type="hidden" name="_token" value="EfLUEFvcyrS1GtHwuEod89MUfeUAwnahO7nvqGMr">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="info_modal"></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-12 columns">
+                <label for="middle-label" class="medium-text-left middle">Please enter your email to reset old password. *</label>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-12 columns">
+                <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+            </div>
+        </div>
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="resed_email_activation"></div>
+            </div>
+        </div>
+        <div class="row form-default__btn-container">
+            <div class="medium-6 columns">
+                <button type="submit" class="button btn-loading">Submit</button>
+            </div>
+        </div>
+	</form>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+        <div class="reveal" id="solusi-pinjaman" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+    <div class="row">
+      <div class="small-12 medium-12 large-12 columns">
+        <div class="row">
+            <div class="medium-12 columns">
+                <div class="reveal__box">
+                    <h4 class="reveal__subtitle"><span class="blue">Business Loans</span> : <br> Solution for your working capital need's
+ : </h4>
+                    <br>
+                    <ul class="check-list check-list--medium">
+                        <li>Loan facility up to IDR 2 billions
+</li>
+                        <li>Interest rates start from 0.9% per month or 12% per annum
+</li>
+                        <li>Fully funded within 2 (two) days
+</li>
+                        <li>Online and transparent process
+</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="medium-12 columns  show-for-medium">
+                <ul class="check-list check-list--medium">
+                    <li>
+                        <div class="button-green">
+                                <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/business-loan/invoice-financing" target="_blank"><strong>Invoice Financing</strong></a>
+
+                        </div>
+                    </li>
+                    <li>
+                        <div class="button-green">
+                                <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/business-loan/online-seller-financing" target="_blank"><strong>Online Seller Financing</strong></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="button-green">
+                                <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/working-capital-term-loan" target="_blank"><strong>Working Capital Term Loan</strong></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="button-green">
+                                <a href="https://web.archive.org/web/20191214050035/https://www.investree.id/business-loan/buyer-financing" target="_blank"><strong>Buyer Financing</strong></a>
+                        </div>
+                    </li>
+                </ul>
+                <br>
+                <a data-open="reg-bisnis" class="button button--green button--medium">Apply for a Loan 
+</a>
+            </div>
+        </div>
+
+      </div>
+    </div>
+
+  <button class="close-button" data-close aria-label="Close modal" type="button">
+    <span aria-hidden="true">&times;</span>
+  </button>
+
+</div>        <div class="reveal" id="popup-pinjaman" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <div id="popup_pinjaman_loading"> 
+                <div class="loading-spinner light">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce"></div>
+                </div>
+            </div>            
+            <div id="popup-pinjaman-content"></div>            
+        </div>
+	</div>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>        <div class="reveal" id="popup-pinjaman-bisnis" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+	  <div class="small-12 medium-12 large-12 columns">
+	  	<h1 class="reveal__title">Business Loans</h1>
+        <hr/>
+		<p class="grey">Business Loans:</p>
+		<div class="row">
+			<div class="medium-8 columns">
+				<div class="progress progress--small m-top-5 m-bottom-5">
+					<span style="width:58%"></span>
+				</div>
+			</div>
+			<div class="medium-4 columns">
+				<p class="bold-narrow lh-narrow"><span class="green">58%</span> Forgot Password request has sent to your email</p>
+			</div>
+			<div class="small-12 columns">
+				<p class="f-14"><span class="bold-narrow blue">Faizal Rahman, Eriza Hanif</span>, dan <span class="bold-narrow blue">20</span> lainnya telah memberi pinjaman</p>
+				<hr>
+			</div>
+
+			<div class="small-12 columns">
+				<h6 class="blue f-16 bold-narrow">PT Saka Digital Arsana</h6>
+				<p>membutuhkan pinjaman sebesar Rp 20.000.000</p>
+				<hr>
+			</div>
+
+
+			<div class="medium-6 columns f-14">
+				<h6 class="blue f-16 bold-narrow m-bottom-15">Informasi Peminjam</h6>
+				<p class="m-bottom-10"><span class="blue-light">Industri:</span> Tekstil</p>
+				<p class="m-bottom-10"><span class="blue-light">Klasifikasi:</span> Listed Company</p>
+				<p class="m-bottom-10"><span class="blue-light">Lokasi (Kota):</span> Jakarta</p>
+				<p class="m-bottom-10"><span class="blue-light">Jumlah Pegawai:</span> 150</p>
+			</div>
+
+			<div class="medium-6 columns f-14">
+				<h6 class="blue f-16 bold-narrow m-bottom-15">Informasi Pinjaman</h6>
+				<p class="m-bottom-10"><span class="blue-light">Penjamin:</span> Gudang Garam, Tbk</p>
+				<p class="m-bottom-10"><span class="blue-light">Nilai Tagihan:</span> Rp 25.780.000</p>
+				<p class="m-bottom-10"><span class="blue-light">Nilai Pinjaman:</span> Rp 20.000.000</p>
+				<p class="m-bottom-10"><span class="blue-light">Term:</span> 8 bulan</p>
+			</div>
+
+			<div class="small-12 columns">
+				<hr>
+			</div>
+
+			<div class="medium-6 columns">
+				<a data-open="reg-investor" class="button">Beri Pinjaman</a>
+			</div>
+
+			<div class="medium-6 columns medium-text-right">
+				<a data-open="solusi-pinjaman" class="button button--green">Ajukan Pinjaman</a>
+			</div>
+
+		</div>
+
+
+	  </div>
+	</div>
+
+  <button class="close-button" data-close aria-label="Close modal" type="button">
+    <span aria-hidden="true">&times;</span>
+  </button>
+
+</div>        <div class="reveal" id="popup-pinjaman-personal" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+	<div class="row">
+	  <div class="small-12 medium-12 large-12 columns">
+	  	<h1 class="reveal__title">Personal loan</h1>
+
+		<p class="grey">Progress Pendanaan:</p>
+		<div class="row">
+			<div class="medium-8 columns">
+				<div class="progress progress--small m-top-5  m-bottom-5">
+					<span style="width:58%"></span>
+				</div>
+			</div>
+			<div class="medium-4 columns">
+				<p class="bold-narrow lh-narrow"><span class="green">58%</span> Terdanai</p>
+			</div>
+			<div class="small-12 columns">
+				<p class="f-14"><span class="bold-narrow blue">Faizal Rahman, Eriza Hanif</span>, dan <span class="bold-narrow blue">20</span> lainnya telah memberi pinjaman</p>
+				<hr>
+			</div>
+
+			<div class="small-12 columns">
+				<h6 class="blue f-16 bold-narrow">Bukhori Muhammad</h6>
+				<p>membutuhkan pinjaman sebesar Rp 20.000.000</p>
+				<hr>
+			</div>
+
+
+			<div class="medium-6 columns f-14">
+				<h6 class="blue f-16 bold-narrow m-bottom-15">Informasi Peminjam</h6>
+				<p class="m-bottom-10"><span class="blue-light">Status rumah:</span> Kontrak</p>
+				<p class="m-bottom-10"><span class="blue-light">Penghasilan kotor:</span> Rp 5.000.000</p>
+				<p class="m-bottom-10"><span class="blue-light">Industri Pekerjaan:</span> Otomotif</p>
+				<p class="m-bottom-10"><span class="blue-light">Jabatan:</span> Operator</p>
+				<p class="m-bottom-10"><span class="blue-light">Lama bekerja:</span> 2 tahun</p>
+			</div>
+
+			<div class="medium-6 columns f-14">
+				<h6 class="blue f-16 bold-narrow m-bottom-15">Informasi Pinjaman</h6>
+				<p class="m-bottom-10"><span class="blue-light">Tujuan:</span> Biaya Pendidikan</p>
+				<p class="m-bottom-10"><span class="blue-light">Nilai Pinjaman:</span> Rp Rp 20.000.000</p>
+				<p class="m-bottom-10"><span class="blue-light">Grade &amp; Bunga :</span>  A1 - 17%</p>
+				<p class="m-bottom-10"><span class="blue-light">Term:</span> 2 bulan</p>
+			</div>
+
+			<div class="small-12 columns">
+				<hr>
+			</div>
+
+			<div class="medium-6 columns">
+				<a data-open="reg-investor" class="button">Beri Pinjaman</a>
+			</div>
+
+			<div class="medium-6 columns medium-text-right">
+				<a data-open="solusi-pinjaman" class="button button--green">Ajukan Pinjaman</a>
+			</div>
+
+		</div>
+
+
+	  </div>
+	</div>
+
+  <button class="close-button" data-close aria-label="Close modal" type="button">
+    <span aria-hidden="true">&times;</span>
+  </button>
+
+</div>        <div class="reveal" id="popup-rincian-pinjaman-personal" data-reveal data-close-on-click="true" data-animation-in="slide-in-down">
+    <div class="row">
+        <div class="small-12 medium-12 large-12 columns">
+            <h1 class="reveal__title">Rincian Pinjaman</h1>
+            <div class="row">
+            	<div class="medium-6 columns">
+            	    <p class="f-14 blue m-bottom-5">Tujuan Pinjaman</p>
+            	    <p class="f-18 bold m-bottom-5"></p>
+            	</div>
+            	<div class="medium-6 columns">
+            	    <p class="f-14 blue m-bottom-5">Jumlah Pinjaman</p>
+            	    <p class="f-18 bold m-bottom-5">Rp 0</p>
+            	</div>
+            	<div class="small-12 columns">
+            	    <hr class="m-top-20 m-bottom-20">
+            	</div>
+                <div class="medium-6 columns">
+                    <p class="f-14 blue m-bottom-5">Pinjaman Diterima</p>
+                    <p class="f-18 bold m-bottom-5">Rp 0</p>
+                </div>
+                <div class="medium-6 columns">
+                    <p class="f-14 blue m-bottom-5">Biaya Investree</p>
+                    <p class="f-18 bold m-bottom-5">3% - 5%</p>
+                </div>
+                <div class="small-12 columns">
+                    <hr class="m-top-20 m-bottom-20">
+                </div>
+                <div class="medium-6 columns">
+                    <p class="f-14 blue m-bottom-5">Cicilan Per Bulan:</p>
+                    <p class="f-18 bold m-bottom-5">Rp 0 - Rp 0</p>
+                </div>
+                <div class="medium-6 columns">
+                    <p class="f-14 blue m-bottom-5"><em>Rate</em> Per Bulan:</p>
+                    <p class="f-18 bold m-bottom-5">0.90% - 2.20%</p>
+                </div>
+                <div class="small-12 columns">
+                    <small class="light-grey f-12"><em>*) Biaya pinjaman dipengaruhi oleh hasil analisis credit-scoring dari data peminjam.</em></small>
+                </div>
+                <div class="small-12 columns">
+                    <hr class="m-top-20 m-bottom-20">
+                </div>
+                <!-- 	<div class="medium-8 columns">
+							<p class="f-14 blue m-bottom-5">Cicilan I (Jatuh Tempo):</p>
+							<p class="f-18 bold m-bottom-5">16 April 2016</p>
+						</div> -->
+                <div class="medium-4 columns float-left" style="margin-bottom: 15px;">
+                    <p class="f-14 blue m-bottom-5">Lama Pinjaman:</p>
+                    <p class="f-18 bold m-bottom-5"> Bulan</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="close-button" data-close aria-label="Close modal" type="button">
+        <span aria-hidden="true">&times;</span>
+    </button>
+</div>
+    
+            <!--Start of FreshDesk Live Chat Script-->
+<!--
+<script type='text/javascript'>var fc_CSS=document.createElement('link');fc_CSS.setAttribute('rel','stylesheet');var fc_isSecured = (window.location && window.location.protocol == 'https:');var fc_lang = document.getElementsByTagName('html')[0].getAttribute('lang'); var fc_rtlLanguages = ['ar','he']; var fc_rtlSuffix = (fc_rtlLanguages.indexOf(fc_lang) >= 0) ? '-rtl' : '';fc_CSS.setAttribute('type','text/css');fc_CSS.setAttribute('href',((fc_isSecured)? 'https://d36mpcpuzc4ztk.cloudfront.net':'http://assets1.chat.freshdesk.com')+'/css/visitor'+fc_rtlSuffix+'.css');document.getElementsByTagName('head')[0].appendChild(fc_CSS);var fc_JS=document.createElement('script'); fc_JS.type='text/javascript'; fc_JS.defer=true;fc_JS.src=((fc_isSecured)?'https://d36mpcpuzc4ztk.cloudfront.net':'http://assets.chat.freshdesk.com')+'/js/visitor.js';(document.body?document.body:document.getElementsByTagName('head')[0]).appendChild(fc_JS);window.freshchat_setting= 'eyJ3aWRnZXRfc2l0ZV91cmwiOiJpbnZlc3RyZWUuZnJlc2hkZXNrLmNvbSIsInByb2R1Y3RfaWQiOm51bGwsIm5hbWUiOiJJbnZlc3RyZWUiLCJ3aWRnZXRfZXh0ZXJuYWxfaWQiOm51bGwsIndpZGdldF9pZCI6ImQ5Nzk1N2E2LTZiZGYtNDMyMS05ZjE3LWM3NWQwYTk2ZGQ4OCIsInNob3dfb25fcG9ydGFsIjpmYWxzZSwicG9ydGFsX2xvZ2luX3JlcXVpcmVkIjpmYWxzZSwiaWQiOjE0MDAwMDIwMTQ2LCJtYWluX3dpZGdldCI6dHJ1ZSwiZmNfaWQiOiIwNTE1NTI3ZjNjMjBjMjNiODMzNGM1NjcwZTc1N2E3MiIsInNob3ciOjEsInJlcXVpcmVkIjoyLCJoZWxwZGVza25hbWUiOiJJbnZlc3RyZWUiLCJuYW1lX2xhYmVsIjoiTmFtZSIsIm1haWxfbGFiZWwiOiJFbWFpbCIsIm1lc3NhZ2VfbGFiZWwiOiJNZXNzYWdlIiwicGhvbmVfbGFiZWwiOiJQaG9uZSBOdW1iZXIiLCJ0ZXh0ZmllbGRfbGFiZWwiOiJUZXh0ZmllbGQiLCJkcm9wZG93bl9sYWJlbCI6IkRyb3Bkb3duIiwid2VidXJsIjoiaW52ZXN0cmVlLmZyZXNoZGVzay5jb20iLCJub2RldXJsIjoiY2hhdC5mcmVzaGRlc2suY29tIiwiZGVidWciOjEsIm1lIjoiTWUiLCJleHBpcnkiOjE0NjE5OTkxODEwMDAsImVudmlyb25tZW50IjoicHJvZHVjdGlvbiIsImRlZmF1bHRfd2luZG93X29mZnNldCI6MzAsImRlZmF1bHRfbWF4aW1pemVkX3RpdGxlIjoiQ2hhdCBpbiBwcm9ncmVzcyIsImRlZmF1bHRfbWluaW1pemVkX3RpdGxlIjoiTGV0J3MgdGFsayEiLCJkZWZhdWx0X3RleHRfcGxhY2UiOiJZb3VyIE1lc3NhZ2UiLCJkZWZhdWx0X2Nvbm5lY3RpbmdfbXNnIjoiV2FpdGluZyBmb3IgYW4gYWdlbnQiLCJkZWZhdWx0X3dlbGNvbWVfbWVzc2FnZSI6IkhpISBIb3cgY2FuIHdlIGhlbHAgeW91IHRvZGF5PyIsImRlZmF1bHRfd2FpdF9tZXNzYWdlIjoiT25lIG9mIHVzIHdpbGwgYmUgd2l0aCB5b3UgcmlnaHQgYXdheSwgcGxlYXNlIHdhaXQuIiwiZGVmYXVsdF9hZ2VudF9qb2luZWRfbXNnIjoie3thZ2VudF9uYW1lfX0gaGFzIGpvaW5lZCB0aGUgY2hhdCIsImRlZmF1bHRfYWdlbnRfbGVmdF9tc2ciOiJ7e2FnZW50X25hbWV9fSBoYXMgbGVmdCB0aGUgY2hhdCIsImRlZmF1bHRfYWdlbnRfdHJhbnNmZXJfbXNnX3RvX3Zpc2l0b3IiOiJZb3VyIGNoYXQgaGFzIGJlZW4gdHJhbnNmZXJyZWQgdG8ge3thZ2VudF9uYW1lfX0iLCJkZWZhdWx0X3RoYW5rX21lc3NhZ2UiOiJUaGFuayB5b3UgZm9yIGNoYXR0aW5nIHdpdGggdXMuIElmIHlvdSBoYXZlIGFkZGl0aW9uYWwgcXVlc3Rpb25zLCBmZWVsIGZyZWUgdG8gcGluZyB1cyEiLCJkZWZhdWx0X25vbl9hdmFpbGFiaWxpdHlfbWVzc2FnZSI6Ik91ciBhZ2VudHMgYXJlIHVuYXZhaWxhYmxlIHJpZ2h0IG5vdy4gU29ycnkgYWJvdXQgdGhhdCwgYnV0IHBsZWFzZSBsZWF2ZSB1cyBhIG1lc3NhZ2UgYW5kIHdlJ2xsIGdldCByaWdodCBiYWNrLiIsImRlZmF1bHRfcHJlY2hhdF9tZXNzYWdlIjoiV2UgY2FuJ3Qgd2FpdCB0byB0YWxrIHRvIHlvdS4gQnV0IGZpcnN0LCBwbGVhc2UgdGVsbCB1cyBhIGJpdCBhYm91dCB5b3Vyc2VsZi4iLCJhZ2VudF90cmFuc2ZlcmVkX21zZyI6IllvdXIgY2hhdCBoYXMgYmVlbiB0cmFuc2ZlcnJlZCB0byB7e2FnZW50X25hbWV9fSIsImFnZW50X3Jlb3Blbl9jaGF0X21zZyI6Int7YWdlbnRfbmFtZX19IHJlb3BlbmVkIHRoZSBjaGF0IiwidmlzaXRvcl9zaWRlX2luYWN0aXZlX21zZyI6IlRoaXMgY2hhdCBoYXMgYmVlbiBpbmFjdGl2ZSBmb3IgdGhlIHBhc3QgMjAgbWludXRlcy4iLCJhZ2VudF9kaXNjb25uZWN0X21zZyI6Int7YWdlbnRfbmFtZX19IGhhcyBiZWVuIGRpc2Nvbm5lY3RlZCIsInZpc2l0b3JfY29icm93c2VfcmVxdWVzdCI6IkNhbiBhZ2VudCBjb250cm9sIHlvdXIgY3VycmVudCBzY3JlZW4/ICIsImNvYnJvd3Npbmdfc3RhcnRfbXNnIjoiWW91ciBzY3JlZW5zaGFyZSBzZXNzaW9uIGhhcyBzdGFydGVkIiwiY29icm93c2luZ19zdG9wX21zZyI6IllvdXIgc2NyZWVuc2hhcmluZyBzZXNzaW9uIGhhcyBlbmRlZCIsImNvYnJvd3NpbmdfY2FuY2VsX3Zpc2l0b3JfbXNnIjoiU2NyZWVuc2hhcmluZyBpcyBjdXJyZW50bHkgdW5hdmFpbGFibGUiLCJjYl92aWV3aW5nX3NjcmVlbl92aSI6IkFnZW50IGNhbiB2aWV3IHlvdXIgc2NyZWVuICIsImNiX2NvbnRyb2xsaW5nX3NjcmVlbl92aSI6IkFnZW50IGNhbiBjb250cm9sIHlvdXIgc2NyZWVuIiwiY2JfZ2l2ZV9jb250cm9sX3ZpIjoiQWxsb3cgYWdlbnQgdG8gY29udHJvbCB5b3VyIHNjcmVlbiIsImNvYnJvd3Npbmdfc3RvcF9yZXF1ZXN0IjoiRW5kIHlvdXIgc2NyZWVuc2hhcmluZyBzZXNzaW9uIiwic2l0ZV9pZCI6IjA1MTU1MjdmM2MyMGMyM2I4MzM0YzU2NzBlNzU3YTcyIiwiYWN0aXZlIjp0cnVlLCJ3aWRnZXRfcHJlZmVyZW5jZXMiOnsid2luZG93X2NvbG9yIjoiIzhjYzYzZSIsIndpbmRvd19wb3NpdGlvbiI6IkJvdHRvbSBSaWdodCIsIndpbmRvd19vZmZzZXQiOiIzMCIsInRleHRfcGxhY2UiOiJQZXNhbiBBbmRhIiwiY29ubmVjdGluZ19tc2ciOiJDdXN0b21lciBTZXJ2aWNlIGthbWkgYWthbiBzZWdlcmEgbWVsYXlhbmkgQW5kYSIsImFnZW50X2xlZnRfbXNnIjoie3thZ2VudF9uYW1lfX0gdGVsYWggbWVuaW5nZ2Fsa2FuIENoYXQiLCJhZ2VudF9qb2luZWRfbXNnIjoie3thZ2VudF9uYW1lfX0gc2VkYW5nIG1lbGF5YW5pIEFuZGEiLCJtaW5pbWl6ZWRfdGl0bGUiOiJDaGF0IHdpdGggVXMhIiwibWF4aW1pemVkX3RpdGxlIjoiQ2hhdCBpbiBwcm9ncmVzcyIsIndlbGNvbWVfbWVzc2FnZSI6IkhhbG8hIFNheWEgU2FuZHJhIGRhcmkgSW52ZXN0cmVlLCBhcGEgeWFuZyBiaXNhIHNheWEgYmFudHUgaGFyaSBpbmk/IiwidGhhbmtfbWVzc2FnZSI6IlRlcmltYSBrYXNpaCB0ZWxhaCBtZW5naHVidW5naSBrYW1pLiBKaWthIGFkYSBwZXJ0YW55YWFuLCBzaWxhaGthbiBjaGF0IGthbWkga2FwYW4gc2FqYS4iLCJ3YWl0X21lc3NhZ2UiOiJNb2hvbiBtZW51bmdndSwgQ3VzdG9tZXIgU2VydmljZSBrYW1pIGFrYW4gc2VnZXJhIG1lbGF5YW5pIEFuZGEiLCJhZ2VudF90cmFuc2Zlcl9tc2dfdG9fdmlzaXRvciI6IkNoYXQgQW5kYSB0ZWxhaCBkaWFsaWhrYW4ga2VwYWRhIHt7YWdlbnRfbmFtZX19In0sInJvdXRpbmciOnsiY2hvaWNlcyI6eyJsaXN0MSI6IltcIjBcIl0iLCJsaXN0MiI6IltcIjBcIl0iLCJsaXN0MyI6IltcIjBcIl0iLCJkZWZhdWx0IjoiW1wiMFwiXSJ9LCJkcm9wZG93bl9iYXNlZCI6ImZhbHNlIn0sInByZWNoYXRfZm9ybSI6dHJ1ZSwicHJlY2hhdF9tZXNzYWdlIjoiQ3VzdG9tZXIgU2VydmljZSBrYW1pIHNlZGFuZyB0aWRhayBhZGEgZGkgdGVtcGF0LCBtb2hvbiBpc2lrYW4gaW5mb3JtYXNpIEFuZGEgYWdhciBrYW1pIGRhcGF0IG1lbmdodWJ1bmdpIEFuZGEuIiwicHJlY2hhdF9maWVsZHMiOnsibmFtZSI6eyJ0aXRsZSI6Ik5hbWUiLCJzaG93IjoiMiJ9LCJlbWFpbCI6eyJ0aXRsZSI6IkVtYWlsIiwic2hvdyI6IjIifSwicGhvbmUiOnsidGl0bGUiOiJQaG9uZSBOdW1iZXIifSwidGV4dGZpZWxkIjp7InRpdGxlIjoiVGV4dGZpZWxkIn0sImRyb3Bkb3duIjp7InRpdGxlIjoiRHJvcGRvd24iLCJvcHRpb25zIjoiW1wibGlzdDFcIiwgXCJsaXN0MlwiLCBcImxpc3QzXCJdIn19LCJidXNpbmVzc19jYWxlbmRhciI6eyJidXNpbmVzc190aW1lX2RhdGEiOnsid29ya2luZ19ob3VycyI6eyIxIjp7ImJlZ2lubmluZ19vZl93b3JrZGF5IjoiODowMCBhbSIsImVuZF9vZl93b3JrZGF5IjoiNTowMCBwbSJ9LCIyIjp7ImJlZ2lubmluZ19vZl93b3JrZGF5IjoiODowMCBhbSIsImVuZF9vZl93b3JrZGF5IjoiNTowMCBwbSJ9LCIzIjp7ImJlZ2lubmluZ19vZl93b3JrZGF5IjoiODowMCBhbSIsImVuZF9vZl93b3JrZGF5IjoiNTowMCBwbSJ9LCI0Ijp7ImJlZ2lubmluZ19vZl93b3JrZGF5IjoiODowMCBhbSIsImVuZF9vZl93b3JrZGF5IjoiNTowMCBwbSJ9LCI1Ijp7ImJlZ2lubmluZ19vZl93b3JrZGF5IjoiODowMCBhbSIsImVuZF9vZl93b3JrZGF5IjoiNTowMCBwbSJ9fSwid2Vla2RheXMiOiJbMSwgMiwgMywgNCwgNV0iLCJmdWxsd2VlayI6ZmFsc2V9LCJob2xpZGF5X2RhdGEiOiJbW1wiSmFuIDE2XCIsIFwiQmlydGhkYXkgb2YgTWFydGluIEx1dGhlciBLaW5nIEpyXCJdLCBbXCJGZWIgMjBcIiwgXCJXYXNoaW5ndG9u4oCZcyBCaXJ0aGRheVwiXSwgW1wiTWF5IDI4XCIsIFwiTWVtb3JpYWwgRGF5XCJdLCBbXCJKdWwgMDRcIiwgXCJJbmRlcGVuZGVuY2UgRGF5XCJdLCBbXCJTZXAgMDNcIiwgXCJMYWJvciBEYXlcIl0sIFtcIk9jdCAwOFwiLCBcIkNvbHVtYnVzIERheVwiXSwgW1wiTm92IDExXCIsIFwiVmV0ZXJhbnMgRGF5XCJdLCBbXCJOb3YgMjJcIiwgXCJUaGFua3NnaXZpbmcgRGF5XCJdLCBbXCJEZWMgMjVcIiwgXCJDaHJpc3RtYXMgRGF5XCJdLCBbXCJKYW4gMDFcIiwgXCJOZXcgWWVhcuKAmXMgRGF5XCJdXSIsInRpbWVfem9uZSI6IkVhc3Rlcm4gVGltZSAoVVMgJiBDYW5hZGEpIn0sIm5vbl9hdmFpbGFiaWxpdHlfbWVzc2FnZSI6eyJ0ZXh0IjoiQ3VzdG9tZXIgU2VydmljZSBrYW1pIHNlZGFuZyB0aWRhayBhZGEgZGkgdGVtcGF0LCBtb2hvbiB0aW5nZ2Fsa2FuIHBlc2FuIGFnYXIga2FtaSBkYXBhdCBtZW5naHVidW5naSBBbmRhIiwiY3VzdG9tTGluayI6IjAiLCJjdXN0b21MaW5rVXJsIjoiIn0sInByb2FjdGl2ZV9jaGF0Ijp0cnVlLCJwcm9hY3RpdmVfdGltZSI6NDUsInNpdGVfdXJsIjoiaW52ZXN0cmVlLmZyZXNoZGVzay5jb20iLCJleHRlcm5hbF9pZCI6bnVsbCwiZGVsZXRlZCI6ZmFsc2UsIm9mZmxpbmVfY2hhdCI6eyJzaG93IjoiMSIsImZvcm0iOnsibmFtZSI6Ik5hbWUiLCJlbWFpbCI6IkVtYWlsIiwibWVzc2FnZSI6Ik1lc3NhZ2UifSwibWVzc2FnZXMiOnsidGl0bGUiOiJUaW5nZ2Fsa2FuIHBlc2FuLiIsInRoYW5rIjoiVGVyaW1hIGthc2loIHRlbGFoIG1lbmluZ2dhbGthbiBwZXNhbiwga2FtaSBha2FuIHNlZ2VyYSBtZW5hbmdnYXBpIHBlc2FuIEFuZGEiLCJ0aGFua19oZWFkZXIiOiJUZXJpbWEga2FzaWguIn19LCJtb2JpbGUiOnRydWUsImNyZWF0ZWRfYXQiOiIyMDE2LTA0LTA1VDA0OjE0OjA4LjAwMFoiLCJ1cGRhdGVkX2F0IjoiMjAxNi0wNC0wNVQwNjo0Njo1NC4wMDBaIn0=';</script>
+-->
+<!--End of FreshDesk Live Chat Script-->
+
+<script src="https://web.archive.org/web/20191214050035js_/https://wchat.freshchat.com/js/widget.js" async></script>
+<script src="https://web.archive.org/web/20191214050035js_/https://snippets.freshchat.com/js/fc-pre-chat-form-v2.js"></script>
+<script>
+  var preChatTemplate = {
+    //Form header color and Submit button color.
+    mainbgColor: '#0aa4db',
+    //Form Header Text and Submit button text color.
+    maintxColor: '#fff',
+    //Chat Form Title
+    heading: 'Live Chat',
+    //Chat form Welcome Message
+    textBanner: 'Hi, Selamat Datang di layanan Live Chat Investree. Mohon mengisi data berikut sebelum memulai percakapan.',
+    //Submit Button Label.
+    SubmitLabel: 'Start Chat',
+    //Fields List - Maximum is 5
+    //All the values are mandatory and the script will not work if not available.
+    fields : {
+      field2 : {
+        //Type for Name - Do not Change
+        type: "name",
+        //Label for Field Name, can be in any language
+        label: "Nama",
+        //Default - Field ID for Name - Do Not Change
+        fieldId: "name",
+        //Required "yes" or "no"
+        required: "yes",
+        //Error text to be displayed
+        error: "Harap masukkan nama."
+      },
+      field3 : {
+        //Type for Email - Do Not Change
+        type: "email",
+        //Label for Field Email, can be in any language
+        label: "Email",
+        //Default - Field ID for Email - Do Not Change
+        fieldId: "email",
+        //Required "yes" or "no"
+        required: "yes",
+        //Error text to be displayed
+        error: "Harap masukkan email yang valid."
+      },
+      field4 : {
+        //Type for Phone - Do Not Change
+        type: "phone",
+        //Label for Field Phone, can be in any language
+        label: "Telepon",
+        //Default - Field ID for Phone - Do Not Change
+        fieldId: "phone",
+        //Required "yes" or "no"
+        required: "yes",
+        //Error text to be displayed
+        error: "Harap masukkan nomor telepon."
+      },
+      field5 : {
+        type: "message",
+        //Label for Field Message, can be in any language
+        label: "Pesan",
+        //Default - Field ID for Message - Do Not Change
+        fieldId: "message",
+        //Required "yes" or "no"
+        required: "yes",
+        //Error text to be displayed
+        error: "Harap masukkan pesan."
+      }
+    }
+  };
+  window.fcSettings = {
+    token: "8d6430cb-185b-4ac5-b81a-dacee01d6703",
+    host: "https://web.archive.org/web/20191214050035/https://wchat.freshchat.com",
+    config: {
+      cssNames: {
+        //The below element is mandatory. Please add any custom class or leave the default.
+        widget: 'custom_fc_frame',
+        //The below element is mandatory. Please add any custom class or leave the default.
+        expanded: 'custom_fc_expanded'
+      }
+    },
+    onInit: function() {
+      console.log('widget init');
+      fcPreChatform.fcWidgetInit(preChatTemplate);
+    }
+  };
+  window.fcWidget.init({
+    token: "8d6430cb-185b-4ac5-b81a-dacee01d6703",
+    host: "https://web.archive.org/web/20191214050035/https://wchat.freshchat.com"
+  });
+</script>        <script>
+ (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+ m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+ })(window,document,'script','//web.archive.org/web/20191214050035/https://www.google-analytics.com/analytics.js','ga');
+
+ ga('create', 'UA-70933250-1', 'auto');
+ ga('send', 'pageview');
+ ga('set', 'userId', '28551e26b45b532bc1a89009e78e49263ccad083');
+ // E-Commerce
+ ga('require', 'ecommerce');
+</script>    
+
+	<script type="text/javascript">
+		$(document).foundation();
+		$(document).on('closeme.zf.reveal', function () {
+		   setTimeout(function(){
+		   	new Foundation.Equalizer($("#eq")).applyHeight();
+		   },500)
+		});
+	</script>
+
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"fc1cd98eee","applicationID":"75640506","transactionName":"ZFxRZEBRDEpUBkRfDF0WclNGWQ1XGgRSWRZHZkZDbUADXlA=","queueTime":0,"applicationTime":385,"atts":"SBtSEghLH0Q=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>
+<!--
+     FILE ARCHIVED ON 05:00:35 Dec 14, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:38:35 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.639
+  exclusion.robots: 0.053
+  exclusion.robots.policy: 0.04
+  esindex: 0.011
+  cdx.remote: 10.253
+  LoadShardBlock: 356.614 (3)
+  PetaboxLoader3.datanode: 352.547 (4)
+  Locations.resolve: 160.723 (2)
+  load_resource: 303.623
+-->

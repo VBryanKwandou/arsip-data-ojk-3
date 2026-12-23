@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Kredit Pro</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="http://kreditpro.id/assets/css/bootstrap.css" rel="stylesheet">
+      
+      
+    <!-- Custom fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,800,800i,900,900i" rel="stylesheet">
+    <link href="http://kreditpro.id/assets/css/font-awesome.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        .btn {
+            border-radius: 100px;
+        }
+        
+        .home.btn.btn-primary {
+            margin-top:20%;
+        }
+        
+        .btn-primary:hover {
+            background-color: #ffffff;
+            border-color: #ffffff;
+        }
+        
+        .row .content {
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        
+        .form-control {
+            height: 55.945px;
+            border: none;
+            border-radius: 9.871px;
+        }
+        
+        input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+        }
+        
+        .btn-pro {
+            color: #ffffff;
+            background-color: #530050;
+            border-color: #530050;
+        }
+        
+        .btn-lg {
+            padding: 17px 17px;
+        }
+        
+        .btn-lg.form {
+            width: 100%;
+            margin-top: 2%;
+        }
+        
+        .btn-pro:hover {
+            color: #ffffff;
+            background-color: #FFC400;
+            border-color: #FFC400;
+        }
+        
+        @media (min-width: 768px)
+        {
+            .col-sm-3.footer {
+                width: auto;
+            }
+        }
+        
+        .navbar-default {
+            background-color: #8a2785;
+            border: #8a2785;
+        }
+        
+        a {
+            color:#ffffff !important;
+        }
+        
+        .content p {
+            line-height: 22pt;
+        }
+        
+        .bs-docs-header, .bs-docs-masthead {
+            position: relative;
+            padding: 30px 0;
+            color: #8a2785;
+
+            background-color: #f8f8f8;
+        }
+		
+		.bs-docs-header h1, h2, h3, h4{
+			color : #8a2785;	
+		}
+		
+		.bs-docs-header p{
+			color : #333333;	
+		}
+		
+		.bs-docs-header .row {
+			padding : 6% 25%;
+		}
+		
+		.content ul li {
+			color:#8a2785;
+		}
+		
+		.form-group {
+			height:40px;
+			border:none;
+			border-radius:70px;
+			margin-bottom:2%;
+			width:50%;
+			
+		}
+    </style>
+  </head>
+
+  <body id="page-top">
+        
+        <!--navigasi header-->
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <div class="container-fluid">
+                    <!-- Brand and toggle get grouped for better mobile display -->
+                    <div class="navbar-header"> 
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand" href="#"><img src="http://kreditpro.id/assets/images/0.75x/Asset 22ldpi.png"/></a>
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse navbar-right" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+                            <li><a href="http://kreditpro.id/">Home</a></li>
+                            <li><a href="http://kreditpro.id/index.php/Home/pinjaman">Loan</a></li>
+                            <li><a href="http://kreditpro.id/index.php/Home/pendanaan">Financing</a></li>
+							<li><a href="http://kreditpro.id/index.php/Home/about">About Us</a></li>
+                            <li><a href="http://kreditpro.id/index.php/Home/contact">Contact Us</a></li>
+                            <!--<li class="dropdown">
+                              <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Masuk/Daftar<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><a href="#"></a></li>
+                              </ul>
+                            </li>
+
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                    <img src="http://kreditpro.id/assets/images/1x/Asset 23mdpi.png"/> <span class="caret"></span>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#"></a></li>
+                                </ul>
+                            </li>-->
+                        </ul>
+
+                    </div><!-- /.navbar-collapse -->
+                </div><!-- /.container-fluid -->
+            </div>
+        </nav>
+        <!-- end of navigasi header-->        
+      
+        <!--body-->
+        <div class="container" style="padding:10% 15px;">
+            <div class="row">
+                <div class="col-md-5">
+                    <div class="content">
+                        <h1>Kredit Pro</h1>
+                        <p>
+                            KreditPro offers online-based short term lending services to Indonesian people. We connect
+initial stage business owners and SME who requires funding as working capital with potential Lender offering additional fund for capital lending purpose using a quick, safe and transparent process. KreditPro is under PT Tri Digital Finance Indonesia and part of
+DigiAsia.
+                        </p>
+                        
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <!-- button download-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="content">
+                        <img src="http://kreditpro.id/assets/images/1x/Asset 2mdpi.png"/>
+                        
+                        <center>
+                            <div class="row" style="margin-top:5%">
+<!--
+                                <div class="col-sm-6">
+                                    <button type="button" class="home btn btn-pro" style="height:48px; padding:0 20%">
+                                        <strong>Daftar Jadi Peminjam</strong>
+                                    </button>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <button type="button" class="home btn btn-pro" style="height:48px; padding:0 20%">
+                                        <strong>Daftar Jadi Pemodal</strong>
+                                    </button>
+                                </div>
+-->
+                            </div>
+                        </center>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bs-docs-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="content">
+                            <h2>Vision</h2>
+                            <h4>KreditPro's vision is to contribute significantly towards improving local businesses in
+Indonesia.</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="content">
+                            <h2>Misi</h2>
+							<h4>We are committed to provide lending services platform to Lenders, SME, business owners
+and prospective business owners in a quick, safe and transparent process.</h4>
+							<h4>We are also committed to help both borrowers and Lenders to gain a better financial
+management and understanding in potential credit opportunities and risk.</h4>
+						</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end of body-->
+      
+        <!--footer-->
+        <div class="container" style="">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="content">
+                        <h1><img src="http://kreditpro.id/assets/images/0.75x/Asset 22ldpi.png"/></h1>
+                        <p>Prudential Centre - Kota Kasablanka Jl. Kasablanka Raya No. 88 Jakarta Tel : 021 1234 4567</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-9 footer" style="float:right; text-align:left;">
+                    <div class="content">
+                        <p style="padding:5% 5% 0 5%">KreditPro as the registered trademark are a digital company that provides online short-term loans service in Indonesia. KreditPro currently is not governed by and / or under the supervision of the Financial Services Authority (FSA/OJK), and we are consciously committed to obey and submit to the constitution in Indonesia, as well as take part in the configuration of rules for financial technology industries together with the Financial Services Authority/ Otoritas Jasa Keuangan</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="content">
+                        <hr>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <ul class="nav navbar-nav">
+                        <li><a href="#">Career</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+
+                    <ul class="nav navbar-nav navbar-right content">
+                        <li><a href="#"><img src="http://kreditpro.id/assets/images/1x/Asset 18mdpi.png"/></a></li>
+                        <li><a href="#"><img src="http://kreditpro.id/assets/images/1x/Asset 17mdpi.png"/></a></li>
+                        <li><a href="#"><img src="http://kreditpro.id/assets/images/1x/Asset 16mdpi.png"/></a></li>
+                        <li><a href="#"><img src="http://kreditpro.id/assets/images/1x/Asset 15mdpi.png"/></a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="content">
+                        <hr>
+                        <p>© 2017 Kredit Pro • All Rights Reserved | Site Map</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--end of footer-->
+      
+        <script src="http://kreditpro.id/assets/js/jquery.js"></script>
+        <script src="http://kreditpro.id/assets/js/bootstrap.js"></script>
+  </body>

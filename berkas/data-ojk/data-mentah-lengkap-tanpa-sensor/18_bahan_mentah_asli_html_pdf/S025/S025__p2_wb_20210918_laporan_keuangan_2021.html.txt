@@ -1,0 +1,293 @@
+<!DOCTYPE html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>Laporan Keuangan | Ammana</title>
+<link rel="shortcut icon" type="image/x-icon" href="https://ammana.id/themes/pkurg-pkurg-industry/assets/img/logo/ammana-favicon.png">
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet" type="text/css">
+<style type="text/css">
+
+        *,
+        :before,
+        :after {
+          box-sizing: border-box;
+          margin: 0;
+          transition: 0.4s;
+        }
+        
+        body {
+          background: #ffffff;
+          height: 100vh;
+          overflow: hidden;
+          color: #000;
+          font-family: Roboto;
+        }
+        
+        body img {
+          position: absolute;top: 50%;
+          left: 50%;transform: translate(-50%, -50%);
+          width: auto;
+          height: 60%;
+        }
+        
+        .wrap {
+          width: 100%;
+          height: 100%;
+          z-index: 5;
+          background: rgba(0, 0, 0, 0.75);
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          transition: 0.4s;
+        }
+        .wrap.hidden {
+          transition: 0.4s;
+          opacity: 0;
+          visibility: hidden;
+        }
+        .wrap.hidden .form {
+          top: 100%;
+        }
+        .wrap .hidden .close {
+          height: 0;
+          width: 0;
+          top: 0;
+          right: 0;
+        }
+        
+        
+        .modal {
+          z-index: 10;
+          width: 650px;
+          max-height: 750px;
+          margin: auto;
+          box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          transition: 0.4s, box-shadow 0.3s 0.4s;
+        }
+        .modal.hidden {
+          box-shadow: none;
+          transition: 0.4s, box-shadow 0s;
+          opacity: 0;
+          visibility: hidden;
+        }
+        .modal.hidden .form {
+          top: 100%;
+        }
+        .modal.hidden .close {
+          height: 0;
+          width: 0;
+          top: 0;
+          right: 0;
+        }
+        
+        .form {
+          background: rgba(255, 255, 255, 1);
+          width: 100%;
+          height: 100%;
+          padding: 25px;
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+        
+        .input-form {
+          background: rgba(255, 255, 255, 0.15);
+          width: 100%;
+          padding: 8px;
+          margin: 15px 0;
+          border: 1px solid rgba(0, 0, 0, 0.5);
+          border-radius: 3px;
+          outline: none;
+          color: #000;
+          font-size: 18px;
+        }
+        .input-form:-webkit-autofill {
+          -webkit-text-fill-color: #000;
+          }
+        
+        label {
+          font: 500 14px Roboto;
+          color: #0f5a95;
+        }
+        
+        .send {
+          background: linear-gradient(-45deg, #0f5a93, #368ab2);
+          padding: 10px 20px;
+          border: none;
+          border-radius: 21px;
+          outline: none;
+          overflow: hidden;
+          position: absolute;
+          bottom: 30px;
+          left: 50%;
+          color: #fff;
+          font-size: 18px;
+          cursor: pointer;
+          transform: translateX(-50%);
+        }
+        .send:hover {
+          background: linear-gradient(-45deg, #0f5a93, #0f5a93);
+          transition: 0.3s;
+        }
+        
+        h3 {
+          font: 30px Roboto;
+          text-transform: uppercase;
+        }
+        
+        .nope {
+          background: #474747;
+          padding: 10px 15px;
+          border-radius: 3px;
+          box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+          position: absolute;
+          bottom: 30px;
+          left: 50%;
+          font-size: 12px;
+          white-space: nowrap;
+          cursor: pointer;
+          transform: translateX(-50%);
+        }
+        .nope:hover {
+          box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25);
+          transform: translateX(-50%);
+        }
+        
+        .close {
+          background: #474747;
+          height: 30px;
+          width: 30px;
+          border: 3px solid #fff;
+          border-radius: 50%;
+          position: absolute;
+          top: -15px;
+          right: -15px;
+          cursor: pointer;
+          transition: 0.4s 0.3s;
+        }
+        .close:before, .close:after {
+          content: "";
+          background: #fff;
+          height: 80%;
+          width: 3px;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%) rotate(-45deg);
+        }
+        .close:after {
+          transform: translate(-50%, -50%) rotate(45deg);
+        }
+        
+        .open {
+          background: linear-gradient(-45deg, #f857a6, #ff5858);
+          height: 45px;
+          width: 150px;
+          padding: 10px 20px;
+          margin: auto;
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          font-size: 20px;
+          text-align: center;
+          white-space: nowrap;
+          cursor: pointer;
+          opacity: 0;
+          visibility: hidden;
+        }
+        .open.active {
+          opacity: 1;
+          visibility: visible;
+        }
+        .open:hover {
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        .form-heading {
+          padding: 20px 0;
+          text-align: center;
+        }
+        .form-heading h3 {
+          font-size: 24px;
+          padding-bottom: 10px;
+        }
+        .form-heading span {
+          font-size: 18px;
+        }
+
+    </style>
+</head>
+<body>
+<img src="/themes/pkurg-pkurg-industry/assets/img/common/no-internet.png" alt="Error">
+<div class="wrap">
+<div class="modal">
+<div class="form">
+<div class="form-heading">
+<h3>
+Selangkah lagi kamu bisa mengakses laporan keuangan ammana
+</h3>
+<span>Silahkan isi biodata dan tujuan anda untuk dapat mengakses halaman ini</span>
+</div>
+<form data-request="reportForm::onFormSubmit" class="report-form" data-request-validate data-request-flash>
+<input name="_token" type="hidden" value="Tb5MCXeiDqcd4ErvJwJYnYHuZ8UdvYDvfm8NHNBJ">
+<label for="name" required="required">Nama Lengkap</label>
+<input id="name" name="name" type="text" class="input-form" required />
+<label for="email" required="required">Email</label>
+<input id="email" name="email" type="email" class="input-form" required />
+<label for="phone" required="required">Telpon</label>
+<input class="input-form" type="tel" id="phone" name="phone" placeholder="+6281234567890" pattern="+62[0-9]" required />
+<label for="purpose" required="required">Tujuan</label>
+<select class="input-form" id="purpose" name="purpose" required>
+<option value="Ingin menjadi mitra corporate lender">Ingin menjadi mitra corporate lender</option>
+<option value="Ingin menjadi user lender perseorangan">Ingin menjadi user lender perseorangan</option>
+<option value="Saya regulator">Saya regulator</option>
+<option value="Saya dr praktisi/ peneliti/ akademis/ asosiasi">Saya dr praktisi/ peneliti/ akademis/ asosiasi</option>
+<option value="Saya fintek lainnya">Saya fintek lainnya</option>
+<option value="Saya ingin meliput dari media">Saya ingin meliput dari media</option>
+<option value="Umum">Umum</option>
+</select>
+<button id="simpleReportSubmitButton" type="submit" class="send">Kirim</button>
+</form>
+</div>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+ <script>
+            function FormValidate(event) {
+                var $form = $(this);
+
+                if ($form.find('.required').filter(function(){ return this.value === '' }).length > 0) {
+                    event.preventDefault();
+                    alert("Data tidak boleh kosong.");
+                    return false;
+                }
+                else {
+                  $('.wrap').addClass('hidden');
+                  $('.open').addClass('active');
+                }
+            }
+
+            $(document).ready(function () {
+                $('form').on('submit', FormValidate);
+                
+                $('.report-form').on('ajaxSuccess', function(event, message){
+                    
+                    <!-- do something -->
+
+                });
+            });        
+    </script>
+<script src="/modules/system/assets/js/framework.combined-min.js"></script>
+<link rel="stylesheet" property="stylesheet" href="/modules/system/assets/css/framework.extras-min.css">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"rayId":"69071e488bd60649","version":"2021.8.1","si":10}'></script>
+</body>
+</html>

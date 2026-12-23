@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="shortcut icon" type="image/png" href="https://lahansikam.co.id/assets/frontend/images/favicon.png">
+    <title>Lahan Sikam Gelar Kick Off Meeting Untuk Mengawali Langkah Optimis Di Tahun 2025 - Lahansikam.co.id</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+	<meta property="og:type" content="article" />
+    	<meta property="og:site_name" content="Lahan Sikam" />
+    	<meta property="og:title" content="Lahan Sikam Gelar Kick Off Meeting Untuk Mengawali Langkah Optimis Di Tahun 2025" />
+    	<meta property="og:image" content="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/679da9534ed79.jpg" />
+    	<meta property="og:description" content="Lahan Sikam Gelar Kick Off Meeting untuk Mengawali Langkah Optimis di Tahun 2025" />
+    	<meta property="og:url" content="https://lahansikam.co.id/blog/read/1738385414/lahan-sikam-gelar-kick-off-meeting-untuk-mengawali-langkah-optimis-di-tahun-2025" />
+    	
+    	<meta property="og:image:type" content="image/jpeg" />
+    	<meta property="og:image:width" content="650" />
+    	<meta property="og:image:height" content="366" />
+		
+		<meta name="robots" content="index, follow" />
+		<meta name="googlebot-news" content="index, follow" />
+		<meta name="googlebot" content="index, follow" />
+        <meta name="articleid" content="7181610"  />
+        <meta name="articletype" content="singlepage"  />
+        <meta name="articlehoax" content="default"  />
+        <meta name="createdate" content="2025-02-01 04:50:14"  />
+        <meta name="publishdate" content="2025-02-10 05:01:27"  />
+        <meta name="contenttype" content="singlepagenews"  />
+        <meta name="platform" content="desktop"  />
+		
+		<meta name="keywords" content="Lahan Sikam Gelar Kick Off Meeting untuk Mengawali Langkah Optimis di Tahun 2025">
+		
+   
+    <link href="https://lahansikam.co.id/assets/frontend/css/themify-icons.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/flaticon.css" rel="stylesheet">
+	<link href="https://lahansikam.co.id/assets/frontend/css/font-awesome-pro.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://lahansikam.co.id/assets/frontend/font-awesome/6.4.2/css/all.min.css">
+	<link href="https://lahansikam.co.id/assets/frontend/fonts/uicons/css/uicons-solid-rounded.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/animate.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.carousel.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick-theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/swiper.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.transitions.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/jquery.fancybox.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/odometer-theme-default.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/component.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/typography.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/aos.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/sass/style.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/master.css" rel="stylesheet">
+	
+    <link href="https://lahansikam.co.id/assets/frontend/css/responsive.css" rel="stylesheet">
+	
+	<script src="https://lahansikam.co.id/assets/frontend/js/jquery.min.js"></script>
+	<script src="https://lahansikam.co.id/assets/dashboard/js/vendor/notifications/sweet_alert.min.js"></script>
+	<script>
+		var BaseUrl = "https://lahansikam.co.id";
+		//var ServUrl = "";
+		let ServUrl = 'https://dev.lahansikam.co.id';
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+                vars[key] = value.replace(/\+/g, ' ').replace(/\#/g, ' ');
+            });
+            return vars;
+        }
+	</script>
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-133161435-1" type="text/javascript"></script>
+	<script type="text/javascript">
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-133161435-1');
+	</script>
+	<script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=65b9babb2bb34700194aa469&product=sticky-share-buttons&source=platform" async="async"></script>
+	<meta name="csrf-token" content="5YE4sXK2g87zgIrDqpbjRnsQAHewUGzftco1iEOT">
+	<script type="text/javascript">
+		var Tawk_API = Tawk_API || {},
+			Tawk_LoadStart = new Date();
+		(function() {
+			var s1 = document.createElement("script"),
+				s0 = document.getElementsByTagName("script")[0];
+			s1.async = true;
+			s1.src = 'https://embed.tawk.to/5f574d30f0e7167d000e563d/default';
+			s1.charset = 'UTF-8';
+			s1.setAttribute('crossorigin', '*');
+			s0.parentNode.insertBefore(s1, s0);
+		})();
+	</script>
+</head>
+
+<body>
+
+    <!-- start page-wrapper -->
+    <div class="page-wrapper">
+        <!-- start preloader -->
+
+<!-- Start header -->
+        <header id="header" class="wpo-site-header">
+            <div class="topbar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-10 col-md-10 col-sm-12 col-12">
+                             <div class="contact-intro mb-2">
+                                <ul>
+                                    <li class="update d-none d-sm-block"><span><i class="fi flaticon-megaphone"></i> Pengumuman</span></li>
+                                    <li>Waspada penipuan yang mengatasnamakan Lahansikam! Kami tidak memiliki Aplikasi untuk Peminjam dan Pendanaan !</li>
+                                </ul>
+                            </div> 
+                        </div>
+                        <div class="col col-lg-2 col-md-2 col-sm-12 col-12">
+                            <div class="contact-info fw-bold">
+                                <ul id="tkb_all">
+                                    <li><h5><a href="#">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">98.07%</span></h5></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- end topbar -->
+            <nav class="navigation navbar navbar-expand-lg navbar-light mb-2 shadow-sm bg-body rounded">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-3 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="https://lahansikam.co.id"><img style="max-width:300px; max-height:65px" src="https://lahansikam.co.id/assets/images/web/1704870620logo.jpg" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+									<li><a class="" href="https://lahansikam.co.id">Beranda</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pendanaan">Pendanaan</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pinjaman">Pinjaman</a></li>
+									<li><a class="active" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+									<li><a class="" href="https://lahansikam.co.id/karir">Karir</a></li>	
+									<li class="menu-item-has-children">
+										<a class="" href="#">Tentang Kami</a>
+										<ul class="sub-menu">
+                                            <li><a href="https://lahansikam.co.id/about">Manajemen</a></li>
+                                            <li><a href="https://lahansikam.co.id/sejarah">Sejarah Berdiri</a></li>
+                                            
+                                        </ul>
+									</li>                                   
+                                </ul>
+                            </div><!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-2 d-none d-sm-block">
+                            <div class="header-right">
+                                
+								<div class="btn-group">
+								  <a type="button" class="btn consulting9 text-light fw-bold px-5"id="dropdownMenuClickable" data-bs-toggle="dropdown" aria-expanded="false">
+									Masuk
+								  </a>
+									<ul class="dropdown-menu px-2" style="width: 180px" aria-labelledby="dropdownMenuClickable">
+										<li><h6 class="dropdown-header mb-2 font-12 text-success text-uppercase">Pilih masuk sebagai</h6></li>
+									  <li><a class="btn btn-outline-secondary text-dark font-13 weight-600 px-1 col-12 py-2" href="https://pendana.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pendanaan</a></li>
+									   <li><hr class="dropdown-divider mb-2"></li>
+									  <li class="mb-1"><a class="btn btn-outline-secondary text-dark font-13 weight-600  col-12 py-2" href="https://relasi.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pinjaman</a></li>
+									</ul>
+								</div>
+                                    
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav>
+        </header>
+        <!-- end of header --> 
+ 
+	
+		
+    
+        <!-- start wpo-blog-single-section -->
+        <section class="wpo-blog-single-section wpo-blog-single-left-sidebar-section section-padding">
+            <div class="container">
+                <div class="row">
+				<div class="col col-lg-12">
+						<nav class="margin-b30" style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='currentColor'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+						  <ol class="breadcrumb font-ks font-14">
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id">Beranda</a></li>
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+							
+							<li class="breadcrumb-item active" aria-current="page"><a class="active" href="#">Lahan Sikam Gelar Kick Off Meeting untuk Mengawali Langkah Optimis di Tahun 2025</a></li>
+						  </ol>
+						</nav> 
+					</div>
+                    <div class="col col-lg-8 col-12 order-lg-2">
+                        <div class="wpo-blog-content">
+                            <div class="post format-standard-image">
+                                <div class="entry-media">
+                                    <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/679da9534ed79.jpg" alt>
+                                </div>
+                                <div class="entry-meta">
+                                    <ul>
+                                        <li><i class="fi flaticon-user"></i> By <a href="#">Dwi Adi Ningsih</a> </li>
+                                        <li><i class="fi flaticon-calendar"></i> Jumat, 31 Januari 2025</li>
+                                        <li><i class="fi flaticon-magnifiying-glass"></i> 46x dibaca</li>
+                                    </ul>
+                                </div>
+                                <h2>Lahan Sikam Gelar Kick Off Meeting untuk Mengawali Langkah Optimis di Tahun 2025</h2>
+									<p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Pada Kamis, 23 Januari 2025 Lahan Sikam menggelar Kick Off Meeting yang menjadi momen penting untuk mengawali tahun 2025 dengan semangat yang baru. Dalam pertemuan ini, Kami membahas langkah-langkah strategis guna memperluas dampak positif bagi UMKM dan petani di Indonesia. Dengan optimisme, Lahan Sikam berkomitmen untuk terus mendukung pertumbuhan ekonomi berbasis inklusivitas dan keberlanjutan.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sebagai platform pendanaan yang telah aktif sejak 2018, Lahan Sikam memahami tantangan yang dihadapi oleh UMKM dan petani dalam mengakses pembiayaan yang legal dan terpercaya. Oleh karena itu, dalam Kick Off Meeting ini, fokus utama adalah meningkatkan layanan, memperkuat ekosistem pendanaan, serta menghadirkan inovasi yang lebih efektif dalam membantu pelaku usaha mengembangkan bisnis mereka.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Kick Off Meeting Lahan Sikam 2025 ini juga menjadi ajang bagi tim untuk memaparkan rencana dan strategi mereka dalam mendukung visi perusahaan. Setiap tim berbagi </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">insight </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">mengenai target yang ingin dicapai, tantangan yang mungkin dihadapi, serta solusi inovatif yang akan diterapkan. Dengan pendekatan ini, diharapkan semua bagian dapat bergerak selaras dan memberikan kontribusi maksimal untuk mencapai tujuan bersama.&nbsp;</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/679da7272057f.jpg" style="width: 1404px;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br></span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Direktur Utama Lahan Sikam, Ade Sumaryadi, dengan penuh keyakinan menegaskan dukungan dan apresiasinya yang tak terbatas kepada #TimLahanSikam yang sudah mendukung visi dan misi perusahaan secara menyeluruh. Beliau percaya bahwa setiap usaha, dedikasi, dan kreativitas yang telah ditanamkan sejak awal berdirinya Lahan Sikam adalah fondasi kuat untuk mewujudkan mimpi-mimpi besar bersama yang dulu pernah ada di angan-angan. Dengan semangat kebersamaan tanpa henti, beliau mengajak seluruh tim untuk terus melangkah maju, menghadapi tantangan dengan keberanian, dan menciptakan dampak yang lebih besar bagi UMKM dan petani di Indonesia khususnya di wilayah Sumatera.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Salah satu hal yang ditekankan dalam pertemuan ini adalah kolaborasi. Lahan Sikam percaya bahwa dengan bekerja sama, baik dengan mitra strategis maupun komunitas UMKM dan petani, dampak yang dihasilkan bisa lebih luas. Selain itu, pertemuan ini juga menjadi ajang refleksi untuk melihat capaian sebelumnya serta menentukan langkah-langkah konkret untuk kedepan.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Melalui Kick Off Meeting 2025 ini, Lahan Sikam siap menghadapi tantangan dan menjadikan tahun ini sebagai momentum pertumbuhan yang lebih besar. Lahan Sikam juga mengajak untuk bersama-sama mewujudkan ekonomi yang lebih kuat dan berkelanjutan untuk UMKM dan petani di Indonesia.</span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Ikuti cerita dan keseruan lainnya di balik #TimLahanSikam dengan mengikuti update terbaru di akun instagram @lahansikamhub.</span></p><p><span id="docs-internal-guid-bb89fc42-7fff-ba7e-d641-24ff09769545"></span></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:12pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">#LahanSikam #KickOffMeeting #LebihBaikDisini #BersamaUntukUMKM</span></p>
+                                
+                            </div>
+
+                            <div class="tag-share clearfix">
+                                <div class="tag">
+                                    
+                                    <ul>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Umum">Umum</a></li>
+									                                    </ul>
+                                </div>
+                            </div> <!-- end tag-share -->
+                            
+
+                            <div class="author-box">
+                                <div class="author-avatar">
+                                    <a href="#" target="_blank"><img style="max-width: 56px" src="https://lahansikam.co.id/assets/images/users"
+                                            alt></a>
+                                </div>
+                                <div class="author-content">
+                                    <a href="#" class="author-name" style="margin-bottom: 0px;">Author: Dwi Adi Ningsih</a>
+                                    <p class="font-14">part of lahansikam.co.id</p>
+                                    
+                                </div>
+                            </div> <!-- end author-box -->
+
+                           
+
+                            <div class="">
+                                <div class="comments-section">
+                                <div id="disqus_thread"></div>
+								</div> <!-- end comments-section -->
+
+                                
+                            </div> <!-- end comments-area -->
+                        </div>
+                    </div>
+                    <div class="col col-lg-4 col-12 order-lg-1">
+                      <div class="blog-sidebar">
+                            
+                            <div class="widget search-widget">
+                                <form>
+                                    <div>
+                                        <input name="keyword" type="text" class="form-control" value="" placeholder="Pencarian..">
+                                        <button type="submit"><i class="ti-search"></i></button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="widget category-widget">
+                                <h3>Kategori</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?category=ekonomi">Ekonomi<span> ( 1 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=keuangan">Keuangan<span> ( 7 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Tips Usaha<span> ( 8 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Umum<span> ( 5 ) </span></a></li>
+                                                                    </ul>
+                            </div>
+                            <div class="widget recent-post-widget">
+                                <h3>Popular Posts</h3>
+                                <div class="posts">
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/665937ad70fdd.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">8 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1717125805/kenali-deflasi-dan-inflasi-apa-itu">Kenali Deflasi dan Inflasi: Apa..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/66ea334db77bb.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">4 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1726624767/cara-mengurus-izin-usaha-secara-online-untuk-umkm-indonesia">Cara Mengurus Izin Usaha secara..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/a00e00fd-a657-11ee-9c11-985fd348d6f9/65c30b2382f31.png" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">1 tahun yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1706589652/cara-umkm-bersaing-dengan-produk-impor">Cara UMKM Bersaing dengan Produk..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/a00e00fd-a657-11ee-9c11-985fd348d6f9/65c30b2375933.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">1 tahun yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1705929598/4-cara-tetap-semangat-berbisnis-untuk-pelaku-umkm">4 Cara Tetap Semangat Berbisnis..</a></h4>
+                                        </div>
+                                    </div>
+									                                </div>
+                            </div>
+                            
+                            <div class="widget tag-widget">
+                                <h3>Tags</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?tag=bisnis">Bisnis</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=ekonomi">Ekonomi</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=">Umum</a></li>
+                                                                    </ul>
+                            </div>
+                            <!-- <div class="wpo-contact-widget widget">
+                                <h2>How We Can <br> Help You!</h2>
+                                <p>labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo
+                                    viverra maecenas accumsan lacus vel facilisis. </p>
+                                <a href="https://lahansikam.co.id/contact">Contact Us</a>
+                            </div> -->
+                        </div>
+                    					</div>
+                </div>
+            </div> <!-- end container -->
+        </section>
+        <!-- end wpo-blog-single-section -->
+	<script>
+	 (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://lahan-sikam.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+	</script>
+	<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		
+
+<!-- start of wpo-site-footer-section -->
+        <footer class="wpo-site-footer">
+            <div class="wpo-upper-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="logo widget-title">
+                                     <h3>Layanan Pengaduan</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> 157 (OJK)</a></li>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> +62 721-5617 243</a></li>
+                                    <li><a href="telp:"><i class="fi-sr-circle-phone"></i> +62 811 720 2500 </a></li>
+                                    <li><a href="mail:"><i class="fi fi-sr-envelope"></i> info@lahansikam.co.id</a></li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="widget-title">
+                                    <h3>Link Terkait</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://lahansikam.co.id/informasi/kebijakan-privasi">Kebijakan Privasi</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/keterbukaan_informasi">Tata Cara Mendanai</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/publikasi/laporan-keuangan">Laporan Keuangan </a></li>
+                                    <li><a href="https://lahansikam.co.id/karir">Karir</a></li>
+                                    <!-- <li><a href="https://lahansikam.co.id/faq">FAQ</a></li> -->
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                            <div class="widget tag-widget">
+                                <div class="widget-title">
+                                    <h3>Head Office </h3>
+									 
+                                </div>
+                                <ul>
+                                    <li><a href="#">Jl. Ratu Dibalau No. 152 A, Tanjung Senang, Bandar Lampung, 35136</a></li>
+                                    <!-- <li><a href="#">Jam Layanan : Senin - Jumat (09.00-17.00 wib)</a></li> -->
+									<li><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.335966310422!2d105.27298067498376!3d-5.365617794613178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40c4d2db997273%3A0x36f1f2892e0548c4!2sPT.%20Lampung%20Berkah%20Finansial%20Teknologi%20Tbk!5e0!3m2!1sid!2sid!4v1710695106876!5m2!1sid!2sid" width="100%" height="120" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></li>
+                                   
+                                    
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col col-lg-2 col-md-6 col-sm-12 col-12">
+                            <div class="widget social-widget">
+                                <div class="widget-title">
+                                    <h3>Social Media</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="4"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/1.png" alt=""></i> Facebook</a>
+                                    </li>
+                                    <li><a href=""><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/2.png" alt=""></i> Twitter</a>
+                                    </li>
+                                    <li><a href="3"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/3.png" alt=""></i> Instagram</a>
+                                    </li>
+                                    <li><a href="1"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/4.png" alt=""></i> Youtube</a>
+                                    </li> 
+									<li><a href="2"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/5.png" alt=""></i> LinkedIn</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- end container -->
+            </div>
+            <div class="wpo-lower-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-xs-12">
+                            <p class="copyright"> Copyright © 2023 PT. Lampung Berkah Finansial Teknologi. All Rights Reserved. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end of wpo-site-footer-section -->
+    </div>
+    <!-- end of page-wrapper -->
+	
+	
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/bootstrap.bundle.min.js"></script>
+    
+	<script src="https://lahansikam.co.id/assets/frontend/js/fontawesome.js"></script>
+	<script src="https://lahansikam.co.id/assets/frontend/aos%402.3.1/dist/aos.js"></script>
+    <!-- Plugins for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/modernizr.custom.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/jquery-plugin-collection.js"></script>
+    <!-- Custom script for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/script.js"></script>
+	<script>
+	
+	
+	$(window).on('load', function(event) {
+       setTimeout(function () {
+            $("#pre-load").fadeToggle();
+          }, 500);    
+          loadStatisticTkb();
+      //  aos
+      AOS.init();
+
+    });
+		
+	function loadStatisticTkb(){	
+	$.ajax({
+			data: {},
+			url: ServUrl+"/api_frontend/tkb",
+			crossDomain: true,
+			method: 'GET',
+			complete: function(response){ 				
+				if(response.status == 200){
+					var item = response.responseJSON.data;
+					$('.tkb_90').html(item.tkb90);
+					var html ='';
+					html	+='<b>TKB60 : '+item.tkb60+'<br>';
+					html	+='TKB30 : '+item.tkb30+'<br>';
+					html	+='TKB0 &nbsp;&nbsp;: '+item.tkb0+'</b>';
+					
+					$('#tkb_all').html('<li><h5><a href="#" data-bs-html="true" data-bs-toggle="popover" data-bs-container="body" data-bs-trigger="focus" title="TKB Lahan Sikam" data-bs-content="'+html+'">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">'+item.tkb90+'</span></h5></li>')
+					var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+					var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+					  return new bootstrap.Popover(popoverTriggerEl, { html : true })
+					})
+
+				}	
+			},
+			dataType:'json'
+		})
+		
+	};
+	
+	// testimonial
+		$('.testimonial10-owlcarousel').owlCarousel({
+		  loop:true,
+		  margin:30,
+		  nav:true,
+		  dots:false,
+		  navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+		  items: 10,
+		  smartSpeed:1300,
+		  responsiveClass:true,
+		  responsive:{
+			  0:{
+				  items:1,
+				  nav:true,
+			   
+				  
+			  },
+			  600:{
+				  items:2,
+			  },
+			  1000:{
+				  items:3,
+			  }
+		  }
+		});
+		
+		if ($(".partners-slider").length) {
+        $(".partners-slider").owlCarousel({
+            autoplay: true,
+            smartSpeed: 300,
+            margin: 30,
+            loop: true,
+			nav:false,
+			navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+            autoplayHoverPause: true,
+            dots: false,
+            responsive: {
+                0: {
+                    items: 1,
+					nav:false,
+                },
+
+                550: {
+                    items: 3
+                },
+
+                992: {
+                    items: 4
+                },
+
+                1200: {
+                    items: 5
+                }
+            }
+        });
+    }
+	</script>
+</body>
+
+
+</html>
+
+
+ 

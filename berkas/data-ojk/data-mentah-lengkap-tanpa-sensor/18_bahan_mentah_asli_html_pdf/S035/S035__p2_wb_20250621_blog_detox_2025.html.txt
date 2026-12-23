@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="shortcut icon" type="image/png" href="https://lahansikam.co.id/assets/frontend/images/favicon.png">
+    <title>Stop Kebiasaan Boncos Lakukan Financial Detox Sekarang - Lahansikam.co.id</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+	<meta property="og:type" content="article" />
+    	<meta property="og:site_name" content="Lahan Sikam" />
+    	<meta property="og:title" content="Stop Kebiasaan Boncos Lakukan Financial Detox Sekarang" />
+    	<meta property="og:image" content="https://lahansikam.co.id/storage/photos/187fca36-a495-4150-862d-b33730e62bd8/681226459b21c.png" />
+    	<meta property="og:description" content=" Website Resmi Lahan Sikam" />
+    	<meta property="og:url" content="https://lahansikam.co.id/blog/read/1746019943/stop-kebiasaan-boncos-lakukan-financial-detox-sekarang" />
+    	
+    	<meta property="og:image:type" content="image/jpeg" />
+    	<meta property="og:image:width" content="650" />
+    	<meta property="og:image:height" content="366" />
+		
+		<meta name="robots" content="index, follow" />
+		<meta name="googlebot-news" content="index, follow" />
+		<meta name="googlebot" content="index, follow" />
+        <meta name="articleid" content="7181610"  />
+        <meta name="articletype" content="singlepage"  />
+        <meta name="articlehoax" content="default"  />
+        <meta name="createdate" content="2025-04-30 13:32:23"  />
+        <meta name="publishdate" content="2025-06-21 20:39:40"  />
+        <meta name="contenttype" content="singlepagenews"  />
+        <meta name="platform" content="desktop"  />
+		
+		<meta name="keywords" content="Keuangan, Financial Detox, Finansial Freedom">
+		
+   
+    <link href="https://lahansikam.co.id/assets/frontend/css/themify-icons.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/flaticon.css" rel="stylesheet">
+	<link href="https://lahansikam.co.id/assets/frontend/css/font-awesome-pro.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://lahansikam.co.id/assets/frontend/font-awesome/6.4.2/css/all.min.css">
+	<link href="https://lahansikam.co.id/assets/frontend/fonts/uicons/css/uicons-solid-rounded.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/animate.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.carousel.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick-theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/swiper.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.transitions.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/jquery.fancybox.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/odometer-theme-default.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/component.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/typography.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/aos.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/sass/style.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/master.css" rel="stylesheet">
+	
+    <link href="https://lahansikam.co.id/assets/frontend/css/responsive.css" rel="stylesheet">
+	
+	<script src="https://lahansikam.co.id/assets/frontend/js/jquery.min.js"></script>
+	<script src="https://lahansikam.co.id/assets/dashboard/js/vendor/notifications/sweet_alert.min.js"></script>
+	<script>
+		var BaseUrl = "https://lahansikam.co.id";
+		//var ServUrl = "";
+		let ServUrl = 'https://dev.lahansikam.co.id';
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+                vars[key] = value.replace(/\+/g, ' ').replace(/\#/g, ' ');
+            });
+            return vars;
+        }
+	</script>
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-133161435-1" type="text/javascript"></script>
+	<script type="text/javascript">
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-133161435-1');
+	</script>
+	<script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=65b9babb2bb34700194aa469&product=sticky-share-buttons&source=platform" async="async"></script>
+	<meta name="csrf-token" content="k15Vpel4XyDay5SwvCrUKJRIV2JovXPgL2TdN9Ry">
+	<script type="text/javascript">
+		var Tawk_API = Tawk_API || {},
+			Tawk_LoadStart = new Date();
+		(function() {
+			var s1 = document.createElement("script"),
+				s0 = document.getElementsByTagName("script")[0];
+			s1.async = true;
+			s1.src = 'https://embed.tawk.to/5f574d30f0e7167d000e563d/default';
+			s1.charset = 'UTF-8';
+			s1.setAttribute('crossorigin', '*');
+			s0.parentNode.insertBefore(s1, s0);
+		})();
+	</script>
+	 <style type="text/css">
+        body{margin-top:20px;}
+.timeline-steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.timeline-steps .timeline-step {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin: 1rem
+}
+
+@media (min-width:768px) {
+    .timeline-steps .timeline-step:not(:last-child):after {
+        content: "";
+        display: block;
+        border-top: .25rem dotted #007f30;
+        width: 3.46rem;
+        position: absolute;
+        left: 7.5rem;
+        top: .3125rem
+    }
+    .timeline-steps .timeline-step:not(:first-child):before {
+        content: "";
+        display: block;
+        border-top: .25rem dotted #007f30;
+        width: 3.8125rem;
+        position: absolute;
+        right: 7.5rem;
+        top: .3125rem
+    }
+}
+
+.timeline-steps .timeline-content {
+    width: 10rem;
+    text-align: center
+}
+
+.timeline-steps .timeline-content .inner-circle {
+    border-radius: 1.5rem;
+    height: 1rem;
+    width: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00cc4e
+}
+
+.timeline-steps .timeline-content .inner-circle:before {
+    content: "";
+    background-color: #007f30;
+    display: inline-block;
+    height: 3rem;
+    width: 3rem;
+    min-width: 3rem;
+    border-radius: 6.25rem;
+    opacity: .5
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- start page-wrapper -->
+    <div class="page-wrapper">
+        <!-- start preloader -->
+
+<!-- Start header -->
+        <header id="header" class="wpo-site-header">
+            <div class="topbar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-10 col-md-10 col-sm-12 col-12">
+                             <div class="contact-intro mb-2">
+                                <ul>
+                                    <li class="update d-none d-sm-block"><span><i class="fi flaticon-megaphone"></i> Pengumuman</span></li>
+                                    <li>Waspada penipuan yang mengatasnamakan Lahansikam! Kami tidak memiliki Aplikasi untuk Peminjam dan Pendanaan !</li>
+                                </ul>
+                            </div> 
+                        </div>
+                        <div class="col col-lg-2 col-md-2 col-sm-12 col-12">
+                            <div class="contact-info fw-bold">
+                                <ul id="tkb_all">
+                                    <li><h5><a href="#">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">98.07%</span></h5></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- end topbar -->
+            <nav class="navigation navbar navbar-expand-lg navbar-light mb-2 shadow-sm bg-body rounded">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-3 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="https://lahansikam.co.id"><img style="max-width:300px; max-height:65px" src="https://lahansikam.co.id/assets/images/web/1704870620logo.jpg" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+									<li><a class="" href="https://lahansikam.co.id">Beranda</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pendanaan">Pendanaan</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pinjaman">Pinjaman</a></li>
+									<li><a class="active" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+									<li><a class="" href="https://lahansikam.co.id/karir">Karir</a></li>	
+									<li class="menu-item-has-children">
+										<a class="" href="#">Tentang Kami</a>
+										<ul class="sub-menu">
+                                            <li><a href="https://lahansikam.co.id/about">Manajemen</a></li>
+                                            <li><a href="https://lahansikam.co.id/sejarah">Sejarah Berdiri</a></li>
+                                            
+                                        </ul>
+									</li>                                   
+                                </ul>
+                            </div><!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-2 d-none d-sm-block">
+                            <div class="header-right">
+                                
+								<div class="btn-group">
+								  <a type="button" class="btn consulting9 text-light fw-bold px-5"id="dropdownMenuClickable" data-bs-toggle="dropdown" aria-expanded="false">
+									Masuk
+								  </a>
+									<ul class="dropdown-menu px-2" style="width: 180px" aria-labelledby="dropdownMenuClickable">
+										<li><h6 class="dropdown-header mb-2 font-12 text-success text-uppercase">Pilih masuk sebagai</h6></li>
+									  <li><a class="btn btn-outline-secondary text-dark font-13 weight-600 px-1 col-12 py-2" href="https://pendana.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pendanaan</a></li>
+									   <li><hr class="dropdown-divider mb-2"></li>
+									  <li class="mb-1"><a class="btn btn-outline-secondary text-dark font-13 weight-600  col-12 py-2" href="https://relasi.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pinjaman</a></li>
+									</ul>
+								</div>
+                                    
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav>
+        </header>
+        <!-- end of header --> 
+ 
+	
+		
+    
+        <!-- start wpo-blog-single-section -->
+        <section class="wpo-blog-single-section wpo-blog-single-left-sidebar-section section-padding">
+            <div class="container">
+                <div class="row">
+				<div class="col col-lg-12">
+						<nav class="margin-b30" style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='currentColor'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+						  <ol class="breadcrumb font-ks font-14">
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id">Beranda</a></li>
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+							
+							<li class="breadcrumb-item active" aria-current="page"><a class="active" href="#">Stop Kebiasaan Boncos! Lakukan Financial Detox Sekarang!</a></li>
+						  </ol>
+						</nav> 
+					</div>
+                    <div class="col col-lg-8 col-12 order-lg-2">
+                        <div class="wpo-blog-content">
+                            <div class="post format-standard-image">
+                                <div class="entry-media">
+                                    <img src="https://lahansikam.co.id/storage/photos/187fca36-a495-4150-862d-b33730e62bd8/681226459b21c.png" alt>
+                                </div>
+                                <div class="entry-meta">
+                                    <ul>
+                                        <li><i class="fi flaticon-user"></i> By <a href="#">Indah Anjar Dwi Pratiwi</a> </li>
+                                        <li><i class="fi flaticon-calendar"></i> Rabu, 30 April 2025</li>
+                                        <li><i class="fi flaticon-magnifiying-glass"></i> 196x dibaca</li>
+                                    </ul>
+                                </div>
+                                <h2>Stop Kebiasaan Boncos! Lakukan Financial Detox Sekarang!</h2>
+									<p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#414042;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Dalam kehidupan modern yang serba konsumtif, kita seringkali tanpa sadar mengembangkan kebiasaan-kebiasaan finansial yang kurang sehat. Layaknya tubuh yang perlu detoksifikasi dari asupan yang kurang baik, keuangan kita pun memerlukan pembersihan dari kebiasaan-kebiasaan buruk yang dapat menghambat tercapainya stabilitas dan kebebasan finansial. I</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">stilah detoksifikasi atau penetralan diri dari racun juga ada dalam istilah keuangan. Dikenalkan oleh Jason R. Labrum dalam bukunya yang berjudul </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Financial Detox</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> : </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">How To Steer Clear of Toxic Advice, Achieve Financial Independence, and Manage Your Wealth For Maximum Impact. </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Financial Detox", Adapun tujuan Finansial Detox adalah agar kamu memiliki kestabilan uang yang lebih baik dan terbebas dari kebiasaan-kebiasaan negatif terkait uang. Ini bukan sekadar tren sesaat, melainkan sebuah perjalanan menuju pengelolaan keuangan yang lebih sadar, terencana, dan berkelanjutan.</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><b style="font-weight:normal;" id="docs-internal-guid-3057269c-7fff-59f1-fee0-ac2e2f6029e6"><br></b></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sebelum melakukan detoksifikasi, langkah pertama yang harus dilakukan ialah identifikasi racun (masalah) keuanganmu. Berikut beberapa kebiasaan yang umum ditemui:</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Pembelian impulsif</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Berlangganan yang kurang memiliki manfaat</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tidak memiliki anggaran keuangan</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Ketergantungan pada kartu kredit</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Menunda investasi</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Gaya hidup konsumtif</span></p></li><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tidak mempersiapkan dana darurat</span></p></li></ol><p dir="ltr" style="line-height:1.38;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><b style="font-weight:normal;"><br></b></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Setelah mengetahui masalah yang sering muncul, sekarang kamu bisa melakukan detoksifikasi. Berikut cara yang bisa kamu lakukan:</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mencatat dan menganalisis pengeluaran selama periode tertentu.</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Kamu bisa melakukan pencatatan dan analisis keuangan selama 1 bulan atau 3 bulan sekali. Dengan begitu kamu dapat mengetahui kemana saja pengeluaran sering terpakai.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="2"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Menyusun anggaran yang realistis</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Alokasikan penghasilan bulanan pada beberapa kategori diantaranya kebutuhan pokok, transportasi, hiburan, tabungan, investasi. Kamu bisa menggunakan berbagai macam metode anggaran, seperti metode 50,30,20 atau metode lainnya.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="3"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Berhenti langganan aplikasi yang tidak bermanfaat</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mungkin kamu tidak sadar ada beberapa aplikasi langgananmu yang sering tidak terpakai atau kurang bermanfaat. Cobalah untuk meninjau kembali semua aplikasi yang kamu miliki dan lakukanlah pembatalan berlangganan jika memang tidak diperlukan.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="4"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mengelola keuangan dengan bijak</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Jika kamu memiliki hutang buatlah daftar semua hutangmu, termasuk jumlah pokok, tingkat bunga, dan tanggal jatuh tempo. Prioritaskan pelunasan utang dengan bunga tertinggi terlebih dahulu atau utang terkecil terlebih dahulu.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="5"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Atur otomatisasi tabungan setiap bulan</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Atur transfer otomatis dari rekening gaji atau rekening utama ke rekening tabungan dan investasi secara rutin setiap bulan. Ini memastikan "membayar diri sendiri" terlebih dahulu dan membangun kebiasaan menabung yang konsisten.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="6"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Penerapan Aturan "Tunggu Dulu"</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sebelum melakukan pembelian yang tidak mendesak, berikan dirimu waktu jeda (misalnya, 24-72 jam) untuk mempertimbangkan kembali apakah kamu benar-benar membutuhkan barang tersebut atau hanya keinginan sesaat.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="7"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Menghindari Pemicu Pembelian Impulsif&nbsp;</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Identifikasi situasi, tempat, atau emosi yang sering memicu keinginan untuk berbelanja tanpa rencana (misalnya, </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">scrolling</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> media sosial saat bosan, berada di pusat perbelanjaan saat sedang stres) dan cari cara untuk menghindarinya atau mengelola pemicu tersebut.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="8"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Menyiapkan dana darurat</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Targetkan untuk memiliki dana darurat yang cukup untuk menutupi 3-6 bulan (atau bahkan lebih) pengeluaran pokok. Simpan dana ini di rekening yang mudah diakses tetapi tidak mudah digunakan untuk pengeluaran sehari-hari.</span></p><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;" start="9"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Memperbanyak edukasi diri tentang keuangan</span></p></li></ol><p dir="ltr" style="line-height:1.7999999999999998;margin-left: 36pt;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tingkatkan pengetahuanmu tentang pengelolaan keuangan, investasi, dan perencanaan masa depan melalui buku, artikel, seminar, </span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">webinar</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">, atau konsultasi dengan ahli keuangan.</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><br></p><p dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#333333;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Financial Detox bukanlah solusi instan, melainkan sebuah perubahan gaya hidup keuangan yang berkelanjutan. Setelah berhasil melakukan "detoksifikasi", penting untuk membangun dan mempertahankan kebiasaan positif agar "racun" keuangan tidak kembali menggerogoti stabilitas finansial.&nbsp; Luangkan waktu secara rutin (misalnya, setiap bulan) untuk meninjau anggaran milikmu, membandingkan pengeluaran aktual dengan rencana, dan melakukan penyesuaian jika diperlukan karena perubahan pendapatan, pengeluaran, atau tujuan keuangan. Dengan mengenali "racun" keuangan, menerapkan langkah-langkah "detoksifikasi" yang praktis, dan membangun kebiasaan positif yang berkelanjutan, Kamu dapat membebaskan diri dari siklus kebiasaan buruk soal uang dan meraih masa depan finansial yang lebih cerah, stabil, dan sesuai dengan tujuan hidupmu. Ini adalah investasi terbaik untuk ketenangan pikiran dan kesejahteraan jangka panjangmu.</span></p>
+                                
+                            </div>
+
+                            <div class="tag-share clearfix">
+                                <div class="tag">
+                                    
+                                    <ul>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Bisnis">Bisnis</a></li>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Ekonomi">Ekonomi</a></li>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Umum">Umum</a></li>
+									                                    </ul>
+                                </div>
+                            </div> <!-- end tag-share -->
+                            
+
+                            <div class="author-box">
+                                <div class="author-avatar">
+                                    <a href="#" target="_blank"><img style="max-width: 56px" src="https://lahansikam.co.id/assets/images/users"
+                                            alt></a>
+                                </div>
+                                <div class="author-content">
+                                    <a href="#" class="author-name" style="margin-bottom: 0px;">Author: Indah Anjar Dwi Pratiwi</a>
+                                    <p class="font-14">part of lahansikam.co.id</p>
+                                    
+                                </div>
+                            </div> <!-- end author-box -->
+
+                           
+
+                            <div class="">
+                                <div class="comments-section">
+                                <div id="disqus_thread"></div>
+								</div> <!-- end comments-section -->
+
+                                
+                            </div> <!-- end comments-area -->
+                        </div>
+                    </div>
+                    <div class="col col-lg-4 col-12 order-lg-1">
+                      <div class="blog-sidebar">
+                            
+                            <div class="widget search-widget">
+                                <form>
+                                    <div>
+                                        <input name="keyword" type="text" class="form-control" value="" placeholder="Pencarian..">
+                                        <button type="submit"><i class="ti-search"></i></button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="widget category-widget">
+                                <h3>Kategori</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?category=ekonomi">Ekonomi<span> ( 1 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=keuangan">Keuangan<span> ( 9 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Tips Usaha<span> ( 11 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Umum<span> ( 10 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Publikasi<span></span></a></li>
+                                                                    </ul>
+                            </div>
+                            <div class="widget recent-post-widget">
+                                <h3>Popular Posts</h3>
+                                <div class="posts">
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/665937ad70fdd.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">1 tahun yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1717125805/kenali-deflasi-dan-inflasi-apa-itu">Kenali Deflasi dan Inflasi: Apa..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/66ea334db77bb.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">9 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1726624767/cara-mengurus-izin-usaha-secara-online-untuk-umkm-indonesia">Cara Mengurus Izin Usaha secara..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/a00e00fd-a657-11ee-9c11-985fd348d6f9/65c30b2382f31.png" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">1 tahun yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1706589652/cara-umkm-bersaing-dengan-produk-impor">Cara UMKM Bersaing dengan Produk..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/904ccaa6-160f-44a3-9ed4-df417a6ee534/66e3e09620cd7.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">9 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1726210269/pentingnya-perlindungan-konsumen-sektor-jasa-keuangan">Pentingnya! Perlindungan Konsumen Sektor Jasa..</a></h4>
+                                        </div>
+                                    </div>
+									                                </div>
+                            </div>
+                            
+                            <div class="widget tag-widget">
+                                <h3>Tags</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?tag=bisnis">Bisnis</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=ekonomi">Ekonomi</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=">Umum</a></li>
+                                                                    </ul>
+                            </div>
+                            <!-- <div class="wpo-contact-widget widget">
+                                <h2>How We Can <br> Help You!</h2>
+                                <p>labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo
+                                    viverra maecenas accumsan lacus vel facilisis. </p>
+                                <a href="https://lahansikam.co.id/contact">Contact Us</a>
+                            </div> -->
+                        </div>
+                    					</div>
+                </div>
+            </div> <!-- end container -->
+        </section>
+        <!-- end wpo-blog-single-section -->
+	<script>
+	 (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://lahan-sikam.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+	</script>
+	<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		
+
+<!-- start of wpo-site-footer-section -->
+        <footer class="wpo-site-footer">
+            <div class="wpo-upper-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="logo widget-title">
+                                     <h3>Layanan Pengaduan</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> 157 (OJK)</a></li>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> +62 721-5617 243</a></li>
+                                    <li><a href="telp:"><i class="fi-sr-circle-phone"></i> +62 811 720 2500 </a></li>
+                                    <li><a href="mail:"><i class="fi fi-sr-envelope"></i> info@lahansikam.co.id</a></li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="widget-title">
+                                    <h3>Link Terkait</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://lahansikam.co.id/informasi/kebijakan-privasi">Kebijakan Privasi</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/keterbukaan_informasi">Tata Cara Mendanai</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/publikasi/laporan-keuangan">Laporan Keuangan </a></li>
+                                    <li><a href="https://lahansikam.co.id/karir">Karir</a></li>
+                                    <!-- <li><a href="https://lahansikam.co.id/faq">FAQ</a></li> -->
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                            <div class="widget tag-widget">
+                                <div class="widget-title">
+                                    <h3>Head Office </h3>
+									 
+                                </div>
+                                <ul>
+                                    <li><a href="#">Jl. Ratu Dibalau No. 152 A, Tanjung Senang, Bandar Lampung, 35136</a></li>
+                                    <!-- <li><a href="#">Jam Layanan : Senin - Jumat (09.00-17.00 wib)</a></li> -->
+									<li><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.335966310422!2d105.27298067498376!3d-5.365617794613178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40c4d2db997273%3A0x36f1f2892e0548c4!2sPT.%20Lampung%20Berkah%20Finansial%20Teknologi%20Tbk!5e0!3m2!1sid!2sid!4v1710695106876!5m2!1sid!2sid" width="100%" height="120" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></li>
+                                   
+                                    
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col col-lg-2 col-md-6 col-sm-12 col-12">
+                            <div class="widget social-widget">
+                                <div class="widget-title">
+                                    <h3>Social Media</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://www.facebook.com/lahansikam.lampung/"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/1.png" alt=""></i> Facebook</a>
+                                    </li>
+                                    <!-- <li><a href=""><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/2.png" alt=""></i> Twitter</a>
+                                    </li> -->
+                                    <li><a href="https://www.instagram.com/lahansikam/"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/3.png" alt=""></i> Instagram</a>
+                                    </li>
+                                    <li><a href="https://www.youtube.com/@LahanSikam"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/4.png" alt=""></i> Youtube</a>
+                                    </li> 
+									<li><a href="https://www.linkedin.com/company/lahansikam/"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/5.png" alt=""></i> LinkedIn</a>
+                                    </li>
+									<li><a href="https://www.tiktok.com/@lahansikam.official"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/6.png" alt="" style="width: 20px"></i> TikTok</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- end container -->
+            </div>
+            <div class="wpo-lower-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-xs-12">
+                            <p class="copyright"> Copyright © 2023 PT. Lampung Berkah Finansial Teknologi. All Rights Reserved. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end of wpo-site-footer-section -->
+    </div>
+    <!-- end of page-wrapper -->
+	
+	
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/bootstrap.bundle.min.js"></script>
+    
+	<script src="https://lahansikam.co.id/assets/frontend/js/fontawesome.js"></script>
+	<script src="https://lahansikam.co.id/assets/frontend/aos%402.3.1/dist/aos.js"></script>
+    <!-- Plugins for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/modernizr.custom.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/jquery-plugin-collection.js"></script>
+    <!-- Custom script for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/script.js"></script>
+	<script>
+	
+	
+	$(window).on('load', function(event) {
+       setTimeout(function () {
+            $("#pre-load").fadeToggle();
+          }, 500);    
+          loadStatisticTkb();
+      //  aos
+      AOS.init();
+
+    });
+		
+	function loadStatisticTkb(){	
+	$.ajax({
+			data: {},
+			url: ServUrl+"/api_frontend/tkb",
+			crossDomain: true,
+			method: 'GET',
+			complete: function(response){ 				
+				if(response.status == 200){
+					var item = response.responseJSON.data;
+					$('.tkb_90').html(item.tkb90);
+					var html ='';
+					html	+='<b>TKB60 : '+item.tkb60+'<br>';
+					html	+='TKB30 : '+item.tkb30+'<br>';
+					html	+='TKB0 &nbsp;&nbsp;: '+item.tkb0+'</b>';
+					
+					$('#tkb_all').html('<li><h5><a href="#" data-bs-html="true" data-bs-toggle="popover" data-bs-container="body" data-bs-trigger="focus" title="TKB Lahan Sikam" data-bs-content="'+html+'">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">'+item.tkb90+'</span></h5></li>')
+					var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+					var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+					  return new bootstrap.Popover(popoverTriggerEl, { html : true })
+					})
+
+				}	
+			},
+			dataType:'json'
+		})
+		
+	};
+	
+	// testimonial
+		$('.testimonial10-owlcarousel').owlCarousel({
+		  loop:true,
+		  margin:30,
+		  nav:true,
+		  dots:false,
+		  navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+		  items: 10,
+		  smartSpeed:1300,
+		  responsiveClass:true,
+		  responsive:{
+			  0:{
+				  items:1,
+				  nav:true,
+			   
+				  
+			  },
+			  600:{
+				  items:2,
+			  },
+			  1000:{
+				  items:3,
+			  }
+		  }
+		});
+		
+		if ($(".partners-slider").length) {
+        $(".partners-slider").owlCarousel({
+            autoplay: true,
+            smartSpeed: 300,
+            margin: 30,
+            loop: true,
+			nav:false,
+			navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+            autoplayHoverPause: true,
+            dots: false,
+            responsive: {
+                0: {
+                    items: 1,
+					nav:false,
+                },
+
+                550: {
+                    items: 3
+                },
+
+                992: {
+                    items: 4
+                },
+
+                1200: {
+                    items: 5
+                }
+            }
+        });
+    }
+	</script>
+</body>
+
+
+</html>
+
+
+ 

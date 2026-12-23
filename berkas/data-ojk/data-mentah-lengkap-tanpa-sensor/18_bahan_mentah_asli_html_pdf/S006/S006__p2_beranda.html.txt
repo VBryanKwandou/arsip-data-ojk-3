@@ -1,0 +1,678 @@
+<!DOCTYPE html><html lang="en" class="fontawesome-i2svg-active fontawesome-i2svg-complete"><head>
+  <script>
+    if (window.location.href.split("report#")[1]) {
+      let meta1 = document.createElement("meta");
+      let meta2 = document.createElement("meta");
+      meta1.name = "robots";
+      meta1.content = "noindex";
+
+      meta2.name = "googlebot";
+      meta2.content = "noindex";
+      document.head.appendChild(meta1);
+      document.head.appendChild(meta2);
+    }
+
+    function getTNCVersion() {
+      return "1.1";
+    }
+  </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#ffffff">
+    <!--
+      manifest.json provides metadata used when your web app is added to the
+      homescreen on Android. See https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/
+    -->
+    <!-- Meta Business Info -->
+    <meta property="place:location:latitude" content="-6.2947">
+    <meta property="place:location:longitude" content="106.7852">
+    <meta property="business:contact_data:street_address" content="South Quarter, Tower B, Lantai 20, Unit G &amp; H, Jl. R.A. Kartini Kav. 8, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430">
+    <meta property="business:contact_data:locality" content="Jakarta">
+    <meta property="business:contact_data:postal_code" content="12430">
+    <meta property="business:contact_data:country_name" content="Indonesia">
+    <meta property="business:contact_data:email" content="customer@ovofinansial.com">
+    <meta property="business:contact_data:phone_number" content="+628118181020">
+    <meta property="business:contact_data:website" content="https://www.ovofinansial.com">
+    <!-- General Meta -->
+    <meta name="description" content="OVO Finansial hadir untuk memberikan dana pinjaman untuk keperluan bisnismu, karena kami yakin setiap bisnis memiliki kesempatan yang sama untuk berkembang.">
+    <meta content="author" name="OVO Finansial">
+    <meta name="google-site-verification" content="7w8cbk15KITmehM4LYPnXXonqNgFJ5dPGlixbvaEobk">
+    <meta name="alexaVerifyID" content="XLHnNI-uys4I30hW48BYfk2fve4">
+    <meta name="msvalidate.01" content="C57DD3E45D5757C088ED72A001A5F49C">
+    <!-- Schema.org markup for Google+ -->
+    <meta itemprop="name" content="OVO Finansial - Pinjaman Modal Kerja untuk UKM">
+    <meta itemprop="description" content="OVO Finansial hadir untuk memberikan dana pinjaman untuk keperluan bisnismu, karena kami yakin setiap bisnis memiliki kesempatan yang sama untuk berkembang.">
+    <meta itemprop="image" content="/assets/image/main-banner.png">
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="product">
+    <meta name="twitter:domain" content="https://www.ovofinansial.com/" class="next-head">
+    <meta name="twitter:image:src" content="/assets/image/main-banner.png" class="next-head">
+    <meta name="twitter:site" content="@taralite">
+    <meta name="twitter:title" content="OVO Finansial - Pinjaman Modal Kerja untuk UKM">
+    <meta name="twitter:description" content="OVO Finansial hadir untuk memberikan dana pinjaman untuk keperluan bisnismu, karena kami yakin setiap bisnis memiliki kesempatan yang sama untuk berkembang.">
+    <meta name="twitter:creator" content="@taralite">
+    <!-- Open Graph Facebook -->
+    <meta name="og:title" content="OVO Finansial - Pinjaman Modal Kerja untuk UKM">
+    <meta name="og:url" content="https://www.ovofinansial.com">
+    <meta name="og:image" content="/assets/image/main-banner.png">
+    <meta name="og:site_name" content="OVO Finansial">
+    <meta name="og:description" content="OVO Finansial hadir untuk memberikan dana pinjaman untuk keperluan bisnismu, karena kami yakin setiap bisnis memiliki kesempatan yang sama untuk berkembang.">
+    <meta name="fb:page_id" content="1609153249355848">
+    <meta name="og:email" content="customer@ovofinansial.com">
+    <meta name="og:phone_number" content="+628118181020">
+    <meta name="og:latitude" content="-6.172028">
+    <meta name="og:longitude" content="106.76567">
+    <meta name="og:street-address" content="South Quarter, Tower B, Lantai 20, Unit G &amp; H, Jl. R.A. Kartini Kav. 8, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430">
+    <meta name="og:locality" content="West Jakarta">
+    <meta name="og:region" content="Jakarta">
+    <meta name="og:postal-code" content="11520">
+    <meta name="og:country-name" content="Indonesia">
+    <!-- Twitter meta tag-->
+    <meta name="twitter:card" content="product">
+    <meta name="twitter:site:id" content="@Taralite_id">
+    <meta name="twitter:creator:id" content="@Taralite_id">
+    <meta name="twitter:description" content="OVO Finansial hadir untuk memberikan dana pinjaman untuk keperluan bisnismu, karena kami yakin setiap bisnis memiliki kesempatan yang sama untuk berkembang.">
+    <meta name="twitter:title" content="OVO Finansial - Pinjaman Modal Kerja untuk UKM">
+    <meta name="twitter:image" content="/assets/image/main-banner.png">
+    <meta name="twitter:image:alt" content="OVO Finansial - Pinjaman Modal Kerja untuk UKM">
+    <!---->
+    <meta name="google-site-verification" content="OjGJ9PNDiRp7PQKO-xE5buNjzsjjG4oTWb1ve5lO0hA">
+    <style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Pro";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Pro";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-regular: normal 400 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-light: normal 300 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-thin: normal 100 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-duotone-solid: normal 900 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-regular: normal 400 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-light: normal 300 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-thin: normal 100 1em/1 "Font Awesome 6 Sharp Duotone";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-counter-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(-1 * var(--fa-li-width, 2em));
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  animation-name: fa-beat;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  animation-name: fa-bounce;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  animation-name: fa-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-beat-fade {
+  animation-name: fa-beat-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-flip {
+  animation-name: fa-flip;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-shake {
+  animation-name: fa-shake;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin {
+  animation-name: fa-spin;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 2s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin-reverse {
+  --fa-animation-direction: reverse;
+}
+
+.fa-pulse,
+.fa-spin-pulse {
+  animation-name: fa-spin;
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, steps(8));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fa-beat,
+.fa-bounce,
+.fa-fade,
+.fa-beat-fade,
+.fa-flip,
+.fa-pulse,
+.fa-shake,
+.fa-spin,
+.fa-spin-pulse {
+    animation-delay: -1ms;
+    animation-duration: 1ms;
+    animation-iteration-count: 1;
+    transition-delay: 0s;
+    transition-duration: 0s;
+  }
+}
+@keyframes fa-beat {
+  0%, 90% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(var(--fa-beat-scale, 1.25));
+  }
+}
+@keyframes fa-bounce {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+  }
+  30% {
+    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+  }
+  50% {
+    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+  }
+  57% {
+    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+  }
+  64% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+@keyframes fa-fade {
+  50% {
+    opacity: var(--fa-fade-opacity, 0.4);
+  }
+}
+@keyframes fa-beat-fade {
+  0%, 100% {
+    opacity: var(--fa-beat-fade-opacity, 0.4);
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(var(--fa-beat-fade-scale, 1.125));
+  }
+}
+@keyframes fa-flip {
+  50% {
+    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+  }
+}
+@keyframes fa-shake {
+  0% {
+    transform: rotate(-15deg);
+  }
+  4% {
+    transform: rotate(15deg);
+  }
+  8%, 24% {
+    transform: rotate(-18deg);
+  }
+  12%, 28% {
+    transform: rotate(18deg);
+  }
+  16% {
+    transform: rotate(-22deg);
+  }
+  20% {
+    transform: rotate(22deg);
+  }
+  32% {
+    transform: rotate(-12deg);
+  }
+  36% {
+    transform: rotate(12deg);
+  }
+  40%, 100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes fa-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.fa-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.fa-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.fa-rotate-270 {
+  transform: rotate(270deg);
+}
+
+.fa-flip-horizontal {
+  transform: scale(-1, 1);
+}
+
+.fa-flip-vertical {
+  transform: scale(1, -1);
+}
+
+.fa-flip-both,
+.fa-flip-horizontal.fa-flip-vertical {
+  transform: scale(-1, -1);
+}
+
+.fa-rotate-by {
+  transform: rotate(var(--fa-rotate-angle, 0));
+}
+
+.fa-stack {
+  display: inline-block;
+  vertical-align: middle;
+  height: 2em;
+  position: relative;
+  width: 2.5em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: var(--fa-stack-z-index, auto);
+}
+
+.svg-inline--fa.fa-stack-1x {
+  height: 1em;
+  width: 1.25em;
+}
+.svg-inline--fa.fa-stack-2x {
+  height: 2em;
+  width: 2.5em;
+}
+
+.fa-inverse {
+  color: var(--fa-inverse, #fff);
+}
+
+.sr-only,
+.fa-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:not(:focus),
+.fa-sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.svg-inline--fa .fa-primary {
+  fill: var(--fa-primary-color, currentColor);
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa .fa-secondary {
+  fill: var(--fa-secondary-color, currentColor);
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-primary {
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-secondary {
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa mask .fa-primary,
+.svg-inline--fa mask .fa-secondary {
+  fill: black;
+}</style><link rel="manifest" href="/manifest.json">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <!-- Load runtime configuration before app loads -->
+    <script src="/assets/config.js"></script>
+    <title>OVO Finansial - Pinjaman Modal Kerja untuk UKM</title>
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"/> -->
+    <!-- Google Tag Manager -->
+    <!-- <script>
+      if ("production".toString() === "production") {
+        (function (w, d, s, l, i) {
+          w[l] = w[l] || [];
+          w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != "dataLayer" ? "&l=" + l : "";
+          j.async = true;
+          j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+          f.parentNode.insertBefore(j, f);
+        })(window, document, "script", "dataLayer", "GTM-NW75BKG");
+      }
+    </script> -->
+    <!-- End Google Tag Manager -->
+    <script type="module" crossorigin="" src="/assets/index-BAMXCfdx.js"></script>
+    <link rel="modulepreload" crossorigin="" href="/assets/react-B_I6CcmT.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/react-dom-CFdkOpkF.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/react-router-CMGNussr.js">
+    <link rel="stylesheet" crossorigin="" href="/assets/index-Cc6VzXjQ.css">
+  <link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/main-59f6oD0J.js"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/icons-Cx8tGvDB.js"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/footer-BOKTZ3ET.js"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/button-2FbbpaAa.js"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/button-DJ4fOS5C.css"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/footer-DkKBhmv8.css"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/navbar-HMC-nZX0.js"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/navbar-B0fFnjDi.css"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/react-reveal-D84Yf2b6.js"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/loading-animation-C6a4J9YY.js"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/loading-animation-CSsTMxsT.css"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/illustrations-BE7naqza.js"><link rel="modulepreload" as="script" crossorigin="" href="https://www.ovofinansial.com/assets/about-UkT-D0mY.js"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/about-UtPGVbYe.css"><link rel="stylesheet" crossorigin="" href="https://www.ovofinansial.com/assets/main-do5IC1Ma.css"><style></style></head>
+  <body class="">
+    <!-- <script type="text/javascript" src="https://sdk.acuralabs.ai/client.min.js"></script> -->
+
+    <!-- Google Tag Manager (noscript) -->
+    <!-- <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NW75BKG"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript> -->
+    <!-- End Google Tag Manager (noscript) -->
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"><div class="new-home-container"><div class="modal-overlay new-home-modal "><div class="modal-content "><button class="modal-close" aria-label="Close" type="button">×</button><div class="modal-image-container"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/ovofinansial-purple.svg" alt="logo taralite" class="logo-taralite"></div><p class="modal-warning">PERINGATAN</p><p class="modal-headline">HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERHUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</p><p class="modal-body">Hati-hati dan waspada terhadap penipuan yang mengatasnamakan OVO Finansial ataupun PT Indonusa Bara Sejahtera. Kami menghimbau untuk selalu periksa kebenaran dan keakuratan informasi yang Anda terima melalui kanal resmi OVO Finansial seperti website www.ovofinansial.com, email ke customer@ovofinansial.com, dan telepon ke 021-403-20000. OVO Finansial TIDAK memiliki sosial media ataupun website lainnya selain www.ovofinansial.com. OVO Finansial hanya menawarkan pinjaman dan dapat digunakan melalui platform mitra kami, yaitu Grab.</p></div></div><div class="navbar navbar-7cc451393b26ef720147"><div class="navbar-container"><div class="navbar-width-set"><img class="navbar-logo" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/ovofinansial-white.svg" alt="logo taralite"><div class="navbar-items-container"><ul class="navbar-items-content"><li class="list list-has-sub-item"><p>Produk</p><ul class="list-sub-item"><li class="list list-has-sub-item"><a href="/paylater"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/purpleovoPaylaterLogo.svg" alt="OVO | Paylater"><svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></li><li class="list list-has-sub-item"><a href="/GrabModalMantul"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/grabModalMantulLogo.svg" alt="GrabModal | Mantul" style="width: 12rem;"><svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></li><li class="list list-has-sub-item"><a href="/omu/landing/borrower"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/purpleOVOModalUsahaLogo.svg" alt="OVO | ModalUsaha" style="width: 12rem;"><svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></li></ul></li><li class="list"><a href="/about">Tentang Kami</a></li><li class="list"><a href="/#contact">Kontak</a></li><li class="tkb90-container"><div class="tkb-content inline-data"><div class="inline-data"><div class="tkb90-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><div class="content"><p>Lancar:</p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"><div class="drop-down-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" class="svg-inline--fa fa-angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg></div></div></div><ul class="tkb90-dropdown "><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Dalam Perhatian Khusus: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Kurang Lancar: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Diragukan: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown tkb-0"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Macet: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li></ul></div></li></ul><div class="language-switcher-desktop"><div class="language-switcher"><button class="language-active">ID</button><button class="language-inactive">EN</button></div></div></div><div class="tkb90-container tkb90-container-mobile"><div class="tkb-content inline-data"><div class="inline-data"><div class="tkb90-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><div class="content"><p>Lancar:</p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"><div class="drop-down-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" class="svg-inline--fa fa-angle-down" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg></div></div></div><ul class="tkb90-dropdown "><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Dalam Perhatian Khusus: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Kurang Lancar: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Diragukan: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li><li class="inline-data-dropdown tkb-0"><div class="tkb-dropdown-icon"><svg class="svg-inline--fa fa-circle-info" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-info" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"></path></svg><!-- <i class="fas fa-info-circle"></i> Font Awesome fontawesome.com --></div><p>Macet: </p><img alt="Loading" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/animations/loading-variation-1.svg"></li></ul></div></div><button class="show-dropdown"><svg class="svg-inline--fa fa-bars" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"></path></svg><!-- <i class="fas fa-bars"></i> Font Awesome fontawesome.com --></button></div></div></div><div class="homepage-intro"><div class="react-reveal intro-content" style="animation-fill-mode: both; animation-duration: 1000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-380008249235997-1;"><h1 class="intro-heading">Kami hadir untuk kebutuhanmu</h1><div class="intro-subheading">OVO Finansial hadir untuk memfasilitasi dana pinjaman untuk berbagai keperluan pinjamanmu</div></div><div class="react-reveal illustration" style="animation-fill-mode: both; animation-duration: 1000ms; animation-delay: 200ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-380008249235997-2;"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/illustrations/new-hand-illustration.svg" alt="omu-illustration"></div></div><div class="react-reveal" style="animation-fill-mode: both; animation-duration: 1000ms; animation-delay: 0ms; animation-iteration-count: 1; opacity: 1; animation-name: react-reveal-380008249235997-1;"><div class="summary"><div class="summary-container"><div class="summary-content"><div class="summary-title">Tentang OVO Finansial</div><div class="summary-desc">OVO Finansial adalah LPBBTI. Kami percaya bahwa seluruh masyarakat Indonesia harus memiliki akses yang sama terhadap keuangan, khususnya permodalan usaha.</div></div><div class="summary-stats "><div class="statistics-component"><div class="statistics-card"><div class="value">200+ Ribu</div><div class="name">Pengguna aktif</div></div><div class="statistics-card"><div class="value">300+ Kota</div><div class="name">Telah terjangkau</div></div></div></div></div></div></div><div class="react-reveal white-section"><div class="omu"><div class="card"><div class="card-detail"><div class="title"><img class="image" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/grabModalMantulBigLogo.svg" alt="grab modal logo" style="height: 30px;"></div><a class="button" href="/GrabModalMantul">Pelajari lebih lanjut <svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></div><img class="card-icon" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/hand_coin.svg" alt="hand coin icon"></div><div class="card"><div class="card-detail"><div class="title"><img class="image" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/purpleovoPaylaterLogo.svg" alt="OVO Paylater logo"></div><a class="button" href="/paylater">Pelajari lebih lanjut <svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></div><img class="card-icon" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/wallet.svg" alt="Wallet icon"></div><div class="card"><div class="card-detail"><div class="title"><img class="image" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/ovo-modal-usaha-peminjam-purple.svg" alt="OMU logo"></div><a class="button" href="/omu/landing/borrower">Pelajari lebih lanjut <svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></div><img class="card-icon" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/hand_money.svg" alt="Web Borrower Icon"></div><div class="card"><div class="card-detail"><div class="title"><img class="image" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/ovo-modal-usaha-mitra-purple.svg" alt="OMU logo"></div><a class="button" href="/omu/landing/underlying">Pelajari lebih lanjut <svg class="svg-inline--fa fa-angle-right" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg=""><path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"></path></svg><!-- <i class="fas fa-angle-right"></i> Font Awesome fontawesome.com --></a></div><img class="card-icon" src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/hand_home.svg" alt="Bottle icon"></div></div><div class="react-reveal section-portfolio"><div class="text">Portfolio</div><div class="title-container"><div class="title">Perkembangan Kami</div><div class="sub-title">OVO Finansial terus berkembang dari waktu ke waktu, selaras dengan perkembangan satu demi satu bisnis yang kami bantu.</div></div></div><div class="react-reveal statistics"><div class="statistics-card"><div class="header">Total Pinjaman</div><div class="sub-header">Sejak Berdiri</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Pinjaman</div><div class="sub-header">Tahun ini</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Pinjaman</div><div class="sub-header">Outstanding</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Peminjam</div><div class="sub-header">Keseluruhan</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Peminjam</div><div class="sub-header">Masih Aktif</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Peminjam</div><div class="sub-header">Tahun 2026</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Pendana</div><div class="sub-header">Sejak Berdiri</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Pendana</div><div class="sub-header">Aktif</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Pendana</div><div class="sub-header">Tahun 2026</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div><div class="statistics-card"><div class="header">Total Bunga</div><div class="sub-header">Keseluruhan</div><div class="loading-animation"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></div></div><div class="section-portfolio"><div class="text">Dari Partner Kami</div><div class="title-container"><div class="title">Testimoni</div><div class="sub-title">Dari mereka yang kami bantu kembangkan bisnisnya.</div></div></div><div class="testimony"><div class="react-reveal testimony-card"><div class="header">CV. Bina Jaya Mandiri</div><div class="sub-header">Logistics</div><div class="value">Pencairan cepat jika dibandingkan crowdfunding, di mana estimasi saya akan cair keesokan harinya dan ternyata baru dapat cair beberapa hari kemudian. Di OMU, pinjaman langsung cair sore harinya.</div></div><div class="react-reveal testimony-card"><div class="header">PT Demi Keluarga Tercinta</div><div class="sub-header">Advertising</div><div class="value">OMU hanya membutuhkan biaya admin Rp300rb dan bunga sekitar 2%. Sangat oke dan lebih murah dibandingkan yang lain. Tidak terlalu memberatkan juga. Adminnya sangat helpful untuk segala sesuatu yang bersifat administrasi. Proses pendaftarannya cepat. Saat mendaftar, feedback-nya langsung masuk ke email saya.</div></div><div class="react-reveal testimony-card"><div class="header">PT Satu Fokus Optima</div><div class="sub-header">Outsourcing provider</div><div class="value">Skemanya sudah cukup bagus dan terstruktur karena melalui tahap pemberkasan terlebih dahulu. Dimulai dengan mengunggah apa yang ada di website hingga tahap agreement, semuanya cukup oke. Secara keseluruhan setelah berkas lengkap dan agreement ditandatangani, sudah cukup bagus.</div></div><div class="react-reveal testimony-card"><div class="header">PT Digital Truk Indonesia</div><div class="sub-header">Logistics</div><div class="value">Tim OMU termasuk responsif dan aktif, tiap bulan mengingatkan yang mau due, ada invoice atau tidak. SLA pencairan OMU cukup baik &amp; cepat. Jika submit di pagi hari, kemungkinan di hari yang sama pinjaman bisa cair. Proses repayment cukup mudah serta komunikasi antara OMU dan tim Finance juga cepat.</div></div><div class="react-reveal testimony-card"><div class="header">PT Katalisator Asa Indonesia</div><div class="sub-header">Printing</div><div class="value">Sebagai perusahaan B2B manufaktur yang memberikan tempo kepada klien kami, fasilitas invoice financing dari OMU telah membantu kami dalam hal perputaran kas dan pembayaran ke mitra manufaktur kami. Proses pengajuan juga sangat mudah dan didukung oleh business operation yang sangat responsif.</div></div><div class="react-reveal testimony-card"><div class="header">PT Worldtrans Indopersada</div><div class="sub-header">Freight forwarding</div><div class="value">Sejauh ini semua proses mulai dari pendaftaran , persyaratan legalitas , hingga pencairan cukup memuaskan. Berkat invoice financing OVO Finansial, perusahaan kami bisa terus berkembang. Terima kasih OVO Finansial.</div></div></div><div class="react-reveal video-testimony"><a href="https://youtu.be/zEt6yQtwdJo" target="_blank" rel="noopener noreferrer"></a></div></div><footer class="footer-top"><div class="container footer-container"><div class="contact-address" id="contact"><div class="company-name">PT INDONUSA BARA SEJAHTERA</div><div class="logo"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/ovofinansial-purple.svg" alt="taralite-logo"></div><div class="contact"><div class="title">Kantor Pusat</div><div class="address">South Quarter, Tower B, Lantai 20, Unit G &amp; H, Jl. R.A. Kartini Kav. 8, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430</div><div class="title">Kantor Operasional Layanan Pengaduan Konsumen</div><div class="address">Gedung Poins Lantai 3A, Jalan R.A Kartini No.1 Lebak Bulus, Jakarta Selatan 12440</div><div class="title">Kontak</div><div class="office-hours">Senin - Jumat · 08.00 - 17.00</div><div class="contact-card"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/envelope.svg" alt="mail icon"><div><div class="title">Email</div><div class="content">customer@ovofinansial.com</div></div></div><div class="contact-card"><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/icons/phone.svg" alt="phone icon"><div><div class="title">Phone</div><div class="content">021-403-20000</div></div></div></div><div><iframe title="office-map" class="office-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.766919820183!2d106.78250001544028!3d-6.294332263359261!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f1459c0783e7%3A0x2a7c89b9fce0bb90!2sSouth%20Quarter!5e0!3m2!1sen!2sid!4v1671690975667!5m2!1sen!2sid" height="200" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border: 0px; border-radius: 12px;"></iframe><iframe title="cs-office-map" class="office-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.800393833846!2d106.7781514!3d-6.2899462!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f1558d5a955d%3A0xf56df5d4319c363a!2sPoins%20Mall!5e0!3m2!1sen!2sid!4v1691647921372!5m2!1sen!2sid" height="200" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border: 0px; border-radius: 12px; margin-top: 8px;"></iframe></div></div><div class="sitemap"><div class="title">OVO Finansial</div><a href="/about">Tentang Kami</a><a href="/omu/landing/borrower">Produk</a><span><a target="_blank" rel="noopener noreferrer" href="https://funding.ovofinansial.com/login">Pendanaan</a></span><a href="/omu/landing/borrower#faq-na3ua">FAQ</a><span><a target="_blank" rel="noopener noreferrer" href="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/files/complaint-procedure.pdf">Prosedur Pengaduan</a></span><button type="button" class="sitemap-action">Pendaftaran Pemberi Dana</button><a href="/data-deletion">Ajukan Penghapusan Data Pribadi</a></div><div class="legal"><span class="title">Kebijakan Perusahaan</span><span><a target="_blank" rel="noopener noreferrer" href="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/files/terms-condition.pdf">Syarat dan Ketentuan</a></span><span><a href="/privacy-notice">Pemberitahuan Privasi</a></span></div><div class="official-partner"><div class="ojk"><span>Berizin dan diawasi oleh</span><span class="ojk-text">Otoritas Jasa Keuangan</span></div><div class="afpi"><span>Anggota dari</span><img src="https://asset.prd.ovofinansial.com/lending/taralite-com/assets/images/logos/afpi.png" alt="logo-afpi"></div></div></div><div class="attention"><div class="title"> Perhatian:</div><ol><li>PT Indonusa Bara Sejahtera ("IBS" atau "Penyelenggara") adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan Layanan Pendanaan Bersama Berbasis Teknologi Informasi ("LPBBTI") secara konvensional.</li><li>IBS sebagai perusahaan penyelenggara LPBBTI yang telah berizin dan diawasi oleh di Otoritas Jasa Keuangan ("OJK") dengan Surat Tanda Berizin Nomor KEP-19/D.05/2020 sehingga pelaksanaan kegiatan usaha IBS telah diawasi secara ketat oleh OJK berdasarkan Peraturan OJK Nomor 40 tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi termasuk setiap peraturan pelaksananya dan perubahannya (apabila ada) ("POJK LPBBTI") serta tunduk kepada peraturan perundang-undangan yang terkait dengan LPPBTI dan peraturan perundang-undangan yang berlaku lainnya.</li><li>LPBBTI yang diselenggarakan oleh IBS adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana (Pemberi Dana dan Penerima Dana secara bersama-sama disebut sebagai "Pengguna") dalam melakukan pendanaan konvensional secara langsung melalui sistem elektronik dengan menggunakan internet.</li><li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini. Penyelenggara bertanggung jawab dalam hal terjadi kelalaian atau kesalahan yang disebabkan oleh Penyelenggara dan menimbulkan kerugian bagi Pemberi Dana.</li><li>Penyelenggara dengan persetujuan dari masing-masing Pengguna berhak mengakses, memperoleh, menyimpan, mengelola, memproses dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, sesuai dengan ketentuan dan prosedur yang diatur dalam <a href="/privacy-notice">Pemberitahuan Privasi</a> milik Penyelenggara.</li><li>Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.</li><li>Pemberi Dana yang belum memiliki pengetahuan dan pengalaman pendanaan bersama, disarankan untuk tidak menggunakan layanan ini.</li><li>Penerima Dana harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pendanaan.</li><li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li><li>Calon Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana. Penerima Dana wajib memberikan persetujuan kepada Syarat dan Ketentuan yang berlaku pada setiap produk fasilitas pendanaan yang relevan agar dapat berpartisipasi dan menerima layanan pendanaan bersama dari Penyelenggara. Penerima Dana selanjutnya harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas pendanaan disesuaikan dengan kemampuan Penerima Dana dalam melakukan transaksi.</li><li>Pemerintah yaitu dalam hal ini OJK, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan yang berlaku maupun kesepakatan atau perikatan antara Penyelenggara, Pemberi Dana dan Penerima Dana.</li><li>Setiap transaksi pembiayaan dan kegiatan pendanaan bersama atau pelaksanaan kesepakatan mengenai pendanaan bersama antara atau yang melibatkan Penyelenggara, Pemberi Dana dan/atau Penerima Dana wajib dilakukan melalui rekening escrow (escrow account) apabila transaksi pembiayaan antara Penyelenggara dan Pemberi Dana dan rekening virtual (virtual account) apabila kegiatan pendanaan bersama antara Penyelenggara dan Penerima Dana sebagaimana yang diwajibkan berdasarkan POJK LPBBTI dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib bertanggung jawab kepada masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li><li>Pengguna menjamin keaslian seluruh dokumen yang disampaikan. Atas setiap pemalsuan dokumen atau tindak pidana lain yang dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang.</li><li>Penyelenggara tidak mengenakan biaya apapun kepada Pengguna atas pelayanan pengaduan.</li><li>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi pendanaan yang dilakukan oleh Penerima Dana.</li></ol></div><div class="footer-bottom"><div class="copyright">© 2026. All Rights Reserved.</div></div></footer></div></div>
+  
+
+</body></html>

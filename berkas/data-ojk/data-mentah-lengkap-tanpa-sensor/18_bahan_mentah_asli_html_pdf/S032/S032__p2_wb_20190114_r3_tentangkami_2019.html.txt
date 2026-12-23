@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+   <link rel="stylesheet" media="all" href="assets/application-944d70f012ccd8eb676c4663fc444c59.css" data-turbolinks-track="true" />
+   <script src="assets/application-ee257beeb8c894a89fe56658d0fc1a8a.js" data-turbolinks-track="true"></script>
+  
+   <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+ 
+   <meta name="csrf-param" content="authenticity_token" />
+   <meta name="csrf-token" content="md8gnxhxNYxOEozmOL+thSK/lcC8yXE8bS+KBTOunNVcaMKcpouLYiiMmpxSUiskyPjeXxArcaRIwLSumE+hjQ==" />
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+      <meta name="ahrefs-site-verification" content="925569b503e26006f6747c80c67b89d49a547d69b52320798bee484268195fcd">
+      <title> DanaIN | Best Solution For Your Investment</title>
+      <meta name="keywords" content='Peer to Peer Lending, P2P Lending, Pinjaman, Investasi, Investment, Bunga Rendah, UKM, Dana Tunai, Tanpa Agunan, Indonesia, DanaIN, startup, fintech, fintech lending, P2P Fintech Lending, Peer to Peer Lending Indonesia, investasi online, pinjaman online bunga rendah, pinjaman online, pinjaman tanpa agunan, pinjaman ukm, fintech p2p lending, pinjaman dana tunai, pinjaman dana tunai online, pinjam uang online, investasi aman online, investasi menguntungkan online, investasi online indonesia, investasi menguntungkan, peluang investasi, investasi menjanjikan, investasi online terpercaya, investasi terjamin aman, alternatif investasi, pinjaman uang, pinjaman tanpa agunan, pinjaman tanpa jaminan, pinjaman tunai, pinjaman dana tunai, Pinjaman KTA, kredit tanpa agunan'>
+      <meta name='description' content='DanaIN adalah platform Peer to Peer Lending Indonesia pertama yang melayani investasi online P2P Lending dan pinjaman online tanpa agunan.'>
+      <link rel="canonical" href="index.html" />
+      <link rel="shortcut icon" href="https://www.danain.co.id/assets/favicon-danainpayung.png">
+      <meta property="fb:app_id" content="912397022183393" />
+      <meta property="og:image" content="assets/danainlogo.png" />
+      <meta property="og:title" content='DanaIN | Best Solution For Your Investment' />
+      <meta property="og:url" content='/' />
+      <meta property="og:site_name" content="DanaIN" />
+      <meta property="og:description" content='DanaIN adalah platform Peer to Peer Lending Indonesia pertama yang melayani investasi online P2P Lending dan pinjaman online tanpa agunan.' />
+      <meta name="google-site-verification" content="M1GJ7BaBBD62I0Cf16XgdTDp-h7OemkQPz5jIjvD64g" />
+      <meta name="google-site-verification" content="Qqrpu99RN6nMJtS8q2oa-gtHuwNwKvnqErWVq-F57Nw" />
+      <meta name="google-site-verification" content="h0U7d4-qtdkWwjFt4Ui6WRaHK483joXHyae_7Q5gRoo" />
+      <link rel="apple-touch-icon-precomposed" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" />
+      <link rel="apple-touch-icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="76x76" />
+      <link rel="apple-touch-icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="120x120" />
+      <link rel="apple-touch-icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="152x152" />
+      <link rel="apple-touch-icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="180x180" />
+      <link rel="icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="16x20" />
+      <link rel="icon" type="image/png" href="https://www.danain.co.id/assets/favicon-danainpayung.png" sizes="32x32" />
+      
+   </head>
+  
+ <body onLoad="MM_preloadImages('https://www.danain.co.id/assets/az-logo2-hover-cec5aae8a16dffca3f07e49374f9f657.png')">
+     
+      </script>
+      <div class="site-wrapper investor-dashboard">
+         <header style="position: relative;" id="menu_fixed" class="site-header nav-wrap-home ">
+            <div class="container">
+               <div class="row">
+                  <div class="col-sm-3">
+                     <div class="site-logo retina">
+                        <a href="https://www.danain.co.id/home">
+                        <img src="https://www.danain.co.id/assets/danainlogo.png" class="header-lender" style="width:50%">
+                        </a>
+                     </div>
+                  </div>
+                  <div class="col-sm-9">
+                     <div class="register-bar hidden-xs">
+                        
+                     </div>
+                     <div class="register-bar mobile-setting visible-xs">
+                        <div class="btn-group setting">
+                           <button type="button" id="LabelAll0" class="btn btn-default dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                           <span class="glyphicon glyphicon-user" style="font-size:150%;"></span>
+                           </button>
+                           <ul class="dropdown-menu" aria-labelledby="LabelAll0">
+                              <li><a href="sign.html?locale=id">Masuk</a></li>
+                              <li><a href="indexe7b3.html?locale=en&amp;set_locale=en">English</a></li>
+                           </ul>
+                        </div>
+                        <div class="btn-group menu">
+                           <button type="button" id="LabelAll1" class="btn btn-default dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                           <span class="glyphicon glyphicon-menu-hamburger" style="font-size:150%;"></span>
+                           </button>
+                           <ul class="dropdown-menu" aria-labelledby="LabelAll1">
+                              <li><a href="https://www.danain.co.id/home">Beranda</a></li>
+							  <li><a href="https://www.danain.co.id/carakerja">Cara Kerja</a></li>
+                              <li><a href="https://www.danain.co.id/listdanain">Pendanaan</a></li>
+							  <li><a href="https://www.danain.co.id/about">Team Kami</a></li>
+                              <li><a href="https://www.danain.co.id/informasi">Faq</a></li>
+							  <li><a href="https://www.danain.co.id/kontak">Kontak</a></li>
+                              <li><a href="https://www.danain.co.id/login">Login</a></li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="navigation hidden-xs">
+                        <div class="border">
+                           <button class="navbar-toggle" type="button">
+                           <span class="glyphicon glyphicon-menu-hamburger" style="font-size:150%;"></span>
+                           </button>
+                           <nav class="site-navigation">
+                              <ul>
+                                 <li class="">
+                                    <a href="https://www.danain.co.id/home">Beranda</a>
+                                 </li>
+								 <li class="">
+                                    <a href="https://www.danain.co.id/carakerja">Cara Kerja</a>
+                                 </li>
+                                 <li class="">
+                                    <a href="https://www.danain.co.id/listdanain">Pendanaan</a>
+                                 </li>
+								 <li class="">
+                                    <a href="https://www.danain.co.id/about">Team Kami</a>
+                                 </li>
+                                 <li class="">
+                                    <a href="https://www.danain.co.id/informasi">Faq</a>
+                                 </li>
+                                 <li class="">
+                                    <a href="https://www.danain.co.id/kontak">Kontak</a>
+                                 </li>
+								 <li class="">
+                                    <a href="https://www.danain.co.id/login">Login</a>
+                                 </li>
+                              </ul>
+                           </nav>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </header>
+         <div class="hidden-lg hidden-sm hidden-md">
+            <div class="background-opacity-mobile-nav cd-panel from-right" id="BackgroundOpacity">
+               <div id="MobileSidenav" class="mobile-sidenav">
+                  <div class="header-menu cd-panel-header">
+                     <img src="assets/danainpayung.png" alt="danain Logo" class="img-responsive lg-menu">
+                  </div>
+                  <div class="cd-panel-container menu-width-present">
+                     <div class="list-menu-mobile cd-panel-content">
+                     </div>
+                     <a href="javascript:void(0)" class="closebtn cd-panel-close">&#8592;</a>
+                  </div>
+               </div>
+            </div>
+            <!-- <script>
+               function openNav() {
+                   document.getElementById("MobileSidenav").style.width = "250px";
+                   document.getElementById("BackgroundOpacity").style.width = "389px";
+               }
+               function closeNav() {
+                   document.getElementById("MobileSidenav").style.width = "0";
+                   document.getElementById("BackgroundOpacity").style.width = "0";
+               }
+               </script> -->
+            <script type="text/javascript">
+               jQuery(document).ready(function($){
+                 $('.click-menu').on('click', function(event){
+                   event.preventDefault();
+                   $('#BackgroundOpacity').addClass('is-visible');
+                 });
+                 $('#BackgroundOpacity').on('click', function(event){
+                   if( $(event.target).is('#BackgroundOpacity') || $(event.target).is('.cd-panel-close, .cd-panel-close-arrow') ) {
+                     $('#BackgroundOpacity').removeClass('is-visible');
+                     if( $('.click-menu').parent().parent().parent('.mobile-table').hasClass('select-cart') ) {
+                     }
+                     else {
+                       $('.click-menu').parent().parent().parent('.mobile-table').addClass('select-cart');
+                       setTimeout(function(){ $('.click-menu').parent().parent().parent('.mobile-table').removeClass('select-cart'); },1200);
+                     }
+                     event.preventDefault();
+                   }
+                 });
+               });
+            </script>
+         </div><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>danaIN</title>
+	<!-- css -->
+    <link href="https://www.danain.co.id/aset/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    <link href="https://www.danain.co.id/aset/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link rel="stylesheet" type="text/css" href="https://www.danain.co.id/aset/plugins/cubeportfolio/css/cubeportfolio.min.css">
+	<link href="https://www.danain.co.id/aset/css/nivo-lightbox.css" rel="stylesheet" />
+	<link href="https://www.danain.co.id/aset/css/nivo-lightbox-theme/default/default.css" rel="stylesheet" type="text/css" />
+	<link href="https://www.danain.co.id/aset/css/owl.carousel.css" rel="stylesheet" media="screen" />
+    <link href="https://www.danain.co.id/aset/css/owl.theme.css" rel="stylesheet" media="screen" />
+	<link href="https://www.danain.co.id/aset/css/animate.css" rel="stylesheet" />
+    <link href="https://www.danain.co.id/aset/css/style.css" rel="stylesheet">
+	<!-- boxed bg -->
+	<link id="bodybg" href="https://www.danain.co.id/aset/bodybg/bg1.css" rel="stylesheet" type="text/css" />
+	<!-- template skin -->
+	<link id="t-colors" href="https://www.danain.co.id/aset/color/default.css" rel="stylesheet">
+</head>
+<section id="doctor" class="home-section bg-gray paddingbot-60">
+	<div class="container marginbot-50">
+		<div class="row">
+			<div class="col-lg-8 col-lg-offset-2">
+				<div class="wow fadeInDown" data-wow-delay="0.1s">
+					<div class="section-heading text-center">
+						<p>Tentang Kami</p>
+					</div>
+				</div>
+				<div class="divider-short"></div>
+			</div>
+		</div>
+	</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-sm-8 pricing-box ">
+				<div class="wow bounceInUp" data-wow-delay="0.1s">
+					<div class="pricing-content general">
+						<h2 style="background:#3FBBC0">PT.MULIA INOVASI DIGITAL</h2>
+						<h3 style="background:#4ACCD1">danaIN</h3>
+						<p><b>Apa sih Danain ?</b><br>Danain adalah perusahaan teknologi finansial peer to peer (P2P) lending yang mempertemukan orang yang membutuhan pinjaman (peminjam) dengan orang yang memberi pinjaman (pendana) dalam platform berbasis teknologi yang inovatif. Danain telah terdaftar di Otoritas Jasa Keuangan (OJK) dengan nomor S-280/NB.213/2018 tanggal 20 April 2018.</p>
+						<p><b>Apa Yang membedakan Danain dengan platform P2P Lending lainnya?</b><br>Danain adalah platform P2P Lending dengan AGUNAN pertama di Indonesia. Yang membedakan kami dengan yang lain adalah pinjaman yang diberikan oleh Pendana kepada Peminjam dijamin dengan agunan peminjam. Model bisnis P2P Lending Danain, selalu melibatkan mitra yang kompeten dibidangnya  dimana mitra kami berperan dalam malakukan analisa kelayakan pinjaman, taksasi barang agunan dan menyimpannya sebagai jaminan atas hutang peminjam ke pendana</p>
+						<p><b>Siapakah Pengelola Danain ?</b><br>Danain dikelola oleh tim management yang berintegritas tinggi, sangat berpengalaman di industry keuangan dan teknologi serta  berdedikasi tinggi dalam menjalankan perusahaan sesuai dengan prinsip good corporate governance</p>
+						<p><b>Mengapa Memilih Danain ?</b><br></p>
+						<li>Pinjaman yang diberikan lebih aman, karena dijamin dengan agunan yang nilainya lebih besar dari jumlah pinjaman</li>
+						<li>Proses bisnis yang sederhana, namun memastikan keamanan data dan transaksi anda</li>
+						<li>Imbal hasil yang lebih tinggi </li>
+						
+						
+							<p><b>Lokasi Kami ?</b><br>Perusaahaan kami berlokasi Kirana Three Office Tower 15Floor Bloulevard Raya, Kelapa Gading, Jakarta Utara 14240, HP : 081281849008, Email : customer-care@danain.co.id</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-sm-4 pricing-box featured-price">
+					<div class="wow bounceInUp" data-wow-delay="0.3s">
+					<div class="pricing-content general">
+						<h2>MITRA</h2>
+						<h3>Mas Agung Sejahtera</h3>
+						<p>PT.MAS adalah salah satu perusahaan pergadaian swasta terbesar di Indonesia dan telah terdaftar di Otoritas Jasa Keuangan (OJK) dengan nomor S-1857/NB.111/2017.<br>PT.MAS dikelola oleh tim management yang sangat berkompeten dan memiliki pengalaman puluhan tahun di bisnis pergadaian dan kredit mikro di Indonesia. Saat ini PT.MAS memiliki lebih dari 50 cabang dan akan terus berkembang secara agresif. PT.MAS  adalah salah satu anak perusahaan Serba Mulia Grup yang memiliki banyak lini bisnis di bidang otomotif dan keuangan.</p>
+					</div>
+					</div>
+			</div>
+		</div>				
+	</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12">
+				<div id="filters-container" class="cbp-l-filters-alignLeft">
+					<div data-filter="*" class="cbp-filter-item-active cbp-filter-item">All (<div class="cbp-filter-counter"></div>)</div>
+					<div data-filter=".direksi" class="cbp-filter-item">Direksi (<div class="cbp-filter-counter"></div>)</div>
+					<!--<div data-filter=".head" class="cbp-filter-item">Head (<div class="cbp-filter-counter"></div>)</div>-->
+					<div data-filter=".management" class="cbp-filter-item">Management (<div class="cbp-filter-counter"></div>)</div>
+				</div>
+				<div id="grid-container" class="cbp-l-grid-team">
+					<ul>
+						<li class="cbp-item direksi">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/1.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Sutanto Adi Lunarso</div>
+							<div class="cbp-l-grid-team-position">Co-Founder & Director</div>
+						</li>
+						<li class="cbp-item direksi">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/2.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Budiardjo Rustanto</div>
+							<div class="cbp-l-grid-team-position">Co-Founder & CEO</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/3.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Istanto</div>
+							<div class="cbp-l-grid-team-position">Head Of Finance</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/4.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Pranajaya</div>
+							<div class="cbp-l-grid-team-position">Head Of IT</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/5.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Sari Susanti</div>
+							<div class="cbp-l-grid-team-position">Legal</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/6.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Kurnia Suhartanti D</div>
+							<div class="cbp-l-grid-team-position">Finance and Accounting</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/7.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Galih Hendri P</div>
+							<div class="cbp-l-grid-team-position">Operational</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/8.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Andika Resta</div>
+							<div class="cbp-l-grid-team-position">Digital Marketing</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/9.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Agatha Christie</div>
+							<div class="cbp-l-grid-team-position">Business Development</div>
+						</li>
+						<li class="cbp-item management">
+							<div class="cbp-caption cbp-singlePage">
+								<div class="cbp-caption-defaultWrap">
+									<img src="https://www.danain.co.id/aset/img/team/10.png" alt="" width="100%">
+								</div>
+							</div>
+							<div class="cbp-singlePage cbp-l-grid-team-name">Risa Miranti</div>
+							<div class="cbp-l-grid-team-position">IT</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+</section>		
+<script src="https://www.danain.co.id/aset/js/jquery.min.js"></script>	 
+<script src="https://www.danain.co.id/aset/js/jquery.easing.min.js"></script>
+<script src="https://www.danain.co.id/aset/js/wow.min.js"></script>
+<script src="https://www.danain.co.id/aset/js/jquery.scrollTo.js"></script>
+<script src="https://www.danain.co.id/aset/js/jquery.appear.js"></script>
+<script src="https://www.danain.co.id/aset/js/stellar.js"></script>
+<script src="https://www.danain.co.id/aset/plugins/cubeportfolio/js/jquery.cubeportfolio.min.js"></script>
+<script src="https://www.danain.co.id/aset/js/owl.carousel.min.js"></script>
+<script src="https://www.danain.co.id/aset/js/nivo-lightbox.min.js"></script>
+<script src="https://www.danain.co.id/aset/js/custom.js"></script><section class="help-bar">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-12">
+                     <h6>Perlu Bantuan? Hubungi <a href="tel:+622129323996"><i class="fa fa-phone"></i> (021)28565355</a>
+                        <br />
+                        Hari Senin sampai Jumat 09:00-18:00  (GMT +7)
+                     </h6>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section class="social-bar">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-12">
+                     <h6>
+                        <span>
+                        <a href="https://www.facebook.com/danain.co.id" target="_blank">
+                        <span class="fa-stack fa-2x facebook">
+                        <i class="fa fa-circle fa-stack-2x"></i>
+                        <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+                        </span>
+                        </a>
+                        <a href="https://twitter.com/danainid" target="_blank">
+                        <span class="fa-stack fa-2x twitter">
+                        <i class="fa fa-circle fa-stack-2x"></i>
+                        <i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+                        </span>
+                        </a>
+                        <a href="https://www.instagram.com/danain.co.id/" target="_blank">
+                        <span class="fa-stack fa-2x instagram">
+                        <i class="fa fa-circle fa-stack-2x"></i>
+                        <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+                        </span>
+                        </a>
+                        </span>
+                     </h6>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section class="footer">
+            <div class="container">
+               <div class="row hidden-xs">
+                  <div class="col-md-12">
+                     <p>
+                        <a href="#">Karir</a>
+                        <a href="https://blog.danain.co.id/">Blog</a>
+                        <a href="#">Syarat Pemakaian</a>
+                        <a href="#">Kebijakan Privasi</a>
+                        <a href="https://www.danain.co.id/kontak">Hubungi Kami</a>
+                     </p>
+                  </div>
+               </div>
+               <div class="row visible-xs">
+                  <div class="col-sm-12">
+                     <ul>
+                        <li><a href="#"> Karir</a></li>
+                        <li><a href="blog/index.html">Blog</a></li>
+                        <li><a href="#">Syarat Pemakaian</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="https://www.danain.co.id/kontak">Hubungi Kami</a></li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="col-md-12 copywright">
+                  <p>©danaIN 2017. All Rights Reserved.</p>
+               </div>
+            </div>
+            <div class="footer disclaimer-section">
+               <div class="container">
+                  <div class="ojk-footer-disclaimer">
+                     <p class="first-p">Terdaftar dan Diawasi oleh:</p>
+                     <div class="img-ojk">
+                        <img src="https://www.danain.co.id/assets/ojk-597552b5b759e1512382d6ec45fae3af.png" class="footer-ojk img-responsive"/>
+                     </div>
+                     <p class="title">PERHATIAN:</p>
+                     <div class="row">
+                        <div class="col-md-6 col-xs-12">
+                           <div class="disclaimer-text">
+                              <ol>
+                                 <li>Layanan Pendanaan melalui platform peer to peer lending ini merupakan kesepakatan antara dan dengan persetujuan Pendana dengan Penerima Pinjaman, oleh sebab itu risiko yang terjadi akan ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                                 <li>Tidak ada lembaga atau otoritas negara yang bertanggungjawab atas risiko Kredit atau gagal bayar atau mengkompensasi pihak manapun atas kerugian, kerusakan, biaya atau konsekuensi yang timbul dari perihal tersebut.Kerugian yang timbul adalah tanggungan Pendana.</li>
+                                 <li>Pendana yang tidak atau belum memiliki pengetahuan dan pengalaman terhadap platform ini, disarankan untuk mencari informasi perihal layanan yang diberikan oleh platform peer to peer lending ini.</li>
+                                 <li>Setiap transaksi yang terjadi akan tercatat secara digital dan berpotensi untuk diketahui oleh masyarakat luas melalui media sosial serta dapat dijadikan sebagai alat bukti hukum yang sah apabila terjadi permasalahan yang berakibat hukum.</li>
+                                 <li>Sebelum menggunakan platform ini, Pendana diwajibkan untuk membaca dan memahami cara kerja, layanan platform dan tunduk pada peraturan yang ada pada platform ini.</li>
+                              </ol>
+                           </div>
+                        </div>
+                        <div class="col-md-6 col-xs-12">
+                           <p class="footer-disc-ojk">PT Mulia Inovasi Digital dengan platform danaIN telah terdaftar di Otoritas Jasa Keuangan ("OJK") sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (peer to peer lending) dengan Surat Tanda Bukti Terdaftar dari OJK Nomor S-280/NB.213/2018 tanggal 20 April 2018 sehingga semua pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>

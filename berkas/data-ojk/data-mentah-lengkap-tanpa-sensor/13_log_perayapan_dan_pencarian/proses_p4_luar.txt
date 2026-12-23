@@ -1,0 +1,62 @@
+== audit keluaran agen 18:38:21
+isian_P4_1.json lolos 11 salah 0
+isian_P4_10.json lolos 16 salah 0
+isian_P4_11.json lolos 16 salah 0
+isian_P4_12.json lolos 5 salah 0
+isian_P4_13.json lolos 5 salah 0
+isian_P4_14.json lolos 10 salah 0
+isian_P4_15.json lolos 10 salah 0
+isian_P4_2.json lolos 15 salah 0
+isian_P4_3.json lolos 6 salah 0
+isian_P4_4.json lolos 21 salah 0
+isian_P4_5.json lolos 27 salah 0
+isian_P4_6.json lolos 14 salah 0
+isian_P4_7.json lolos 16 salah 0
+isian_P4_8.json lolos 15 salah 0
+isian_P4_9.json lolos 13 salah 0
+== bukti pdf 18:38:40
+SELESAI 0/2 251 asli 24 cetak 226 teks 251
+SELESAI 1/2 247 asli 21 cetak 226 teks 247
+== gabung, uji buta, paket 18:44:02
+== gabung 120
+audit {'lolos': 3138, 'ditolak_belum_ada_pdf': 5, 'kutipan_tidak_ditemukan': 19}
+gagal 30 rerata isian 10.2 >=7 isian: 23 0 isian: 0
+sukses 90 rerata isian 12.9 >=7 isian: 89 0 isian: 0
+== gabung 50
+audit {'lolos': 3138, 'ditolak_belum_ada_pdf': 5, 'kutipan_tidak_ditemukan': 19}
+aktif_tambahan 4 rerata isian 11.8 >=7 isian: 4 0 isian: 0
+keluar_tambahan 46 rerata isian 7.8 >=7 isian: 30 0 isian: 0
+== buta 120
+ringkasan 120 kebocoran tersisa 0
+== buta 50
+ringkasan 50 kebocoran tersisa 0
+== paket
+mentah {'01_dataset_90_sukses_30_gagal': 172, '02_populasi_170': 4, '03_profil_hasil_gabung': 8, '04_sumber_halaman_teks': 1937, '05_bukti_pdf': 3475, '06_dokumen_resmi_pdf': 223, '07_ojk_go_id': 405, '08_pse_komdigi': 511, '09_tangkapan_situs_resmi': 520, '10_arsip_situs_wayback': 323, '11_isian_agen_mentah_per_batch': 50, '12_tugas_dan_instruksi_agen': 47, '13_log_perayapan_dan_pencarian': 56, '14_skrip': 67, '15_aturan': 7, '16_data_uji_18_entitas': 1375, '17_kunci_uji_buta': 2} 50 detik
+tersensor {'buta_120': 122, 'data_uji_18': 18, 'buta_50': 52}
+berkas lama dihapus 6
+data-mentah-lengkap-tanpa-sensor 9178 berkas 2542.0 MB
+uji-buta-tersensor 192 berkas 0.4 MB
+SELESAI 212 detik
+JALANKAN_FINAL_SELESAI 18:48:53
+== peta penguji 18:48:53
+ditulis C:\Users\arche\Documents\Referensi Usulan TA 2361021\data-ojk\00_BACA_DULU_PENGUJI.md txt 1937 pdf 3469 dok 223 aturan_pdf 234 pasal 237
+== unggah GitHub 18:48:55
+18:48:58  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+18:49:00  login GitHub: VBryanKwandou
+18:49:02  main GitHub f1dbdbd121bb62faceed63db8d0344bce2aa2bc3 ; main lokal f1dbdbd121bb62faceed63db8d0344bce2aa2bc3
+18:49:04  identitas di GitHub sebelum ditimpa (19 commit): V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+18:49:05  identitas semua commit lokal sudah satu; tulis ulang dilewati
+18:49:05  identitas setelah tulis ulang: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+18:49:05  main lokal f1dbdbd121bb62faceed63db8d0344bce2aa2bc3 -> f1dbdbd121bb62faceed63db8d0344bce2aa2bc3 (pohon sama)
+18:49:06  PUSH_RIWAYAT_SATU_AUTHOR_SELESAI f1dbdbd121bb62faceed63db8d0344bce2aa2bc3
+18:49:06  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/07_ojk_go_id
+18:49:06  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback
+18:49:28  commit 914a08f  Data mentah tanpa sensor: PDF bukti per berkas sumber (lanjutan) (bagian 1 dari 2)  (492 berkas, 349.9 MB)
+18:51:18  PUSH_SELESAI 914a08f (111 detik)
+18:51:23  commit 52f01af  Data mentah tanpa sensor: PDF bukti per berkas sumber (lanjutan) (bagian 2 dari 2)  (93 berkas, 11.7 MB)
+18:51:29  PUSH_SELESAI 52f01af (6 detik)
+18:51:29  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi
+18:51:29  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf
+18:51:30  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi
+18:51:37  BERHENTI: git add gagal di data-ojk bagian 1
+PROSES_P4_SELESAI 18:51:37

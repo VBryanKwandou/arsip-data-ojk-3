@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale = 1.0,maximum-scale = 1.0" />
+
+      
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title> | DUHASYARIAH</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <link rel="shortcut icon" href="http://www.duhasyariah.com/favicon.ico">
+
+    <link rel="canonical" href="http://www.duhasyariah.com/faq" />
+
+    
+    <!-- CSS -->
+<link href="http://www.duhasyariah.com/assets/frontend/css/bootstrap.min.css?v=73cdee703123bf076b32d56ab93cf007" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/custom-bootstrap-margin-padding.css?v=3781fcd64b56c6214ec12272316f3fde" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/font-awesome.min.css?v=a0e784c4ca94c271b0338dfb02055be6" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/animate.css?v=1c7ad0a97d2dc2da70b8d855ae946cae" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/style.css?v=9ac93074979b74dcb56f35509802e28a" rel="stylesheet"></link>
+	
+
+    </head>
+
+<body>
+    <nav id="nav" class="nav-fixed-scroll">
+        <div class="container">
+            <div class="inline-nav">
+                <a href="http://www.duhasyariah.com">
+                    <img class="logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="logo">
+                </a>
+
+                                    <a class="help-page-link btn" href="http://www.duhasyariah.com">
+                        <img src="http://www.duhasyariah.com/assets/frontend/images/back-icon.png" />
+                        <span>Kembali ke Duha Syariah</span>
+                    </a>
+                            </div>
+        </div>
+    </nav>
+
+    <div id="vueApp">        <section id="help-content">
+        
+        <div class="container">
+            <div class="bantuan-banner-section">
+                <img src="http://www.duhasyariah.com/assets/frontend/images/butuh-bantuan-image.png" class="img-banner" />
+
+                <div class="content-banner">
+                    <h1 class="title">Butuh Bantuan?</h1>
+                    <p class="content">Cari dan temukan semua informasi disini</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="help-content-section pt-xs-30 pb-xs-30">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 column-navigation pr-30 pr-xs-15 mb-xs-30">
+                        <ul class="nav nav-pills flex-column">
+    <li class="nav-item active">
+        <a class="nav-link" href="http://www.duhasyariah.com/faq">FAQ</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/tentang-kami">Tentang Kami</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/syarat-ketentuan">Syarat dan Ketentuan</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/kebijakan-privasi">Kebijakan Privasi</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/margin-biaya">Margin/Biaya</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/resiko-pendanaan">Resiko Pendanaan</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/disclaimer">Disclaimer</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/kontak-kami">Kontak Kami</a>
+    </li>
+</ul>                    </div>
+
+                    <div class="col-md-8 column-content">
+                        <h3 class="title-content mb-20">Frequently Ask Question (FAQ)</h3>
+
+                        <div class="mb-30 mb-xs-20">
+                            <div class="navigation-scroll">
+                                                                    <a href="#akun-saya-section" class="item-navigation">Akun Saya</a>
+                                                                    <a href="#pembayaran-cicilan-section" class="item-navigation">Pembayaran Cicilan</a>
+                                                                    <a href="#membeli-dengan-cicilan-section" class="item-navigation">Membeli dengan Cicilan</a>
+                                                                    <a href="#pendaftaran-section" class="item-navigation">Pendaftaran</a>
+                                                                    <a href="#pertanyaan-umum-section" class="item-navigation">Pertanyaan Umum</a>
+                                                            </div>
+                        </div>
+
+                                                    <div class="accordion-help-content mb-60 mb-xs-40">
+                                <div id="akun-saya-section" class="anchor-content-section"></div>
+
+                                <div class="title">Akun Saya</div>
+
+                                <div class="accordion-list" id="akun saya-content">
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-0" aria-expanded="false" aria-controls="item-14-0">
+                                                Bagaimana jika saya lupa kata sandi saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-0" class="content collapse" aria-labelledby="item-14-0" data-parent="#akun saya-content">
+                                                
+	Silahkan lakukan reset sandi pada fitur "lupa sandi" dan ikuti petunjuknya.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-1" aria-expanded="false" aria-controls="item-14-1">
+                                                Bagaimana jika saya tidak bisa login?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-1" class="content collapse" aria-labelledby="item-14-1" data-parent="#akun saya-content">
+                                                
+	Pengguna dapat menghubungi customer service melalui channel komunikasi yang tersedia seperti telepon, message, atau email.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-2" aria-expanded="false" aria-controls="item-14-2">
+                                                Di mana saya bisa meninjau riwayat transaksi saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-2" class="content collapse" aria-labelledby="item-14-2" data-parent="#akun saya-content">
+                                                
+	Pengguna dapat mengakses riwayat penggunaan limit pembiayaan melalui aplikasi dan memilih menu Transaksi.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-3" aria-expanded="false" aria-controls="item-14-3">
+                                                Apakah saya bisa menutup akun saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-3" class="content collapse" aria-labelledby="item-14-3" data-parent="#akun saya-content">
+                                                
+	Pengguna dapat menghubungi customer service melalui channel komunikasi yang tersedia seperti telepon, message,<span class="Apple-converted-space" style="">&nbsp;&nbsp;</span>atau email.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-4" aria-expanded="false" aria-controls="item-14-4">
+                                                Apakah perlu dilakukan pembaharuan data penghasilan terkini setiap tahun?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-4" class="content collapse" aria-labelledby="item-14-4" data-parent="#akun saya-content">
+                                                
+	Pengguna perlu melakukan pembaharuan data seperti: slip gaji atau surat keterangan gaji terbaru dan rekening tabungan (rekening koran)&nbsp; untuk tetap dapat menggunakan plafond pembiayaan.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-14-5" aria-expanded="false" aria-controls="item-14-5">
+                                                Bagaimana caranya untuk mengajukan pertanyaan atau keberatan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-14-5" class="content collapse" aria-labelledby="item-14-5" data-parent="#akun saya-content">
+                                                
+	Pengguna dapat menghubungi customer service melalui channel komunikasi yang tersedia seperti telepon, message, atau email.
+
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                                    <div class="accordion-help-content mb-60 mb-xs-40">
+                                <div id="pembayaran-cicilan-section" class="anchor-content-section"></div>
+
+                                <div class="title">Pembayaran Cicilan</div>
+
+                                <div class="accordion-list" id="pembayaran cicilan-content">
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-0" aria-expanded="false" aria-controls="item-13-0">
+                                                Bagaimana cara membayar cicilan saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-0" class="content collapse" aria-labelledby="item-13-0" data-parent="#pembayaran cicilan-content">
+                                                <ol><li>Kunjungi apps Duha Syariah</li><li>Periksa cicilan jatuh tempo yang terdapat di dashboard pengguna</li><li>Klik tulisan "bayar" pada setiap rincian cicilan</li><li>Lakukan pembayaran sesuai instruksi pembayaran yang diberikan</li></ol>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-1" aria-expanded="false" aria-controls="item-13-1">
+                                                Kapan pembayaran cicilan saya jatuh tempo?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-1" class="content collapse" aria-labelledby="item-13-1" data-parent="#pembayaran cicilan-content">
+                                                
+	Pembayaran cicilan dihitung setiap 30 hari sejak tanggal transaksi
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-2" aria-expanded="false" aria-controls="item-13-2">
+                                                Apakah Duha Syariah mengirim tagihan cicilan yang akan jatuh tempo?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-2" class="content collapse" aria-labelledby="item-13-2" data-parent="#pembayaran cicilan-content">
+                                                
+	Tagihan cicilan yang akan jatuh tempo akan dikirimkan melalui SMS dan email Pengguna.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-3" aria-expanded="false" aria-controls="item-13-3">
+                                                Di mana saya bisa meninjau jadwal pembayaran cicilan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-3" class="content collapse" aria-labelledby="item-13-3" data-parent="#pembayaran cicilan-content">
+                                                <ol><li>Kunjungi apps Duha Syariah</li><li>Periksa fasilitas yang sedang berjalan di menu account</li><li>Klik masing-masing baris pada setiap rincian cicilan untuk melihat detil jadwal pembayaran cicilan</li></ol>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-4" aria-expanded="false" aria-controls="item-13-4">
+                                                Apa yang terjadi jika saya tidak membayar cicilan saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-4" class="content collapse" aria-labelledby="item-13-4" data-parent="#pembayaran cicilan-content">
+                                                
+	Akad pemberian pembiayaan berdasarkan asas saling percaya dan teguh menjaga amanah. Kami mendoakan semoga seluruh urusan usaha Penerima Pembiayaan lancar dan dapat melakukan pembayaran dengan tepat waktu. Namun apabila pada perjalanannya terdapat kondisi yang menyebabkan rusaknya amanah dan kepercayaan maka Duha Syariah akan menggunakan penyelesaian sesuai hukum positif yang berlaku mulai dari pengiriman Surat Peringatan 1 sampai 3 dan pelaporan pada otoritas atas wanprestasi pembayaran Penerima Pembiayaan.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-5" aria-expanded="false" aria-controls="item-13-5">
+                                                Apakah saya bisa membayar cicilan saya lebih cepat?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-5" class="content collapse" aria-labelledby="item-13-5" data-parent="#pembayaran cicilan-content">
+                                                
+	Penerima Pembiayaan dapat melakukan pembayaran sebelum jatuh tempo dengan cara yang sama dengan cara pembayaran seperti biasa.&nbsp; Besarnya cicilan tetap sama sebagaimana disebut dalam Akad.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-13-6" aria-expanded="false" aria-controls="item-13-6">
+                                                Apakah saya bisa melunasi seluruh sisa pembiayaan saya lebih cepat?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-13-6" class="content collapse" aria-labelledby="item-13-6" data-parent="#pembayaran cicilan-content">
+                                                
+	Penerima Pembiayaan dapat melunasi seluruh sisa pembiayaan lebih cepat. Jumlah yang dilunasi sebesar seluruh cicilan Anda sebagaimana yang disebut dalam Akad.
+
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                                    <div class="accordion-help-content mb-60 mb-xs-40">
+                                <div id="membeli-dengan-cicilan-section" class="anchor-content-section"></div>
+
+                                <div class="title">Membeli dengan Cicilan</div>
+
+                                <div class="accordion-list" id="membeli dengan cicilan-content">
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-0" aria-expanded="false" aria-controls="item-12-0">
+                                                Produk apa saja yang bisa dicicil?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-0" class="content collapse" aria-labelledby="item-12-0" data-parent="#membeli dengan cicilan-content">
+                                                
+	<div>-Seluruh barang dan jasa yang halal&nbsp;</div><div>-Paket perjalanan Umroh dan wisata halal</div>
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-1" aria-expanded="false" aria-controls="item-12-1">
+                                                Dimana saya bisa membeli barang atau paket perjalanan umroh? 
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-1" class="content collapse" aria-labelledby="item-12-1" data-parent="#membeli dengan cicilan-content">
+                                                
+	<p>
+	E-commerce atau market place yang bekerja sama dengan Duha Syariah. </p><p>Saat ini metode pembiayaan cicilan Duha Syariah baru tersedia di <a href="http://www.duniahalal.com.">www.duniahalal.com.</a>&nbsp;</p><p>Kami akan hadir di e-commerce atau market place yang lain.</p>
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-2" aria-expanded="false" aria-controls="item-12-2">
+                                                Bagaimana prosedur membeli barang menggunakan cicilan Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-2" class="content collapse" aria-labelledby="item-12-2" data-parent="#membeli dengan cicilan-content">
+                                                
+	
+	<div>1. Kunjungi platform e-commerce/market place yang bekerja sama dengan Duha Syariah</div><div>2. Pilih barang yang mau dibeli</div><div>3. Pilih metode pembayaran cicilan dengan menggunakan Duha Syariah</div>
+	
+
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-3" aria-expanded="false" aria-controls="item-12-3">
+                                                Bagaimana prosedur membeli paket perjalanan Umroh atau wisata halal menggunakan cicilan Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-3" class="content collapse" aria-labelledby="item-12-3" data-parent="#membeli dengan cicilan-content">
+                                                
+	
+	<div>1. Kunjungi platform e-commerce/market place yang bekerja sama dengan Duha Syariah</div><div>2. Pilih paket perjalanan Umroh atau wisata halal yang diinginkan</div><div>3. Pilih metode pembayaran cicilan dengan menggunakan Duha Syariah</div><div>4. Lakukan pembayaran uang muka.</div>
+	
+
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-4" aria-expanded="false" aria-controls="item-12-4">
+                                                Berapa lama jangka waktu cicilan yang diberikan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-4" class="content collapse" aria-labelledby="item-12-4" data-parent="#membeli dengan cicilan-content">
+                                                
+	<div>-Pembiayaan konsumtif (pembelian barang/jasa)= 3,6,9, dan 12 bulan</div><div>-Pembiayaan perjalanan Umroh dan wisata halal=12, 18, dan 24 bulan</div>
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-5" aria-expanded="false" aria-controls="item-12-5">
+                                                Berapa besar limit pembiayaan saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-5" class="content collapse" aria-labelledby="item-12-5" data-parent="#membeli dengan cicilan-content">
+                                                <div>Besarnya limit pembiayaan disesuaikan dengan kemampuan nasabah berdasarkan analisa kemampuan dan prinsip kehati-hatian.</div><div>Plafon maksimal untuk pembiayaan pembelian barang sebesar Rp 20.000.000,- dan perjalanan Umroh sebesar Rp 30.000.000,-.&nbsp;</div>
+	
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-6" aria-expanded="false" aria-controls="item-12-6">
+                                                Berapa harga barang minimal yang dapat menggunakan fasilitas pembiayaan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-6" class="content collapse" aria-labelledby="item-12-6" data-parent="#membeli dengan cicilan-content">
+                                                
+	Minimum satu kali transaksi pembelian barang (boleh lebih dari satu item) adalah sebesar Rp 1,500,000,-
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-7" aria-expanded="false" aria-controls="item-12-7">
+                                                Apakah saya bisa mengajukan cicilan lebih dari satu?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-7" class="content collapse" aria-labelledby="item-12-7" data-parent="#membeli dengan cicilan-content">
+                                                
+	<div>Untuk pembiayaan pembelian barang/jasa, dapat menggunakan lebih dari satu kali transaksi pembiayaan selama limit pembiayaan masih tersedia.</div><div>Untuk pembiayaan paket perjalanan Umroh dan wisata halal, limit yang diberikan hanya untuk satu kali transaksi pembiayaan. Pengajuan tambahan plafon dapat dilakukan setelah cicilan dilunasi.</div>
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-8" aria-expanded="false" aria-controls="item-12-8">
+                                                Apakah saya bisa membatalkan pesanan pembelian barang saya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-8" class="content collapse" aria-labelledby="item-12-8" data-parent="#membeli dengan cicilan-content">
+                                                
+	Pembatalan pesanan dilakukan melalui dan mengikuti ketentuan platform e-commerce/market place tempat pembelian barang.
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-12-9" aria-expanded="false" aria-controls="item-12-9">
+                                                Apakah saya boleh mengembalikan barang yang sudah diterima?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-12-9" class="content collapse" aria-labelledby="item-12-9" data-parent="#membeli dengan cicilan-content">
+                                                
+	Pengembalian barang tergantung pada kebijakan e-commerce/market place. Silahkan menghubungi e-commerce/market place tempat pembelian barang.
+	
+
+
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                                    <div class="accordion-help-content mb-60 mb-xs-40">
+                                <div id="pendaftaran-section" class="anchor-content-section"></div>
+
+                                <div class="title">Pendaftaran</div>
+
+                                <div class="accordion-list" id="pendaftaran-content">
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-0" aria-expanded="false" aria-controls="item-11-0">
+                                                Bagaimana cara mendaftar menjadi nasabah di Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-0" class="content collapse" aria-labelledby="item-11-0" data-parent="#pendaftaran-content">
+                                                <ol><li>Pastikan Anda memiliki niat baik, jujur, dan teguh menjaga amanah</li><li>Download apps Duha Syariah dan login dengan nomor handphone</li><li>Isi informasi pribadi</li><li>Upload dokumen yang diminta</li></ol>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-1" aria-expanded="false" aria-controls="item-11-1">
+                                                Dokumen apa dibutuhkan saat pendaftaran?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-1" class="content collapse" aria-labelledby="item-11-1" data-parent="#pendaftaran-content">
+                                                
+	<p class="p1">1. e-KTP<span class="Apple-converted-space">&nbsp;</span></p><p class="p1">2. Slip gaji satu bulan terakhir atau surat keterangan gaji.</p><p class="p1">3. Rekening Tabungan (Rekening Koran) yang berisikan mutasi transaksi dalam 1 bulan terakhir</p><p class="p1">4. Dua berkas di antara:<span class="Apple-converted-space">&nbsp;</span></p><p class="p1">a. Tagihan kartu kredit / tagihan telepon / TV Berlangganan / Internet, atau</p><p class="p1">b. Kartu Keluarga, atau</p><p class="p1">c. NPWP, atau</p><p class="p1">d. Paspor, atau</p><p class="p1">e. STNK</p>
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-2" aria-expanded="false" aria-controls="item-11-2">
+                                                Berapa lama proses persetujuan pembiayaan di Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-2" class="content collapse" aria-labelledby="item-11-2" data-parent="#pendaftaran-content">
+                                                
+	Persetujuan pembiayaan Anda paling lama 2x24 jam karena kami harus melakukan verifikasi dan menganalisa permohonan pembiayaan Anda.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-3" aria-expanded="false" aria-controls="item-11-3">
+                                                Apakah pengajuan pembiayaan pasti disetujui?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-3" class="content collapse" aria-labelledby="item-11-3" data-parent="#pendaftaran-content">
+                                                
+	Keputusan pembiayaan berdasarkan analisa dan asas kehati-hatian.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-4" aria-expanded="false" aria-controls="item-11-4">
+                                                Apakah ada biaya administrasi pada saat pendaftaran?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-4" class="content collapse" aria-labelledby="item-11-4" data-parent="#pendaftaran-content">
+                                                
+	Duha Syariah tidak mengenakan biaya administrasi atau biaya lain-lain.
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-11-5" aria-expanded="false" aria-controls="item-11-5">
+                                                Apa yang dimaksud dengan Slip Gaji atau Surat Keterangan Gaji?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-11-5" class="content collapse" aria-labelledby="item-11-5" data-parent="#pendaftaran-content">
+                                                <div>Slip gaji adalah bukti resmi penerimaan gaji kepada karyawan yang diberikan oleh Perusahaan. Pada umumnya slip gaji memuat rangkuman terkait gaji bersihnya seperti gaji pokok, penambahan gaji, potongan gaji, termasuk nilai pinjaman jika ada.</div><div><br></div><div>Surat keterangan gaji adalah surat keterangan yang diberikan oleh Perusahaan kepada karyawan yang memuat data karyawan seperti Nomor Induk Karyawan, nama karyawan, nomor e-KTP, tanggal masuk bekerja, dan gaji terakhir yang ditulis di atas kop surat dan di-stempel oleh Perusahaan.</div>
+	
+
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                                    <div class="accordion-help-content mb-60 mb-xs-40">
+                                <div id="pertanyaan-umum-section" class="anchor-content-section"></div>
+
+                                <div class="title">Pertanyaan Umum</div>
+
+                                <div class="accordion-list" id="pertanyaan umum-content">
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-0" aria-expanded="false" aria-controls="item-10-0">
+                                                Apa itu Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-0" class="content collapse" aria-labelledby="item-10-0" data-parent="#pertanyaan umum-content">
+                                                
+	
+	
+	
+	<span style="font-family: Calibri; font-size: 18px;"><b>Duha Syariah adalah platform yang mempertemukan Pemberi Pembiayaan dengan Penerima Pembiayaan untuk membeli barang atau jasa berdasarkan prinsip Syariah (Bebas riba).</b></span>
+
+
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-1" aria-expanded="false" aria-controls="item-10-1">
+                                                Apa saja akad di dalam Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-1" class="content collapse" aria-labelledby="item-10-1" data-parent="#pertanyaan umum-content">
+                                                <ul><li><span class="Apple-converted-space">&nbsp;</span>Akad Mudharabah Muqoyyadah adalah kerja sama penempatan dana dari Pemberi Pembiayaan (Pemilik Dana) kepada platform untuk disalurkan kepada Penerima Pembiayaan sesuai dengan jangka waktu yang disepakati.</li><li>Akad Wakalah Bil<span class="Apple-converted-space">&nbsp;</span>Ujroh adalah kerja sama pemberian kuasa untuk menyalurkan langsung dana dari Pemberi Pembiayaan (Pemilik dana) kepada Penerima Pembiayaan melalui platform Duha Syariah.</li><li>Waad adalah pemberian janji pembiayaan dari Duha Syariah kepada Penerima Pembiayaan berupa plafond pembiayaan setelah pengajuan pembiayaan disetujui.</li><li>Murabahah adalah jual beli atas suatu barang atau jasa dengan tingkat margin yang telah disetujui sebelumnya antara penjual dan pembeli.</li><li>Ijarah adalah akad pemindahan hak guna atau manfaat atas suatu barang atau jasa dengan membayarkan sewa atau jasa pemakaian.</li></ul>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-2" aria-expanded="false" aria-controls="item-10-2">
+                                                Apa perbedaan Duha Syariah dengan sistem peminjaman uang yang lain yang mengenakan bunga?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-2" class="content collapse" aria-labelledby="item-10-2" data-parent="#pertanyaan umum-content">
+                                                <p class="p1">Duha Syariah memberikan layanan pembiayaan yang mudah, cepat, transparan dan bebas riba sesuai dengan ketentuan prinsip Syariah. Pembiayaan Duha Syariah hanya ditujukan untuk hal-hal yang halal. Tidak dapat membiayai pembelian barang seperti minuman keras/beralkohol, makanan tidak halal. Sedangkan pembiayaan konvensional dengan bunga dapat membeli semua kriteria barang.<span class="Apple-converted-space">&nbsp;</span></p><p class="p2"><br></p><p class="p1">Pembiayaan Duha Syariah menerapkan akad-akad yang menjadi dasar perjanjian pembiayaan. Akad-akad tersebut didasari oleh prinsip bagi hasil atau profit sharing. Duha Syariah menerapkan keuangan Syariah yang melarang riba (bunga). Sedangkan pembiayaan konvensional, kredit diberikan dengan penetapan bunga sebagai harga pinjaman yang diberikan. Peminjam harus membayar pinjaman beserta bunga</p>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-3" aria-expanded="false" aria-controls="item-10-3">
+                                                Apa persyaratan pengajuan pembiayaan di Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-3" class="content collapse" aria-labelledby="item-10-3" data-parent="#pertanyaan umum-content">
+                                                
+	<ul><li>Memiliki niat baik, jujur, dan teguh menjaga amanah.</li><li>WNI</li><li>Usia 18 - 60 tahun</li><li>Berdomisili di Jabodetabek, dan Bandung sekitarnya.</li><li>Penghasilan bersih setelah pajak (take home pay) minimal Rp 3.000.000 per bulan.</li><li>Melampirkan dokumen pendukung yang valid.</li><li>Bekerja pada perusahaan pemberi kerja yang sudah bekerja sama dengan Duha Syariah dalam pembiayaan dengan skema potong gaji. Namun, Pemohon dapat mengusulkan kepada Duha Syariah apabila Pemohon bekerja pada perusahaan pemberi kerja yang belum bekerja sama dengan kami. Silahkan hubungi kami di cs@duhasyariah.com atau telepon di 021-29333456 setiap hari kerja jam 08:00-17:00.<br></li><li>Mengikuti syarat dan ketentuan yang berlaku.<br></li></ul>
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-4" aria-expanded="false" aria-controls="item-10-4">
+                                                Apakah ada urbun (uang muka) jika bertransaksi dengan pembiayaan Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-4" class="content collapse" aria-labelledby="item-10-4" data-parent="#pertanyaan umum-content">
+                                                Urbun (uang muka) hanya diberlakukan untuk pembiayaan paket perjalanan Umroh atau Wisata Halal sebesar 20%. Sedangkan untuk pembelian barang tidak ada urbun (uang muka).<br>
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-5" aria-expanded="false" aria-controls="item-10-5">
+                                                Berapa besar pembiayaan yang dapat diajukan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-5" class="content collapse" aria-labelledby="item-10-5" data-parent="#pertanyaan umum-content">
+                                                
+	Besarnya limit pembiayaan disesuaikan dengan kemampuan Pemohon Pembiayaan dengan maksimal sebesar Rp 20,000,000 untuk pembiayaan konsumtif (pembelian barang/jasa), dan Rp 30,000,000 untuk pembiayaan paket perjalanan Umroh atau wisata halal.
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-6" aria-expanded="false" aria-controls="item-10-6">
+                                                Apakah ada batas waktu penggunaan limit pembiayaan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-6" class="content collapse" aria-labelledby="item-10-6" data-parent="#pertanyaan umum-content">
+                                                Plafond pembiayaan akan hangus apabila tidak digunakan dalam waktu 3 bulan setelah persetujuan diberikan. Setelah itu, Pemohon bisa mengajukan kembali dengan mengikuti prosedur yang semula.
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-7" aria-expanded="false" aria-controls="item-10-7">
+                                                Apakah informasi pribadi saya terjamin kerahasiaannya?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-7" class="content collapse" aria-labelledby="item-10-7" data-parent="#pertanyaan umum-content">
+                                                Keamanan dan kerahasiaan informasi pribadi Anda sangatlah penting bagi kami. Kami berkomitmen untuk menjaga kerahasiaan seluruh informasi pribadi Anda dan melindunginya dari penyalahgunaan.
+	
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-8" aria-expanded="false" aria-controls="item-10-8">
+                                                Apakah Duha Syariah melayani seluruh kota di Indonesia?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-8" class="content collapse" aria-labelledby="item-10-8" data-parent="#pertanyaan umum-content">
+                                                Saat ini Duha Syariah melayani wilayah Jabodetabek dan Bandung
+	
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-9" aria-expanded="false" aria-controls="item-10-9">
+                                                Berapa besar margin yang dibebankan dengan pembiayaan cicilan Duha Syariah?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-9" class="content collapse" aria-labelledby="item-10-9" data-parent="#pertanyaan umum-content">
+                                                
+	<p>-Margin sebesar 2.0% flat per bulan.</p><p>-Tidak ada biaya lain-lain.</p>
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-10" aria-expanded="false" aria-controls="item-10-10">
+                                                Apakah mengajukan pembiayaan di Duha Syariah memerlukan jaminan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-10" class="content collapse" aria-labelledby="item-10-10" data-parent="#pertanyaan umum-content">
+                                                Tidak diperlukan jaminan namun tetap mengacu pada keadilan dalam bertransaksi berdasarkan prinsip Syariah di mana masing-masing pihak yang berinteraksi wajib menjaga amanah dan jujur.
+	
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-11" aria-expanded="false" aria-controls="item-10-11">
+                                                Selain margin, apakah ada biaya lain yang dibebankan kepada Penerima Pembiayaan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-11" class="content collapse" aria-labelledby="item-10-11" data-parent="#pertanyaan umum-content">
+                                                
+	
+	
+	
+	
+	
+	
+	
+	<p class="MsoNormal" style="text-align: justify;"><span lang="IN" style=""><b>-Biaya Pendaftaran</b></span></p><p class="MsoNormal" style="text-align: justify;"><span lang="IN">Tidak ada.<o:p></o:p></span></p><p class="MsoNormal"><br></p><p class="MsoNormal"><b>-Biaya Administrasi</b></p><p class="MsoNormal"><span lang="IN">Tidak ada.</span><br></p><p class="MsoNormal" style="margin-left: 1.5in; text-align: justify; text-indent: -1.5in;"><b><br></b></p><p class="MsoNormal" style="margin-left: 1.5in; text-align: justify; text-indent: -1.5in;"><b>-Biaya Keterlambatan Bayar</b><br></p><p class="MsoNormal"><span lang="IN">Tidak ada.</span></p><p class="MsoNormal"><span lang="IN" style="text-align: justify;">Duha Syariah&nbsp;</span><span style="text-align: justify; text-indent: -144px;">selalu mengedepankan nilai-nilai kekeluargaan dalam setiap penyelesaian keterlambatan pembayaran cicilan. Kami mempercayai niat baik dari Penerima Pembiayaan ketika mengajukan permohonan pembiayaan.</span></p><p class="MsoNoSpacing"><br></p><p class="MsoNoSpacing"><b>-Biaya Pembayaran&nbsp;Yang Dipercepat</b><br></p><p class="MsoNoSpacing"><span lang="IN">Tidak ada.</span></p><p class="MsoNoSpacing"><span lang="IN" style="text-align: justify;">Duha Syariah&nbsp;</span><span style="text-align: justify;">tidak membebankan&nbsp;</span><span lang="IN" style="text-align: justify;">biaya&nbsp;</span><span style="text-align: justify;">terhadap pembayaran&nbsp;</span><span lang="IN" style="text-align: justify;">cicilan atau pelunasan yang&nbsp;</span><span style="text-align: justify;">dipercepat</span><span lang="IN" style="text-align: justify;">. Namun Penerima Pembiayaan yang mau melunasi kewajibannya lebih cepat harus membayar seluruh nilai nominal cicilan sebagaimana yang disepakati di dalam Akad.</span></p><p class="MsoNoSpacing" style="margin-left: 1.5in; text-align: justify;"><o:p></o:p></p><p class="MsoNoSpacing"><br></p><p class="MsoNoSpacing"><b>-Biaya lain-lain</b><br></p><p class="MsoNoSpacing"><span lang="IN">Tidak ada.</span></p>
+
+
+
+
+
+
+
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-12" aria-expanded="false" aria-controls="item-10-12">
+                                                Apakah ada risiko pendanaan bagi Pemberi Pembiayaan?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-12" class="content collapse" aria-labelledby="item-10-12" data-parent="#pertanyaan umum-content">
+                                                <p class="MsoNormal" style="text-align:justify"><span lang="IN">Penyelenggara selalu menerapkan dan mengupayakan prinsip kehati-hatian,
+seleksi yang ketat, dan penilaian pembiayaan secara akurat, namun resiko tidak
+sepenuhnya dapat dihindari. Resiko yang bisa terjadi adalah potensi hilangnya
+seluruh atau sebagian dana milik Pemberi Pembiayaan (Pemilik Dana) yang
+disalurkan kepada Penerima Pembiayaan.<o:p></o:p></span></p>
+
+<p class="MsoNormal" style="text-align:justify"><span lang="IN">Penyelenggara menghimbau agar Pemberi Pembiayaan (Pemilik Dana) mempelajari
+dan memahami resiko yang bisa terjadi agar bisa memutuskan langkah yang tepat
+dalam melakukan pendanaan. <o:p></o:p></span></p>
+
+<p class="MsoNormal"><span lang="IN"><br>Resiko yang bisa
+terjadi antara lain:<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpFirst" style="text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="IN">1.<span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 7pt; line-height: normal; font-family: &quot;Times New Roman&quot;;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span><span lang="IN"><b>Gagal
+bayar</b><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Penerima Pembiayaan tidak mampu membayar
+kewajibannya, yang bisa disebabkan oleh hal-hal yang tidak terduga seperti PHK,
+sakit keras, atau meninggal dunia.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Penyelenggara akan segera menginformasikan kepada Pemberi
+Pembiayaan dan mengupayakan usaha-usaha penagihan sesuai ketentuan.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">&nbsp;</span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-indent:-.25in;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="IN">2.<span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 7pt; line-height: normal; font-family: &quot;Times New Roman&quot;;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span><span lang="IN"><b>Penipuan/Fraud</b><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Penerima Pembiayaan melakukan penipuan atau
+pemalsuan terhadap data dan informasi pribadi dan pekerjaan. Penyelenggara akan
+terus melakukan evaluasi dan meningkatkan kualitas manajemen resiko.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">&nbsp;</span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify;text-indent:-.25in;
+mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="IN">3.<span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 7pt; line-height: normal; font-family: &quot;Times New Roman&quot;;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span><span lang="IN"><b>Krisis
+Ekonomi</b><o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Dalam hal terjadi krisis ekonomi yang bisa
+berdampak negatif kepada banyak aspek, maka potensi ketidakmampuan Penerima Pembiayaan
+untuk membayar kewajibannya akan menjadi lebih tinggi.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Penyelenggara akan mengupayakan usaha-usaha
+penagihan dan/atau solusi pembayaran dengan melakukan restrukturisasi pembiayaan.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">&nbsp;</span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify;text-indent:-.25in;
+mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span lang="IN">4.<span style="font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 7pt; line-height: normal; font-family: &quot;Times New Roman&quot;;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span><span lang="IN"><b>Penyelenggara
+Pailit<o:p></o:p></b></span></p>
+
+<p class="MsoListParagraphCxSpMiddle" style="text-align:justify"><span lang="IN">Penyelenggara selalu menjaga integritas
+perusahaan, menerapkan prinsip Good corporate governance, dan manajemen resiko
+yang baik. Namun bisa terjadi kondisi diluar dugaan yang mengakibatkan
+Penyelenggara pailit.<o:p></o:p></span></p>
+
+<p class="MsoListParagraphCxSpLast" style="text-align:justify"><span lang="IN">&nbsp;</span></p>
+
+<span lang="IN" style="font-size:11.0pt;line-height:107%;font-family:&quot;Calibri&quot;,sans-serif;
+mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
+minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:&quot;Times New Roman&quot;;
+mso-bidi-theme-font:minor-bidi;mso-ansi-language:IN;mso-fareast-language:EN-US;
+mso-bidi-language:AR-SA">Untuk mengantisipasi resiko tersebut, Penyelanggara
+akan mengupayakan memberikan perlindungan Asuransi atas pendanaan yang
+disalurkan, dan menghimbau kepada Pemberi Pembiayaan (Pemilik Dana) untuk
+melakukan diversifikasi pendanaannya ke beberapa pembiayaan.</span>
+	
+
+                                            </div>
+                                        </div>
+                                                                            <div class="item">
+                                            <div class="title" data-toggle="collapse" data-target="#item-10-13" aria-expanded="false" aria-controls="item-10-13">
+                                                Apakah saya bisa menggunakan dua fasilitas pembiayaan sekaligus?
+
+                                                <span class="circle-caret">
+                                                <i class="fa fa-chevron-down"></i>
+                                            </span>
+                                            </div>
+
+                                            <div id="item-10-13" class="content collapse" aria-labelledby="item-10-13" data-parent="#pertanyaan umum-content">
+                                                Anda hanya diperbolehkan memilih salah satu pembiayaan, diantara perjalanan Umroh/Wisata Halal, atau pembelian barang. Pemilihan dilakukan diawal saat melakukan registrasi.
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    <footer id="footer" class="landing pb-xs-0">
+    <div class="container">
+                    <div class="row align-items-end">
+                <div class="col-md-5 mb-xs-15">
+                    <img class="footer-logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="footer logo">
+                    <p class="copyright">© 2018 PT Duha Madani Syariah. All Right Reserved</p>
+                    <p>Duha Syariah menjamin kerahasiaan data pribadi Anda</p>
+                </div>
+                <div class="col-md-7">
+                    <div class="row">
+                        <div class="col-lg-7 col-sm-12">
+                            <ul class="footer-menu">
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kebijakan-privasi">
+                                        Kebijakan Privasi
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/disclaimer">
+                                        Disclaimer
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/tentang-kami">
+                                        Tentang Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/syarat-ketentuan">
+                                        Syarat & Ketentuan
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kontak-kami">
+                                        Kontak Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/faq">
+                                        FAQ
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-lg-5 col-sm-12">
+                            <ul class="socmed-list">
+                                <li class="item">
+                                    <a href="https://www.facebook.com/duha.syariah.9 ">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/facebook-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://twitter.com/DuhaSyariah">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/twitter-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://www.instagram.com/duhasyariah/">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/instagram-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                            </ul>
+
+                            
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></footer>
+
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Start of duhasyariah Zendesk Widget script -->
+ <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=83e3074f-e7ce-4571-8ab5-f5c85c9f86a1"> </script>
+<!-- End of duhasyariah Zendesk Widget script -->
+
+<!-- JS -->
+<script src="http://www.duhasyariah.com/assets/frontend/js/jquery-3.2.1.min.js?v=473957cfb255a781b42cb2af51d54a3b"></script><script src="http://www.duhasyariah.com/assets/frontend/js/bootstrap.min.js?v=eaa8d3390abe9a7694a217ddee4ee770"></script><script src="http://www.duhasyariah.com/assets/frontend/js/script.js?v=403f874568fd74960bd0e60fd1d7b55a"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+
+
+	<script>
+		var defaultMoney = {precision: 0, thousands: ".", decimal: ","};
+	</script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue.min.js?v=3e7fd9458a2147045ce499aa4ccc27f6"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-the-mask.js?v=cd3e8740b82d0350986109749d4c01bb"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-money.min.js?v=0e272331d6ce92ef25cd2d4e39920e67"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.select2.js?v=b9bab7232d312bd0accf5e7705bd4a56"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.image.js?v=089c9c3edbdae3d5ab5d7c712f503bf3"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.autonumeric.js?v=46549d4d9cda200e056fe100bd685b0e"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.js?v=47da9d1db0d7d5306d6325980a598ea4"></script>
+        <script>
+        var mainUrl = 'http://www.duhasyariah.com';
+    </script>
+
+</body>
+</html>

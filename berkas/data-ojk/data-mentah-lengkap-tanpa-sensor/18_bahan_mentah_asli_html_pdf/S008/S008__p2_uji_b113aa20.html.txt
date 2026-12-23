@@ -1,0 +1,837 @@
+
+
+
+
+ <html>
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://klikcair.com/tentang-kami","20191118173502","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1574098502");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- Search Engine Optimization Meta(s) -->
+	<meta name="description" content="PT. Klikcair Magga Jaya, disingkat KlikCair adalah perusahaan Teknologi Finansial (Tekfin) Peer to Peer (P2P) Lending, didirikan di Jakarta pada tahun 2018. KlikCair didirikan dengan mimpi untuk menciptakan ekonomi yang lebih inklusif di Indonesia. Kami yakin bahwa mimpi besar tersebut hanya bisa dicapai melalui kolaborasi dari berbagai pihak. Kami menghubungkan UMKM yang berpotensi dan ingin mengembangkan kapasitasnya dengan para lender yang ingin mendanai secara transparan dan aman."/>
+	<meta name="keyword" content="PT. KlikCair Magga Jaya
+"/>
+
+	<meta http-equiv="Copyright" content="PT. KlikCair Magga Jaya"/>
+	<meta name="generator" content="Jahex"/>
+	<meta name="revisit-after" content="7"/>
+	<meta name="webcrawlers" content="all"/>
+	<meta name="rating" content="general"/>
+	<meta name="spiders" content="all"/>
+	<meta name="robots" content="all"/>
+
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://web.archive.org/web/20191118173502js_/https://www.googletagmanager.com/gtag/js?id=UA-123537650-1"></script>
+	
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-123537650-1');
+	</script>
+
+	<script type="text/javascript">
+	    window.smartlook||(function(d) {
+	    var o=smartlook=function(){ o.api.push(arguments)},h=d.getElementsByTagName('head')[0];
+	    var c=d.createElement('script');o.api=new Array();c.async=true;c.type='text/javascript';
+	    c.charset='utf-8';c.src='https://web.archive.org/web/20191118173502/https://rec.smartlook.com/recorder.js';h.appendChild(c);
+	    })(document);
+	    smartlook('init', '3ad0049739dff44bb487cb68bab42599e7323200');
+	</script>
+
+
+	
+
+	<link rel="shortcut icon" href="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/icons/Favicon.png" type="image/x-icon"/>
+	<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/style_bariqi.css"/>
+	<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/mobile_bariqi.css"/>
+	<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/library_bariqi.css"/>
+	<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/popup.css"/>
+	<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/modal.css"/>
+	<script type="text/javascript" src="https://web.archive.org/web/20191118173502js_/https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+	<link rel="stylesheet" href="https://web.archive.org/web/20191118173502cs_/https://klikcair.com/css/animate.css"/>
+	<title>KlikCair</title>
+</head>
+<body>
+    <div class="wrapper">
+    	<div class="wrapper2" style="background-image: url(https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/bg/header-bg.png);">
+    		
+	<script>
+			function goToURL(url) {
+					window.location = url;
+				}
+	    </script>
+
+
+
+
+<div class="menubox-home" style="position: fixed; background: #fff; width: 100%; z-index: 10;">
+	<div onclick="goToURL('https://web.archive.org/web/20191118173502/https://klikcair.com/')" class="logo-mob f-montserrat-bold" style="display: inline-block; width: 10%; padding: 5px 10px 15px 10px; float:left; text-align: left; margin-left:100px; cursor: pointer;"><img style="width: 165px;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/logo-klikcair-wo-tag.png"></div>
+	<div class="menu-bar f-montserrat" style="font-size: 12px;">
+		<div>
+		    <ul class="bar-ul">
+		      <!-- <li class="bar-li"><a><input class="f-monserrat tombol" onclick="document.getElementById('id01').style.display='block'" type="button" value="MASUK"/></a></li> -->
+
+			  <li class="bar-li f-montserrat-bold">
+ 				<img style="display:inline-block; width: 25px;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/icons/TKB90.png">
+ 				<div class="tooltip tkb">TKB90 = <span style="color: #006dbf">100%</span>
+ 					<span class="f-montserrat tooltiptext">TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P) lending dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</span>
+ 				</div>
+			  </li>
+
+		      <li class="bar-li btn">
+		        <a href="https://web.archive.org/web/20191118173502/https://invt.klikcair.com/dashboard"><input style="background: url(https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/sign-in-button-yellow.png); background-size: cover; color: #1c6db6;" class="f-montserrat-bold tombol" type="button" value="MASUK"/></a>
+		      </li>
+
+		      			      <li class="bar-li f-montserrat-sb">
+			      	<a href="https://web.archive.org/web/20191118173502/https://klikcair.com/tentang-kami" style="color: #000;">TENTANG KAMI</a>
+			      	<div style="text-align: center;">
+			      		<div style="display: inline-block; width: 47px; height: 3px; background-color: #000; margin-top: -7px;"></div>
+			      	</div>
+			      </li>
+		      
+		      <li class="bar-li f-montserrat-sb"><a href="https://web.archive.org/web/20191118173502/http://blog.klikcair.com/" target="_blank">BLOG</a></li>
+
+		      			      <li class="bar-li f-montserrat-sb">
+			      	<a href="https://web.archive.org/web/20191118173502/https://klikcair.com/pusat-bantuan">PUSAT BANTUAN</a>
+			      </li>
+		      
+		      			      <li class="bar-li f-montserrat-sb">
+			      	<a href="https://web.archive.org/web/20191118173502/https://klikcair.com/cara-kerja">CARA KERJA</a>
+			      </li>
+		      
+		      			      <li class="bar-li f-montserrat-sb">
+			      	<a href="https://web.archive.org/web/20191118173502/https://klikcair.com/statistik">PINJAMAN</a>
+			      </li>
+		      		      
+		    </ul>
+	    </div>
+	</div> 
+</div>
+
+
+
+
+	<style>
+		.menubox {
+			-moz-transition: all .3s ease-in;
+			-o-transition: all .3s ease-in;
+			-webkit-transition: all .3s ease-in;
+			transition: all .3s ease-in;
+		}
+	</style>
+	<script>
+		
+		$(window).scroll(function(){
+		    var jarakatas = $(window).scrollTop();
+		    if(jarakatas >= 100){
+		        $('.menubox-home').css('background','#fff');
+		        $('.menubox-home').css('box-shadow','0 0px 15px -4px rgba(0,0,0,.5)');
+		    }
+		    else {
+		    	$('.menubox-home').css('background','#fff');
+		    	$('.menubox-home').css('box-shadow','0 0px 0px 0 rgba(0,0,0,0)');
+		    }
+		  });
+	</script>
+	
+  
+
+    		 <div class="h60"></div>
+	        <div class="container">
+	        	
+
+    <script>
+    function openNav() {
+        $("#mySidenav").animate({width: "65%"});
+        $("#mySidenav").css("display", "block");
+    }
+
+    function closeNav() {
+        $("#mySidenav").animate({width: "0"});
+
+    }
+    </script>
+
+
+
+
+
+<!-- <div id="mySidenav" class="sidenav" style="width:0; height:100%; background: #8acec3; color: #fff; z-index:99999;">
+    <div>
+        <div style="background: #fff; height: 70px;">
+            <a href="#" class="logo-mob-menu f-montserrat-bold link" style="color:#8c949e !important;">Logo</a>
+             <div style="float: right; margin-right: 21px; ">
+                 <img src="https://klikcair.com/img/icons/mobile-close2.png" style="cursor:pointer; margin-top: 11px; border: 1px solid #8c949e;" onclick="closeNav();" />
+             </div> 
+        </div>
+       
+        <div style="clear: both;"></div>
+        <div id="nav-font" align="center">
+            <a href="https://klikcair.com/" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">Home</a>
+            <a href="https://klikcair.com/statistik" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">Statistik</a>
+            <a href="https://klikcair.com/cara-kerja" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">Cara Kerja</a>
+            <a href="https://klikcair.com/faq" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">FAQ</a>
+            <a href="#" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">Blog</a>
+            <a href="https://klikcair.com/tentang-kami" class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;">Tentang Kami</a>
+            <a class="mmenu f-montserrat-light" style="display:block; padding:15px; font-size:18px; text-decoration:none; color: #fff;" onclick="document.getElementById('id01').style.display='block'"">MASUK</a>
+        </div>
+    </div>
+</div> -->
+
+<div id="mySidenav" class="sidenav" style="width:0; height:100%; background: #1c6db6; color: #fff; z-index:99999; text-align: left;">
+  <a href="javascript:void(0)" class="closebtn f-montserrat-light" onclick="closeNav()">&times;</a>
+  <div style="padding-top: 13px;">
+      <a class="mmenu2 f-montserrat-light">TKB90 = 100%</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/" class="mmenu f-montserrat">HOME</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/statistik" class="mmenu f-montserrat">PINJAMAN</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/cara-kerja" class="mmenu f-montserrat">CARA KERJA</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/pusat-bantuan" class="mmenu f-montserrat">PUSAT BANTUAN</a>
+      <a href="https://web.archive.org/web/20191118173502/http://blog.klikcair.com/" target="_blank" class="mmenu f-montserrat">BLOG</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/tentang-kami" class="mmenu f-montserrat">TENTANG KAMI</a>
+      <!-- <a class="mmenu f-montserrat" style="font-size:18px; text-decoration:none; color: #fff;" onclick="document.getElementById('id01').style.display='block'" >MASUK</a> -->
+      <a href="https://web.archive.org/web/20191118173502/https://invt.klikcair.com/dashboard" class="mmenu f-montserrat" style="font-size:18px; text-decoration:none; color: #fff;">MASUK</a>
+      
+      <div style="height: 60px;"></div>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/tools" class="mmenu2 f-montserrat-light">Simulasi Pendanaan</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/contact-us" class="mmenu2 f-montserrat-light">Hubungi Kami</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/syarat-dan-ketentuan" class="mmenu2 f-montserrat-light">Syarat dan Ketentuan</a>
+      <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/kebijakan-privasi" class="mmenu2 f-montserrat-light">Kebijakan Privasi</a>
+
+  </div>  
+  <div class="f-montserrat-light" style="padding-top: 20px; padding-left: 23px;">
+        <a href="https://web.archive.org/web/20191118173502/http://facebook.com/klikcaircom" target="_blank" style="display: inline-block !important;"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Facebook Icon.png"/></a>
+        <a href="https://web.archive.org/web/20191118173502/https://twitter.com/klikcaircom" target="_blank" style="display: inline-block !important;"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Twitter Icon.png"/></a>
+        <a href="https://web.archive.org/web/20191118173502/https://www.instagram.com/klikcaircom/" target="_blank" style="display: inline-block !important;"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Instagram Icon.png"/></a>
+        <a href="https://web.archive.org/web/20191118173502/https://www.linkedin.com/company/klikcaircom/" target="_blank" style="display: inline-block !important;"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/LinkedIn Icon.png"/></a>
+    </div>
+</div>
+
+
+
+    <div class="header-mobile" style="display: none;">
+        <div class="sticky-menu">  
+            <div class="logo-mob f-montserrat-bold"><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/" style="display: inline-block;"><img style="width: 130px;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/logo-klikcair-wo-tag.png"></a></div>
+            <div align="right" class="res-icon-menu" onclick="openNav();">
+                <img src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/mobile-menu-blue.png" height="30" style="vertical-align: top;">
+            </div>
+        </div>
+        <div class="head-mob animated fadeInUp">
+            <div class="head-title f-montserrat-bold"> 
+                Tentang KlikCair.
+            </div>
+            <div style="height: 5px;"></div>
+            <div class="head-title2 f-montserrat-light">
+                Mari bersama memajukan UMKM Indonesia.
+            </div>
+        </div>
+        <div style="clear: both;"></div>
+    </div>    
+
+  
+
+
+ 
+   <style>
+       .sticky-menu {
+           -moz-transition: all .4s ease-in;
+           -o-transition: all .4s ease-in;
+           -webkit-transition: all .4s ease-in;
+           transition: all .4s ease-in;
+       }
+   </style>
+   
+   <script>
+       
+       $(window).scroll(function(){
+           var jarakatas = $(window).scrollTop();
+           if(jarakatas >= 34){
+           	   $('.sticky-menu').css('background','#fff');
+               $('.sticky-menu').css('box-shadow','0 0px 6px 0 rgba(0,0,0,.5)');
+           }
+           else {
+           	   $('.sticky-menu').css('background','#fff');
+               // $('.sticky-menu').css('background','rgba(0,0,0,0.3)');
+               $('.sticky-menu').css('box-shadow','0 0px 0px 0 rgba(0,0,0,0)');
+           }
+         });
+   </script>
+
+  
+	            <div class="header">
+                    <div class="head-mob" style="display: inline-block; width: 50%; float: left;">
+                    	<div class="animated fadeInUp" style="padding-top:110px; padding-left:110px;">
+			            	<div class="head-title f-montserrat-bold" style="text-align:left; line-height: 40px; color:#FFF; font-size:32px; padding-bottom: 10px;">
+			            		Tentang KlikCair.
+			            	</div>
+			            	<div class="head-title2 f-montserrat" style="text-align:left; line-height: 20px; color:#FFF; font-size:18px; ">
+			            		Mari Bersama Memajukan UMKM Indonesia.
+			            	</div>
+		            	</div>
+            		</div>
+            		<div style="display: inline-block; width: 50%; margin-top: 52px; float: right;">
+            			<img style="width: 50%;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/tentang-kami-head.png">
+            		</div>
+            		<div style="clear: both;"></div>
+	            </div>
+             </div><!-- End Container -->
+        </div><!-- End Wrapper2 -->
+
+		
+        <div class="container-stats res-container2" style="max-width: 940px !important; display: inline-block; background-color: #fbfbfb; margin-top: -68px;">
+		 		<div class="content"> 
+	             	<div class="home-section1" style="width: 100%;">
+				    	<div class="res-home-section1-in" style="width: 100%; padding-bottom: 35px;">
+			            	<div class="w90" style="display: inline-block; width: 40%;">
+					            <div class="res-text-mob f-montserrat" style="padding: 67px 0px 75px 0px">
+					            	<div style="width: 50px; height: 6px; background-color: #157ac4; top: -18px; margin-bottom: 12px;"></div>
+					            	<div class="intro-title4 animated fadeInDown" style="text-align:left; color:#444; font-size:37px; line-height: 43px;">
+					            		CERITA
+					            		<br><b class="f-montserrat-bold" style="font-size: 46px;">KLIKCAIR</b>
+					            	</div>
+					            	<div style="height: 20px;"></div>
+					            	<div style="border-bottom:3px dotted #1b6aaf;"></div>
+
+									<div class="space"></div>
+
+					            	<div class="p-text-tk f-montserrat animated fadeInUp" style="text-align:justify; line-height: 1.8; padding-top: 23px; color:#555; font-size:14px; ">
+					            		<p>
+	PT. Klikcair Magga Jaya, disingkat <b>KlikCair</b> adalah perusahaan Teknologi Finansial (Tekfin) <i>Peer to Peer</i> (P2P) <i>Lending</i>, didirikan di Jakarta pada tahun 2018.<br/>
+	<br/>
+	KlikCair didirikan dengan mimpi untuk menciptakan ekonomi yang <b>lebih inklusif</b> di Indonesia. Kami yakin bahwa mimpi besar tersebut hanya bisa dicapai melalui kolaborasi dari berbagai pihak. Kami menghubungkan UMKM yang berpotensi dan ingin mengembangkan kapasitasnya dengan para Pemberi Pinjaman yang ingin mendanai secara <b>transparan dan aman</b>.<br/>
+	<br/>
+	Kami mengemban misi untuk menjadi ekosistem di mana semua entitas yang terlibat di dalamnya dapat tumbuh bersama.</p>
+
+					            	</div>
+				            	</div>
+			            	</div>
+							
+							<div class="space"></div>
+			            	<div class="res-img animated fadeInLeft" style="display: inline-block; width: 50%; float: right;">
+			            		<div class="res-ck" style="padding: 150px 60px 0px 0px;">
+			            			<img class="res-img-ck" style="width: 100%; " src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/tentang-kami-home.png">
+			            		</div>
+			            	</div>
+			            	<div class="space"></div>
+			            </div>
+		            </div>
+
+					<div style="clear: both;"></div>	
+					<div style="height: 60px; width: 100%; position: relative; z-index: 2; background: url(https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/home-separator1.png); background-size: 100%;"></div>
+
+		            <div class="home-section2 res-home-section2" style="height: auto; background-color: #eeeded; position: relative;">
+		            	<div class="w90">
+			            	<div class="intro-icon1 intro-icon-mob">
+			            		<!-- <img class="img-arrow-mob1" style="width:39px;" src="https://klikcair.com/img/right-arrow-blue.png"> -->
+			            	</div>
+			            	<div class="intro-title5 intro-text intro-text-mob f-montserrat" style="padding-top: 75px; padding-right:40px;">
+			            		<div style="width: 50px; height: 6px; background-color: #157ac4; top: -18px; margin-bottom: 12px;"></div>
+			            		<div id="ani1-1" class="animated">
+					            	<div style="letter-spacing: 3px; text-align:left; color:#444; font-size:28px; ">
+					            		TEMUI
+					            	</div>
+					            	<div class="f-montserrat-bold res-terdanai" style="letter-spacing: 5px; text-align:left; padding-bottom: 17px; line-height: 44px; color:#444; font-size:50px; ">
+					            		TIM KAMI
+					            	</div>
+					            </div>
+				            	<div style="width: 60%; border-bottom:3px dotted #1c6db6; margin-bottom: 25px;"></div>
+				            	<div id="ani1-2" class="animated">
+					            	<div class="p-text f-montserrat" style="text-align:left; line-height: 1.8; color:#555; font-size:14px; ">
+					            		KlikCair memiliki para profesional yang siap melayani Anda. Bersama kita dapat mewujudkan perekenomian di Indonesia yang lebih inklusif. 	
+					            	</div>
+					            	<div class="our-team">
+					            		<div class="member-new">
+					            			<img class="img-responsive" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/team/andreaw-ceo.png" alt="Direktur Utama PT. Klikcair Magga Jaya">
+					            		</div>
+					            		<div class="member-new">
+					            			<img class="img-responsive" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/team/theodorus-cto.png" alt="Direktur Teknologi PT. Klikcair Magga Jaya">
+					            		</div>
+					            		<!--<div class="member">
+					            			<img class="img-responsive" src="https://klikcair.com/img/team/klikcair-theo.png">
+					            			<h5 class="f-montserrat-bold name">Theodorus Tan</h5>
+					            			<p class="job">CTO</p>
+					            		</div>
+					            		<div class="member">
+					            			<img class="img-responsive" src="https://klikcair.com/img/team/klikcair-devina.png">
+					            			<h5 class="f-montserrat-bold name">Devina Oktaviani</h5>
+					            			<p class="job">Graphic Designer</p>
+					            		</div>
+					            		<div class="member">
+					            			<img class="img-responsive" src="https://klikcair.com/img/team/klikcair-david.png">
+					            			<h5 class="f-montserrat-bold name">David Susilo</h5>
+					            			<p class="job">Digital & Creative</p>
+					            		</div>
+					            		<div class="member">
+					            			<img class="img-responsive" src="https://klikcair.com/img/team/klikcair-melly.png">
+					            			<h5 class="f-montserrat-bold name">Melly Wijaya</h5>
+					            			<p class="job">Accountant</p>
+					            		</div>
+					            		<div class="member">
+					            			<img class="img-responsive" src="https://klikcair.com/img/team/klikcair-stefanus.png">
+					            			<h5 class="f-montserrat-bold name">Stefanus Angelo</h5>
+					            			<p class="job">Credit Analyst</p>
+					            		</div>-->
+					            	</div>
+					            </div>
+			            	</div>
+			            	<div class="h60"></div>
+	            		</div>
+		            </div>
+
+		            <div style="clear: both;"></div>
+					
+		        </div>
+	         </div>   
+
+		
+
+		<div class="wrapper3" style="background-color: #006cbe; margin-top: -78px;">
+			<div class="container">
+
+			 <div class="footer res-foot">
+ 	<div style="height: 30px; "></div>
+ 	<div style="width: 89%; display: inline-block; padding: 100px 0px 40px 0px;">
+	 	
+	 	<div class="w90 f-montserrat-light" style="width: 30%; float: left; display: inline-block; text-align:left; line-height: 19px; font-size: 14px; color: #fff;">
+	 		<!--  -->
+	 		<div>
+		 		<b class="f-montserrat-bold" style="line-height: 26px;">PT. Klikcair Magga Jaya</b><br>
+		 		<p style="font-size:12px;">
+		 		Business Park Kebon Jeruk<br>
+		 		Jl. Meruya Ilir Raya No. 88, Blok I-17<br>
+		 		Kel. Meruya Utara, Kec. Kembangan<br> 
+		 		Jakarta Barat, 11620<br>
+		 		Tlp : (021) 8062 7908<br>
+		 		WhatsApp : <a href="https://web.archive.org/web/20191118173502/https://wa.me/6281807977882" target="_blank">0818-079-77882</a>
+		 		</p>
+	 		</div>
+	 		<div style="margin-top:25px;">
+	 			<a href="https://web.archive.org/web/20191118173502/http://facebook.com/klikcaircom" target="_blank"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Facebook_Icon.png"/></a>
+			  	<a href="https://web.archive.org/web/20191118173502/https://twitter.com/klikcaircom" target="_blank"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Twitter_Icon.png"/></a>
+			  	<a href="https://web.archive.org/web/20191118173502/https://www.instagram.com/klikcaircom/" target="_blank"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/Instagram_Icon.png"/></a>
+			  	<a href="https://web.archive.org/web/20191118173502/https://www.linkedin.com/company/klikcaircom/" target="_blank"><img class="img-medsos" src="/web/20191118173502im_/https://klikcair.com/img/icons/LinkedIn_Icon.png"/></a>
+	 		</div>
+	 	</div>
+
+	 	<div class="space"></div>
+
+	 	<div class="res30" style="width: 35%; display: inline-block; font-size: 14px; color: #fff;">
+	 		<div class="footer-title">
+	 			<b class="f-montserrat-bold" style="line-height: 26px;">Peta Situs</b>
+	 		</div>
+	 		<div class="f-montserrat-light" style="font-size: 12px;">
+		 		<div class="footer-sitemap">
+			 		<ul style="list-style: none; padding:0px;">
+			 			<!-- <li><a href="https://klikcair.com/statistik">Pinjaman</a></li> -->
+			 			<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/cara-kerja">Cara Kerja</a></li>
+			 			<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/tentang-kami">Tentang Kami</a></li>
+			 			<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/tools">Simulasi Pendanaan</a></li>
+							<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/pusat-bantuan">Informasi Umum</a></li>
+							<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/pusat-bantuan">Panduan Penggunaan</a></li>
+			 		</ul>
+			 	</div>
+			 	<div class="footer-sitemap">
+			 		<ul style="list-style: none; padding:0px;">
+			 			<!-- <li><a href="https://klikcair.com/tentang-kami">Tentang Kami</a></li> -->
+			 			<li><a href="https://web.archive.org/web/20191118173502/http://blog.klikcair.com/" target="_blank">Blog</a></li>
+							<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/contact-us">Hubungi Kami</a></li>
+						<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/syarat-dan-ketentuan">Syarat dan Ketentuan</a></li>
+						<li><a href="https://web.archive.org/web/20191118173502/https://klikcair.com/kebijakan-privasi">Kebijakan Privasi</a></li>
+			 			<li><a href="#">Karir</a></li>	
+			 		</ul>
+			 	</div>
+			 	<div style="clear: both;"></div>
+		 	</div>
+	 	</div>
+
+	 	<div class="space"></div>
+
+	 	<div class="res30" style="width: 30%; display: inline-block; float: right;">
+
+	 		<div class="w90 f-montserrat-light" style="display:none; vertical-align:top; width:45%; font-size: 12px; text-align:right; color: #fff; margin-bottom:20px;">Download aplikasinya di<br>
+			  	<a href="https://web.archive.org/web/20191118173502/http://bit.ly/web-klikcair-mobile-apps" target="_blank"><img style="margin-top:10px; max-width:100%; height: auto;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/logo-google-play.png"></a>
+			</div>
+
+	 		<div class="w90 f-montserrat-light" style="display:inline-block; float:right; width:45%; font-size: 12px; text-align:right; color: #fff; ">Telah terdaftar di<br>
+			  	<img style="margin-top:10px;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/logo-kominfo.png">
+			</div>
+		</div>
+		
+		<div style="clear: both;"></div>
+
+		<div class="disclaimer f-montserrat-light">
+			
+			<h5 class="f-montserrat-bold" style="font-size: 12px;">PERHATIAN</h5>
+			<ol>
+				<li>
+					Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+				<li>
+					Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+				<li>
+					Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras <i>(hardware)</i> maupun lunak <i>(software)</i>, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+				<li>
+					Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+				<li>
+					Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+				<li>
+					Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+				<li>
+					Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+				<li>
+					Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+				<li>
+					Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui <i>escrow account</i> dan <i>virtual account</i> sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+			</ol>
+			<!--<p>
+				PT KlikCair Magga Jaya (&ldquo;KlikCair&rdquo;) telah terdaftar di Otoritas Jasa Keuangan (&ldquo;OJK&rdquo;) sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dengan Surat Tanda Bukti Terdaftar dari OJK Nomor &ldquo;___________________________&rdquo; tanggal &ldquo;________________&rdquo;, sehingga pelaksanaan kegiatan usaha Fintech yang dilakukan oleh KlikCair telah diawasi secara ketat dan diregulasi oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi.
+			</p>-->
+
+			<div class="footer-copyright">
+		 		© 2019 PT Klikcair Magga Jaya
+		 	</div>
+		</div>
+
+	</div>
+	
+ </div>
+		
+			 
+
+<div id="id01" class="w3-modal">
+    <div class="w3-modal-content w3-animate-zoom window window-mobile">
+        <a onclick="document.getElementById('id01').style.display='none'" class="close-button f-montserrat-light" title="Close">x</a>
+        <div class="form-popup">
+    		<div class="f-montserrat-light">
+    			<div class="f-montserrat-bold res-pop-logo" style="text-align:center; margin-bottom: 10px; margin-top: 50px; padding-top: 30px; padding-right: 20px;"> 
+            		<img class="res-width-logo" style="width: 65%;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/icons/klikcair_logo.png">
+            	</div>
+                <div id="notif" style="padding-bottom: 5px; display: none;"></div>
+            	<div class="form-col">
+            		<input type="text" class="form-control-pop f-montserrat-light surel" name="surel" placeholder="Surel">
+            	</div>
+            	<div class="form-col">
+            		<input type="password" class="form-control-pop f-montserrat-light password" required="" name="sandi" placeholder="Kata Sandi">
+            	</div>
+            	<div class="form-col3" style="text-align: left;">
+            		<input type="checkbox" name="remember" value="Ingat Saya"><label class="f-montserrat-light" style="font-size: 12px; color: #848484">&nbsp; Ingat Saya</label>
+            	</div>
+            	<div class="form-col3" style="text-align: right; float: right;">
+            		<a class="f-montserrat-light link" href="#" style="font-size: 12px; color: #848484">Lupa kata sandi?</a>
+            	</div>
+            	<div style="clear: both;"></div>
+            	<div class="form-col">
+            		<button type="button" class="form-btn3 f-montserrat-light" id="tombol" onclick="ajax_login();">Masuk</button>
+            	</div>
+            	<div class="form-col4" style="text-align: left;">
+            		<label class="f-montserrat-light" style="font-size: 12px; color: #848484">Belum memiliki akun? &nbsp;&nbsp;<a class="f-montserrat-bold link" onclick="document.getElementById('id02').style.display='block'; document.getElementById('id01').style.display='none'">Daftar</a></label>
+            	</div>
+    		</div>
+		</div>
+    </div>
+</div>
+
+
+
+<script>
+    function ajax_login(){
+        var surel = $('.surel').val();
+        var password = $('.password').val();
+
+        //console.log(surel + ' ' + password);
+
+        var flag = 0;
+        $.ajax({
+            type: "POST",
+            url: "https://web.archive.org/web/20191118173502/https://klikcair.com/ajax_check-login.php",
+            data: { surel: surel, password: password}
+            })
+            .done(function(msg) {
+                $('#tombol').html("<img style='width:8%;' src='https://web.archive.org/web/20191118173502/https://klikcair.com/img/loader.gif' />");
+                //console.log("'"+ msg.trim() +"'");
+                msg = msg.trim();
+                
+                if(msg=='1') {
+                    //console.log("masuk nih 1");
+                    window.location = "{$invt_url}login.php?a="+surel;
+
+                } else if(msg=='-1' || msg=='-2') {
+                    //console.log("masuk nih -2");
+                    $('#notif').css('display','block');
+                    $("#notif").html('<span style="color: red;">Username and Password is incorrect!</span>');
+
+                } else if(msg == '-3') {
+                    if (confirm('your username is not yet verify. do you want to resend email activation?')) {
+                        // redirrect ke halaman send email verification.
+                        //console.log('go to resend email activation');
+                        window.location = "{$base_url}/resend-activate";
+                    } else {
+                        // Do nothing!
+                        console.log('do nothing');
+                    }
+                   
+                } 
+
+            });
+
+
+
+
+        /*
+        if(surel == '') 
+        {
+            $('#surel').css('border','1px solid #f00'); 
+            flag = 1;
+        } 
+        if(password == '') 
+        {
+            $('#password').css('border','1px solid #f00');
+            flag = 1;   
+        }  
+
+        if(flag==0) {    
+            //$('#tombolsubscribe').html("<img src='https://web.archive.org/web/20191118173502/https://klikcair.com/images/loader.gif' />");
+             $.ajax({
+                type: "POST",
+                url: "https://web.archive.org/web/20191118173502/https://klikcair.com/login.php",
+                data: { surel: surel, password: password}
+                })
+                .done(function( msg ) {
+                    
+                    console.log('masuk nih');
+
+                });
+        }
+        */
+    }
+</script>
+
+
+	
+			 <div id="id02" class="w3-modal">
+    <div class="w3-modal-content w3-animate-zoom window window-mobile">
+        <a onclick="document.getElementById('id02').style.display='none'" class="close-button" title="Close">x</a>
+        <div class="form-popup res-form-popup">
+    		<div class="f-montserrat">
+    			<div class="f-montserrat-bold res-pop-logo" style="text-align:center; margin-bottom: 33px; margin-top: 50px; padding-top: 37px; padding-right: 20px;"> 
+                    <img class="res-width-logo" style="width: 65%;" src="https://web.archive.org/web/20191118173502im_/https://klikcair.com/img/icons/logo-Colour-beta.png">
+                </div>
+                <div id="notif-reg" style="display: none;"></div>
+                <div id="boxnotif" style="display: none; font-size: 15px; width:100%; padding:57px; text-align: center;"></div>
+                <div id="boxpopup">
+                    <label class="f-montserrat" style="font-size: 12px; color: #555">Sudah memiliki akun? &nbsp;&nbsp;<a class="f-montserrat-bold link" href="https://web.archive.org/web/20191118173502/https://invt.klikcair.com/">Masuk</a> 
+                    <div class="form-col">
+                    <input type="email" class="form-control-pop f-montserrat email" id="email" name="surel" placeholder="Email">
+                    </div>
+                    <div class="form-col">
+                        <input type="password" class="form-control-pop f-montserrat password-reg" id="password-reg" name="sandi" placeholder="Password">
+                    </div>
+
+            <!--<div class="col-md-6">
+              <input id="password-field" type="password" class="form-control" name="password" placeholder="Password">
+              <span toggle="#password-field" class="toggle-password">show</span>
+            </div>-->
+
+                    <div class="form-col">
+                        <input type="password" class="form-control-pop f-montserrat retype_password-reg" id="retype_password-reg" name="ulang-sandi" placeholder="Ketik Ulang Password">
+                    </div>
+                    <div class="form-col">
+                        <input type="radio" name="tipe_badan_usaha" class="tipe_badan_usaha1" id="tipe_badan_usaha1" value="IND" checked=""> Pribadi 
+                                            </div>
+                    <div class="form-col res-font-col" style=" font-size: 12px;">
+                        <div class="res-checkbox" style="display: inline-block; width: 5%; float: left;">
+                            <input type="checkbox" name="" id="customCheck1" onchange="cekAgree();"> 
+                        </div>
+                        <div style="display: inline-block; width: 90%;">
+                            Saya menyetujui <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/syarat-dan-ketentuan" target="_blank">Syarat &amp; Ketentuan</a> serta otomatis berlanggan newsletter <a href="https://web.archive.org/web/20191118173502/https://klikcair.com/" target="_blank">KlikCair.com</a>
+                        </div>
+                    </div>
+                    <div style="clear: both;"></div>
+                    <div class="form-col">
+                        <button type="button" class="form-btn3 f-montserrat" id="tombol_daftar" onclick="ajax_simpan_popup(); show();">Daftar</button>
+                    </div>
+                    <div class="form-col4 res-form-col" style="text-align: left; margin-top: 13px;">
+                        <a class="f-montserrat-bold link hide" href="https://web.archive.org/web/20191118173502/https://klikcair.com/resend-activate">Kirim Ulang Aktifasi</a></label>
+                    </div>
+                    <div class="form-col res-form-col res-resend" style="text-align: center; display: none;">
+                        <label style="font-size: 12px; color: #555">
+                            <a class="f-montserrat-bold link" style="float: right;" href="https://web.archive.org/web/20191118173502/https://klikcair.com/resend-activate">Resend Activation</a>
+                        </label>
+                    </div>
+                    
+                </div>
+    		</div>
+		</div>
+    </div>
+</div>
+
+<style>
+
+ #password + .show-password {
+   cursor: pointer;
+   pointer-events: all;
+ }
+
+</style>
+
+<!-- <script src="../assets/js/jquery.min.js"></script> -->
+
+<script>
+    function ajax_simpan_popup(){
+        var surel = $('#email').val();
+        var password = $('.password-reg').val();
+        var retype_password = $('.retype_password-reg').val();
+
+        if(document.getElementById('tipe_badan_usaha1').checked) 
+        {
+          var tipe_badan_usaha = $('.tipe_badan_usaha1').val();
+        }
+        else 
+        {
+          var tipe_badan_usaha = $('.tipe_badan_usaha2').val();
+        }
+
+        var flag = 0;
+
+        if(surel == '') 
+        {
+            $('#email').css('border','1px solid #f00'); 
+            flag = 1;
+        } 
+        if(password == '') 
+        {
+            $('#password-reg').css('border','1px solid #f00');
+            flag = 1;   
+        }  
+        if(retype_password == '') 
+        {
+            $('#retype_password-reg').css('border','1px solid #f00'); 
+            flag = 1;
+        } 
+
+        if(flag==0) {    
+            $('#tombol_daftar').html("<img style='width:8%;' id='proses' src='https://web.archive.org/web/20191118173502/https://klikcair.com/img/loader.gif' />");
+             $.ajax({
+                type: "POST",
+                cache: false,
+                url: "https://web.archive.org/web/20191118173502/https://klikcair.com/ajax_simpan.php",
+                data: { surel: surel, password: password, retype_password: retype_password, tipe_badan_usaha: tipe_badan_usaha }
+                })
+                .done(function( msg ) {
+                    
+                    
+                    //console.log('hasil : ' + msg);
+                    msg = msg.trim();
+                    
+                    if(msg == '1') {
+                        // munculkan notifikasi, anda mendapatkan kupon 20%, kode kupon telah dikirim ke retype_password
+                        $('#boxnotif').css('display','block');
+                        $('#notif-reg').css('display','none');
+                        $('#boxpopup').css('display','none');
+                        $("#boxnotif").html('<span style="color: green;">Thank you for registering! Check your email to verification.</span>');
+                        //alert('Anda mendapatkan kupon 20%, kode kupon telah dikirim ke retype_password');
+
+                    } else if(msg == '2') {
+                        // munculkan notifikasi, Mohon Maaf, Data anda telah terdaftar sebelumnya.
+                        $('#notif-reg').css('display','block');
+                        //$('#boxpopup').css('display','none');
+                        $("#notif-reg").html('<span style="color: red; font-size: 12px;">* Re-Type Password must be same with your new password.</span>');
+                        //alert('Re-Type Password must be same with your new password');
+
+
+                    }else if(msg == '0'){
+                        //alert('Email is available. You cannot use this email');
+                        $('#notif-reg').css('display','block');
+                        $("#notif-reg").html('<span style="color: red;">Email is available. You cannot use this email.</span>');
+                    }else if(msg == '-1'){
+                        //alert('Email is available. You cannot use this email');
+                        $('#notif-reg').css('display','block');
+                        $("#notif-reg").html('<span style="color: red;">Your email activation not send</span>');
+                    }
+                    else if(msg == '-2'){
+                        //alert('Email is available. You cannot use this email');
+                        $('#notif-reg').css('display','block');
+                        $("#notif-reg").html('<span style="color: red;">Your email is not valid</span>');
+                    }
+                    // refresh page
+                    //location.reload();
+
+            });
+        }
+    }
+
+    function show() {
+        document.getElementById("proses").style.display="inline-block";
+        setTimeout("hide()", 3000);  // 5 seconds
+    }
+
+    function hide() {
+        document.getElementById("proses").style.display="none";
+        $('#tombol_daftar').html("Daftar");
+    }
+
+
+    function cekAgree() {
+        var check1 = $('#customCheck1').is(":checked");
+        //console.log('check1 = ' + check1);
+        //console.log('check2 = ' + check2);
+        if(check1 == true) {
+            isCheck();
+        } else {
+            notCheck();
+        }
+    }
+</script>
+
+<script>
+    $(".toggle-password").click(function() {
+
+  $(this).toggleClass("toggle-password");
+  var input = $($(this).attr("toggle"));
+  if (input.attr("type") == "password") {
+    input.attr("type", "text");
+  } else {
+    input.attr("type", "password");
+  }
+});
+    </script>
+
+
+
+			 </div><!-- End Container -->
+    	</div><!-- End Wrapper3 -->
+
+    	</div>
+    </div>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 17:35:02 Nov 18, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:24:55 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.386
+  exclusion.robots: 0.037
+  exclusion.robots.policy: 0.028
+  esindex: 0.007
+  cdx.remote: 7.204
+  LoadShardBlock: 405.281 (3)
+  Locations.resolve: 184.018 (4)
+  PetaboxLoader3.datanode: 279.109 (4)
+  load_resource: 133.884
+-->

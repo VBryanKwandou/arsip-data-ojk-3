@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+
+    <head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://maucash.id/bantuan.html","20190718212806","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1563485286");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+        <meta charset="UTF-8"/>
+        <title>Maucash</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0,minimal-ui">
+        <meta name="keywords" content="maucash">
+        <meta name="description" content="maucash">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <meta name="format-detection" content="telephone=no"/>
+        <meta name="format-detection" content="address=no"/>
+        <meta name="applicable-device" content="mobile">
+        <meta http-equiv="Cache-Control" content="no-transform"/>
+        <meta http-equiv="Cache-Control" content="no-siteapp"/>
+        <meta name="google-site-verification" content="svzfsoCl1gzllzp6S-9XHR2PE3I4YjfIC_ITpZTDeZY"/>
+        <link rel="shortcut icon" href="/web/20190718212806im_/https://maucash.id/img/favicon.ico">
+        <link href="/web/20190718212806cs_/https://maucash.id/css/vendor-3585fb441d589caf2900.css" rel="stylesheet">
+        <link href="/web/20190718212806cs_/https://maucash.id/css/common-3585fb441d589caf2900.css" rel="stylesheet">
+        <link href="/web/20190718212806cs_/https://maucash.id/css/bantuan-3585fb441d589caf2900.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="header clearfix">
+            <div class="container">
+                <a href="/web/20190718212806/https://maucash.id/" class="logo fl">
+                    <img class="logo1" src="/web/20190718212806im_/https://maucash.id/img/logo-1efc772e904fec48aed1e656b0d8c5d9.png" alt="">
+                </a>
+                <div class="menu fr">
+                    <a href="about.html">TENTANG KAMI</a>
+                    <a href="faq.html">FAQ</a>
+                    <a href="bantuan.html">BANTUAN</a>
+                    <a href="https://web.archive.org/web/20190718212806/https://play.google.com/store/apps/details?id=id.maucash.app" class="download" target="_blank">
+                        DOWNLOAD SEKARANG
+                    </a>
+                    <a class="tkb" href="tkb.html"></a>
+                </div>
+            </div>
+        </header>
+
+        <div class="tkb-page page">
+            <div class="tkb-header">
+                <div class="container">
+                    <div class="tkb-text">
+                        <h2 style="color: blue; text-align: center; margin-bottom: 30px">Ketentuan Layanan Pengaduan bagi Pengguna Maucash</h2>
+                        <p>Kami menyediakan Layanan Pengaduan Maucash berdasarkan ketentuan dalam Peraturan Otoritas Jasa Keuangan Nomor 18/POJK.07/2018 tentang Layanan Pengaduan Konsumen pada Sektor Jasa Keuangan dan Surat Edaran Otoritas Jasa Keuangan
+                            No. 2/SEOJK.07/2014 tentang Pelayanan dan Penyelesaian Pengaduan Konsumen pada Pelaku Usaha Jasa Keuangan.</p>
+                        <p>Untuk memfasilitasi Sahabat Maucash agar dapat menyampaikan pengaduan dengan mudah dan sebagai pusat informasi mengenai produk, Maucash menyediakan pilihan media yang dapat digunakan untuk sarana komunikasi kepada Customer Service
+                            Maucash. Maucash akan menerima segala pertanyaan, keluhan, kritik dan saran mengenai Maucash. Layanan ini ditujukan untuk memberi respon yang cepat, demi pelayanan terbaik untuk Sahabat Maucash.</p>
+                        <p style="margin-bottom: 10px">Sahabat Maucash dapat menyampaikan pengaduan ke Customer Service Maucash melalui pilihan media berikut ini:</p>
+                        <ul>
+                            <li>
+                                <div>Telepon</div>
+                                <p>Anda dapat langsung berkomunikasi dengan Tim Customer Service kami melalui layanan Halo Maucash di 1500-396 pada hari Senin – Minggu pukul 08.00 – 21.00 WIB.</p>
+                            </li>
+                            <li>
+                                <div>E-mail</div>
+                                <p>Kirimkan pengaduan Anda melalui email kami di halo@maucash.id. Kami akan segera merespon pengaduan Anda sesuai dengan jam operasional kami.</p>
+                            </li>
+                        </ul>
+                        <p style="margin-bottom: 10px">Dalam menyelesaikan pengaduan, Maucash mengategorikan waktu penyelesaian dalam 2 kategori:</p>
+                        <ol>
+                            <li>
+                                <p>Untuk pemberian informasi atas pertanyaan dan penanganan atas masalah, waktu penyelesaian maksimal adalah dua puluh (20) hari kerja sejak pengaduan diterima. Hal ini sesuai dengan aturan dari Otoritas Jasa Keuangan tentang
+                                    Layanan Pengaduan di Sektor Jasa Keuangan.</p>
+                            </li>
+                            <li>
+                                <p>Untuk penanganan atas masalah yang membutuhkan penyelesaian dengan melibatkan Lembaga pihak ketiga akan diselesaikan berdasarkan kesepakatan bersama antar semua pihak.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="container clearfix">
+                <div class="footer_l fl">
+                    <div class="footer_logo">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/footer_logo-6cfaaa8f52af0ecf8d851f6daa654eb4.png" alt="">
+                    </div>
+                    <div class="footer_address">
+                        Menara FIF lt 16. Jl TB Simatupang kav 15<br/> Cilandak, Kota Jakarta Selatan<br/> Daerah Ibukota Jakarta 12440
+                    </div>
+                    <div class="footer_email">
+                        <a href="https://web.archive.org/web/20190718212806/mailto:halo@maucash.id">
+                        halo@maucash.id
+                    </a>
+                    </div>
+                    <div class="footer_email2">halo maucash 1500 396</div>
+                    <div class="footer_address">Jam Operasional halo maucash<br/>Senin - Minggu: 08.00 - 21.00 WIB</div>
+                </div>
+                <div class="footer_r fr">
+                    <div class="footer_logo clearfix">
+                        <a class="item fl" href="https://web.archive.org/web/20190718212806/https://www.instagram.com/Maucash/" target="_blank">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/icon_ins-df079388139e2cd5931ae2cfa5cf680e.png" height="50" alt="">
+                    </a>
+                        <a class="item fl" href="https://web.archive.org/web/20190718212806/https://www.facebook.com/MauCash-1691536000955976" target="_blank">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/icon_facebook-92c02c2f2a998adc677d9540b71c8ac7.png" height="50" alt="">
+                    </a>
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/footer_logo3-f1e64c886f29e05bf3f845745cabcaa2.png" alt="">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/footer_logo2-26883107065a7147070307cb33c66b2a.png" alt="">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20190718212806im_/https://maucash.id/img/ojk-logo-447e22f12291c8803aac5093fd886d7a.png" height="70" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="container perhatian">
+                <div class="title">PERHATIAN</div>
+                <div class="perhatian-ols clearfix">
+                    <ol class="perhatian-ol">
+                        <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing
+                            pihak.</li>
+                        <li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal
+                            bayar dan kerugian tersebut.</li>
+                        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (‘Pemanfaatan Data’) pada atau di
+                            dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna,
+                            dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                        <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                    </ol>
+                    <ol class="perhatian-ol" start="6">
+                        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap
+                            ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan
+                            virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan
+                            tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut
+                            diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://web.archive.org/web/20190718212806js_/https://www.googletagmanager.com/gtag/js?id=UA-120581659-3"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+            gtag('config', 'UA-120581659-3');
+
+        </script>
+        <script type="text/javascript" src="/web/20190718212806js_/https://maucash.id/js/vendor-3585fb441d589caf2900.js"></script>
+        <script type="text/javascript" src="/web/20190718212806js_/https://maucash.id/js/common-3585fb441d589caf2900.js"></script>
+        <script type="text/javascript" src="/web/20190718212806js_/https://maucash.id/js/bantuan-3585fb441d589caf2900.js"></script>
+    </body>
+
+</html>
+<!--
+     FILE ARCHIVED ON 21:28:06 Jul 18, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:40:21 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.411
+  exclusion.robots: 0.035
+  exclusion.robots.policy: 0.025
+  esindex: 0.007
+  cdx.remote: 12.59
+  LoadShardBlock: 617.908 (3)
+  Locations.resolve: 285.138 (4)
+  PetaboxLoader3.datanode: 178.53 (4)
+  load_resource: 240.679
+-->

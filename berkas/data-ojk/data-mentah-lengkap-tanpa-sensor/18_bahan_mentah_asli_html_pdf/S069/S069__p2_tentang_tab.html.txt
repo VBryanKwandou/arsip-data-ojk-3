@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+  <meta name="facebook-domain-verification" content="4gtb76gxqdkf7g646ncfg5p35yeb5e">
+  
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>
+Tentang Kami - Mekar
+</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="author" content="Mekar">
+  
+  
+  
+
+  
+  
+
+  <link rel="shortcut icon" href="https://cdn.mekar.id/static/images/favicon.ico">
+  
+  
+      <!-- Google Tag Manager -->
+      <script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-THMLBR5N"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-THMLBR5N"></script><script>
+          (function (w, d, s, l, i) {
+          w[l] = w[l] || [];
+          w[l].push({
+              'gtm.start': new Date().getTime(), event: 'gtm.js'
+          });
+
+
+          var f = d.getElementsByTagName(s)[0],
+              j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+          j.async = true;
+          j.src =
+              'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+          f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-THMLBR5N');</script>
+      <!-- End Google Tag Manager -->
+  
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900" rel="stylesheet">
+  	<link href="https://cdn.mekar.id/static/assets_v5/libs/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet prefetch">
+  	<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/10.0.0/css/bootstrap-slider.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdn.mekar.id/static/assets_v6/css/style.css" rel="stylesheet">
+    <link href="https://cdn.mekar.id/static/assets_v6/css/custom.css" rel="stylesheet">
+  
+
+  
+<style>
+    .jumbotron-about {
+        text-align: center;
+        background-color: var(--coral);
+    }
+
+    #aboutText {
+        font-size: 16px;
+    }
+
+    .text-coral {
+        color: var(--coral);
+    }
+
+    .text-visi-misi {
+        text-align: left;
+    }
+
+    .col-misi {
+        margin-top: 6rem !important;
+    }
+
+    .title {
+        font-size: 26.2px;
+    }
+
+    @media (max-width: 991.98px) {
+        .img-visi-misi {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .icon-jumbotron-about {
+            width: 23rem;
+        }
+
+        #aboutText {
+            font-size: 16px;
+        }
+
+        .img-about {
+            width: 90%;
+        }
+
+        .text-visi-misi {
+            text-align: center;
+        }
+    }
+</style>
+<style>
+  :root {
+      --primary-color: #D34528;
+  }
+
+  .footer{
+    margin:auto
+  }
+
+  .text-primary-2 {
+      color: var(--primary-color);
+  }
+
+  .decoration-none {
+      text-decoration: none;
+  }
+
+  .footer-logo-wrapper {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 15px 50px;
+  }
+
+  .footer-logo {
+      width : 150px;
+  }
+
+  .cta-font-size {
+      font-size : 12px !important;
+  }
+
+  .footer-menu-wrapper {
+      width : 60%;
+      margin: 0px auto;
+  }
+
+  .footer-menu-wrapper ul li {
+      list-style-type: none;
+  }
+
+  .footer-menu-wrapper ul li {
+      margin-bottom: 7px;
+  }
+
+  .input-subscribe-footer {
+      border: 2px solid #C4C4C4;
+      border-radius: 50rem;
+      background-color: transparent;
+      outline: none
+  }
+
+  .input-subscribe-footer::focus {
+      border: 2px solid #C4C4C4;
+  }
+
+  .input-subscribe-footer::-webkit-input-placeholder {
+      color: #58585A !important;
+      font-weight: 400 !important;
+  }
+
+  .link-coral-footer {
+      color: var(--text-black-p);
+      text-decoration: none;
+      background-color: transparent;
+      font-weight: 400;
+      -webkit-text-decoration-skip: objects;
+  }
+
+  .link-coral-footer:hover {
+      color: var(--coral-light);
+      text-decoration: underline;
+  }
+
+  .footer-location-wrapper {
+      width: 80%;
+  }
+
+  @media (max-width: 992px) {
+      .footer-logo-wrapper {
+          padding: 8px 20px;
+      }
+
+      .footer-location-wrapper {
+          width: 100%;
+      }
+
+      .footer-cta-wrapper ul {
+          width: fit-content;
+      }
+
+      .footer-cta-wrapper {
+          width:100%;
+          margin-left: auto;
+          margin-right: auto;
+      }
+
+      .footer-logo {
+          width : 115px;
+      }
+  }
+
+
+  </style>
+
+
+<style type="text/css">#b_0fbba484_1 > div {border-radius:8px; margin:0; padding:0;}#b_0fbba484_1 .roundedDotChatButton:hover {background-color:#FFFFFF !important; box-shadow: 0 0 20px rgba(0,0,0,.4) !important;}#b_0fbba484_1 .roundedDotChatButton:hover .roundedDotChatButtonStatus {background-color:#999999 !important; border-color:#FFFFFF !important; border-width:2px !important;}#b_0fbba484_1 .roundedDotChatButton:hover .roundedDotChatButtonText {color:#7D7D7D !important;}@media print { #b_0fbba484_1 { display:none}}   </style><style type="text/css">#b_0fbba484_2 > div {border-radius:8px; margin:0; padding:0;}#b_0fbba484_2 .roundedDotChatButton:hover {background-color:#FFFFFF !important; box-shadow: 0 0 20px rgba(0,0,0,.4) !important;}#b_0fbba484_2 .roundedDotChatButton:hover .roundedDotChatButtonStatus {background-color:#999999 !important; border-color:#FFFFFF !important; border-width:2px !important;}#b_0fbba484_2 .roundedDotChatButton:hover .roundedDotChatButtonText {color:#7D7D7D !important;}@media print { #b_0fbba484_2 { display:none}}   </style></head>
+<body>
+  
+      <!-- Google Tag Manager (noscript) -->
+      <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THMLBR5N"
+                  height="0" width="0"
+                  style="display:none;visibility:hidden"></iframe>
+      </noscript>
+      <!-- End Google Tag Manager (noscript) -->
+  
+
+    <!--  language settings -->
+    <div style="display: none">
+      <form class="left" id="lang_english" action="/i18n/setlang/" method="post">
+          <input type="hidden" name="csrfmiddlewaretoken" value="0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0">
+          
+              <input name="next" type="hidden" value="/microlending/about/">
+          
+          <input name="language" type="hidden" value="en">
+          <input type="submit" value="Inggris">
+      </form>
+
+      <form class="left" id="lang_id" action="/i18n/setlang/" method="post">
+          <input type="hidden" name="csrfmiddlewaretoken" value="0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0">
+          
+              <input name="next" type="hidden" value="/microlending/about/">
+          
+          <input name="language" type="hidden" value="id">
+          <input type="submit" value="Indonesia">
+      </form>
+    </div>
+
+
+  
+
+
+
+
+
+  <meta name="facebook-domain-verification" content="4gtb76gxqdkf7g646ncfg5p35yeb5e">
+  
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>Mekar Funder Portal Peer-to-Peer Lending
+      Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="author" content="Mekar">
+  
+  
+  
+
+  
+  
+
+  <link rel="shortcut icon" href="https://cdn.mekar.id/static/images/favicon.ico">
+  
+  
+      <!-- Google Tag Manager -->
+      <script>
+          (function (w, d, s, l, i) {
+          w[l] = w[l] || [];
+          w[l].push({
+              'gtm.start': new Date().getTime(), event: 'gtm.js'
+          });
+
+
+          var f = d.getElementsByTagName(s)[0],
+              j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+          j.async = true;
+          j.src =
+              'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+          f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-THMLBR5N');</script>
+      <!-- End Google Tag Manager -->
+  
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900" rel="stylesheet">
+  	<link href="https://cdn.mekar.id/static/assets_v5/libs/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet prefetch">
+  	<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/10.0.0/css/bootstrap-slider.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdn.mekar.id/static/assets_v6/css/style.css" rel="stylesheet">
+    <link href="https://cdn.mekar.id/static/assets_v6/css/custom.css" rel="stylesheet">
+  
+
+  
+<style>
+    #loggoWrapper, #btnUserWrapper {
+        width: fit-content;
+    }
+
+    .hide{
+        display: none;
+    }
+    .index{
+        z-index: 1;
+    }
+
+    .shadow-marquee {
+        box-shadow: 0px 10px 15px -14px rgb(240 240 240 / 75%) inset;
+    }
+
+    #mekarLogo {
+        max-width: 120px;
+        padding: 0 0;
+    }
+
+    .badge-new {
+        display: inline-block;
+        padding: 3px 6px;
+        font-size: 0.7em;
+        font-weight: 700;
+        line-height: 1;
+        color: #ffffff;
+        background: #F1C40F;
+        border-radius: 4px;
+        position: absolute;
+        top: -5px;
+        right: -7px;
+    }
+    .nav-blog {
+        position: relative;
+        display: inline-block;
+    }
+
+     @media (max-width: 991.98px) {
+      .badge-new {
+        position: relative;
+        top: -15px;
+        right: 10px;
+      }
+    }
+</style>
+
+
+
+  
+      <!-- Google Tag Manager (noscript) -->
+      <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THMLBR5N"
+                  height="0" width="0"
+                  style="display:none;visibility:hidden"></iframe>
+      </noscript>
+      <!-- End Google Tag Manager (noscript) -->
+  
+
+    <!--  language settings -->
+    <div style="display: none">
+      <form class="left" id="lang_english" action="/i18n/setlang/" method="post">
+          <input type="hidden" name="csrfmiddlewaretoken" value="0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0">
+          
+              <input name="next" type="hidden" value="/microlending/about/">
+          
+          <input name="language" type="hidden" value="en">
+          <input type="submit" value="Inggris">
+      </form>
+
+      <form class="left" id="lang_id" action="/i18n/setlang/" method="post">
+          <input type="hidden" name="csrfmiddlewaretoken" value="0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0">
+          
+              <input name="next" type="hidden" value="/microlending/about/">
+          
+          <input name="language" type="hidden" value="id">
+          <input type="submit" value="Indonesia">
+      </form>
+    </div>
+
+
+  
+  
+
+  
+<nav class="w-100 sticky-top bg-white shadow-sm">
+    <div id="navbar" class="container mx-auto row justify-content-between align-items-center px-2 py-3">
+        <div id="loggoWrapper">
+            <a href="/" class="text-decoration-none">
+                <img id="mekarLogo" src="https://cdn.mekar.id/static/images/mekar_logo_black.png" alt="Mekar - PT Mekar Investama Teknologi- Investasi Peer to Peer Aman, Mudah &amp; Memberi Keuntungan Lebih">
+            </a>
+            <label class="switch mx-4 position-relative d-none d-xxl-inline-block">
+                
+                    <input type="checkbox" class="switcher-lang" name="switcher">
+                
+                <span class="slider round"></span>
+            </label>
+        </div>
+        <div class="col d-none d-xxl-block">
+            <div class="row justify-conten-start align-items-center">
+                <div class="col">
+                    <ul class="nav flex-nowrap justify-content-center">
+                        <li class="nav-item center">
+                            <a href="https://blog.mekar.id" target="_blank" rel="noopener noreferrer" class="nav-link fs-14 fw-medium nav-coral nav-blog">Blog <span class="badge-new">Baru</span></a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/service/" class="nav-link fs-14  fw-medium nav-coral">Layanan</a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/lender/" class="nav-link fs-14  fw-medium nav-coral">Pendana</a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/borrower/" class="nav-link fs-14  fw-medium nav-coral">Peminjam</a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/help-center/" class="nav-link fs-14  fw-medium nav-coral">Pusat Bantuan</a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/about/" class="nav-link fs-14 active fw-medium nav-coral">Tentang</a>
+                        </li>
+                        <li class="nav-item center">
+                            <a href="/microlending/contact-us/" class="nav-link fs-14  fw-medium nav-coral">Hubungi</a>
+                        </li>
+                    </ul>
+                </div>
+                <div id="btnUserWrapper">
+                    
+                    <div class="d-flex justify-content-start">
+                        <a class=" fw-semibold btn btn-outline-coral px-4 rounded-pill fs-14 " href="/microlending/login/">
+                            Masuk
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-2 d-block d-xxl-none">
+            <button class="navbar-toggler p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" class="bi" fill="currentColor" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M2.5 11.5A.5.5 0 0 1 3 11h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 3 7h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4A.5.5 0 0 1 3 3h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"></path>
+                </svg>
+                <span class="d-none fs-6 pe-1">Browse</span>
+              </button>
+        </div>
+    </div>
+</nav>
+
+<div class="w-100 offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="ps-0">
+            <li class="row center my-3">
+                <a href="https://blog.mekar.id" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-coral nav-blog">Blog <span class="badge-new">Baru</span></a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/service/" class="text-decoration-none text-coral">Layanan</a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/lender/" class="text-decoration-none text-coral">Pendana</a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/borrower/" class="text-decoration-none text-coral">Peminjam</a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/help-center/" class="text-decoration-none text-coral">Pusat Bantuan</a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/about/" class="text-decoration-none text-coral">Tentang</a>
+            </li>
+            <hr>
+            <li class="row center my-3">
+                <a href="/microlending/contact-us/" class="text-decoration-none text-coral">Hubungi</a>
+            </li>
+            <hr>
+            
+            <li class="row center my-3">
+                <a href="/microlending/login/" class="text-decoration-none text-coral">
+                    Masuk
+                </a>
+            </li>
+            <hr>
+            <!-- <li class="row center my-3">
+                <a href="/microlending/register/" class="text-decoration-none text-coral">Buat Akun</a>
+            </li> -->
+            
+            <hr>
+            <li class="row center my-3 mx-1">
+                <label class="switch mx-0 position-relative">
+                    
+                        <input type="checkbox" class="switcher-lang" name="switcher">
+                    
+                    <span class="slider round"></span>
+                </label>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+  
+  
+
+
+  
+
+        
+    <script src="https://cdn.mekar.id/static/assets_v6/third-party/jquery.min.js"></script>
+    <script src="https://cdn.mekar.id/static/assets_v6/third-party/jquery.cookie.min.js"></script>
+    <script src="https://cdn.mekar.id/static/assets_v4/js/readmore.min.js"></script>
+  	<script src="https://cdn.mekar.id/static/assets_v5/libs/bootstrap-4.0.0/js/bootstrap.min.js"></script>
+    <script type="text/javascript">
+    $('#footer_seo').readmore({
+        collapsedHeight: 216,
+        speed: 300
+    });
+
+    $("#readmore_footer").click(function () {
+        $("#readmore_collapse").slideToggle("slow", function () {
+            if ($("#readmore_collapse").is(":hidden")) {
+                $("a#readmore_footer").html('Baca selengkapnya...');
+            } else {
+                $("a#readmore_footer").html('Tutup');
+            }
+        });
+    });
+    // storeToCookies();
+    //   function storeToCookies() {
+    //     var utmparam = window.location.search.substring(1);
+    //     var http_referrer = '';
+    //     var date = new Date();
+    //     var hour = 24;
+    //     date.setTime(date.getTime() + (hour * 60 * 60 * 1000));
+    //     $.cookie("httpreferrer", http_referrer, { expires: date, path: '/', secure: true });
+    //     if (utmparam) {
+    //       $.cookie("utmparam", utmparam, { expires: date, path: '/', secure: true });
+    //     }
+    //   }
+      if(window.location.pathname == "/international/" || window.location.pathname == "/en/international/"){
+        $("#img-logo-ojk-foreign").attr('src','https://cdn.mekar.id/static/images/ojk-foreign-2.png');
+        $("#hide-small-ojk").attr('src','https://cdn.mekar.id/static/images/ojk-foreign-white-2.png');
+      }
+
+      $( ".click-language-id" ).click(function() {
+        $("#lang_id").submit();
+      });
+      $( ".click-language-en" ).click(function() {
+        $("#lang_english").submit();
+      });
+
+    </script>
+
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+    
+
+    <script>
+        var csrftoken = '0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0';
+        var url = '';
+        var staticPlaceholder = 'https://cdn.mekar.id/static/images/placeholder/placeholder_partner.svg';
+    </script>
+    <script>
+      <!--
+        $(function() {
+          'use strict'
+          $('[data-toggle="offcanvas"]').on('click', function() {
+            $('.offcanvas-collapse').toggleClass('open');
+          });
+        });
+        -->
+
+
+        $('.switcher-lang').change(function() {
+          let isChecked = $(this).is(':checked');
+          console.log("is checked : ", isChecked)
+          if(isChecked){
+            $('#lang_english').submit()
+          } else {
+            $('#lang_id').submit()            
+          }
+        });
+  	</script>
+    
+      <script type="text/javascript">
+        var liveAgentButtons = [];
+        var buttonInterval;
+
+        window.LiveAgentButtonReinit = function() {
+          var cookiesToClear = [
+            "LaRunningChat_",
+            "LaVisitorId_",
+            "closedBubbleButtons",
+            "laEventId"
+          ];
+
+          if (typeof LiveAgent !== 'undefined' && LiveAgent.instance) {
+            cookiesToClear.forEach(function(cookieName) {
+              try {
+                if (cookieName === "LaRunningChat_" || cookieName === "LaVisitorId_") {
+                  var fullCookieName = cookieName + LiveAgent.instance.getDomainHash();
+                  document.cookie = fullCookieName + "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+                } else {
+                  document.cookie = cookieName + "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+                }
+              } catch (e) {
+                console.error("Error clearing cookie", e);
+              }
+            });
+            
+            if (LiveAgent.instance.openedWidget) {
+              LiveAgent.instance.openedWidget = null;
+            }
+          }
+          
+          var ensureButtonIsVisible = function() {
+            if (typeof LiveAgent !== 'undefined' && LiveAgent.instance) {
+              var buttons = document.querySelectorAll('div[id^="b_0fbba484_"]');
+              
+              if (buttons.length > 0) {
+                liveAgentButtons = Array.from(buttons);
+                
+                buttons.forEach(function(button) {
+                  button.style.visibility = 'visible';
+                  button.style.display = 'block';
+                  button.style.opacity = '1';
+                  button.setAttribute("tabindex", "0");
+                  
+                  if (!button._reinitedClick) {
+                    var originalClick = button.onclick;
+                    button.onclick = function(e) {
+                      if (LiveAgent.instance.openedWidget) {
+                        LiveAgent.instance.openedWidget = null;
+                      }
+                      
+                      // Call original click handler
+                      if (originalClick) {
+                        originalClick.call(this, e);
+                      }
+                      
+                      setTimeout(function() {
+                        button.style.visibility = 'visible';
+                        button.style.display = 'block';
+                      }, 100);
+                    };
+                    button._reinitedClick = true;
+                  }
+                });
+              } else {
+                if (typeof LiveAgent.createButton === 'function') {
+                  try {
+                    LiveAgent.createButton('0fbba484');
+                    console.log("Created new LiveAgent button");
+                    
+                    setTimeout(ensureButtonIsVisible, 500);
+                  } catch (e) {
+                    console.error("Error creating button", e);
+                  }
+                }
+              }
+            }
+          };
+          
+          ensureButtonIsVisible();
+          
+          if (buttonInterval) {
+            clearInterval(buttonInterval);
+          }
+          
+          return setInterval(ensureButtonIsVisible, 1000);
+        };
+
+        (function(d, src, c) {
+          var t = d.scripts[d.scripts.length - 1];
+          var s = d.createElement('script');
+          s.id = 'la_x2s6df8d';
+          s.defer = true;
+          s.src = src;
+          s.onload = s.onreadystatechange = function() {
+            var rs = this.readyState;
+            if (rs && (rs !== 'complete') && (rs !== 'loaded')) { return; }
+            
+            c(this);
+            
+            buttonInterval = window.LiveAgentButtonReinit();
+          };
+          t.parentElement.insertBefore(s, t.nextSibling);
+        })(document,
+        'https://mekar.ladesk.com/scripts/track.js',
+        function(e) { 
+          LiveAgent.createButton('0fbba484', e);
+        });
+
+        document.addEventListener('visibilitychange', function() {
+          if (!document.hidden) {
+            buttonInterval = window.LiveAgentButtonReinit();
+          }
+        });
+        
+        window.addEventListener('pageshow', function(event) {
+          if (event.persisted) {
+            buttonInterval = window.LiveAgentButtonReinit();
+          }
+        });
+      </script><div id="b_0fbba484_1" tabindex="0" class="b_0fbba484_1-animate" style="cursor: pointer; visibility: visible; display: block; opacity: 1;" role="button" title="Contact us button"><div style="right: 20px;bottom:20px;-ms-transform-origin:100% 100%; -webkit-transform-origin:100% 100%; transform-origin:100% 100%; z-index: 999997; position: fixed;"><!-- RoundedDot --><div style="background-color:#FFFFFF; border-radius:8px; width:auto; height:40px; line-height:40px; vertical-align:middle; padding: 0 18px 0 18px; box-sizing: border-box; box-shadow: 0 0 20px rgba(0,0,0,.1); transition: all 0.3s ease;" class="roundedDotChatButton"><div style="border:4px solid #FFFFFF; background-color: #999999; box-sizing:border-box; display:inline-block; border-radius: 10px; width: 16px; height: 16px; margin-right:8px; vertical-align: middle; transition: all 0.3s ease;" class="roundedDotChatButtonStatus"></div><div style="color:#7D7D7D; display:inline-block; vertical-align:middle; transition: all 0.3s ease; font-weight:500; font-size: 18px; line-height:40px;" class="roundedDotChatButtonText">Contact Us</div></div></div></div>
+    
+  
+
+
+
+
+
+
+  
+<section class="py-5">
+    <h1 class="fw-semibold fs-2 w-100 text-center">Tentang Kami</h1>
+</section>
+
+<section class="jumbotron-about position-relative">
+    <div class="d-flex justify-content-lg-between justify-content-sm-center">
+        <div class="d-flex align-items-start ms-3">
+            <img src="https://cdn.mekar.id/static/assets_v6/img/jumbotron/about-left.svg" alt="" class="d-none d-lg-block">
+        </div>
+        <img src="https://cdn.mekar.id/static/assets_v6/img/jumbotron-about-ic.svg" alt="" class="img-about">
+        <img src="https://cdn.mekar.id/static/assets_v6/img/jumbotron/about-right.svg" alt="" class="d-none d-lg-block">
+    </div>
+</section>
+
+<section class="container py-5 text-center">
+    <div id="aboutText" class="lh-lg truncated">
+        <p><strong>Membangun Dampak melalui Pembiayaan yang Bertanggung Jawab</strong></p>
+
+<p>Sejak berdiri pada <strong>tahun 2010</strong>, kami percaya bahwa akses terhadap pembiayaan yang bertanggung jawab dapat membuka peluang, mendorong pertumbuhan, dan membawa perubahan nyata bagi kehidupan banyak orang.</p>
+
+<p>Berawal dari sebuah inisiatif filantropi yang menjadi salah satu pelopor di Indonesia, Mekar kini telah berkembang menjadi salah satu platform pembiayaan berdampak terbesar di Indonesia. Selama <strong>lebih dari satu dekade</strong>, kami terus membangun platform pembiayaan yang mampu menjangkau individu, usaha mikro dan kecil, serta masyarakat yang selama ini belum mendapatkan akses yang memadai dari lembaga keuangan konvensional.</p>
+
+<p>MEKAR telah mendapatkan perizinan usaha dari Otoritas Jasa Keuangan (OJK) berdasarkan Surat Keputusan OJK nomor <strong>KEP-127/D.05/2019 </strong>tertanggal <strong>13 Desember 2019</strong>. Aktivitas bisnis MEKAR diawasi secara ketat dan diatur dalam <strong>Peraturan OJK Nomor 40 Tahun 2024 </strong>tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi <strong>(LPBBTI) </strong>sehingga memastikan legalitas dan kepatuhan MEKAR terhadap hukum dan perundangan yang berlaku di Indonesia.</p>
+
+<p>Bagi kami, pertumbuhan harus berjalan seiring dengan tanggung jawab. Karena itu, kami menggabungkan teknologi, analisis kredit berbasis data, dan manajemen risiko yang disiplin untuk menghadirkan pembiayaan yang sehat dan berkelanjutan. Pendekatan ini memungkinkan kami menjaga kualitas portofolio sekaligus mempertahankan salah satu tingkat <strong>non-performing loan (NPL) terendah </strong>di industri.</p>
+
+<p>Kami tidak melihat pertumbuhan hanya dari seberapa besar pembiayaan yang dapat kami salurkan. Lebih dari itu, kami ingin membangun bisnis yang kuat dan berkelanjutan, yang memberikan nilai jangka panjang bagi peminjam, investor, dan masyarakat yang kami layani.</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Visi Kami</strong></p>
+
+<p><strong>Kami ingin menjadikan keuangan lebih inklusif, berkelanjutan, dan memberikan dampak nyata.</strong></p>
+
+<p>Untuk mewujudkan visi tersebut, kami terus mengembangkan berbagai solusi pembiayaan yang dapat mendukung usaha mikro dan kecil, memperluas akses bagi masyarakat yang belum terlayani secara optimal, serta mendorong pertumbuhan sektor pertanian yang berkelanjutan.</p>
+
+<p>Kami percaya bahwa pembiayaan bukan hanya tentang menyediakan modal. Pembiayaan yang tepat dapat membantu sebuah usaha tumbuh, menciptakan lapangan kerja, meningkatkan kesejahteraan keluarga, dan pada akhirnya memperkuat perekonomian masyarakat.</p>
+
+<p>Di sisi lain, Mekar juga terus berkembang sebagai mitra investasi bagi institusi keuangan, family offices, dan investor terakreditasi di kawasan. Kami menghadirkan peluang investasi berbasis dampak yang didukung oleh platform pembiayaan yang teruji, manajemen risiko yang kuat, dan rekam jejak kinerja yang solid.</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Terus Meningkatkan Standar</strong></p>
+
+<p>Perjalanan Mekar masih panjang. Seiring dengan pertumbuhan bisnis, kami terus berupaya menjaga keseimbangan antara kinerja keuangan dan dampak yang dapat dirasakan secara nyata dan berkelanjutan.</p>
+
+<p>Prinsip <strong>Environmental, Social, and Governance (ESG) </strong>menjadi bagian dari cara kami menjalankan bisnis, mulai dari bagaimana kami mengembangkan produk, menilai dan mengelola risiko, hingga bagaimana kami menciptakan peluang bagi masyarakat yang kami layani.</p>
+
+<p>Komitmen tersebut telah mendapatkan pengakuan melalui berbagai penghargaan dan apresiasi industri, yang semakin memperkuat langkah kami dalam mendorong pembiayaan yang lebih bertanggung jawab dan berkelanjutan.</p>
+
+<p>Ke depan, kami akan terus melangkah dengan optimisme dan kehati-hatian. Kami ingin memperluas akses terhadap pembiayaan yang bertanggung jawab, memperbesar dampak positif di Indonesia dan kawasan, serta membawa Mekar menjadi platform terdepan untuk <strong>sustainable lending </strong>dan <strong>impact investment</strong>.</p>
+
+<p>Kami percaya bahwa keuangan memiliki peran yang jauh lebih besar daripada sekadar menghasilkan imbal hasil.</p>
+
+<p>Keuangan dapat membuka peluang. Menguatkan masyarakat. Mendorong pertumbuhan. Dan membangun masa depan yang lebih berkelanjutan.</p>
+
+<p><strong>Itulah masa depan yang ingin terus kami bangun bersama Mekar.</strong></p>
+    </div>
+    <button id="readMore" class="btn">Read More...</button>
+</section>
+
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <style>
+        .team-swiper {
+            background-color: transparent;
+        } 
+
+        .team-slide {
+            background-color: transparent !important;
+            min-width: fit-content !important;
+            max-width: none !important;
+        }
+
+        .team-swiper-wrapper {
+            margin: 30px 0px;
+            background-color: transparent;
+        }
+
+        .team-name{
+            font-size:23px;
+        }
+
+        .team-position, .team-description{
+            font-size:14px
+        }
+
+        .title{
+            font-size: 26.2px;
+        }
+    </style>
+
+
+<section class=" bg-gray  w-100 py-5 container-fluid">
+    <div class="mb-5">
+        <h2 class="text-center fw-semibold mb-3 title">Tim Kami</h2>
+        <p class="text-center">Temukan tim kami dibalik kesuksesan Mekar</p> 
+    </div>
+
+    <div class="row justify-content-center px-0 px-lg-5 team-profile active">
+        <div class="position-relative col-12 d-block d-lg-none">
+            <div class="swiper team-swiper swiper-initialized swiper-horizontal">
+                <div class="swiper-wrapper team-swiper-wrapper" id="swiper-wrapper-fd2301cd5cff9c27" aria-live="off" style="cursor: grab; transition-duration: 0ms; transition-delay: 0ms;">
+                    
+                    <div class="swiper-slide team-slide" data-slide="3">
+                    
+                        <div id="team3" class="card card-team shadow-sm active px-0 mx-3" data-target="#desc3">
+                            <div class="card-img-wrapper">
+                                <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Fuad.jpeg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=ZnhznB%2BTbvWVxSLb4%2B2qNQiOlK%2FFqKNCz85OWi28RRaFeHZHxHKjQaq%2Bi1SrV69VJqSr7WQRbmurU3Ll6kDDXZwF3k0%2BKJ0PZ9UMs0Glq1EbS%2B5QbTSjCpmRSzKO3XMpnQI2ayd%2FnnC8rpF1utgYXUb0exZkCvr%2BP%2B%2Bhun7H085oYntt%2F2ZlyK9NAQRQ%2Be0nVTxnv%2BplijUP1nytQke3rwM1tXeU%2Fhvf8oCp%2B11JTylL6cyl51%2BHP5ByyNIxib%2BXFuUJnqiRgFFXxXar3qbsg0sK%2B8iQcWdOE276k0QCMyEZI3zayDitCW0Br%2BOvzJQgnXM5Sy%2FkKu%2F1Ivs%2BvA0jQQ%3D%3D" class="card-img-top card-team-image" alt="...">
+                            </div>
+                            <div class="card-body card-team-body">
+                                <p class="card-team-title">Ahmad Fuad</p>
+                                <p class="card-team-position">
+                                
+                                    Komisaris
+                                
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="swiper-slide team-slide" data-slide="1">
+                    
+                        <div id="team1" data-target="#desc1" class="card card-team shadow-sm px-0 mx-3">
+                            <div class="card-img-wrapper">
+                                <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Pandu.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=EFksLzJzdk9TdnWM67Dh0K4tKxTGB%2BOz5uBK3mMB1Bc7V1Mxjt5%2F2fxcy%2BMuGKcNWQe1PtB4j9CgdcwRksNJk0iDHoURix0WgOFbxetUPsxn8FSujmD9g2T%2FeJjPnUXzINyerXN4bhlDkqTzUaDMv8vfKCWaT%2FO062l3ize1uYMoQ2Vaif%2FRjA%2BHdtu2z6hP%2FA0PnI8TUkJ9STf9QoZg7UHNAilzN%2Bdg7s%2FXK3z3DA8BprgNc9eJi%2FM433M%2BCtCf9p2%2Fmm7F5oTqGbQzfdfui7LIobMZsUCmz%2B424TBxr6vGLrsEdbx7HXCoaqYD3aLnpfWZMYDH3nCEZ5xwPRe7JA%3D%3D" class="card-img-top card-team-image" alt="...">
+                            </div>
+                            <div class="card-body card-team-body">
+                                <p class="card-team-title">Pandu Aditya K.</p>
+                                <p class="card-team-position">
+                                
+                                    CEO
+                                
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="swiper-slide team-slide" data-slide="4">
+                    
+                        <div id="team4" data-target="#desc4" class="card card-team shadow-sm px-0 mx-3">
+                            <div class="card-img-wrapper">
+                                <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Anton.jpeg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=DUFvq0%2BIjhUreVS2%2Bgkoi7tQvihZwumVRMr4OiqpxcsAzz532RPXF3y9q73zB1SWIiMILiYnILFHcPY22e0vPbRorvgQUk5Mmkgi9H9tvXID799zJDluEkkQRYaqCUqGRNOhfcclVA4O6is1o%2FY%2Fk3smYKwy5w7SMkZk9XKIgJzUMBCDTjxbbPT4IoqESVylMiPtdtlqLsfQ94B0ZNJB1bN%2FBcleJB3kWsgW7uQgvSkxNvMIRjN0lz2NfL03DEpCMpoIuP%2FHGlr%2FCl%2BMm7C%2BjDKsx%2BUbn6T4hMn3pMQudmvvqWnj8HkyfVDE%2FRlCy1znRjKcxB%2By%2ByWQ8cTsAH5dNw%3D%3D" class="card-img-top card-team-image" alt="...">
+                            </div>
+                            <div class="card-body card-team-body">
+                                <p class="card-team-title">Mahwi Winarto</p>
+                                <p class="card-team-position">
+                                
+                                    COO
+                                
+                                </p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+                <div class="swiper-pagination slide-pagination team-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"></div>
+            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+        </div>
+
+        <div class="col-12 col-lg-4 mt-5 mt-lg-0">
+            
+            
+            <div id="desc3" class="w-75 ps-5 ps-lg-0 float-lg-end">
+                <h3 class="team-name">Ahmad Fuad</h3>
+                <p class="fst-italic team-position">
+                    
+                        Komisaris
+                    
+                </p>
+                <p class="team-description">
+                    
+                        Ahmad memulai karirnya di industri perbankan pada tahun 1983 ketika ia bergabung dengan Bank Indonesia. Posisi yang pernah dipegang termasuk di antaranya Direktur Investigasi dan Mediasi Perbankan di Bank Indonesia dan beberapa jabatan penting di PT Bank Rakyat Indonesia, Tbk. Di tahun 2012, Ahmad bergabung di Sampoerna Financial Group.
+                    
+                </p>
+            </div>
+            
+            
+            
+            <div id="desc1" class="w-75 ps-5 ps-lg-0 float-lg-end d-none">
+                <h3 class="team-name">Pandu Aditya K.</h3>
+                <p class="fst-italic">
+                    
+                        CEO
+                    
+                </p>
+                <p class="team-description">
+                    
+                        Pandu memiliki pengalaman sejak tahun 2007 di dunia jasa keuangan. Setelah lebih dari 9 tahun berkarir di perbankan, Pandu masuk ke industri fintech di tahun 2016. Pandu bersama co-founder Mekar sebelumnya mengembangkan bisnis model Mekar yang berfokus pada pertumbuhan UMKM melalui kerjasama dengan mitra koperasi terbaik di seluruh Indonesia. Model ini memampukan Mekar untuk menjangkau segmen yang unbankable sekaligus menjaga mitigasi risiko secara optimal.
+                    
+                </p>
+            </div>
+            
+            
+            
+            <div id="desc4" class="w-75 ps-5 ps-lg-0 float-lg-end d-none">
+                <h3 class="team-name">Mahwi Winarto</h3>
+                <p class="fst-italic">
+                    
+                        COO
+                    
+                </p>
+                <p class="team-description">
+                    
+                        Mahwi Winarto telah meniti karier yang dinamis di bidang perbankan dan keuangan sejak tahun 2003, dengan memegang peran penting di berbagai institusi terkemuka. Keahliannya dalam manajemen risiko, operasi, dan pemasaran tidak hanya mendorong kesuksesan dalam pengalaman profesional sebelumnya tetapi juga secara signifikan memperkuat fondasi MEKAR, mendorong perusahaan menuju pencapaian yang lebih besar.
+                    
+                </p>
+            </div>
+            
+            
+        </div>
+ 
+        <div class="col-8 d-none d-lg-block">
+            <div class="row justify-content-center">
+                
+                
+                <div data-target="#desc3" class="card card-team shadow-sm active px-0 mx-3">
+                    <div class="card-img-wrapper">
+                        <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Fuad.jpeg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=ZnhznB%2BTbvWVxSLb4%2B2qNQiOlK%2FFqKNCz85OWi28RRaFeHZHxHKjQaq%2Bi1SrV69VJqSr7WQRbmurU3Ll6kDDXZwF3k0%2BKJ0PZ9UMs0Glq1EbS%2B5QbTSjCpmRSzKO3XMpnQI2ayd%2FnnC8rpF1utgYXUb0exZkCvr%2BP%2B%2Bhun7H085oYntt%2F2ZlyK9NAQRQ%2Be0nVTxnv%2BplijUP1nytQke3rwM1tXeU%2Fhvf8oCp%2B11JTylL6cyl51%2BHP5ByyNIxib%2BXFuUJnqiRgFFXxXar3qbsg0sK%2B8iQcWdOE276k0QCMyEZI3zayDitCW0Br%2BOvzJQgnXM5Sy%2FkKu%2F1Ivs%2BvA0jQQ%3D%3D" class="card-img-top card-team-image" alt="...">
+                    </div>
+                    <div class="card-body card-team-body">
+                        <p class="card-team-title">Ahmad Fuad</p>
+                        <p class="card-team-position">
+                        
+                            Komisaris
+                        
+                        </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div data-target="#desc1" class="card card-team shadow-sm px-0 mx-3">
+                    <div class="card-img-wrapper">
+                        <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Pandu.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=EFksLzJzdk9TdnWM67Dh0K4tKxTGB%2BOz5uBK3mMB1Bc7V1Mxjt5%2F2fxcy%2BMuGKcNWQe1PtB4j9CgdcwRksNJk0iDHoURix0WgOFbxetUPsxn8FSujmD9g2T%2FeJjPnUXzINyerXN4bhlDkqTzUaDMv8vfKCWaT%2FO062l3ize1uYMoQ2Vaif%2FRjA%2BHdtu2z6hP%2FA0PnI8TUkJ9STf9QoZg7UHNAilzN%2Bdg7s%2FXK3z3DA8BprgNc9eJi%2FM433M%2BCtCf9p2%2Fmm7F5oTqGbQzfdfui7LIobMZsUCmz%2B424TBxr6vGLrsEdbx7HXCoaqYD3aLnpfWZMYDH3nCEZ5xwPRe7JA%3D%3D" class="card-img-top card-team-image" alt="...">
+                    </div>
+                    <div class="card-body card-team-body">
+                        <p class="card-team-title">Pandu Aditya K.</p>
+                        <p class="card-team-position">
+                        
+                            CEO
+                        
+                        </p>
+                    </div>
+                </div>
+                
+                
+                
+                <div data-target="#desc4" class="card card-team shadow-sm px-0 mx-3">
+                    <div class="card-img-wrapper">
+                        <img src="https://storage.googleapis.com/bucket-users-data-prod/media/team/foto/Pak_Anton.jpeg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=DUFvq0%2BIjhUreVS2%2Bgkoi7tQvihZwumVRMr4OiqpxcsAzz532RPXF3y9q73zB1SWIiMILiYnILFHcPY22e0vPbRorvgQUk5Mmkgi9H9tvXID799zJDluEkkQRYaqCUqGRNOhfcclVA4O6is1o%2FY%2Fk3smYKwy5w7SMkZk9XKIgJzUMBCDTjxbbPT4IoqESVylMiPtdtlqLsfQ94B0ZNJB1bN%2FBcleJB3kWsgW7uQgvSkxNvMIRjN0lz2NfL03DEpCMpoIuP%2FHGlr%2FCl%2BMm7C%2BjDKsx%2BUbn6T4hMn3pMQudmvvqWnj8HkyfVDE%2FRlCy1znRjKcxB%2By%2ByWQ8cTsAH5dNw%3D%3D" class="card-img-top card-team-image" alt="...">
+                    </div>
+                    <div class="card-body card-team-body">
+                        <p class="card-team-title">Mahwi Winarto</p>
+                        <p class="card-team-position">
+                        
+                            COO
+                        
+                        </p>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    var swiperTeam = new Swiper(".team-swiper", {
+        slidesPerView: 1,
+        spaceBetween: 1,
+        centeredSlides: true,
+        grabCursor: true,
+        autoplay: {
+            delay: 10000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".team-pagination",
+          clickable: true,
+        },
+    });
+
+    swiperTeam.on('activeIndexChange', function (e) {
+        var activeSlide = this.slides[this.activeIndex];
+        var teamId = activeSlide.dataset.slide;
+        var targetId = 'team' + teamId;
+        console.log("target : ", targetId)
+        var activeElment = document.getElementById(targetId);
+        activeElment.click()
+    });
+
+    let cardTeam = document.querySelectorAll('.card-team')
+    cardTeam.forEach(element =>{
+      element.addEventListener('click', (e)=>{
+            let targetEvent = element.getAttribute('data-target')
+            let elTaegetEvent = document.querySelector(targetEvent)
+            deactiveCardTeam()
+            element.classList.toggle('active')
+            elTaegetEvent.classList.remove("d-none")
+        })
+    })
+
+    function deactiveCardTeam(){
+        cardTeam.forEach(element =>{
+            let dataTarget = element.getAttribute('data-target')
+            let descElement = document.querySelector(dataTarget)
+            element.classList.toggle('active', false)
+
+            if (!(descElement.classList.contains('d-none'))) {
+                descElement.classList.toggle('d-none', true);
+            }
+        })    
+    }
+</script>
+
+
+
+<section id="wrapperShareholder" class="container-fluid">
+    <h2 class="text-center fw-semibold mb-5 title">Pemegang Saham</h2>
+    <div class="row justify-content-center align-items-center">
+        
+        <div class="col-12 col-lg-5 px-3 text-center my-4 my-lg-0">
+            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/shareholder/logo/linkki-logo.svg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=SZf4ZjJ7fYmNYPZc3I5Px68mKRPYoSqOdc1hWBWaN9YknxtbOuFAA4Mx5A%2FKXfVx3Ye8Bm6UZ%2BHlOPItoLScyYJPV3h2FSPUT7rnMhaOmYYLo%2B1D2Jm%2FNHFm9cRfY8bn%2FK6Lhe9%2Fw5pnGEBaB41kOJYyk06UOB%2BUpbrFawTIPe2cIWjT9FAVR%2FhmnfNDHIWyPXF%2FTIAVBRls3zOf35rlYMlspmGWEb%2FTz%2B5UEQ9AG8nmHvYX%2BoO%2BfpZMR7Ord9voxC0fu8q3Mqu%2BReGA0zN6KZ5ENFdtGeyrc9A11F0dKh0LvfQ7zQeaXn8FQpAhrqhGiwLNr23VKV6zBnXUYqpLSQ%3D%3D" alt="" class="pb-4" style="max-width: 30%;">
+            <h3 class="fw-semibold fs-5 py-2">Linkki Singapore, Pte. Ltd</h3>
+            <p class="text-shareholder px-5">
+                
+                Linkki Singapore, Pte. Ltd diatur berdasarkan hukum Negara Singapura yang merupakan anak perusahaan dari Linkki Group Pte. Ltd., dibentuk oleh sekelompok investor aktif yang berfokus pada investasi, bisnis berkelanjutan dan memberikan dampak sosial yang positif.
+                
+            </p>
+        </div>
+        
+        <div class="col-1 vr p-0 d-none d-lg-block"></div>
+        
+        
+        <div class="col-12 col-lg-5 px-3 text-center my-4 my-lg-0">
+            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/shareholder/logo/sejahtera_mekar_investama.svg?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=pdNcpneMNW2ZiH%2FQe3SsL2LcfS4BF6M3g2X4Io35d70dh30UbUTBT%2BaUxclwRUFc%2BevazbfkpVwfnul%2BeqTxHvQRCmt6%2FOv9pXMWg0Mm92Cb7qIguLHYQicDRGDJYFJhuYnhdqrRiU3YGymtXDig5m7jnksurACxerHjoWKa2ViNjVPRJzDjc42zeX%2Bn23PWDLfiOE9CF21GSM0L5SDn44%2BG0XijG33TczDxWQ%2FKuA9xCUgFwYZQebVdRO5EStfYdyRemppuHMVMTwnliHIR6Y0osmUVro1rOna7cfSmsddbb14hf0v%2BBBwToAGZ%2Bpm54xz5871s%2FBFpIRoNhPVcgA%3D%3D" alt="" class="pb-4" style="max-width: 30%;">
+            <h3 class="fw-semibold fs-5 py-2">PT Sejahtera Mekar Investama</h3>
+            <p class="text-shareholder px-5">
+                
+                PT Sejahtera Mekar Investama diatur berdasarkan hukum Negara Republik Indonesia yang beraktivitas sebagai perusahaan holding, dengan kegiatannya mencakup jasa yang diberikan penasihat (counsellors) and perundingan (negotiators) dalam merancang merger dan akusisi perusahaan
+                
+            </p>
+        </div>
+        
+        
+    </div>
+</section>
+
+<section class="bg-gray px-2 py-4  p-lg-5 w-100">
+    <div class="d-flex flex-wrap justify-content-center align-items-center g-3">
+        <div class="col-12 col-lg-6 order-2 order-lg-1 px-5">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-12 col-lg-8">
+                    <img src="https://cdn.mekar.id/static/assets_v6/img/visi_misi/ico1.svg" alt="" class="mb-3 img-visi-misi">
+                    <h4 class="text-visi-misi text-coral">
+                        
+                        Visi
+                        
+                    </h4>
+                    <p class="text-visi-misi">
+                        
+                        Membangun masyarakat Indonesia yang mendapatkan kemudahan akses pada kebutuhan finansial serta menjadi masyarakat yang berkesadaran keuangan.
+                        
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 order-4 col-lg-6 px-5 col-misi">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-12 col-lg-8">
+                    <img src="https://cdn.mekar.id/static/assets_v6/img/visi_misi/ico2.svg" alt="" class="mb-3 img-visi-misi">
+                    <h4 class="text-visi-misi text-coral">
+                        
+                        Misi
+                        
+                    </h4>
+                    <p class="text-visi-misi">
+                        
+                        Demi meningkatkan akses keuangan bagi pelaku UMKM, mendorong penciptaan lapangan kerja, serta memperkuat literasi keuangan di masyarakat. Kami juga berkomitmen untuk memberdayakan perempuan, memberikan mereka peluang yang setara untuk berkembang, dan memastikan inklusivitas dalam perekonomian, sehingga menciptakan dampak positif yang berkelanjutan bagi semua lapisan masyarakat.
+                        
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+<style>
+    .swiper {
+        width: 100%;
+        height: 100%;
+    }
+
+    .testimonySwiper {
+        height: 550px;
+    }
+
+    .swiper-slide {
+        height: 380px;
+        width: 320px;
+        min-width: 380px;
+        max-width: 380px;
+        text-align: center;
+        font-size: 18px;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: transform .2s linear 0s;
+    }
+
+    .testimony-slide {
+        height: 380px;
+        /* width: - !important; */
+        min-width: auto !important;
+        max-width: none !important;
+        text-align: center;
+        font-size: 18px;
+        background: #F6F6F6;
+        display: flex;
+        transition: transform .2s linear 0s;
+    }
+
+    .swiper-slide-active {
+        transform: scale(1.1) !important;
+    }
+
+    .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .swiper-pagination-bullet {
+        background: var(--coral, #d34528) !important;
+        width: 10px !important;
+        height: 10px !important;
+    }
+
+    .testimony {
+        height: 70%;
+        width: 100%;
+    }
+
+    .testimony-item {
+        height: 80%;
+        text-align: left;
+        padding: 1rem 2rem;
+        width: 100%;
+    }
+
+    .testimony-item::before {
+        content: ' ';
+        position: absolute;
+        width: 0;
+        height: 0;
+        left: 71px;
+        right: auto;
+        top: auto;
+        bottom: -65px;
+        border: 32px solid;
+        border-radius: 0% 0% 0% 0%;
+        border-color: transparent transparent transparent transparent;
+        filter: drop-shadow(0 0.5rem 1rem rgba(0, 0, 0, 0.15));
+    }
+
+    .testimony-item::after {
+        content: ' ';
+        position: absolute;
+        width: 0;
+        height: 0;
+        left: 77px;
+        right: auto;
+        top: auto;
+        bottom: -51px;
+        border: 26px solid;
+        border-radius: 0% 0% 0% 0%;
+        border-color: white transparent transparent white;
+        /* filter: drop-shadow(-0.4rem .7rem .7rem rgba(0, 0, 0, 0.15)); */
+        filter: drop-shadow(-0.4rem 1.7rem 0.7rem rgba(0, 0, 0, 0.15))
+    }
+
+    .profile {
+        height: 30%;
+        width: 100%;
+    }
+
+    .profile .avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 100%;
+        aspect-ratio: 1/1;
+        overflow: hidden;
+        position: relative;
+        border: 0px;
+    }
+
+    .profile .avatar img {
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .profile .name {
+        width: 60%;
+    }
+
+    .swiper-pagination-bullet-active {
+        background: var(--coral);
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        color: var(--coral) !important;
+    }
+
+    .swiper-button-next:after,
+    .swiper-button-prev:after {
+        font-size: 30px;
+    }
+
+    .testimony-type {
+        font-size: 16px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 26px;
+        text-align: left;
+    }
+
+    .testimony-text {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+        text-align: left;
+    }
+
+    .testimony-name {
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 26px;
+        text-align: left;
+    }
+
+
+    .title {
+        font-size: 26.2px;
+    }
+
+    @media (max-width: 1199.98px) {
+        .testimony-item {
+            width: 80%;
+        }
+
+        .testimony-item::before,
+        .testimony-item::after {
+            display: none;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .testimony-item {
+            width: 95%;
+            height: 100%;
+        }
+    }
+</style>
+
+
+
+<div class="" style="background-color: #F6F6F6;">
+<section class="py-5 container">
+    <div class="">
+        <h2 class="text-center fw-semibold mb-3 title">Cerita Peminjam</h2>
+    </div>
+
+    <div class="position-relative px-0 px-md-5 py-0">
+        <div class="swiper testimonySwiper pb-5 swiper-initialized swiper-horizontal swiper-backface-hidden">
+            <div class="swiper-wrapper align-items-center" id="swiper-wrapper-a2c5f24fdb6679a9" aria-live="polite" style="cursor: grab; transition-duration: 0ms; transition-delay: 0ms; transform: translate3d(-700px, 0px, 0px);"><div class="swiper-slide d-block testimony-slide" role="group" aria-label="8 / 10" data-swiper-slide-index="7" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya mulai usaha jual sayur dan lauk keliling kampung dengan motor, omzet 7 juta/bulan. Alhamdulillah, setelah dapat pembiayaan dari Mekar lewat Koperasi, usaha berkembang, buka kios sendiri, dan omzet naik jadi 20 juta/bulan. Terima kasih, Mekar!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Aisah.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=NgN7xfwfSMD6XKnx%2FjEk%2BWxMhrfl%2Frv9FBV8B5jeqomUxLXRHYPxk%2BQWB%2FrTnDPNywo97%2BPePNqaOjLyzm%2BBsRfEttvBJHSVYrM2yl%2BJBmsBP%2F4oKNVqt1ugytef8M1%2BtYcnPPsTJuVZ8xZodY%2Bb%2FXdO0IZVauHyeEYp3wBCH1kmj7hCnPqt9NtfvQbtXJVdg%2FJ1Y6LTFPTBZTTRztVGOserY77BDI15ENeXjEwOlbdU%2BP4Jrf8IJ81eoN20CMyb4C82vCeTnQzDIdD%2FxxPAHStjVa0aXWpurVMF8y5zRLmVl8K1k51De7dTSBkKGLnZHyXaXdwap8njU5zbWHvFAA%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Aisah</p>
+                            <p class="text-start mb-0 testimony-type">Penjual Sayur</p>
+                        </div>
+                    </div>
+                </div><div class="swiper-slide d-block testimony-slide" role="group" aria-label="9 / 10" data-swiper-slide-index="8" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya sangat berterima kasih atas kesempatan dan kepercayaannya sehingga saya bisa mendapat pinjaman. Bantuan ini memberikan solusi nyata terhadap kebutuhan finansial saya saat ini. Semoga dengan adanya program ini dapat membantu dan memberikan manfaat bagi orang banyak.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Nayaminitia.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=ckuUPJvCbMNAvSPYdhwbJR630i96FkfEcepFKJK9svyEtL0mQz3tuzw9CV4%2FSGv3%2B4gr5EmyGfyAxtMstTfGgN8B9Raz7cxgdNCj%2Fy8q%2FJPgoi75c%2BSL%2Bx%2BxWzgc%2FkH6Y9dJbMaB5eX2mDaYBWj0RZj748x9mhjIoAdZswF3PQ7GJlEhrNFl2Lryn%2FzpVzDnB0nAiWIXAfqLjdYvzbPz0n7Fj78e98dU2lZXVmqckQg1hUmd1MUFoKJ8bK1pD9WrQ%2B755kQAe4P0rary2TI13ZDO8xnnT0z3N24OUaJ2vlu39dkMO8AoTWtcro30gIhQSfgag7qTXUJXHwym3c0CIw%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Nayaminitia</p>
+                            <p class="text-start mb-0 testimony-type">Pekerja</p>
+                        </div>
+                    </div>
+                </div><div class="swiper-slide d-block testimony-slide swiper-slide-prev" role="group" aria-label="10 / 10" data-swiper-slide-index="9" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya mulai jual sembako dan jajanan anak dengan meja, omzet 3 juta/bulan. Setelah mendapat pembiayaan dari Mekar lewat Koperasi, usaha berkembang, tambah jual sayuran mentah, dan punya tempat lebih nyaman. Omzet sekarang 15 juta. Terima kasih, Mekar!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Marhana.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=GdyyLVPTGzSZ%2BpASkSlM7wnH6JwljdgDWsc2lXKogqR3WLfWIKf2SItTf7Co7U%2Fxla%2FJY4Y1H%2F%2BmNxHJItJmqY7YCMakkSUwm4xjM2qmFc4un%2FGjyo3Y1rEHS98eoG6m07zBNFxkK5GP%2FP6pb3wAJbrnEJrz4bcy%2BJYA9bTxKEgNRBr8PfrNC17aVBtlXhHgLDCLysUpnZIBLKYp2ICXXYyT10Uj%2F97J%2FHaYLBqNZUw3jQiqM9FxNfcCXySiFLkqMLDluGEInJAwgS8IPVWH2%2Bq5d9zoJC4iQsfnPiZ4vzfCdpiSGYIICl%2FDVNn%2FDTBr3uiEv6HalhGKQLDNC0XrSQ%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Marhana</p>
+                            <p class="text-start mb-0 testimony-type">Usaha Toko Kelontong</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide swiper-slide-active" role="group" aria-label="1 / 10" data-swiper-slide-index="0" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya ingin anak lulus sekolah, tapi tak punya uang tebus ijazah. Kondisi keuangan saya terpuruk. Lalu saya dibantu Koperasi lewat pembiayaan dari Mekar. Semua berubah: utang lunas, ijazah ditebus. Sekarang fokus cicil ke Mekar. Terima kasih Mekar.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Ade_arifah.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=GP%2BTv1vkwV46UOjLAuiTsllULZev9%2Bs4FOYrpqJN9QJZv9T9GwfC7GXoR1sTGJrHcbrpN%2BnbKPMOJ87xekBZ4iqGSIIjXn5SeirDNi%2FfAjXJ%2FKqIO9uamPag9DCeU0gA3EltodcDjE5kwqxX2f61eToCkkx19OYHDT9HxHiVeXWJE%2Fpy9leku6GuvxWrBPAt1LlnHRh0sGqsIcURTvMievP4Tbwxpviza%2FUFIbPe9%2FO9AeuRVxdQcuxPQKw8TSU8nCPdAbTz8J%2B8O%2BK0xL1M8jnStvoMuVEswdFVznNQYKZBQukBVu69OY%2FCIWHMopYqSuKJYXlBO5M1QmLdBUQYLQ%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Ade Arifah</p>
+                            <p class="text-start mb-0 testimony-type">Karyawati Pabrik</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide swiper-slide-next" role="group" aria-label="2 / 10" data-swiper-slide-index="1" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Awal usaha saya jualan bakso dan mie ayam pakai gerobak kecil. Setelah dapat pembiayaan dari Mekar lewat Koperasi, saya bisa buka kios. Omzet naik dari 6 juta jadi 15 juta. Tambahan modal ini jadi harapan baru. Terima kasih, Mekar!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Yuli_Hertati.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=pcuWUDnFCH0rlsl7pW2Aesutcd9Yr0cXf0s0S%2BLOsF1C2yqhWDG2VMIj9fOTTHLa9bAyWRQIaeywaIS7IV2k0L5K%2FgUzd0lqAKeTanpno6LQjSeAsHjJVS7JrRe5nx9RTb546DV7Qr9FfNzpaNNTP8P7La6Ja9I1lB5zAwE8%2FNawPTbXIhEzyPQG%2BacCI4UF2gTIhIqGgvqGcWIOOu%2BNNwvPET0R3L9cJ48cVsSxK2qArTl10wKZcIN%2FZdTJ6w6xmwxejWcm0At0FR5eg3gHnbVjWOcdDJYU3YsxZy4nsgcXQzMHndtbXq5%2BbQ5vv64vmeD0YMB4TM0UeBRpg5CiWA%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Yuli Hertati</p>
+                            <p class="text-start mb-0 testimony-type">Penjual Mie Ayam</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide" role="group" aria-label="3 / 10" data-swiper-slide-index="2" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya ingin berbagi, lewat pinjaman Mekar via Koperasi, saya bisa lunasi daftar ulang anak di sekolah swasta, bayar utang, dan tambah modal usaha. Terima kasih Mekar, dan tim koperasi, yang telah memudahkan kebutuhan saya.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Suherawati_1.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=ZHlKHkxBqgvl9aINXQ0C5U%2BEfCB7NvxDBa4zpC5rqCKZpLtky9CyfM7wp14B3oKDd13FmAosqsX6kC%2FilByJ%2F46Op6oNnBu8ERHCQPt%2FT43KbxYG9uF0ieQ5hjVszFLGRPuQUr2Rx94eYC6p4wl8IuNjzLC1aacmPfAHFtU07raBd5KcmBht2JTAgcByQuixtOzzu1eOwru8NbkOSh%2FibGLxQcg%2B9B66KXucqaYjAqYYrxYenGmPZQwnMpemYduxgAZA%2BTPfNXs8S%2FtXc5ppL3vJXpafdi%2FJf6L%2FEcMYh7M9FMx39387awf%2FzMJolCEG5hsdPq2NKAWj9Fw%2BCL6%2BmQ%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Suherawati</p>
+                            <p class="text-start mb-0 testimony-type">Karyawati Pabrik</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide" role="group" aria-label="4 / 10" data-swiper-slide-index="3" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Saya mulai usaha jual barang kredit dan galon isi ulang. Alhamdulillah, setelah mendapatkan pembiayaan dari Mekar lewat Koperasi, usaha berkembang, bisa buka depot air isi ulang dan agen gas 3 kg. Terima kasih Mekar!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Siti_Rahmah.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=RefZYOzpcHqeXEWCeb%2BK4%2BTaSNUHsErC9uHuqAiyGXrelzeYtIYX%2BS5JLp64r9pkSkhpkm5g0TtStVLYMM6Sj0rwrP%2FgqB9TppqDaXnfpAPhMVzpkxXjQfGZB%2B1UulsxNaaymV9DokNdU%2BZWesGj9Kv2J0jPUoqLRGp2cwPeZyL24%2F8AAbNEdmS6D25S18VCZFozHQDgZhibEIv%2BBZFaSbq2%2BMxSV539cns7WhhhzEr%2Bpzysis%2B4YIpRscLupoVgOSoNwZWM%2FYPizTHiRsw%2F2RIZxMB470504qSRVPSUkUq236VaVhWDSHNDpgkKx1sgJgRz%2FLV0%2BmRfNpfAyAfOHg%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Siti Rahmah</p>
+                            <p class="text-start mb-0 testimony-type">Jualan Galon</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide" role="group" aria-label="5 / 10" data-swiper-slide-index="4" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Awalnya saya jual elektronik keliling pakai sepeda dengan sistem kredit, omzet 10 juta/bulan. Setelah dapat pembiayaan dari Mekar via Koperasi, saya buka warung sembako dan kios sendiri. Omzet naik jadi 22 juta. Terima kasih, Mekar, atas dukungannya!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Aminah_Ernawati.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=oBAVm940zI2F9HDZoi%2FG6N1s0wtiADXuPx11zAuhuBDfSM0G8DLpFRISDo7ORjFxWlgWsZsaT7EUpzNATaFwxAgLWgoHAkWMeKG%2BvBgHAiJbm%2Fl2yfUrsRXsyywVKoXyGnn0bEnshDZe3XFJ0cKl5yDoEHeXNsH4XQrD0koIRJ0M%2BtZXul089H45hL0tzcAGsL0Ix2IuA3HJVltH%2BKpXLhRgZWL6EjDmcBfRaL9uTTCHQKRKoWCA4C3guZt9AIg72jfZlnUTpijpGZF2OzLCQkEIJQ47mKn%2FmZeovcD5qeucHnC9eNBtaVpxApPZ16Z0%2FpuOc3BoGhSr5DUiJE2WqQ%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Aminah</p>
+                            <p class="text-start mb-0 testimony-type">Pengusaha Elektronik</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide" role="group" aria-label="6 / 10" data-swiper-slide-index="5" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Terima kasih banyak atas pinjaman yang sangat membatu saya. Pinjaman yang diberikan ini sangat berarti bagi saya karena saya dapat membantu orangtua yang sedang membutuhkan. Semoga program ini terus berjalan dan memberi manfaat bagi banyak orang yang membutuhkan.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Wardiansah.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=FGaM2i0RIxG0bBdVmKWpO9PGdTexhNaruQJP3vqO%2FhQ4c%2FwI2jOBJVD3VxcSgEUtlWWUoYn1Cb4mjt3PtllKJgPe%2F3FgCEyHlWXQvRCEtnWW2uhOjxt04iyAVYse7TI1SGYZkn62myZzASAiubBYH%2BPIvnlr%2FVwmp2NiVMkc3XxajrglxMkR44hH8MR6%2FqsZFjzGuomv0d8h5G03UNQbfqLep0hiyFZMvo%2BztldzK63OWVaVx9cvRPkHfHfj%2BCr%2F7yzC980WgCkzegyN6ZZEByzJg43GbWPJ%2BQGNQ%2FD47ulhp2kUJ3%2FTt7MjDFbKrKKhvvD71gPJ7SPnRr6cjtdPeQ%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Wardiansah</p>
+                            <p class="text-start mb-0 testimony-type">Karyawan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide d-block testimony-slide" role="group" aria-label="7 / 10" data-swiper-slide-index="6" style="width: 320px; margin-right: 30px;">
+                    <div class="testimony row justify-content-center mx-0 px-3">
+                        <div class="testimony-item position-relative fs-14 rounded-12 shadow bg-white py-3">
+                            <p class="testimony-text">
+                                Terima kasih dukungan dan kerjasamanya dalam membantu anggota kami mendapatkan pembiayaan. Program ini sangat bermanfaat, khususnya dalam kondisi yang mendesak. Semoga sinergi ini terus berlanjut dan memberi dampak positif bagi masyarakat di Indonesia.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile row justify-content-center align-items-center mx-0">
+                        <div class="col-6 avatar p-0">
+                            <img src="https://storage.googleapis.com/bucket-users-data-prod/media/original_images/Febri.png?Expires=1798036858&amp;GoogleAccessId=sa-funderportal%40mekar-production.iam.gserviceaccount.com&amp;Signature=mcMvdjJtc4LIa5HGl2Fuie3JRW0gyT0C6lRY4%2BvBzW%2BzXgXet2R%2FBZWx8Iqj42N%2FtbKSYsPkEAjx9amS1E7YKb%2FEPoHeDUY7hN73EqxKummsc6gOVwNqMeOaicAC5ZQ0w2ZIR0qhIM0Wh9wlbUnzzRHYQ%2FQWN8%2FffmiR4YRZIkzWaeSN4QI43ov%2FC0iUFvyCJxnCKHaVxiQ%2F%2BkmhHkhFS5M%2Buh9q4LMkWNUzZJ1zUzFA0EuYfCpU8Tzqg1vP8AwvnXHsqBhAMmr%2FTplwQlRAXUcVZ8PdF9yx1wmmy8UFnC4xixJLbvluyLc%2BAQF%2B8wXqROUnAGYg7U3HqwI%2FGDWyEg%3D%3D" alt="" class="">
+                        </div>
+                        <div class="col-6 name ps-4">
+                            <p class="text-start mb-0 testimony-name">Febri</p>
+                            <p class="text-start mb-0 testimony-type">Pengurus Organisasi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                
+                
+                
+                
+                
+            </div>
+        <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+        <div class="swiper-pagination pagination-swiper position-absolute swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide 1" aria-current="true"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 2"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 3"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 4"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 5"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 6"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 7"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 8"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 9"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 10"></span></div>
+        <div class="swiper-button-next next-testimony d-none d-md-block ps-3" tabindex="0" role="button" aria-label="Next slide" aria-controls="swiper-wrapper-a2c5f24fdb6679a9"></div>
+        <div class="swiper-button-prev prev-testimony d-none d-md-block pe-5" tabindex="0" role="button" aria-label="Previous slide" aria-controls="swiper-wrapper-a2c5f24fdb6679a9"></div>
+    </div>
+
+</section>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    var swiperTestimony = new Swiper(".testimonySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        grabCursor: true,
+        centeredSlides: true,
+        loop: true,
+        breakpoints: {
+            640: {
+                slidesPerView: 1,
+                spaceBetween: 30,
+            },
+            768: {
+                slidesPerView: 1,
+                spaceBetween: 30,
+            },
+            1024: {
+                slidesPerView: 1,
+                spaceBetween: 30,
+            },
+            1200: {
+                slidesPerView: 3,
+                spaceBetween: 30,
+            },
+        },
+        pagination: {
+            el: ".pagination-swiper",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".next-testimony",
+            prevEl: ".prev-testimony",
+        },
+    });
+</script>
+
+
+
+
+<section class="py-5 container-fluid">
+    <style>
+        .accordion-item {
+            color: black;
+            background-color: transparent !important;
+            border: none !important;
+        }
+
+        .accordion-button:not(.collapsed) {
+            box-shadow: none !important;
+        }
+
+        .accordion-collapsed {
+            box-shadow: none !important;
+        }
+
+        .accordion-button.collapsed {
+            box-shadow: none !important;
+        }
+
+        .accordion-button {
+            display: block !important;
+            align-items: center;
+            width: 100%;
+            font-size: 1rem;
+            text-align: center !important;
+            border: 0;
+            border-radius: 0;
+            overflow-anchor: none;
+            transition: var(--bs-accordion-transition);
+        }
+
+        .accordion-icon--arrow {
+            transform: rotate(180deg) !important
+        }
+
+        .accordion-icon--arrow--active {
+            transform: rotate(0deg) !important
+        }
+    </style>
+
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item" style="border:none">
+            <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed" type="button text-center" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" onclick="changeToggle()">
+                    <div class="d-flex justify-content-center align-items-center gap-3">
+                        <h2 class="py-0 title">Laporan Keuangan</h2>
+                        <img src="https://cdn.mekar.id/static/assets_v6/img/arrow.svg" id="icon-arrow" class="accordion-icon--arrow--active" alt="">
+                    </div>
+                </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    <div class="row justify-content-center align-items-center" id="table-report">
+                        <div class="col-lg-6 col-xl-10">
+                            <table class="table table-borderless rounded table-download-report ">
+                                <thead class="table-coral shadow-sm">
+                                    <tr>
+                                        <th style="width: 20%" class="text-center">Periode</th>
+                                        <th style="width: 60%">Nama</th>
+                                        <th style="width: 20%" class="text-center">Keterangan</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                    <tr class="text-center">
+                                        <td>2025</td>
+                                        <td class="text-start">
+                                            <a href="/financial-statements/2025/preview" class="link-dark">
+                                                Laporan Keuangan Audited 2025 - PT Mekar Investama Teknologi.pdf
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="/financial-statements/2025/download" class="text-coral fw-semibold link-underline-opacity-0">
+                                                Unduh
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr class="text-center">
+                                        <td>2024</td>
+                                        <td class="text-start">
+                                            <a href="/financial-statements/2024/preview" class="link-dark">
+                                                Laporan Keuangan Audited 2024 - PT Mekar Investama Teknologi.pdf
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="/financial-statements/2024/download" class="text-coral fw-semibold link-underline-opacity-0">
+                                                Unduh
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr class="text-center">
+                                        <td>2023</td>
+                                        <td class="text-start">
+                                            <a href="/financial-statements/2023/preview" class="link-dark">
+                                                Laporan Keuangan Audited 2023 - PT Mekar Investama Teknologi.pdf
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="/financial-statements/2023/download" class="text-coral fw-semibold link-underline-opacity-0">
+                                                Unduh
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr class="text-center">
+                                        <td>2022</td>
+                                        <td class="text-start">
+                                            <a href="/financial-statements/2022/preview" class="link-dark">
+                                                Laporan Keuangan Audited 2022 - PT Mekar Investama Teknologi.pdf
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="/financial-statements/2022/download" class="text-coral fw-semibold link-underline-opacity-0">
+                                                Unduh
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr class="text-center">
+                                        <td>2021</td>
+                                        <td class="text-start">
+                                            <a href="/financial-statements/2021/preview" class="link-dark">
+                                                Laporan Keuangan Audited 2021 - PT Mekar Investama Teknologi.pdf
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <a href="/financial-statements/2021/download" class="text-coral fw-semibold link-underline-opacity-0">
+                                                Unduh
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+
+</div></div></div></section>
+
+
+
+
+
+
+  
+
+<footer class="footer container">
+    <div class="py-5 position-relative px-5">
+        <hr>
+        <div class="bg-white footer-logo-wrapper">
+            <img class="footer-logo" src="https://cdn.mekar.id/static/images/mekar_logo_black.png">
+        </div>
+    </div>
+    <div class="row justify-content-center justify-content-lg-between px-5">
+        <div class="order-2 order-lg-1 col-12 col-lg-4 mb-3 mb-lg-0">
+            <div class="footer-location-wrapper text-center text-lg-start" style="line-height:2">
+                <div>Sampoerna Strategic Square,<br>South Tower, 21<sup>st</sup> floor,<br>Jalan Jendral Sudirman Kav. 45-46,<br>Karet Semanggi, <br>Kecamatan Setiabudi, <br>Jakarta Selatan <br>12930</div>
+            </div>
+        </div>
+
+        <div id="footerMenu" class="order-1 order-lg-2 col-12 col-lg-4 mb-3 mb-lg-0">
+            <div class="footer-menu-wrapper">
+                <ul class="mb-5 ps-0 ps-lg-3">
+                    <p class="text-center text-lg-start fw-bold">Perusahaan</p>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/about/" class="text-center text-lg-start link-coral-footer">Tentang Kami</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/help-center/" class="text-center text-lg-start link-coral-footer">Pusat Bantuan</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/contact-us/" class="text-center text-lg-start link-coral-footer">Hubungi Kami</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/career/" class="text-center text-lg-start link-coral-footer">Karir</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/issue-handling-guidelines/" class="text-center text-lg-start link-coral-footer">Ketentuan Pengaduan Pengguna</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="" class="text-center text-lg-start link-coral-footer">Sistem Pelaporan Pelanggaran</a>
+                    </li>
+                </ul>
+
+                
+            </div>
+        </div>
+
+        <div class="order-1 order-lg-2 col-12 col-lg-4 mb-3 mb-lg-0">
+            <div class="footer-menu-wrapper">
+                <ul class="mb-5 ps-0 ps-lg-3 list-unstyled">
+                    <p class="text-center text-lg-start fw-bold">Legal</p>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/terms-and-conditions/" class="text-center text-lg-start link-coral-footer">Syarat dan Ketentuan</a>
+                    </li>
+                    <li class="row justify-content-start justify-content-lg-center align-items-center">
+                        <a href="/microlending/privacy-policy/" class="text-center text-lg-start link-coral-footer">Kebijakan Privasi</a>
+                    </li>
+                    <li>
+                        <ul class="mt-4 ps-0 mx-auto mx-lg-0 text-center text-lg-start">
+                            <li class="d-inline me-2">
+                                <a href="https://www.facebook.com/profile.php?id=100094412357505" class="decoration-none">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="16" cy="16" r="16" fill="#D34528"></circle>
+                                        <path d="M13.6369 12.7671H11.8438V15.9644H13.6369V25.1201H17.3665V15.9644H19.8051L20.1637 12.7671H17.3665V10.8051C17.3665 10.1657 17.9403 10.0058 18.2272 10.0058H20.092V6.88125H17.5817C14.598 6.82312 13.7086 9.03698 13.6369 10.1512V12.7671Z" fill="white"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="d-inline me-2">
+                                <a href="https://www.instagram.com/official_mekar.id/" class="decoration-none">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="16" cy="16" r="16" fill="#D34528"></circle>
+                                        <rect x="8.17188" y="8" width="15.84" height="15.84" rx="3" stroke="white" stroke-width="2"></rect>
+                                        <circle cx="16.081" cy="15.9201" r="3.99505" fill="white"></circle>
+                                        <circle cx="20.8677" cy="11.294" r="1.05133" fill="white"></circle>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="d-inline me-2">
+                                <a href="https://www.linkedin.com/company/mekar" class="decoration-none">
+                                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="16" cy="16" r="16" fill="#D34528"></circle>
+                                        <path d="M12.5735 13.0051H9.25781V22.88H12.5735V13.0051Z" fill="white"></path>
+                                        <path d="M17.6889 13.0054H14.4453V22.8802H17.6889V17.1139C17.6889 16.8976 17.9772 15.3119 19.5629 15.3119C20.8315 15.3119 21.1967 16.5132 21.2208 17.1139V22.8802H24.4643V16.3931C24.4643 14.519 22.8786 12.717 20.7883 12.717C19.116 12.717 18.0252 13.8223 17.6889 14.3749V13.0054Z" fill="white"></path>
+                                        <circle cx="10.8297" cy="9.97789" r="1.65782" fill="white"></circle>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        
+    </div>
+</footer>
+
+
+<style>
+  .content-discalimer{
+    line-height: 2;
+    padding: 1rem 3rem 0rem 3rem;
+  }
+  .section-disclaimer{
+    max-width: 1320px;
+    margin:auto
+  }
+</style>
+<section class="container-fluid section-disclaimer px-3">
+    <div class="position-relative">
+        <hr style="margin:1rem 2.5rem">
+    </div>
+    <div class="my-4 content-discalimer">
+        
+        <h5 class="text-secondary">PERHATIAN:</h5>
+        <ol class="fs-14 ps-3 text-secondary">
+            
+                <li>PT Mekar Investama Teknologi adalah penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI), dengan nama sistem elektronik “Mekar”, yang mempertemukan antara Pemberi Dana dan Penerima Dana.</li>
+            
+                <li>Layanan Pendanaan Bersama Berbasis Teknologi Informasi  merupakan kesepakatan perdata antara Pemberi Dana dengan Penerima Dana, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+            
+                <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana . Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+            
+                <li>Mekar dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+            
+                <li>Pemberi Dana yang belum memiliki pengetahuan dan pengalaman dalam memberikan pendanaan, disarankan untuk tidak menggunakan layanan ini.</li>
+            
+                <li>Penerima Dana harus mempertimbangkan tingkat suku bunga dan biaya lainnya sesuai dengan kemampuan dalam melunasi pembayaran kembali fasilitas pendanaan.</li>
+            
+                <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+            
+                <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana.</li>
+            
+                <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggungjawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Mekar dengan Pemberi Dana dan/ atau Penerima Dana.</li>
+            
+                <li>Setiap transaksi dan kegiatan pendanaan atau pelaksanaan kesepakatan mengenai pendanaan antara atau yang melibatkan Mekar, Pemberi Dana dan/atau Penerima Dana wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan (POJK) Nomor 40 Tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Mekar sehingga Mekar wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+            
+                <li>HATI-HATI, TRANSAKSI INI BERESIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</li>
+            
+        </ol>
+        
+    </div>
+    <div class="position-relative">
+        <hr style="margin:1rem 2.5rem">
+        <p class="text-center fs-14 text-secondary">© 2026 Mekar - PT Mekar Investama Teknologi - v2.163.5737</p>
+    </div>
+</section>
+
+
+
+
+  
+
+        
+    <script src="https://cdn.mekar.id/static/assets_v6/third-party/jquery.min.js"></script>
+    <script src="https://cdn.mekar.id/static/assets_v6/third-party/jquery.cookie.min.js"></script>
+    <script src="https://cdn.mekar.id/static/assets_v4/js/readmore.min.js"></script>
+  	<script src="https://cdn.mekar.id/static/assets_v5/libs/bootstrap-4.0.0/js/bootstrap.min.js"></script>
+    <script type="text/javascript">
+    $('#footer_seo').readmore({
+        collapsedHeight: 216,
+        speed: 300
+    });
+
+    $("#readmore_footer").click(function () {
+        $("#readmore_collapse").slideToggle("slow", function () {
+            if ($("#readmore_collapse").is(":hidden")) {
+                $("a#readmore_footer").html('Baca selengkapnya...');
+            } else {
+                $("a#readmore_footer").html('Tutup');
+            }
+        });
+    });
+    // storeToCookies();
+    //   function storeToCookies() {
+    //     var utmparam = window.location.search.substring(1);
+    //     var http_referrer = '';
+    //     var date = new Date();
+    //     var hour = 24;
+    //     date.setTime(date.getTime() + (hour * 60 * 60 * 1000));
+    //     $.cookie("httpreferrer", http_referrer, { expires: date, path: '/', secure: true });
+    //     if (utmparam) {
+    //       $.cookie("utmparam", utmparam, { expires: date, path: '/', secure: true });
+    //     }
+    //   }
+      if(window.location.pathname == "/international/" || window.location.pathname == "/en/international/"){
+        $("#img-logo-ojk-foreign").attr('src','https://cdn.mekar.id/static/images/ojk-foreign-2.png');
+        $("#hide-small-ojk").attr('src','https://cdn.mekar.id/static/images/ojk-foreign-white-2.png');
+      }
+
+      $( ".click-language-id" ).click(function() {
+        $("#lang_id").submit();
+      });
+      $( ".click-language-en" ).click(function() {
+        $("#lang_english").submit();
+      });
+
+    </script>
+
+    
+<script>
+    $(document).ready(function () {
+        $('#readMore').click(function () {
+            $('#aboutText').toggleClass('expanded');
+            $(this).text(function (i, text) {
+                return text === "Read More..." ? "Show less..." : "Read More...";
+            });
+        });
+    });
+
+    let toggle = true;
+
+    const changeToggle = () => {
+        toggle = !toggle;
+
+        const icon = document.getElementById('icon-arrow')
+        if (toggle) {
+            icon.classList.add('accordion-icon--arrow--active');
+            icon.classList.remove('accordion-icon--arrow');
+        } else {
+            icon.classList.remove('accordion-icon--arrow--active');
+            icon.classList.add('accordion-icon--arrow');
+        }
+    }
+</script>
+
+    <script>
+        var csrftoken = '0SdpNaiwPQPzFjwF1du4RG7hK11u4GTdY1ZBBAMjxwmwJxI14VkffREnVy16zoM0';
+        var url = '';
+        var staticPlaceholder = 'https://cdn.mekar.id/static/images/placeholder/placeholder_partner.svg';
+    </script>
+    <script>
+      <!--
+        $(function() {
+          'use strict'
+          $('[data-toggle="offcanvas"]').on('click', function() {
+            $('.offcanvas-collapse').toggleClass('open');
+          });
+        });
+        -->
+
+
+        $('.switcher-lang').change(function() {
+          let isChecked = $(this).is(':checked');
+          console.log("is checked : ", isChecked)
+          if(isChecked){
+            $('#lang_english').submit()
+          } else {
+            $('#lang_id').submit()            
+          }
+        });
+  	</script>
+    
+      <script type="text/javascript">
+        var liveAgentButtons = [];
+        var buttonInterval;
+
+        window.LiveAgentButtonReinit = function() {
+          var cookiesToClear = [
+            "LaRunningChat_",
+            "LaVisitorId_",
+            "closedBubbleButtons",
+            "laEventId"
+          ];
+
+          if (typeof LiveAgent !== 'undefined' && LiveAgent.instance) {
+            cookiesToClear.forEach(function(cookieName) {
+              try {
+                if (cookieName === "LaRunningChat_" || cookieName === "LaVisitorId_") {
+                  var fullCookieName = cookieName + LiveAgent.instance.getDomainHash();
+                  document.cookie = fullCookieName + "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+                } else {
+                  document.cookie = cookieName + "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+                }
+              } catch (e) {
+                console.error("Error clearing cookie", e);
+              }
+            });
+            
+            if (LiveAgent.instance.openedWidget) {
+              LiveAgent.instance.openedWidget = null;
+            }
+          }
+          
+          var ensureButtonIsVisible = function() {
+            if (typeof LiveAgent !== 'undefined' && LiveAgent.instance) {
+              var buttons = document.querySelectorAll('div[id^="b_0fbba484_"]');
+              
+              if (buttons.length > 0) {
+                liveAgentButtons = Array.from(buttons);
+                
+                buttons.forEach(function(button) {
+                  button.style.visibility = 'visible';
+                  button.style.display = 'block';
+                  button.style.opacity = '1';
+                  button.setAttribute("tabindex", "0");
+                  
+                  if (!button._reinitedClick) {
+                    var originalClick = button.onclick;
+                    button.onclick = function(e) {
+                      if (LiveAgent.instance.openedWidget) {
+                        LiveAgent.instance.openedWidget = null;
+                      }
+                      
+                      // Call original click handler
+                      if (originalClick) {
+                        originalClick.call(this, e);
+                      }
+                      
+                      setTimeout(function() {
+                        button.style.visibility = 'visible';
+                        button.style.display = 'block';
+                      }, 100);
+                    };
+                    button._reinitedClick = true;
+                  }
+                });
+              } else {
+                if (typeof LiveAgent.createButton === 'function') {
+                  try {
+                    LiveAgent.createButton('0fbba484');
+                    console.log("Created new LiveAgent button");
+                    
+                    setTimeout(ensureButtonIsVisible, 500);
+                  } catch (e) {
+                    console.error("Error creating button", e);
+                  }
+                }
+              }
+            }
+          };
+          
+          ensureButtonIsVisible();
+          
+          if (buttonInterval) {
+            clearInterval(buttonInterval);
+          }
+          
+          return setInterval(ensureButtonIsVisible, 1000);
+        };
+
+        (function(d, src, c) {
+          var t = d.scripts[d.scripts.length - 1];
+          var s = d.createElement('script');
+          s.id = 'la_x2s6df8d';
+          s.defer = true;
+          s.src = src;
+          s.onload = s.onreadystatechange = function() {
+            var rs = this.readyState;
+            if (rs && (rs !== 'complete') && (rs !== 'loaded')) { return; }
+            
+            c(this);
+            
+            buttonInterval = window.LiveAgentButtonReinit();
+          };
+          t.parentElement.insertBefore(s, t.nextSibling);
+        })(document,
+        'https://mekar.ladesk.com/scripts/track.js',
+        function(e) { 
+          LiveAgent.createButton('0fbba484', e);
+        });
+
+        document.addEventListener('visibilitychange', function() {
+          if (!document.hidden) {
+            buttonInterval = window.LiveAgentButtonReinit();
+          }
+        });
+        
+        window.addEventListener('pageshow', function(event) {
+          if (event.persisted) {
+            buttonInterval = window.LiveAgentButtonReinit();
+          }
+        });
+      </script><div id="b_0fbba484_2" tabindex="0" class="b_0fbba484_2-animate" style="cursor: pointer; visibility: visible; display: block; opacity: 1;" role="button" title="Contact us button"><div style="right: 20px;bottom:20px;-ms-transform-origin:100% 100%; -webkit-transform-origin:100% 100%; transform-origin:100% 100%; z-index: 999997; position: fixed;"><!-- RoundedDot --><div style="background-color:#FFFFFF; border-radius:8px; width:auto; height:40px; line-height:40px; vertical-align:middle; padding: 0 18px 0 18px; box-sizing: border-box; box-shadow: 0 0 20px rgba(0,0,0,.1); transition: all 0.3s ease;" class="roundedDotChatButton"><div style="border:4px solid #FFFFFF; background-color: #999999; box-sizing:border-box; display:inline-block; border-radius: 10px; width: 16px; height: 16px; margin-right:8px; vertical-align: middle; transition: all 0.3s ease;" class="roundedDotChatButtonStatus"></div><div style="color:#7D7D7D; display:inline-block; vertical-align:middle; transition: all 0.3s ease; font-weight:500; font-size: 18px; line-height:40px;" class="roundedDotChatButtonText">Contact Us</div></div></div></div>
+    
+  
+
+
+
+<iframe src="https://mekar.ladesk.com/scripts/generateWidget.php?v=6.0.1.20261221105007&amp;t=1797948929&amp;cwid=0fbba484#ref=https%3A%2F%2Fmekar.id%2Fmicrolending%2Fabout%2F" allowfullscreen="true" allow="microphone; camera" tabindex="-1" class="i-embedded-form" id="ifb_0fbba484_1" style="display: none; position: fixed; border: 0px; overflow: hidden; color-scheme: auto;"></iframe><div style="display: none; position: fixed; z-index: 999996; top: 0px; left: 0px; width: 100%; height: 100%; background-color: rgb(0, 0, 0); opacity: 0.6; cursor: default;"></div><iframe src="https://mekar.ladesk.com/scripts/generateWidget.php?v=6.0.1.20261221105007&amp;t=1797948929&amp;cwid=0fbba484#ref=https%3A%2F%2Fmekar.id%2Fmicrolending%2Fabout%2F" allowfullscreen="true" allow="microphone; camera" tabindex="-1" class="i-embedded-form" id="ifb_0fbba484_2" style="display: none; position: fixed; border: 0px; overflow: hidden; color-scheme: auto;"></iframe><div style="display: none; position: fixed; z-index: 999996; top: 0px; left: 0px; width: 100%; height: 100%; background-color: rgb(0, 0, 0); opacity: 0.6; cursor: default;"></div><iframe src="https://4.ue1.vbus.apps.ladesk.com/6_0_1_20261221105007/scripts/lib/bus.html?v=6.0.1.20261221105007#%7B%22location%22%3A%22https%3A%2F%2Fmekar.id%2Fmicrolending%2Fabout%2F%22%2C%22b%22%3A%22m2qhqbecjeime0flk59ucjx61cb35dhe%22%2C%22t%22%3A%22u151592_4045%22%7D" allowfullscreen="true" allow="microphone; camera" tabindex="-1" style="display: none; position: fixed; border: 0px; overflow: hidden; color-scheme: auto;"></iframe></body></html>

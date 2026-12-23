@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>FastCash</title>
+    	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/bootstrap-4.1.1/css/bootstrap.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/fontawesome-5.1.0/css/all.css">
+	<link rel="stylesheet" type="text/css" href="/css/assets/css/style.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/css/newStyle.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/slide/css/jquery.bxslider.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/swiper/swiper.css" />
+	<script src="/css/assets/plugins/jquery-3.3.1.min.js"></script>
+	<script src="/css/assets/plugins/slide/js/jquery.bxslider.js"></script>
+	<script src="/css/assets/plugins/swiper/swiper.js"></script>
+</head>
+<body>
+
+<!-- end of header area -->
+
+    <div class="content homepage">
+		<div class="section1" id="section1">
+            <nav class="navbar navbar-expand-lg navbar-light mainnavbar" id="fakemainnavbar">
+                <div class="container">
+					<a class="navbar-brand" href="/"><img class="logo-img" style="height: 37px;" src="/css/assets/img/new1/logo.png"/></a>
+                </div>
+            </nav>
+
+            <div class="container">
+                <div class="row" style="justify-content: left;">
+					<div class="col">
+						<div class="title-content" style="font-size:32px;width:340px;font-weight:bolder;">Semua pinjaman, lengkap tersedia</div>
+						<div style="margin-top:23px;margin-bottom: 20px;"><a href="https://play.google.com/store/apps/details?id=com.jingdcash.fastcash"><img src="/css/assets/img/index/google.png"></a></div>
+					</div>
+					<div class="col">
+						<div class="phoneImg"><img src="/css/assets/img/new1/iphone-main.png"></div>
+					</div>
+                </div>
+            </div>
+        </div>
+
+
+		<div class="section2Content">
+
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-6" style="text-align: center;">
+						<div><img src="/css/assets/img/index/circle1.png" class="img-fluid circle-radius"></div>
+						<p class="platform-title font-weight-bold title-margin">Mencangkup produk pinjaman seluruh Indonesia</p>
+						<p class="platform-info">Telah bekerja sama dengan lebih dari 150 perusahaan pinjaman, tidak ada produk pinjaman yang tidak bisa ditemukan.</p>
+					</div>
+
+					<div class="col-md-3 col-6" style="text-align: center;">
+						<div><img src="/css/assets/img/index/circle2.png" class="img-fluid circle-radius"></div>
+						<p class="platform-title font-weight-bold title-margin">Ranking paling berwenang</p>
+						<p class="platform-info">Menunjukkan ranking yang paling cocok untuk anda, agar anda dapat mencari produk pinjaman terbaik dalam waktu tersingkat.</p>
+					</div>
+					<div class="col-md-3 col-6" style="text-align: center;">
+						<div><img src="/css/assets/img/index/circle3.png" class="img-fluid circle-radius"></div>
+						<p class="platform-title font-weight-bold title-margin">Informasi pinjaman real-time</p>
+						<p class="platform-info">Lebih dari 1000 staff untuk mengetes produk pinjaman, terus memberikan anda ranking dan informasi pinjaman terbaru dan terakurat.</p>
+					</div>
+					<div class="col-md-3 col-6" style="text-align: center;">
+						<div><img src="/css/assets/img/index/circle4.png" class="img-fluid circle-radius"></div>
+						<p class="platform-title font-weight-bold title-margin">Aman dan konfidensial</p>
+						<p class="platform-info">Privasi pribadi, perlindungan enkripsi, tidak perlu khawatir tentang kebocoran informasi</p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="section3">
+            <div class="container">
+				<div class="row">
+					<div class="section3Content-title">
+						<img src="/css/assets/img/index/Group_8.png"/>
+					</div>
+				</div>
+                <div class="row" style="font-size:16px;color:#323644;line-height:26px;font-size: 18px;">
+					<div class="col">
+						<div style="margin-left: -15px;">FastCash adalah platform informasi finansial top di Indonesia, kami juga adalah platform pencarian dan pencocokan pinjaman.</div>
+						<div style="margin-left: -15px;margin-top:20px;"> Mencari pinjaman pribadi terus menjadi masalah pada masyarakat Indonesia, padahal platform pinjaman sangat sulit mencari customer yang cocok, kedua pihak memiliki informasi yang asimetris. Sebagai platform jasa inovasi yang ingin memecahkan masalah ini, FastCash terus berusaha membantu kedua pihak.</div>
+                    	<div style="margin-left: -15px;margin-top:20px;">Pada sisi jasa, FastCash membantu peminjam menemukan jasa pinjaman yang cocok dengan cepat dan akurat, pada saat bersamaan membantu bank dan perusahaan finansial mendapatkan customer berkualitas. Pada sisi pencocokan, walaupun FastCash sendiri tidak memberikan jasa pinjaman, tetapi bisa mendapatkan wewenang penuh dari peminjam, terus membantu peminjam mencari jasa pinjaman terbaik, agar menemukan pilihan yang paling cocok.</div>
+                    </div>
+				</div>
+            </div>
+        </div>
+
+		<div class="section4">
+			<div class="container">
+				<div class="row justify-content-center" style="margin-top:0px;font-size:32px;">
+					Partner Kami
+				</div>
+				<div class="row justify-content-center" style="margin-top:50px;">
+
+                    <div class="col review-card-container  swiper-container show-hide-one">
+                        <div class="review-card-wrapper swiper-wrapper">
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner1.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner2.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner3.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner4.png" />
+								</div>
+								<div style="display: flex;justify-content: center;">
+									<img class="partner-img" src="/css/assets/img/partner/partner5.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner6.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner7.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner8.png" />
+								</div>
+							</div>
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner9.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner10.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner11.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner12.png" />
+								</div>
+								<div style="display: flex;justify-content: center;">
+									<img class="partner-img" src="/css/assets/img/partner/partner13.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner14.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner15.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner16.png" />
+								</div>
+							</div>
+
+                        </div>
+						<div class="swiper-button-prev button-prev-style" style="margin-left:60px;"></div>
+						<div class="swiper-button-next button-next-style" style="margin-right:60px;"></div>
+                    </div>
+
+                    <div class="col review-card-container  swiper-container show-hide-two" style="display:none;">
+                        <div class="review-card-wrapper swiper-wrapper">
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner1.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner2.png" />
+
+								</div>
+								<div style="display: flex;justify-content: center;">
+									<img class="partner-img" src="/css/assets/img/partner/partner3.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner4.png" />
+
+								</div>
+							</div>
+
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner5.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner6.png" />
+								</div>
+								<div style="display: flex;justify-content: center;">
+
+									<img class="partner-img" src="/css/assets/img/partner/partner7.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner8.png" />
+								</div>
+							</div>
+
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner9.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner10.png" />
+								</div>
+								<div style="display: flex;justify-content: center;">
+
+									<img class="partner-img" src="/css/assets/img/partner/partner11.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner12.png" />
+								</div>
+							</div>
+
+							<div class="swiper-slide" >
+								<div style="display: flex;justify-content: center;margin-bottom:15px;">
+									<img class="partner-img" src="/css/assets/img/partner/partner13.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner14.png" />
+								</div>
+								<div style="display: flex;justify-content: center;">
+
+									<img class="partner-img" src="/css/assets/img/partner/partner15.png" />
+									<img class="partner-img" src="/css/assets/img/partner/partner16.png" />
+								</div>
+							</div>
+
+                        </div>
+						<div class="swiper-button-prev button-prev-style" ></div>
+						<div class="swiper-button-next button-next-style" ></div>
+                    </div>
+
+
+
+                </div>
+			</div>
+
+		</div>
+
+	</div>
+
+<div class="footer-style-1">
+		<div class="container footer-container show-hide-one">
+            <div class="row">
+                
+				
+				<div class="col" style="text-align: right;">
+					<div style="color:#969DAF;font-size:14px;">Hotline Layanan Pelanggan</div>
+					<div class="footerRightWorld" style="color:#F9F9F9;font-size:14px;">062 81218856919</div>
+					<div class="footerworld4" style="color:#969DAF;">E-mail</div>
+					<div class="footerRightWorld" style="color:#F9F9F9;">fastmartofficial@gmail.com</div>
+					<div class="footerworld3"><a href="https://play.google.com/store/apps/details?id=com.jingdcash.fastcash"><img style="border-radius: 5px;" src="/css/assets/img/new1/google.png"></a></div>
+				</div>
+            </div>
+				
+		</div>
+		
+		<div class="footer-container-mobile show-hide-two">
+
+
+			<div class="row" style="margin-top:25px;">
+				<div class="col" style="text-align: center;">
+					<div style="color:#969DAF;">Hotline Layanan Pelanggan</div>
+					<div class="footerRightWorld" style="color:#F9F9F9;font-size:14px;">062 81218856919</div>
+					<div class="footerworld4" style="color:#969DAF;">E-mail</div>
+					<div class="footerRightWorld" style="color:#F9F9F9;">fastmartofficial@gmail.com</div>
+					<div class="footerworld3"><a href="https://play.google.com/store/apps/details?id=com.jingdcash.fastcash"><img style="border-radius: 5px;" src="/css/assets/img/new1/google.png"></a></div>
+				</div>
+            </div>
+
+		</div>
+		<div class="copyright-panel">
+			<a href="/registerprotocol" style="cursor: pointer;text-decoration:underline;color:#969DAF !important;margin-left:20px;">Kebijakan privasi</a></span>
+		</div>
+	</div>
+
+
+	<script src="/css/assets/plugins/bootstrap-4.1.1/js/bootstrap.min.js"></script>
+	<script src="/css/assets/js/index.js"></script>
+	<script>
+		var mySwiper = new Swiper('.swiper-container', {
+			autoplay: false,//可选选项，自动滑动
+			loop:true,
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		})
+	</script>
+</body>
+</html>

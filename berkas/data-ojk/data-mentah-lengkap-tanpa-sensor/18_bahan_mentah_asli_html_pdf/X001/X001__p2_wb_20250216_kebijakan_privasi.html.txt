@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="id" prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+
+		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO Premium plugin v20.3 (Yoast SEO v20.3) - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Kebijakan Privasi - Kredit Cepat</title>
+	<link rel="canonical" href="https://kreditcepat.co.id/kebijakan-privasi/" />
+	<meta property="og:locale" content="id_ID" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Kebijakan Privasi" />
+	<meta property="og:description" content="Siapa Kami Alamat situs web kami adalah: kreditcepat.co.id Komentar Ketika pengunjung meninggalkan komentar di situs,..." />
+	<meta property="og:url" content="https://kreditcepat.co.id/kebijakan-privasi/" />
+	<meta property="og:site_name" content="Kredit Cepat" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Estimasi waktu membaca" />
+	<meta name="twitter:data1" content="3 menit" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://kreditcepat.co.id/kebijakan-privasi/","url":"https://kreditcepat.co.id/kebijakan-privasi/","name":"Kebijakan Privasi - Kredit Cepat","isPartOf":{"@id":"https://kreditcepat.co.id/#website"},"datePublished":"2025-01-26T09:18:41+00:00","dateModified":"2025-01-26T09:18:41+00:00","breadcrumb":{"@id":"https://kreditcepat.co.id/kebijakan-privasi/#breadcrumb"},"inLanguage":"id","potentialAction":[{"@type":"ReadAction","target":["https://kreditcepat.co.id/kebijakan-privasi/"]}]},{"@type":"BreadcrumbList","@id":"https://kreditcepat.co.id/kebijakan-privasi/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kreditcepat.co.id/"},{"@type":"ListItem","position":2,"name":"Kebijakan Privasi"}]},{"@type":"WebSite","@id":"https://kreditcepat.co.id/#website","url":"https://kreditcepat.co.id/","name":"Kredit Cepat","description":"Info Seputar Kredit","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://kreditcepat.co.id/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"id"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+
+<!-- Optimasi Mesin Pencari oleh Rank Math - https://rankmath.com/ -->
+<title>Kebijakan Privasi - Kredit Cepat</title>
+<meta name="description" content="Siapa Kami"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://kreditcepat.co.id/kebijakan-privasi/" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Kebijakan Privasi - Kredit Cepat" />
+<meta property="og:description" content="Siapa Kami" />
+<meta property="og:url" content="https://kreditcepat.co.id/kebijakan-privasi/" />
+<meta property="og:site_name" content="Kredit Cepat" />
+<meta property="article:published_time" content="2025-01-26T16:18:41+07:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kebijakan Privasi - Kredit Cepat" />
+<meta name="twitter:description" content="Siapa Kami" />
+<meta name="twitter:label1" content="Waktunya membaca" />
+<meta name="twitter:data1" content="2 menit" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Person","Organization"],"@id":"https://kreditcepat.co.id/#person","name":"Kredit Cepat"},{"@type":"WebSite","@id":"https://kreditcepat.co.id/#website","url":"https://kreditcepat.co.id","name":"Kredit Cepat","publisher":{"@id":"https://kreditcepat.co.id/#person"},"inLanguage":"id"},{"@type":"WebPage","@id":"https://kreditcepat.co.id/kebijakan-privasi/#webpage","url":"https://kreditcepat.co.id/kebijakan-privasi/","name":"Kebijakan Privasi - Kredit Cepat","datePublished":"2025-01-26T16:18:41+07:00","dateModified":"2025-01-26T16:18:41+07:00","isPartOf":{"@id":"https://kreditcepat.co.id/#website"},"inLanguage":"id"},{"@type":"Person","@id":"https://kreditcepat.co.id/author/superadmin/","name":"admin","url":"https://kreditcepat.co.id/author/superadmin/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/24927fc2af40ae0477a13857910f5773?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/24927fc2af40ae0477a13857910f5773?s=96&amp;d=mm&amp;r=g","caption":"admin","inLanguage":"id"},"sameAs":["https://kreditcepat.co.id"]},{"@type":"Article","headline":"Kebijakan Privasi - Kredit Cepat","datePublished":"2025-01-26T16:18:41+07:00","dateModified":"2025-01-26T16:18:41+07:00","author":{"@id":"https://kreditcepat.co.id/author/superadmin/","name":"admin"},"publisher":{"@id":"https://kreditcepat.co.id/#person"},"description":"Siapa Kami","name":"Kebijakan Privasi - Kredit Cepat","@id":"https://kreditcepat.co.id/kebijakan-privasi/#richSnippet","isPartOf":{"@id":"https://kreditcepat.co.id/kebijakan-privasi/#webpage"},"inLanguage":"id","mainEntityOfPage":{"@id":"https://kreditcepat.co.id/kebijakan-privasi/#webpage"}}]}</script>
+<!-- /Plugin WordPress Rank Math SEO -->
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Kredit Cepat &raquo; Feed" href="https://kreditcepat.co.id/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Kredit Cepat &raquo; Umpan Komentar" href="https://kreditcepat.co.id/comments/feed/" />
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/kreditcepat.co.id\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.7.2"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='majalahpro-core-css' href='https://kreditcepat.co.id/wp-content/plugins/majalahpro-core/css/majalahpro-core.css?ver=1.2.9' media='all' />
+<link rel='stylesheet' id='wpberita-fonts-css' href='https://fonts.googleapis.com/css?family=Quicksand%3A600%2C600%2C700%7COpen+Sans%3A400%2Citalic%2C600&#038;subset=latin&#038;display=swap&#038;ver=2.1.6' media='all' />
+<link rel='stylesheet' id='wpberita-style-css' href='https://kreditcepat.co.id/wp-content/themes/wpberita/style.css?ver=2.1.6' media='all' />
+<style id='wpberita-style-inline-css'>
+h1,h2,h3,h4,h5,h6,.sidr-class-site-title,.site-title,.gmr-mainmenu ul > li > a,.sidr ul li a,.heading-text,.gmr-mobilemenu ul li a,#navigationamp ul li a{font-family:Quicksand;}h1,h2,h3,h4,h5,h6,.sidr-class-site-title,.site-title,.gmr-mainmenu ul > li > a,.sidr ul li a,.heading-text,.gmr-mobilemenu ul li a,#navigationamp ul li a,.related-text-onlytitle{font-weight:600;}h1 strong,h2 strong,h3 strong,h4 strong,h5 strong,h6 strong{font-weight:700;}body{font-family:Open Sans;--font-reguler:400;--font-bold:600;--background-color:#f8f8f8;--main-color:#000000;--link-color-body:#000000;--hoverlink-color-body:#D32F2F;--border-color:#cccccc;--button-bgcolor:#43A047;--button-color:#ffffff;--header-bgcolor:#ffffff;--topnav-color:#222222;--bigheadline-color:#f1c40f;--mainmenu-color:#ffffff;--mainmenu-hovercolor:#f1c40f;--secondmenu-bgcolor:#E53935;--secondmenu-color:#ffffff;--secondmenu-hovercolor:#f1c40f;--content-bgcolor:#ffffff;--content-greycolor:#888888;--greybody-bgcolor:#efefef;--footer-bgcolor:#f0f0f0;--footer-color:#666666;--footer-linkcolor:#666666;--footer-hover-linkcolor:#666666;}.entry-content-single{font-size:16px;}body,body.dark-theme{--scheme-color:#D32F2F;--secondscheme-color:#43A047;--mainmenu-bgcolor:#D32F2F;}/* Generate Using Cache */
+</style>
+
+<!-- Potongan tag Google (gtag.js) ditambahkan oleh Site Kit -->
+
+<!-- Snippet Google Analytics telah ditambahkan oleh Site Kit -->
+<script src="https://www.googletagmanager.com/gtag/js?id=GT-NSSZPS63" id="google_gtagjs-js" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["kreditcepat.co.id"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-NSSZPS63");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit" } ); }
+</script>
+
+<!-- Potongan tag Google akhir (gtag.js) ditambahkan oleh Site Kit -->
+<link rel="https://api.w.org/" href="https://kreditcepat.co.id/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://kreditcepat.co.id/wp-json/wp/v2/pages/1033" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://kreditcepat.co.id/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.7.2" />
+<link rel='shortlink' href='https://kreditcepat.co.id/?p=1033' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://kreditcepat.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkreditcepat.co.id%2Fkebijakan-privasi%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://kreditcepat.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkreditcepat.co.id%2Fkebijakan-privasi%2F&#038;format=xml" />
+<meta name="generator" content="Site Kit by Google 1.144.0" /><link rel="icon" href="https://kreditcepat.co.id/wp-content/uploads/2025/01/cropped-Black-Modern-gaming-Logo-550-×-550-px-550-×-550-px-600-×-600-px-73-46x46.png" sizes="32x32" />
+<link rel="icon" href="https://kreditcepat.co.id/wp-content/uploads/2025/01/cropped-Black-Modern-gaming-Logo-550-×-550-px-550-×-550-px-600-×-600-px-73.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://kreditcepat.co.id/wp-content/uploads/2025/01/cropped-Black-Modern-gaming-Logo-550-×-550-px-550-×-550-px-600-×-600-px-73.png" />
+<meta name="msapplication-TileImage" content="https://kreditcepat.co.id/wp-content/uploads/2025/01/cropped-Black-Modern-gaming-Logo-550-×-550-px-550-×-550-px-600-×-600-px-73.png" />
+</head>
+
+<body class="page-template-default page page-id-1033 wp-embed-responsive idtheme kentooz">
+	<a class="skip-link screen-reader-text" href="#primary">Langsung ke konten</a>
+	<div id="topnavwrap" class="gmr-topnavwrap clearfix">
+		<div class="gmr-topnotification"><div class="container"><div class="list-flex"><div class="row-flex"><div class="text-marquee">Breaking News</div></div><div class="row-flex wrap-marquee"><div class="marquee">				<a href="https://kreditcepat.co.id/keuntungan-ternak-bebek-kampung-peluang-usaha-menguntungkan-dengan-modal-terjangkau/" class="gmr-recent-marquee" title="Keuntungan Ternak Bebek Kampung: Peluang Usaha Menguntungkan dengan Modal Terjangkau">Keuntungan Ternak Bebek Kampung: Peluang Usaha Menguntungkan dengan Modal Terjangkau</a>
+								<a href="https://kreditcepat.co.id/perbandingan-kredit-online-dan-bank-konvensional/" class="gmr-recent-marquee" title="Pilih Cerdas! Bandingkan Kredit Online vs Bank Konvensional">Pilih Cerdas! Bandingkan Kredit Online vs Bank Konvensional</a>
+								<a href="https://kreditcepat.co.id/tips-memilih-kredit-pendidikan/" class="gmr-recent-marquee" title="Panduan Tepat Memilih Kredit Pendidikan untuk Masa Depan Cerah">Panduan Tepat Memilih Kredit Pendidikan untuk Masa Depan Cerah</a>
+								<a href="https://kreditcepat.co.id/apa-saja-risiko-dalam-mengambil-kredit-untuk-mobil/" class="gmr-recent-marquee" title="Wajib Tahu! Risiko Ambil Kredit Mobil, Jangan Sampai Menyesal">Wajib Tahu! Risiko Ambil Kredit Mobil, Jangan Sampai Menyesal</a>
+								<a href="https://kreditcepat.co.id/kredit-multiguna-untuk-renovasi-rumah/" class="gmr-recent-marquee" title="Renovasi Rumah Impian dengan Kredit Multiguna, Mudah dan Terjangkau!">Renovasi Rumah Impian dengan Kredit Multiguna, Mudah dan Terjangkau!</a>
+				</div></div></div></div></div>
+		<div class="container">
+			<div class="list-flex">
+				<div class="row-flex gmr-navleft">
+					<a id="gmr-responsive-menu" title="Menu" href="#menus" rel="nofollow"><div class="ktz-i-wrap"><span class="ktz-i"></span><span class="ktz-i"></span><span class="ktz-i"></span></div></a><div class="gmr-logo-mobile">						<div class="site-title"><a href="https://kreditcepat.co.id/" title="Kredit Cepat" rel="home">Kredit Cepat</a></div>
+														<span class="site-description screen-reader-text">Info Seputar Kredit</span>
+												</div>				</div>
+
+				<div class="row-flex gmr-navright">
+					
+								<div class="gmr-table-search">
+									<form method="get" class="gmr-searchform searchform" action="https://kreditcepat.co.id/">
+										<input type="text" name="s" id="s" placeholder="Pencarian" />
+										<input type="hidden" name="post_type" value="post" />
+										<button type="submit" role="button" class="gmr-search-submit gmr-search-icon">
+										<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="currentColor" d="M10 18a7.952 7.952 0 0 0 4.897-1.688l4.396 4.396l1.414-1.414l-4.396-4.396A7.952 7.952 0 0 0 18 10c0-4.411-3.589-8-8-8s-8 3.589-8 8s3.589 8 8 8zm0-14c3.309 0 6 2.691 6 6s-2.691 6-6 6s-6-2.691-6-6s2.691-6 6-6z"/><path fill="currentColor" d="M11.412 8.586c.379.38.588.882.588 1.414h2a3.977 3.977 0 0 0-1.174-2.828c-1.514-1.512-4.139-1.512-5.652 0l1.412 1.416c.76-.758 2.07-.756 2.826-.002z"/></svg>
+										</button>
+									</form>
+								</div>
+							<a class="darkmode-button topnav-button" title="Mode Gelap" href="#" rel="nofollow"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="currentColor"><path d="M12 16a4 4 0 0 0 0-8v8Z"/><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2Zm0 2v4a4 4 0 1 0 0 8v4a8 8 0 1 0 0-16Z" clip-rule="evenodd"/></g></svg></a><div class="gmr-search-btn">
+					<a id="search-menu-button" class="topnav-button gmr-search-icon" title="Pencarian" href="#" rel="nofollow"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m21 21l-4.486-4.494M19 10.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 0 1 17 0Z"/></svg></a>
+					<div id="search-dropdown-container" class="search-dropdown search">
+					<form method="get" class="gmr-searchform searchform" action="https://kreditcepat.co.id/">
+						<input type="text" name="s" id="s" placeholder="Pencarian" />
+						<button type="submit" class="gmr-search-submit gmr-search-icon"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="currentColor" d="M10 18a7.952 7.952 0 0 0 4.897-1.688l4.396 4.396l1.414-1.414l-4.396-4.396A7.952 7.952 0 0 0 18 10c0-4.411-3.589-8-8-8s-8 3.589-8 8s3.589 8 8 8zm0-14c3.309 0 6 2.691 6 6s-2.691 6-6 6s-6-2.691-6-6s2.691-6 6-6z"/><path fill="currentColor" d="M11.412 8.586c.379.38.588.882.588 1.414h2a3.977 3.977 0 0 0-1.174-2.828c-1.514-1.512-4.139-1.512-5.652 0l1.412 1.416c.76-.758 2.07-.756 2.826-.002z"/></svg></button>
+					</form>
+					</div>
+				</div>				</div>
+			</div>
+		</div>
+				</div>
+
+	<div id="page" class="site">
+
+									<header id="masthead" class="site-header">
+								<div class="container">
+					<div class="site-branding">
+						<div class="gmr-logo"><div class="gmr-logo-wrap">								<div class="site-title logolink"><a href="https://kreditcepat.co.id/" title="Kredit Cepat" rel="home">Kredit Cepat</a></div>
+																	<span class="site-description screen-reader-text">Info Seputar Kredit</span>
+																<div class="close-topnavmenu-wrap"><a id="close-topnavmenu-button" rel="nofollow" href="#"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 32 32"><path fill="currentColor" d="M24 9.4L22.6 8L16 14.6L9.4 8L8 9.4l6.6 6.6L8 22.6L9.4 24l6.6-6.6l6.6 6.6l1.4-1.4l-6.6-6.6L24 9.4z"/></svg></a></div></div></div>					</div><!-- .site-branding -->
+				</div>
+			</header><!-- #masthead -->
+							<div id="main-nav-wrap" class="gmr-mainmenu-wrap">
+				<div class="container">
+					<nav id="main-nav" class="main-navigation gmr-mainmenu">
+						<ul id="primary-menu" class="menu"><li class="page_item page-item-72"><a href="https://kreditcepat.co.id/indeks-berita/">Indeks Berita</a></li>
+<li class="page_item page-item-1033 current_page_item"><a href="https://kreditcepat.co.id/kebijakan-privasi/" aria-current="page">Kebijakan Privasi</a></li>
+<li class="page_item page-item-2"><a href="https://kreditcepat.co.id/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-1027"><a href="https://kreditcepat.co.id/tentang-kami/">Tentang Kami</a></li>
+<li class="page_item page-item-1030"><a href="https://kreditcepat.co.id/term-of-condition/">Term of Condition</a></li>
+<li class="page_item page-item-77"><a href="https://kreditcepat.co.id/terms-of-service/">Terms of Service</a></li>
+</ul>
+<ul id="secondary-menu" class="menu"><li class="page_item page-item-72"><a href="https://kreditcepat.co.id/indeks-berita/">Indeks Berita</a></li>
+<li class="page_item page-item-1033 current_page_item"><a href="https://kreditcepat.co.id/kebijakan-privasi/" aria-current="page">Kebijakan Privasi</a></li>
+<li class="page_item page-item-2"><a href="https://kreditcepat.co.id/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-1027"><a href="https://kreditcepat.co.id/tentang-kami/">Tentang Kami</a></li>
+<li class="page_item page-item-1030"><a href="https://kreditcepat.co.id/term-of-condition/">Term of Condition</a></li>
+<li class="page_item page-item-77"><a href="https://kreditcepat.co.id/terms-of-service/">Terms of Service</a></li>
+</ul>
+					</nav><!-- #main-nav -->
+				</div>
+			</div>
+			
+		
+		<div id="content" class="gmr-content">
+
+			<div class="container">
+				<div class="row">
+<main id="primary" class="site-main col-md-8">
+
+	
+<article id="post-1033" class="post-1033 page type-page status-publish">
+	<header class="entry-header">
+		<h1 class="entry-title">Kebijakan Privasi</h1>	</header><!-- .entry-header -->
+
+	
+	<div class="entry-content">
+		<p><strong>Siapa Kami</strong></p>
+<p>Alamat situs web kami adalah: kreditcepat.co.id</p>
+<p><strong>Komentar</strong></p>
+<p>Ketika pengunjung meninggalkan komentar di situs, kami mengumpulkan data yang ditampilkan dalam formulir komentar, serta alamat IP pengunjung dan string agen pengguna browser untuk membantu deteksi spam.</p>
+<p>String yang dianonimkan yang dibuat dari alamat email Anda (disebut juga hash) dapat diberikan kepada layanan Gravatar untuk melihat apakah Anda menggunakannya. Kebijakan privasi layanan Gravatar tersedia di sini: <a href="https://automattic.com/privacy/" target="_blank" rel="noopener">https://automattic.com/privacy/</a>. Setelah komentar Anda disetujui, gambar profil Anda akan terlihat oleh publik dalam konteks komentar Anda.</p>
+<p><strong>Media</strong></p>
+<p>Jika Anda mengunggah gambar ke situs web, hindari mengunggah gambar dengan data lokasi yang disematkan (EXIF GPS). Pengunjung situs web dapat mengunduh dan mengekstrak data lokasi apa pun dari gambar di situs web.</p>
+<p><strong>Cookie</strong></p>
+<p>Jika Anda meninggalkan komentar di situs kami, Anda dapat memilih untuk menyimpan nama, alamat email, dan situs web Anda dalam cookie. Ini untuk kenyamanan Anda sehingga Anda tidak perlu mengisi detail Anda lagi saat meninggalkan komentar lain. Cookie ini akan bertahan selama satu tahun.</p>
+<p>Jika Anda mengunjungi halaman login kami, kami akan menetapkan cookie sementara untuk menentukan apakah browser Anda menerima cookie. Cookie ini tidak mengandung data pribadi dan akan dihapus ketika Anda menutup browser Anda.</p>
+<p>Saat Anda login, kami juga akan menyiapkan beberapa cookie untuk menyimpan informasi login Anda dan pilihan tampilan layar Anda. Cookie login bertahan selama dua hari, dan cookie opsi layar bertahan selama satu tahun. Jika Anda memilih “Ingat Saya”, login Anda akan bertahan selama dua minggu. Jika Anda logout dari akun Anda, cookie login akan dihapus.</p>
+<p>Jika Anda mengedit atau menerbitkan artikel, cookie tambahan akan disimpan di browser Anda. Cookie ini tidak menyertakan data pribadi dan hanya menunjukkan ID posting dari artikel yang baru saja Anda edit. Cookie ini akan kedaluwarsa setelah 1 hari.</p>
+<p><strong>Konten yang Disematkan dari Situs Web Lain</strong></p>
+<p>Artikel di situs ini mungkin termasuk konten yang disematkan (misalnya video, gambar, artikel, dll.). Konten yang disematkan dari situs web lain berperilaku dengan cara yang persis sama seperti jika pengunjung telah mengunjungi situs web lain tersebut.</p>
+<p>Situs web ini mungkin mengumpulkan data tentang Anda, menggunakan cookie, menyematkan pelacakan pihak ketiga tambahan, dan memantau interaksi Anda dengan konten yang disematkan, termasuk melacak interaksi Anda dengan konten yang disematkan jika Anda memiliki akun dan login ke situs web tersebut.</p>
+<p><strong>Dengan Siapa Kami Membagikan Data Anda</strong></p>
+<p>Jika Anda meminta pengaturan ulang kata sandi, alamat IP Anda akan disertakan dalam email pengaturan ulang tersebut.</p>
+<p><strong>Berapa Lama Kami Menyimpan Data Anda</strong></p>
+<p>Jika Anda meninggalkan komentar, komentar dan metadata-nya akan disimpan tanpa batas waktu. Ini agar kami dapat mengenali dan menyetujui komentar lanjutan secara otomatis alih-alih menahannya di antrian moderasi.</p>
+<p>Untuk pengguna yang mendaftar di situs web kami (jika ada), kami juga menyimpan informasi pribadi yang mereka berikan dalam profil pengguna mereka. Semua pengguna dapat melihat, mengedit, atau menghapus informasi pribadi mereka kapan saja (kecuali mereka tidak dapat mengubah nama pengguna mereka). Administrator situs web juga dapat melihat dan mengedit informasi tersebut.</p>
+<p><strong>Hak Apa yang Anda Miliki Atas Data Anda</strong></p>
+<p>Jika Anda memiliki akun di situs ini, atau telah meninggalkan komentar, Anda dapat meminta untuk menerima file ekspor dari data pribadi yang kami miliki tentang Anda, termasuk data apa pun yang telah Anda berikan kepada kami. Anda juga dapat meminta agar kami menghapus data pribadi apa pun yang kami miliki tentang Anda. Ini tidak termasuk data apa pun yang wajib kami simpan untuk keperluan administratif, hukum, atau keamanan.</p>
+<p><strong>Ke mana Kami Mengirim Data Anda</strong></p>
+<p>Komentar pengunjung mungkin diperiksa melalui layanan deteksi spam otomatis.</p>
+	</div><!-- .entry-content -->
+</article><!-- #post-1033 -->
+
+</main><!-- #main -->
+
+
+<aside id="secondary" class="widget-area col-md-4 pos-sticky">
+	<section id="block-2" class="widget widget_block widget_search"><form role="search" method="get" action="https://kreditcepat.co.id/" class="wp-block-search__button-outside wp-block-search__text-button wp-block-search"    ><label class="wp-block-search__label" for="wp-block-search__input-1" >Cari</label><div class="wp-block-search__inside-wrapper " ><input class="wp-block-search__input" id="wp-block-search__input-1" placeholder="" value="" type="search" name="s" required /><button aria-label="Cari" class="wp-block-search__button wp-element-button" type="submit" >Cari</button></div></form></section><section id="block-3" class="widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Recent Posts</h2><ul class="wp-block-latest-posts__list wp-block-latest-posts"><li><a class="wp-block-latest-posts__post-title" href="https://kreditcepat.co.id/keuntungan-ternak-bebek-kampung-peluang-usaha-menguntungkan-dengan-modal-terjangkau/">Keuntungan Ternak Bebek Kampung: Peluang Usaha Menguntungkan dengan Modal Terjangkau</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://kreditcepat.co.id/perbandingan-kredit-online-dan-bank-konvensional/">Pilih Cerdas! Bandingkan Kredit Online vs Bank Konvensional</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://kreditcepat.co.id/tips-memilih-kredit-pendidikan/">Panduan Tepat Memilih Kredit Pendidikan untuk Masa Depan Cerah</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://kreditcepat.co.id/apa-saja-risiko-dalam-mengambil-kredit-untuk-mobil/">Wajib Tahu! Risiko Ambil Kredit Mobil, Jangan Sampai Menyesal</a></li>
+<li><a class="wp-block-latest-posts__post-title" href="https://kreditcepat.co.id/kredit-multiguna-untuk-renovasi-rumah/">Renovasi Rumah Impian dengan Kredit Multiguna, Mudah dan Terjangkau!</a></li>
+</ul></div></div></section><section id="block-4" class="widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Recent Comments</h2><div class="no-comments wp-block-latest-comments">Tidak ada komentar untuk ditampilkan.</div></div></div></section><section id="text-1" class="widget widget_text">			<div class="textwidget"><p>BANNER</p>
+<p>&nbsp;</p>
+</div>
+		</section><section id="majalahpro_tag_cloud-1" class="widget majalahpro-tag-cloud"><h3 class="widget-title">Topik Populer</h3><div class="tagcloud"><ul class="majalahpro-tag-lists"><li><a href="https://kreditcepat.co.id/tag/kredit/" class="heading-text" title="kredit">kredit</a></li><li><a href="https://kreditcepat.co.id/tag/cara/" class="heading-text" title="cara">cara</a></li><li><a href="https://kreditcepat.co.id/tag/untuk/" class="heading-text" title="untuk">untuk</a></li><li><a href="https://kreditcepat.co.id/tag/tips/" class="heading-text" title="tips">tips</a></li><li><a href="https://kreditcepat.co.id/tag/keuangan/" class="heading-text" title="keuangan">keuangan</a></li><li><a href="https://kreditcepat.co.id/tag/investasi/" class="heading-text" title="investasi">investasi</a></li><li><a href="https://kreditcepat.co.id/tag/yang/" class="heading-text" title="yang">yang</a></li><li><a href="https://kreditcepat.co.id/tag/dengan/" class="heading-text" title="dengan">dengan</a></li><li><a href="https://kreditcepat.co.id/tag/memilih/" class="heading-text" title="memilih">memilih</a></li><li><a href="https://kreditcepat.co.id/tag/menghitung/" class="heading-text" title="menghitung">menghitung</a></li></ul></div></section><section id="majalahpro_tag_cloud-2" class="widget majalahpro-tag-cloud"><h3 class="widget-title">Tag Populer</h3><div class="tagcloud"><ul class="majalahpro-tag-lists"><li><a href="https://kreditcepat.co.id/tag/kredit/" class="heading-text" title="kredit">kredit</a></li><li><a href="https://kreditcepat.co.id/tag/cara/" class="heading-text" title="cara">cara</a></li><li><a href="https://kreditcepat.co.id/tag/untuk/" class="heading-text" title="untuk">untuk</a></li><li><a href="https://kreditcepat.co.id/tag/tips/" class="heading-text" title="tips">tips</a></li><li><a href="https://kreditcepat.co.id/tag/keuangan/" class="heading-text" title="keuangan">keuangan</a></li><li><a href="https://kreditcepat.co.id/tag/investasi/" class="heading-text" title="investasi">investasi</a></li><li><a href="https://kreditcepat.co.id/tag/yang/" class="heading-text" title="yang">yang</a></li><li><a href="https://kreditcepat.co.id/tag/dengan/" class="heading-text" title="dengan">dengan</a></li><li><a href="https://kreditcepat.co.id/tag/memilih/" class="heading-text" title="memilih">memilih</a></li><li><a href="https://kreditcepat.co.id/tag/menghitung/" class="heading-text" title="menghitung">menghitung</a></li></ul></div></section><section id="custom_html-7" class="widget_text widget widget_custom_html"><h3 class="widget-title">Partner</h3><div class="textwidget custom-html-widget"><div>
+  <a href="https://ids-mitraperkasa.co.id/" target="_blank" style="color: black;">ids mitraperkasa</a>
+</div>
+<div>
+  <a href="https://eduplex.id/" target="_blank" style="color: black;">eduplex</a>
+</div></div></section><section id="block-8" class="widget widget_block"><a href="https://jakarta-talk-news.github.io/kategori/mahjong-ways-2-auto-sultan-modal-receh-langsung-beli-mobil.html" style="color: white;">mahjong ways 2 auto sultan modal receh langsung beli mobil</a>
+<a href="https://jakarta-talk-news.github.io/kategori/rahasia-menang-mahjong-ways-2-ajian-jaran-goyang-bikin-hoki.html" style="color: white;">rahasia menang mahjong ways 2 ajian jaran goyang bikin hoki</a>
+<a href="https://jakarta-talk-news.github.io/kategori/terjebak-di-mahjong-ways-2-lupa-bayar-cicilan-rumah.html" style="color: white;">terjebak di mahjong ways 2 lupa bayar cicilan rumah</a>
+<a href="https://jakarta-talk-news.github.io/kategori/demo-mahjong-ways-2-buat-pemula-biar-gak-boncos-terus.html" style="color: white;">demo mahjong ways 2 buat pemula biar gak boncos terus</a>
+<a href="https://jakarta-talk-news.github.io/kategori/strategi-anti-rungkat-di-mahjong-ways-2-versi-emak-emak.html" style="color: white;">strategi anti rungkat di mahjong ways 2 versi emak emak</a>
+<a href="https://jakarta-talk-news.github.io/kategori/trik-curang-menang-mahjong-ways-2-awas-ketahuan-admin.html" style="color: white;">trik curang menang mahjong ways 2 awas ketahuan admin</a>
+<a href="https://jakarta-talk-news.github.io/kategori/mahjong-ways-2-bikin-nagih-dompet-menangis-hati-tertawa.html" style="color: white;">mahjong ways 2 bikin nagih dompet menangis hati tertawa</a>
+<a href="https://jakarta-talk-news.github.io/kategori/mukbang-saldo-kemenangan-mahjong-ways-2-enaknya-kebangetan.html" style="color: white;">mukbang saldo kemenangan mahjong ways 2 enaknya kebangetan</a>
+<a href="https://jakarta-talk-news.github.io/kategori/curhat-pemain-mahjong-ways-2-susah-menang-padahal-udah-ritual.html" style="color: white;">curhat pemain mahjong ways 2 susah menang padahal udah ritual</a>
+<a href="https://jakarta-talk-news.github.io/kategori/mahjong-ways-2-obat-stress-paling-ampuh-lupa-sama-tagihan.html" style="color: white;">mahjong ways 2 obat stress paling ampuh lupa sama tagihan</a>
+
+
+<a href="https://bensujaya357.github.io/kategori/5-kesalahan-fatal-pemain-mahjong-ways-2-hindari-biar-menang.html" style="color: white;">5 Kesalahan Fatal Pemain Mahjong Ways 2, Hindari Biar Menang</a><br>
+        <a href="https://bensujaya357.github.io/kategori/7-langkah-jitu-meraih-jackpot-di-mahjong-ways-2.html" style="color: white;">7 Langkah Jitu Meraih Jackpot di Mahjong Ways 2</a><br>
+        <a href="https://bensujaya357.github.io/kategori/3-strategi-terbaik-menaklukkan-mahjong-ways-2-terbukti-efektif.html" style="color: white;">3 Strategi Terbaik Menaklukkan Mahjong Ways 2, Terbukti Efektif</a><br>
+        <a href="https://bensujaya357.github.io/kategori/10-fakta-menarik-tentang-mahjong-ways-2-yang-wajib-kamu-tahu.html" style="color: white;">10 Fakta Menarik Tentang Mahjong Ways 2 yang Wajib Kamu Tahu</a><br>
+        <a href="https://bensujaya357.github.io/kategori/4-alasan-kenapa-mahjong-ways-2-lebih-seru-dari-permainan-lain.html" style="color: white;">4 Alasan Kenapa Mahjong Ways 2 Lebih Seru dari Permainan Lain</a><br>
+        <a href="https://bensujaya357.github.io/kategori/6-cara-mengelola-modal-saat-bermain-mahjong-ways-2-agar-tak-boncos.html" style="color: white;">6 Cara Mengelola Modal Saat Bermain Mahjong Ways 2 Agar Tak Boncos</a><br>
+        <a href="https://bensujaya357.github.io/kategori/8-fitur-tersembunyi-di-mahjong-ways-2-yang-belum-kamu-eksplorasi.html" style="color: white;">8 Fitur Tersembunyi di Mahjong Ways 2 yang Belum Kamu Eksplorasi</a><br>
+        <a href="https://bensujaya357.github.io/kategori/2-pola-ampuh-mendapatkan-scatter-di-mahjong-ways-2.html" style="color: white;">2 Pola Ampuh Mendapatkan Scatter di Mahjong Ways 2</a><br>
+        <a href="https://bensujaya357.github.io/kategori/9-tips-menang-anti-rungkat-di-mahjong-ways-2.html" style="color: white;">9 Tips Menang Anti Rungkat di Mahjong Ways 2</a><br>
+        <a href="https://bensujaya357.github.io/kategori/11-trik-jitu-menang-besar-di-mahjong-ways-2-terbukti-berhasil.html" style="color: white;">11 Trik Jitu Menang Besar di Mahjong Ways 2, Terbukti Berhasil</a><br>
+
+<a href="https://bensujaya357.github.io/kategori/rahasia-kuno-mahjong-ways2-ungkap-kemenangan-tersembunyi.html" style="color: white;">Rahasia Kuno Mahjong Ways 2: Ungkap Kemenangan Tersembunyi</a><br>
+<a href="https://bensujaya357.github.io/kategori/kisah-di-balik-simbol-mahjong-ways2-temukan-arti-keberuntungan.html" style="color: white;">Kisah di Balik Simbol Mahjong Ways 2: Temukan Arti Keberuntungan</a><br>
+<a href="https://bensujaya357.github.io/kategori/mengapa-mahjong-ways2-menghipnotis-jutaan-pemain-ini-alasannya.html" style="color: white;">Mengapa Mahjong Ways 2 Menghipnotis Jutaan Pemain? Ini Alasannya</a><br>
+<a href="https://bensujaya357.github.io/kategori/jejak-para-master-mahjong-ways2-pelajari-strategi-mereka.html" style="color: white;">Jejak Para Master Mahjong Ways 2: Pelajari Strategi Mereka</a><br>
+<a href="https://bensujaya357.github.io/kategori/kode-terpecahkan-mahjong-ways2-buka-gerbang-menuju-jackpot.html" style="color: white;">Kode Terpecahkan Mahjong Ways 2: Buka Gerbang Menuju Jackpot</a><br>
+<a href="https://bensujaya357.github.io/kategori/aura-keberuntungan-mahjong-ways2-rasakan-getaran-kemenangan.html" style="color: white;">Aura Keberuntungan Mahjong Ways 2: Rasakan Getaran Kemenangan</a><br>
+<a href="https://bensujaya357.github.io/kategori/takdir-di-tanganmu-mahjong-ways2-putar-nasibmu-sekarang.html" style="color: white;">Takdir di Tanganmu Mahjong Ways 2: Putar Nasibmu Sekarang</a><br>
+<a href="https://bensujaya357.github.io/kategori/kutukan-atau-berkah-mahjong-ways2-siapkah-anda-menghadapinya.html" style="color: white;">Kutukan atau Berkah Mahjong Ways 2: Siapkah Anda Menghadapinya?</a><br>
+<a href="https://bensujaya357.github.io/kategori/portal-waktu-mahjong-ways2-kembali-ke-era-kejayaan-mahjong.html" style="color: white;">Portal Waktu Mahjong Ways 2: Kembali ke Era Kejayaan Mahjong</a><br>
+<a href="https://bensujaya357.github.io/kategori/ilusi-optik-mahjong-ways2-temukan-pola-tersembunyi-kemenangan.html" style="color: white;">Ilusi Optik Mahjong Ways 2: Temukan Pola Tersembunyi Kemenangan</a><br><br>
+
+<a href="https://kastajelas.github.io/news/rahasia-terungkap-menang-besar-di-mahjong-ways-2-apa-triknya.html" style="color: white;">Rahasia Terungkap Menang Besar di Mahjong Ways 2: Apa Triknya?</a><br>
+<a href="https://kastajelas.github.io/news/bosan-kalah-terus-di-mahjong-ways-2-ini-solusi-ampuhnya.html" style="color: white;">Bosan Kalah Terus di Mahjong Ways 2? Ini Solusi Ampuhnya</a><br>
+<a href="https://kastajelas.github.io/news/mahjong-ways-2-benar-benar-bisa-bikin-kaya-simak-bukti-nyatanya.html" style="color: white;">Mahjong Ways 2 Benar-Benar Bisa Bikin Kaya? Simak Bukti Nyatanya</a><br>
+<a href="https://kastajelas.github.io/news/penghasilan-tambahan-dari-mahjong-ways-2-mitos-atau-fakta.html" style="color: white;">Penghasilan Tambahan dari Mahjong Ways 2: Mitos atau Fakta?</a><br>
+<a href="https://kastajelas.github.io/news/pola-mahjong-ways-2-mana-yang-paling-gacor-bikin-penasaran.html" style="color: white;">Pola Mahjong Ways 2: Mana yang Paling Gacor Bikin Penasaran?</a><br>
+<a href="https://kastajelas.github.io/news/stop-main-mahjong-ways-2-sebelum-tahu-tips-penting-ini.html" style="color: white;">Stop Main Mahjong Ways 2 Sebelum Tahu Tips Penting Ini</a><br>
+<a href="https://kastajelas.github.io/news/aturan-tersembunyi-mahjong-ways-2-yang-jarang-diketahui-pemain.html" style="color: white;">Aturan Tersembunyi Mahjong Ways 2 yang Jarang Diketahui Pemain</a><br>
+<a href="https://kastajelas.github.io/news/apakah-ada-waktu-terbaik-untuk-bermain-mahjong-ways-2.html" style="color: white;">Apakah Ada Waktu Terbaik untuk Bermain Mahjong Ways 2?</a><br>
+<a href="https://kastajelas.github.io/news/tantangan-mahjong-ways2-bisakah-kamu-pecahkan-rekor-tertinggi.html" style="color: white;">tantangan mahjong ways2 bisakah kamu pecahkan rekor tertinggi</a><br>
+<a href="https://kastajelas.github.io/news/kenapa-mahjong-ways-2-begitu-adiktif-ini-penjelasannya.html" style="color: white;">Kenapa Mahjong Ways 2 Begitu Adiktif? Ini Penjelasannya</a></section><section id="block-5" class="widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Archives</h2><ul class="wp-block-archives-list wp-block-archives">	<li><a href='https://kreditcepat.co.id/2025/02/'>Februari 2025</a></li>
+	<li><a href='https://kreditcepat.co.id/2025/01/'>Januari 2025</a></li>
+</ul></div></div></section><section id="block-6" class="widget widget_block"><div class="wp-block-group"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow"><h2 class="wp-block-heading">Categories</h2><ul class="wp-block-categories-list wp-block-categories">	<li class="cat-item cat-item-25"><a href="https://kreditcepat.co.id/category/keuangan/">Keuangan</a>
+</li>
+	<li class="cat-item cat-item-306"><a href="https://kreditcepat.co.id/category/kredit/">Kredit</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="https://kreditcepat.co.id/category/uncategorized/">Uncategorized</a>
+</li>
+</ul></div></div></section><section id="text-3" class="widget widget_text">			<div class="textwidget"><p>BANNER</p>
+<p>&nbsp;</p>
+</div>
+		</section></aside><!-- #secondary -->
+			</div>
+		</div>
+			</div><!-- .gmr-content -->
+
+	<footer id="colophon" class="site-footer">
+				<div class="container">
+			<div class="site-info">
+				<div class="gmr-footer-logo">
+									</div>
+
+				<div class="gmr-social-icons"><ul class="social-icon"><li><a href="https://kreditcepat.co.id/feed/" title="RSS" class="rss notrename" target="_blank" rel="nofollow"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" focusable="false" width="1em" height="1em" style="vertical-align: -0.125em;-ms-transform: rotate(360deg); -webkit-transform: rotate(360deg); transform: rotate(360deg);" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path d="M5.996 19.97a1.996 1.996 0 1 1 0-3.992a1.996 1.996 0 0 1 0 3.992zm-.876-7.993a.998.998 0 0 1-.247-1.98a8.103 8.103 0 0 1 9.108 8.04v.935a.998.998 0 1 1-1.996 0v-.934a6.108 6.108 0 0 0-6.865-6.06zM4 5.065a.998.998 0 0 1 .93-1.063c7.787-.519 14.518 5.372 15.037 13.158c.042.626.042 1.254 0 1.88a.998.998 0 1 1-1.992-.133c.036-.538.036-1.077 0-1.614c-.445-6.686-6.225-11.745-12.91-11.299A.998.998 0 0 1 4 5.064z" fill="#888888"/><rect x="0" y="0" width="24" height="24" fill="rgba(0, 0, 0, 0)" /></svg></a></li></ul></div></div><!-- .site-info --><div class="heading-text text-center">					<a href="https://wordpress.org/">Didukung oleh WordPress</a>
+					<span class="sep"> - </span>
+					Tema: wpberita.											</div>
+		</div>
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+
+<nav id="side-nav" class="gmr-sidemenu"><ul id="primary-menu" class="menu"><li class="page_item page-item-72"><a href="https://kreditcepat.co.id/indeks-berita/">Indeks Berita</a></li>
+<li class="page_item page-item-1033 current_page_item"><a href="https://kreditcepat.co.id/kebijakan-privasi/" aria-current="page">Kebijakan Privasi</a></li>
+<li class="page_item page-item-2"><a href="https://kreditcepat.co.id/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-1027"><a href="https://kreditcepat.co.id/tentang-kami/">Tentang Kami</a></li>
+<li class="page_item page-item-1030"><a href="https://kreditcepat.co.id/term-of-condition/">Term of Condition</a></li>
+<li class="page_item page-item-77"><a href="https://kreditcepat.co.id/terms-of-service/">Terms of Service</a></li>
+</ul>
+</nav>	<div class="gmr-ontop gmr-hide"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="none"><path d="M14.829 11.948l1.414-1.414L12 6.29l-4.243 4.243l1.415 1.414L11 10.12v7.537h2V10.12l1.829 1.828z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M19.778 4.222c-4.296-4.296-11.26-4.296-15.556 0c-4.296 4.296-4.296 11.26 0 15.556c4.296 4.296 11.26 4.296 15.556 0c4.296-4.296 4.296-11.26 0-15.556zm-1.414 1.414A9 9 0 1 0 5.636 18.364A9 9 0 0 0 18.364 5.636z" fill="currentColor"/></g></svg></div>
+	<script src="https://kreditcepat.co.id/wp-content/themes/wpberita/js/main.js?ver=2.1.6" id="wpberita-main-js"></script>
+<script id="wpberita-infscroll-js-extra">
+var gmrobjinf = {"inf":"gmr-more"};
+</script>
+<script src="https://kreditcepat.co.id/wp-content/themes/wpberita/js/infinite-scroll-custom.js?ver=2.1.6" id="wpberita-infscroll-js"></script>
+<script src="https://kreditcepat.co.id/wp-content/themes/wpberita/js/search.js?ver=2.1.6" id="simplegrid-search-js"></script>
+<script src="https://kreditcepat.co.id/wp-content/themes/wpberita/js/darkmode.js?ver=2.1.6" id="wpberita-darkmode-js"></script>
+<script src="https://kreditcepat.co.id/wp-content/themes/wpberita/js/tiny-slider-module.js?ver=2.1.6" id="wpberita-tinyslider-module-js"></script>
+
+</body>
+</html>
+
+
+<!-- Page cached by LiteSpeed Cache 6.5.4 on 2025-02-17 02:40:54 -->

@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <link rel="shortcut icon" type="image/png" href="/img/kemenkeu.png">
+    <title>Sekretariat Pengadilan Pajak Kementerian Keuangan</title>
+
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="/Content/bootstrap.min.css">
+    <link rel="stylesheet" href="/Content/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="/Content/main.css">
+    <link rel="stylesheet" href="/Content/style.css">
+    <link rel="stylesheet" href="/Content/jcarousel.responsive.css">
+    <link href="/Content/kendo/css?v=3BqnZgg3U7uEEJyDgUrcucRLTCxKhMSLlYnxgKVlFRw1" rel="stylesheet"/>
+
+
+    <script src="/js/vendor/modernizr-2.6.2-respond-1.1.0.min.js"></script>
+    <script src="/js/vendor/jquery-1.11.2.js"></script>
+    <script src="/js/vendor/jquery.jcarousel.min.js"></script>
+    <script src="/js/vendor/jcarousel.responsive.js"></script>
+    <script src="/js/main.js"></script>
+
+    <script type="text/javascript" src="/Scripts/kendo/2014.2.716/kendo.all.min.js"></script>
+
+    <link href="/Content/font-awesome/css?v=aCuwlbEs07cFAFJMvdDs6uXdDoIpKHUj3jXRJbrMQeE1" rel="stylesheet"/>
+
+
+</head>
+<body>
+
+    <!-- Area Header -->
+    <!-- Header tidak dapat diubah, sudah standar sesuai KMK -->
+    <div class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12 col-lg-10">
+                    <a href="http://www.kemenkeu.go.id/" target="_blank"><img class="size-full logo" width="600" height="90" title="Logo" alt="Logo" src="/img/logo.png"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-bottom"></div>
+
+    <!-- Area Untuk Menu Bar -->
+    <!-- Dapat disesuaikan dengan kebutuhan -->
+
+    <div class="container">
+
+        <nav class="navbar navbar-default" role="navigation">
+            <div class="container-fluid">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li><a href="http://www.kemenkeu.go.id"><img src="/img/logo-kemenkeu.png" /></a></li>
+                        <li><a href="/">Beranda</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Profil</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/visimisi/Details/1">Visi dan Misi</a></li>
+                                <li><a href="/sasaranstrategis">Sasaran dan Strategis</a></li>
+                                <li><a href="/strukturorganisasi">Struktur Organisasi</a></li>
+                                <li><a href="/profilpimpinan">Profil Pimpinan</a></li>
+                                <li><a href="/daftarhakim/Details/1">Daftar Hakim</a></li>
+                                <li><a href="/Galeri">Galeri</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Publikasi</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/berita">Berita Terbaru</a></li>
+                                <li><a href="/pengumuman">Pengumuman</a></li>
+                                <li><a href="/peraturan">Peraturan</a></li>
+                                <li><a href="/risalah">Daftar Risalah Putusan</a></li>
+                                <li><a href="/tcmedia">TC Media</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Layanan</a>
+                            <ul class="dropdown-menu multi-level" role="menu" aria-labelledby="dropdownMenu">
+                                <li class="dropdown-submenu">
+                                    <a tabindex="-2" href="#">Info Persidangan</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a tabindex="-2" href="/D_RUS?jns=0">RUS Pemeriksaan</a></li>
+                                        <li><a href="/D_RUS?jns=1">RUS Pengucapan</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/kuasahukum/Details/1">Kuasa Hukum</a></li>
+                                <li><a href="/suratketerangansengketa/Details/1">Surat Keterangan Sengketa</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/statistik">Statistik</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">Hubungi Kami</a>
+                            <ul class="dropdown-menu">
+                                <li><a target="_blank" href="https://www.kemenkeu.go.id/hubungi-kami">Kontak</a></li>
+                                <li><a href="/kontak/lokasi">Lokasi Pengadilan Pajak</a></li>
+                                <li><a href="/faq">Satu Klik Informasi</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+
+                    
+                    <div id="sb-search" class="sb-search">
+                        <form action="/Home/Search" class="navbar-right" role="search">
+                            <input class="sb-search-input" placeholder="Cari Berita, Peraturan atau Pengumuman..." type="text" value="" name="search" id="search">
+                            <input class="sb-search-submit" type="submit" value="">
+                            <span class="sb-icon-search" title="Pencarian Berita, Peraturan atau Pengumuman..."></span>
+                        </form>
+                    </div>
+
+
+                </div><!-- /.navbar-collapse -->
+            </div><!-- /.container-fluid -->
+        </nav>
+        <!-- Index.cshtml atau tampilan lainnya -->
+        ...
+
+        <!-- Tombol WhatsApp float -->
+        
+        <!-- Tombol WhatsApp float -->
+        <div id="whatsapp-float" onclick="window.open('https://wa.me/+6281211007510?text=Halo SetPP', '_blank');">
+
+            <img src="/Content/logo.png" alt="WhatsApp Logo" id="whatsapp-logo">
+        </div>
+        ...
+
+    </div>
+
+    <div class="container body-content">
+        <script src="/bundles/kendo?v=7_lNhCmuYHQSUDThtuKf91aMQ4NNTxTknHXuZAwspl01"></script>
+
+        
+<link rel="stylesheet" href="/Content/flexslider.css">
+<script src="/js/vendor/jquery.flexslider-min.js"></script>
+
+
+
+<div class="body-content">
+    <div class="container-fluid">
+        <!-- Slideshow -->
+        <div class="row" id="slideshow">
+            <div class="container">
+                <div class="col-md-12 nopadding">
+                    <div class="slideshow-big">
+                        <div class="flexslider">
+                            <ul class="slides">
+                                    <li class="aa">
+                                            <img src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Banner/Web Banner Reses 2026.png" />
+                                    </li>
+                                    <li class="aa">
+                                            <img src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Banner/Konten_Akses_Putusan_Header_Website (1).jpg" />
+                                    </li>
+                                    <li class="aa">
+                                            <img src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Banner/fix pengumuman penatausahaan (1).jpg" />
+                                    </li>
+                                    <li class="aa">
+                                            <img src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Banner/Pengumuman_Gambar (1) (1).jpeg" />
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Slideshow -->
+        <br />
+        <!-- body tengah -->
+        <div class="row">
+            <div class="tabbable tab-dashboard col-xs-12 col-sm-8 col-lg-8">
+                <!-- Icon -->
+                <div class="col-lg-12">
+                   
+                    <div style="display: grid; grid-template-columns: auto auto auto; justify-items: stretch; font-family: Georgia; ">
+
+                        <a href="/faq" style="background-color: #1C3E71; border: none; color: white; padding: 0.8em 0.8em; text-align: center; text-decoration: none; display: inline-block; font-size: 1.2em; border-radius: 0.4em; cursor: pointer; margin: 0 0.8em 0 0em ">Satu Klik Informasi</a>
+                        <a href="https://etaxcourt.kemenkeu.go.id" target="_blank" style="background-color: #F6C016; border: none; color: black; padding: 0.8em 0.8em; text-align: center; text-decoration: none; display: inline-block; font-size: 1.2em; border-radius: 0.4em; cursor: pointer; margin: 0 0.8em 0 0.8em ">e-Tax Court</a>
+                        
+                        <a onclick="window.dialog.showModal();" style="background-color: #3DA301; border: none; color: white; padding: 0.8em 0.8em; text-align: center; text-decoration: none; display: inline-block; font-size: 1.2em; border-radius: 0.4em; cursor: pointer; margin: 0 0.8em 0 0.8em ">IKH Online</a>
+
+                    </div>
+                </div>
+                <!-- End Icon -->
+                <br />
+                <!-- Berita -->
+                <div>
+                    <ul class="nav nav-tabs2">
+                        <li class="active"><a href="#tabBerita" data-toggle="tab"><img src="/img/BERITA.png" /> BERITA TERBARU</a></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="tabBerita">
+                            <div class="dashboardWrap effect2">
+                                <div class="dashboard">
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Berita/meeting_photo_sharpness_lighting_clarity.jpg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/berita/Details/1229">Sekretariat Pengadilan Pajak Terima 16 Calon Hakim Hasil Rekrutmen Tahun 2026</a></p>
+                                                    <small class="text-muted">07/12/2026</small>
+                                                        <p>Jakarta, 4 Desember 2026. Para Calon Hakim Pengadilan Pajak Tahun Anggaran 2026 telah melaksanakan kewajiban pelaporan kepada Sekretariat Pengadilan...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Berita/WhatsApp Image 2026-11-30 at 13.38.jpg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/berita/Details/1228">Songsong Pengalihan Pengadilan Pajak, Sekretariat Pengadilan Pajak Gelar Rapat Koordinasi</a></p>
+                                                    <small class="text-muted">30/11/2026</small>
+                                                        <p>Jakarta, 26 s.d. 27 November 2026. Menjelang tenggat pengalihan pembinaan organisasi, administrasi, dan keuangan Pengadilan Pajak dari Kementerian...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Berita/A7V01556.jpg.jpeg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/berita/Details/1227">Ketua Pengadilan Pajak Paparkan Arah Transformasi Kelembagaan Menjelang Penyatuan Atap di Bawah Mahkamah Agung Tahun 2027</a></p>
+                                                    <small class="text-muted">27/11/2026</small>
+                                                        <p>Depok, 25 November 2026. Ketua Pengadilan Pajak, Prof. (HC) Dr. Triyono Martanto, S.H., S.E., Ak., M.M., M.Hum., CA., menjadi pembicara dalam...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Berita/Formal Panel Meeting in Conference Room.png" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/berita/Details/1226">Pengadilan Pajak dan Mahkamah Agung Perkuat Koordinasi Persiapan Pengalihan Pengadilan Pajak</a></p>
+                                                    <small class="text-muted">25/11/2026</small>
+                                                        <p>Jakarta, 23 November 2026. Dalam rangka mempersiapkan proses pengalihan Pengadilan Pajak ke lingkungan Mahkamah Agung (MA), Kementerian Keuangan...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                </div>
+                                <div class="index" style="padding:5px;"> <a href="/berita" style="font-family:Georgia"> Indeks Berita</a></div>
+                            </div>
+                        </div>
+                        <br />
+                    </div>
+                </div>
+                <!-- End Berita -->
+                <!-- Pengumuman -->
+                <div>
+                    <ul class="nav nav-tabs2">
+                        <li class="active"><a href="#tabPengumuman" data-toggle="tab"><img src="/img/PENGUMUMAN.png" /> PENGUMUMAN</a></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="tabPengumuman">
+                            <div class="dashboardWrap effect2">
+                                <div class="dashboard">
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Pengumuman/Gambar Upload Web.jpeg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/pengumuman/Details/11391">Pengumuman Nomor PENG-49/PAN.Wk/2026 tentang Putusan Peninjauan Kembali yang Kembali Pos</a></p>
+                                                    <small class="text-muted">22/12/2026</small> <br />
+                                                        <p>Pengumuman Nomor PENG-49/PAN.Wk/2026 tentang Putusan Peninjauan Kembali yang Kembali Pos. Tata cara pengiriman kembali salinan putusan yang kempos...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Pengumuman/Gambar Upload Web.jpeg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/pengumuman/Details/11390">Pengumuman Nomor PENG-53/PAN.Wk/2026 tentang Putusan Peninjauan Kembali yang Kembali Pos</a></p>
+                                                    <small class="text-muted">22/12/2026</small> <br />
+                                                        <p>Pengumuman Nomor PENG-53/PAN.Wk/2026 tentang Putusan Peninjauan Kembali yang Kembali Pos. Tata cara pengiriman kembali salinan putusan yang kempos...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Pengumuman/Gambar Upload Web.jpeg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/pengumuman/Details/11389">Pengumuman Nomor PENG-51/PAN.Wk/2026 tentang Dokumen Peninjauan Kembali yang Kembali Pos</a></p>
+                                                    <small class="text-muted">22/12/2026</small> <br />
+                                                        <p>Pengumuman Nomor PENG-51/PAN.Wk/2026 tentang Dokumen Peninjauan Kembali yang Kembali Pos. Tata cara pengiriman kembali salinan putusan yang kempos...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                        <table>
+                                            <tr>
+                                                <td>
+                                                        <img style="width:100px; height:100px;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Pengumuman/Gambar Upload Web.jpeg" alt="" class="img-rounded">
+                                                </td>
+                                                <td>
+                                                    <p style="font-family:Georgia; font-size:16px; color:#2d71d3;margin-bottom:-5px;"><a href="/pengumuman/Details/11388">Pengumuman Nomor PENG-57/PAN.Wk/2026 tentang Dokumen Peninjauan Kembali yang Kembali Pos</a></p>
+                                                    <small class="text-muted">22/12/2026</small> <br />
+                                                        <p>Pengumuman Nomor PENG-57/PAN.Wk/2026 tentang Dokumen Peninjauan Kembali yang Kembali Pos. Tata cara pengiriman kembali salinan putusan yang kempos...</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <hr />
+                                </div>
+                                <div class="index" style="padding:5px"> <a href="/pengumuman" style="font-family:Georgia"> Indeks Pengumuman</a></div>
+                            </div>
+                        </div>
+                        <br />
+                    </div>
+                </div>
+                <!-- End Pengumuman -->
+            </div>
+
+            <!-- Side Bar -->
+            <div class="col-xs-12 col-sm-4 col-lg-4">
+                <!-- Search -->
+                <div>
+                    <div class="SearchWrap effect2">
+                        <div class="dashboard">
+                            <div style="padding-top:10px; color:#199ef9">
+                                <b style="font-family:Georgia; font-size:18px; color:#2d71d3">PENCARIAN BERKAS</b><br />
+                                <form action="/ALL/Details" role="search">
+                                    <div>
+                                        <input class="sb-search-input2" placeholder="contoh : 100837972011" type="text" value="" name="id" id="id">
+                                        <button type="submit" class="search-button" />
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Search -->
+                <!-- Others Menu -->
+                <div>
+                    <div class="SideBarWrap effect2">
+                        <div class="dashboard">
+                            <!-- FAQ -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/FAQ.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><a href="/faq" style="padding-top:10px; color:#2d71d3; font-family:Georgia"> <b>SATU KLIK INFORMASI</b></a></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                Informasi tentang layanan dan alur yang tersedia di Sekretariat Pengadilan Pajak
+
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- End FAQ -->
+                            <!-- Jadwal Sidang -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/jadwal_sidang.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="padding-top:10px; color:#2d71d3; font-family:Georgia"><b>JADWAL SIDANG</b></div>
+                                            <div style="padding-left:10px;">
+                                                <a href="/D_RUS?jns=0" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">RUS Pemeriksaan</a> <br />
+                                                <a href="/D_RUS?jns=1" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">RUS Pengucapan</a> <br />
+                                                
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- End Jadwal Sidang -->
+                            <!-- Prosedur Sengketa -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/prosedur_sengketa.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#199ef9"><b><a href="/prosedursengketa" style="padding-top:10px; color:#2d71d3; font-family:Georgia">PROSEDUR SENGKETA</a></b></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                Prosedur Layanan Tatap Muka, Permohonan Banding, Gugatan, dan PK di Pengadilan Pajak
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                            </div>
+                            <!-- End Prosedur Sengketa -->
+                            <!-- Risalah Putusan -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/daftar_risalah.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#199ef9"><b><a href="" style="padding-top:10px; color:#2d71d3; font-family:Georgia">PUBLIKASI PUTUSAN</a></b></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                
+                                                <a href="/ALL" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">Daftar Amar Putusan</a> <br />
+
+                                                <a href="/risalah/IndexPutusan" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">Unduh Putusan</a> <br />
+                                                <a href="/risalah" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">Unduh Risalah Putusan</a> <br />
+
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- End Risalah Putusan -->
+                            <!-- Publikasi Putusan -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/daftar_risalah.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><a href="/Daftarkh" style="padding-top:10px; color:#2d71d3; font-family:Georgia"> <b>PUBLIKASI IKH</b></a></div>
+
+                                            <div style="font-family: Calibri; color: #595959; padding-left: 10px;">
+                                                Status Pengajuan Izin Kuasa Hukum
+                                            </div>
+
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/daftar_risalah.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><a href="/BerkasPK" style="padding-top:10px; color:#2d71d3; font-family:Georgia"> <b>INFORMASI BERKAS PK</b></a></div>
+
+                                            <div style="font-family: Calibri; color: #595959; padding-left: 10px;">
+                                                Status Permohonan PK
+                                            </div>
+
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- End Publikasi Putusan -->
+                            <!-- DAFTAR ISIAN PENGAJUAN BANDING DAN GUGATAN -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/daftar_isian_BG.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><b>PUTUSAN KEMBALI POS</b></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                <a href="/KEMPOSPUT" style="font-family:Calibri; color:#595959; background-color:#F2F2F2;">Daftar Putusan Kembali Pos</a> <br />
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- END DAFTAR ISIAN PENGAJUAN BANDING DAN GUGATAN -->
+                            <!-- UNDUH FORMULIR IZIN KUASA HUKUM -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/formIKH.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><b>UNDUH FORMULIR</b></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                    <a href="/home/ambilFileDariDisk/1" style="font-size:11.5px; font-family:Calibri; color:#595959; background-color:#F2F2F2;">Daftar Isian Pengajuan Banding Dan Gugatan (SE-08/PP/2017)</a>
+                                                <br />
+                                                    <a style="font-size:11.5px; font-family:Calibri; color:#595959; background-color:#F2F2F2;" href="/home/ambilFileDariDisk/2">Daftar Riwayat Hidup (DRH)</a> <br />
+                                                    <a style="font-size:11.5px; font-family:Calibri; color:#595959; background-color:#F2F2F2;" href="/home/ambilFileDariDisk/3">Surat Pernyataan Non-PNS</a> <br />
+                                                    <a style="font-size:11.5px; font-family:Calibri; color:#595959; background-color:#F2F2F2;" href="/home/ambilFileDariDisk/4">Pakta Integritas</a> <br />
+                                                    <a style="font-size:11.5px; font-family:Calibri; color:#595959; background-color:#F2F2F2;" href="/home/ambilFileDariDisk/5">Surat Pernyataan Kebenaran data</a> <br />
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- END UNDUH FORMULIR IZIN KUASA HUKUM -->
+                            <!-- Hubungi Kami -->
+                            <div style="padding-right:15px;">
+                                <table>
+                                    <tr style="border-bottom:1px solid #dbdbdb">
+                                        <td style="padding-right:10px; border-right:1px solid #dbdbdb">
+                                            <img src="/img/contact.png" style="width:30px" />
+                                        </td>
+                                        <td style="padding-left:10px; min-width:210px">
+                                            <div style="color:#2d71d3; font-family:Georgia"><a target="_blank" href="https://www.kemenkeu.go.id/hubungi-kami" style="padding-top:10px; color:#2d71d3; font-family:Georgia"> <b>HUBUNGI KAMI</b></a></div>
+                                            <div style="font-family:Calibri; color:#595959;padding-left:10px;">
+                                                Masukan/saran/komentar terhadap Sekretariat Pengadilan Pajak
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!-- End Hubungi Kami -->
+                        </div>
+                    </div>
+                </div>
+                <!-- End Others Menu -->
+                <!-- TC Media -->
+                <div>
+                    <ul class="nav nav-tabsSide">
+                        <li class="active"><a href="#tabMagazine" data-toggle="tab">E-Magazines</a></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="tabPengumuman">
+                            <div class="dashboardSideWrap effect2">
+                                <div class="dashboardSide">
+                                    <div style="padding-bottom:10px"></div>
+                                    <div>
+                                            <table>
+                                                <tr>
+                                                    <td style="width:40%; margin-right:-10px;">
+                                                        <img style="width:100%;" src="https://setpp.kemenkeu.go.id/SetppFiles/Images/Tcmedia/yuk_gunakan_etc.jpg" alt="">
+                                                    </td>
+                                                    <td style="padding-right:5px">
+                                                        <a style="line-height:2; color:#2d71d3; font-family:Georgia; font-size:18px" href="/tcmedia/Details/44">e-Tax Court</a>
+                                                        <div style="font-family:Calibri; color:#595959">
+                                                            e-Tax Court, modernisasi layanan Pengadilan Pajak
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                    </div>
+                                </div>
+                                <div class="index" style="padding:5px;"> <a href="/tcmedia" style="font-family:Georgia"> Indeks E-Magazine</a></div>
+                            </div>
+                        </div>
+                        <br />
+                    </div>
+                </div>
+                <!-- End TC Media -->
+                <!-- Visitor -->
+                
+                <!-- End Visitor -->
+            </div>
+            <!-- End Side Bar -->
+        </div>
+    </div>
+</div>
+
+<dialog id="dialog" style="
+    padding: 1rem 3rem;
+	background: white;
+	max-width: 400px;
+	padding-top: 2rem;
+	border-radius: 20px;
+	border: 0;
+	box-shadow: 0 5px 30px 0 rgb(0 0 0 / 10%);
+	animation: fadeIn 1s ease both;
+	&::backdrop {
+			animation: fadeIn 1s ease both;
+			background: rgb(255 255 255 / 40%);
+			z-index: 2;
+			backdrop-filter: blur(20px);
+		}
+	.x {
+		filter: grayscale(1);
+		border: none;
+		background: white;
+		position: absolute;
+		top: 15px;
+		right: 10px;
+		transition: ease filter, transform 0.3s;
+		cursor: pointer;
+		transform-origin: center;
+		&:hover
+			{
+				filter: grayscale(0);
+				transform: scale(1.1);
+			}
+		}
+	h2 {
+		font-weight: 600;
+		font-size: 2rem;
+		padding-bottom: 1rem;
+	}
+
+	p {
+		font-size: 1rem;
+		line-height: 1.3rem;
+		padding: 0.5rem 0;
+		a
+		{
+			&:visited
+
+		{
+		color: rgb(var(--vs-primary));
+		}
+
+	}
+	}">
+    <button onclick="window.dialog.close();" aria-label="close" class="x" style="float:right; border:none; background-color:white">❌</button>
+    <br />
+    <h4 style="text-align:center">Silakan pilih layanan Izin Kuasa Hukum yang Anda butuhkan.</h4>
+    <div style="display: grid; grid-template-columns: auto auto">
+        <a href="https://etaxcourt.kemenkeu.go.id/#/permohonanIKH" target="_blank" style="background-color: #3DA301; border: none; color: white; padding: 0.8em 0.8em; text-align: center; text-decoration: none; display: inline-block; font-size: 1.2em; border-radius: 0.4em; cursor: pointer; margin: 0 0.8em 0 0.8em ">Permohonan</a>
+        <a href="https://etaxcourt.kemenkeu.go.id/#/cekStatusIKH" target="_blank" style="background-color: white; border: 0.04em solid #3DA301; color: black; padding: 0.8em 0.8em; text-align: center; text-decoration: none; display: inline-block; font-size: 1.2em; border-radius: 0.4em; cursor: pointer; margin: 0 0.8em 0 0.8em ">Cek Status</a>
+        
+    </div>
+    <br />
+
+</dialog>
+
+<script>
+    $(document).ready(function () {
+        $('.flexslider').flexslider({
+            animation: "slide"
+        });
+    });
+</script>
+        <footer></footer>
+    </div>
+    
+    <script src="/bundles/bootstrap?v=2Fz3B0iizV2NnnamQFrx-NbYJNTFeBJ2GM05SilbtQU1"></script>
+
+    
+
+    <!-- Area Direktori, Tauntan, dan Footer -->
+    <!-- Tidak dapat diubah, sudah standar sesuai KMK -->
+    <!-- Area Direktori Kemenkeu -->
+
+    <div class="directory-keu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 align="center" style="padding-bottom:10px; font-family:Georgia"><b>Eselon I Kementerian Keuangan</b></h3>
+                    <div class="wrapper">
+                        <div class="jcarousel-wrapper">
+                            <div class="jcarousel">
+                                <ul>
+                                    <li><a href="http://www.setjen.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/setjen.png" alt="Image 1"></a></li>
+                                    <li><a href="http://www.pajak.go.id/" title="" target="_blank"><img src="/img/directory/djp.png" alt="Image 5"></a></li>
+                                    <li><a href="http://www.beacukai.go.id/" title="" target="_blank"><img src="/img/directory/djbc.png" alt="Image 6"></a></li>
+                                    <li><a href="http://www.itjen.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/itjen.png" alt="Image 4"></a></li>
+                                    <li><a href="http://www.bppk.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/bppk.png" alt="Image 2"></a></li>
+                                    <li><a href="http://www.fiskal.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/bkf.png" alt="Image 3"></a></li>
+                                    <li><a href="http://www.anggaran.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/dja.png" alt="Image 6"></a></li>
+                                    <li><a href="http://www.djpu.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djpu.png" alt="Image 6"></a></li>
+                                    <li><a href="http://www.djpk.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djpk.png" alt="Image 6"></a></li>
+                                    <li><a href="http://www.djkn.kemenkeu.go.id/" title="" target="_blank"><img src="/img/directory/djkn.png" alt="Image 6"></a></li>
+                                    <li><a href="http://www.perbendaharaan.go.id/" title="" target="_blank"><img src="/img/directory/djpb.png" alt="Image 6"></a></li>
+                                </ul>
+                            </div>
+                            <!-- <p class="jcarousel-pagination"></p> -->
+                        </div>
+                        <a href="#" class="jcarousel-control-prev">&lsaquo;</a>
+                        <a href="#" class="jcarousel-control-next">&rsaquo;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript">
+        $('.jcarousel').jcarousel({
+            speed: 500
+        });
+    </script>
+
+    <!-- Area Tautan Eksternal -->
+
+    <div class="tautan-eksternal" align="center">
+        <div class="container container-fluid">
+            <div class="row" style="padding-top:2 0px">
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.kemenkeu.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/kemenkeu_banner.png" /></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.mahkamahagung.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/MA.png" /></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="http://www.wise.kemenkeu.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/WS.png" /></a>
+                </div>
+            </div>
+            <div class="row" style="padding-top:2 0px">
+
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://siwas.mahkamahagung.go.id//" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/SIWASMA.png" /></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://ditjenmiltun.mahkamahagung.go.id/index.php/en//" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/MILTUN.png" /></a>
+                </div>
+                <div class="col-xs-12 col-lg-4">
+                    <a href="https://www.komisiyudisial.go.id/" title="" target="_blank"><img class="banner-bottom" alt="" src="/img/banner/KY.png" /></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Area Footer -->
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2"></div>
+                <div class="col-md-10">
+                    <div class="col-md-1"><div class="logo-footer"></div></div>
+                    <div class="col-md-9">
+                        <div class="row">
+                            <div class="col-md-9">
+                                <div class="copyright">
+                                    <ul>
+                                        <li style="border:none;">Hak Cipta Sekretariat Pengadilan Pajak - Powered By Pusintek &copy; 2026</li>
+                                        <li style="border:none;"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="address">Sekretariat Pengadilan Pajak - Jalan Hayam Wuruk No. 7 Jakarta 10120 - Call Center 134 | Whatsapp 081211007510</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2"></div>
+            </div>
+        </div>
+    </div>
+    
+
+
+
+    <script src="/js/classie.js"></script>
+    <script src="/js/uisearch.js"></script>
+    <script>
+        new UISearch(document.getElementById('sb-search'));
+    </script>
+</body>
+</html>

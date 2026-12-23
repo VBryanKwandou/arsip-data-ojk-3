@@ -1,0 +1,1219 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+
+
+<head>
+                    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abuse</title>
+    <meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://search.infobelpro.com/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="icon" type="image/png" href="/Content/v2023/img/logo-search-zoom.png" />
+
+    
+    <meta name="google-site-verification" content="w7NE6EOiNE3_o7ZazfbupthM8iBadKj51dBa25v8pUs" />
+
+        <meta name="msvalidate.01" content="73F3B59AE95187EBA729A6A22ECB7003" />
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5F6QMJZ');
+    </script>
+    <!-- End Google Tag Manager -->
+
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/Content/bootstrap.min.css" />
+    <link rel="stylesheet" href="/Content/select2.min.css" />
+    <link rel='stylesheet' type='text/css' href='/Content/v2023/style.css?v=20260317095148' />
+        
+
+    <!-- JS and jQuery -->
+    <script src="/Scripts/jquery-3.7.1.min.js"></script>
+    <script src="/Scripts/bootstrap.bundle.min.js"></script>
+    <script src="/Scripts/select2.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js" integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3" crossorigin="anonymous"></script>
+    <script src="/Scripts/loadingSpinners/src/loadingoverlay.min.js"></script>
+    <script type='text/javascript' src='/Scripts/custom/main.js?v=20260317095148'></script>
+
+    <!-- Font -->
+    <link href="https://fonts.cdnfonts.com/css/source-sans-pro" rel="stylesheet">
+
+</head>
+
+
+
+
+
+<body>
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5F6QMJZ"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+
+
+    <header class="page-header container-fluid header-white">
+        <div class="page-header__container container">
+            <div class="page-header__row-one row">
+                <div class="page-header__logo d-flex col col-12 col-xl-2 col-lg-2 col-md-12">
+                    <a href="/" title="" class="page-header__logo-link">
+                        <img src="/Content/v2023/img/search-app-logo-black.svg" alt="" class="page-header__logo-image" />
+                    </a>
+                </div>
+                <nav class="navbar navbar-expand-lg col col-12 col-xl-10 col-lg-10 col-md-12">
+                    <div class="navbar__container container-fluid">
+                        <button class="navbar__toggler navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="navbar__collapse collapse navbar-collapse" id="navbarHeader">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link" aria-current="page" href="/">Home</a>
+                                </li>
+                                                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            APP GUIDE
+                                        </a>
+                                        <div class="navbar__megamenu dropdown-menu">
+                                            <div clas="container-fluid">
+                                                <div class="navbar__megamenu--header">APP GUIDE</div>
+                                                <div class="navbar__megamenu--row row">
+                                                    <div class="navbar__megamenu--column col-12 col-md-7">
+                                                        <p>Learn more about our SEARCH Search application in detail.</p>
+                                                        <ul>
+                                                            <li><a href="/#overview">Overview</a></li>
+                                                            <li><a href="/#features">Features</a></li>
+                                                            <li><a href="/#functionality">Functionality</a></li>
+                                                            <li><a href="/#stepbystep">Step-by-Step</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="navbar__megamenu--column col-12 col-md-5">
+                                                        <img src="/Content/v2023/img/app-guide-image.jpg" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown ourdata">
+                                        <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Company Search
+                                        </a>
+                                        <div class="navbar__megamenu dropdown-menu">
+                                            <div clas="container-fluid">
+                                                <div class="navbar__megamenu--row row">
+                                                    <div class="navbar__megamenu--column col-12 col-md-12">
+                                                        <div class="navbar__megamenu--header">COMPANY SEARCH</div>
+                                                        <p class="ourdata__ourdata-text">Search for any company in the world. Search by country, by industry, or directly visit the advanced search page to perform global search.</p>
+                                                    </div>
+                                                    <div class="navbar__megamenu--column col-12 col-md-6">
+                                                        
+                                                        <ul>
+                                                            <li>
+                                                                <a class="ourdata__about directlink" href="/company-search/en/">Advanced company search <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/company-search/by-country/en/" class="ourdata__coverage">Search by country <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                <div class="ourdata__coverage-content ourdata__mobile" style="display:none;">
+                                                                    <ul class="long-list-animated">
+                                                                            <li><a href="/usa/en/">USA</a></li>
+                                                                            <li><a href="/india/en/">India</a></li>
+                                                                            <li><a href="/brazil/en/">Brazil</a></li>
+                                                                            <li><a href="/france/en/">France</a></li>
+                                                                            <li><a href="/uk/en/">UK</a></li>
+                                                                            <li><a href="/australia/en/">Australia</a></li>
+                                                                            <li><a href="/italy/en/">Italy</a></li>
+                                                                            <li><a href="/japan/en/">Japan</a></li>
+                                                                            <li><a href="/germany/en/">Germany</a></li>
+                                                                            <li><a href="/poland/en/">Poland</a></li>
+                                                                            <li><a href="/spain/en/">Spain</a></li>
+                                                                            <li><a href="/canada/en/">Canada</a></li>
+                                                                            <li><a href="/netherlands/en/">Netherlands</a></li>
+                                                                            <li><a href="/southafrica/en/">South Africa</a></li>
+                                                                            <li><a href="/russia/en/">Russia</a></li>
+                                                                            <li><a href="/indonesia/en/">Indonesia</a></li>
+                                                                            <li><a href="/peru/en/">Peru</a></li>
+                                                                            <li><a href="/belgium/en/">Belgium</a></li>
+                                                                            <li><a href="/argentina/en/">Argentina</a></li>
+                                                                            <li><a href="/hongkong/en/">Hong Kong</a></li>
+                                                                            <li><a href="/norway/en/">Norway</a></li>
+                                                                            <li><a href="/vietnam/en/">Vietnam</a></li>
+                                                                            <li><a href="/sweden/en/">Sweden</a></li>
+                                                                            <li><a href="/mexico/en/">Mexico</a></li>
+                                                                            <li><a href="/turkey/en/">Turkey</a></li>
+                                                                            <li><a href="/switzerland/en/">Switzerland</a></li>
+                                                                            <li><a href="/thailand/en/">Thailand</a></li>
+                                                                            <li><a href="/saudiarabia/en/">Saudi Arabia</a></li>
+                                                                            <li><a href="/unitedarabemirates/en/">United Arab Emirates</a></li>
+                                                                            <li><a href="/malaysia/en/">Malaysia</a></li>
+                                                                    </ul>
+                                                                    <a class="ourdata__button" href="/company-search/by-country/en/">View all</a>
+                                                                </div>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/company-search/by-industry/en/" class="ourdata__sectors">Search by industry <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                <div class="ourdata__sectors-content ourdata__mobile" style="display:none;">
+                                                                    <ul class="long-list-animated">
+                                                                            <li><a href="/world/en/S-5199-nondurable_goods_nec/">Nondurable goods, nec</a></li>
+                                                                            <li><a href="/world/en/S-7389-business_services_nec/">Business services, nec</a></li>
+                                                                            <li><a href="/world/en/S-5999-miscellaneous_retail_stores_nec/">Miscellaneous retail stores, nec</a></li>
+                                                                            <li><a href="/world/en/S-5411-grocery_stores/">Grocery stores</a></li>
+                                                                            <li><a href="/world/en/S-8742-management_consulting_services/">Management consulting services</a></li>
+                                                                            <li><a href="/world/en/S-7291-tax_return_preparation_services/">Tax return preparation services</a></li>
+                                                                            <li><a href="/world/en/S-5812-eating_places/">Eating places</a></li>
+                                                                            <li><a href="/world/en/S-4121-taxicabs/">Taxicabs</a></li>
+                                                                            <li><a href="/world/en/S-6719-holding_companies_nec/">Holding companies, nec</a></li>
+                                                                            <li><a href="/world/en/S-1711-plumbing_heating_air_conditioning/">Plumbing, heating, air-conditioning</a></li>
+                                                                            <li><a href="/world/en/S-7379-computer_related_services_nec/">Computer related services, nec</a></li>
+                                                                            <li><a href="/world/en/S-8699-membership_organizations_nec/">Membership organizations, nec</a></li>
+                                                                            <li><a href="/world/en/S-8711-engineering_services/">Engineering services</a></li>
+                                                                            <li><a href="/world/en/S-4213-trucking_except_local/">Trucking, except local</a></li>
+                                                                            <li><a href="/world/en/S-7011-hotels_and_motels/">Hotels and motels</a></li>
+                                                                            <li><a href="/world/en/S-1731-electrical_work/">Electrical work</a></li>
+                                                                            <li><a href="/world/en/S-5651-family_clothing_stores/">Family clothing stores</a></li>
+                                                                            <li><a href="/world/en/S-7538-general_automotive_repair_shops/">General automotive repair shops</a></li>
+                                                                            <li><a href="/world/en/S-8721-accounting_auditing_and_bookkeeping/">Accounting, auditing, and bookkeeping</a></li>
+                                                                            <li><a href="/world/en/S-8299-schools_and_educational_services_nec/">Schools and educational services, nec</a></li>
+                                                                            <li><a href="/world/en/S-8011-offices_and_clinics_of_medical_doctors/">Offices and clinics of medical doctors</a></li>
+                                                                            <li><a href="/world/en/S-8999-services_nec/">Services, nec</a></li>
+                                                                            <li><a href="/world/en/S-0116-soybeans/">Soybeans</a></li>
+                                                                            <li><a href="/world/en/S-7699-repair_services_nec/">Repair services, nec</a></li>
+                                                                            <li><a href="/world/en/S-5963-direct_selling_establishments/">Direct selling establishments</a></li>
+                                                                            <li><a href="/world/en/S-8641-civic_and_social_associations/">Civic and social associations</a></li>
+                                                                            <li><a href="/world/en/S-4731-freight_transportation_arrangement/">Freight transportation arrangement</a></li>
+                                                                            <li><a href="/world/en/S-5531-auto_and_home_supply_stores/">Auto and home supply stores</a></li>
+                                                                            <li><a href="/world/en/S-5122-drugs_proprietaries_and_sundries/">Drugs, proprietaries, and sundries</a></li>
+                                                                            <li><a href="/world/en/S-7241-barber_shops/">Barber shops</a></li>
+                                                                    </ul>
+                                                                    <a class="ourdata__button" href="/company-search/by-industry/en/">View all</a>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="navbar__megamenu--column col-12 col-md-6 ourdata__desktop">
+                                                        <div class="ourdata__ourdata-content">
+                                                            
+                                                            <img src="/Content/v2023/img/search_app1_small.jpg" />
+                                                        </div>
+                                                        <div class="ourdata__coverage-content ourdata__desktop" style="display:none;">
+                                                            <ul class="long-list-animated">
+                                                                    <li><a href="/usa/en/">USA</a></li>
+                                                                    <li><a href="/india/en/">India</a></li>
+                                                                    <li><a href="/brazil/en/">Brazil</a></li>
+                                                                    <li><a href="/france/en/">France</a></li>
+                                                                    <li><a href="/uk/en/">UK</a></li>
+                                                                    <li><a href="/australia/en/">Australia</a></li>
+                                                                    <li><a href="/italy/en/">Italy</a></li>
+                                                                    <li><a href="/japan/en/">Japan</a></li>
+                                                                    <li><a href="/germany/en/">Germany</a></li>
+                                                                    <li><a href="/poland/en/">Poland</a></li>
+                                                                    <li><a href="/spain/en/">Spain</a></li>
+                                                                    <li><a href="/canada/en/">Canada</a></li>
+                                                                    <li><a href="/netherlands/en/">Netherlands</a></li>
+                                                                    <li><a href="/southafrica/en/">South Africa</a></li>
+                                                                    <li><a href="/russia/en/">Russia</a></li>
+                                                                    <li><a href="/indonesia/en/">Indonesia</a></li>
+                                                                    <li><a href="/peru/en/">Peru</a></li>
+                                                                    <li><a href="/belgium/en/">Belgium</a></li>
+                                                                    <li><a href="/argentina/en/">Argentina</a></li>
+                                                                    <li><a href="/hongkong/en/">Hong Kong</a></li>
+                                                                    <li><a href="/norway/en/">Norway</a></li>
+                                                                    <li><a href="/vietnam/en/">Vietnam</a></li>
+                                                                    <li><a href="/sweden/en/">Sweden</a></li>
+                                                                    <li><a href="/mexico/en/">Mexico</a></li>
+                                                                    <li><a href="/turkey/en/">Turkey</a></li>
+                                                                    <li><a href="/switzerland/en/">Switzerland</a></li>
+                                                                    <li><a href="/thailand/en/">Thailand</a></li>
+                                                                    <li><a href="/saudiarabia/en/">Saudi Arabia</a></li>
+                                                                    <li><a href="/unitedarabemirates/en/">United Arab Emirates</a></li>
+                                                                    <li><a href="/malaysia/en/">Malaysia</a></li>
+                                                            </ul>
+                                                            <a class="ourdata__button" href="/company-search/by-country/en/">View all</a>
+                                                        </div>
+                                                        <div class="ourdata__sectors-content ourdata__desktop" style="display:none;">
+                                                            <ul class="long-list-animated">
+                                                                    <li><a href="/world/en/S-5199-nondurable_goods_nec/">Nondurable goods, nec</a></li>
+                                                                    <li><a href="/world/en/S-7389-business_services_nec/">Business services, nec</a></li>
+                                                                    <li><a href="/world/en/S-5999-miscellaneous_retail_stores_nec/">Miscellaneous retail stores, nec</a></li>
+                                                                    <li><a href="/world/en/S-5411-grocery_stores/">Grocery stores</a></li>
+                                                                    <li><a href="/world/en/S-8742-management_consulting_services/">Management consulting services</a></li>
+                                                                    <li><a href="/world/en/S-7291-tax_return_preparation_services/">Tax return preparation services</a></li>
+                                                                    <li><a href="/world/en/S-5812-eating_places/">Eating places</a></li>
+                                                                    <li><a href="/world/en/S-4121-taxicabs/">Taxicabs</a></li>
+                                                                    <li><a href="/world/en/S-6719-holding_companies_nec/">Holding companies, nec</a></li>
+                                                                    <li><a href="/world/en/S-1711-plumbing_heating_air_conditioning/">Plumbing, heating, air-conditioning</a></li>
+                                                                    <li><a href="/world/en/S-7379-computer_related_services_nec/">Computer related services, nec</a></li>
+                                                                    <li><a href="/world/en/S-8699-membership_organizations_nec/">Membership organizations, nec</a></li>
+                                                                    <li><a href="/world/en/S-8711-engineering_services/">Engineering services</a></li>
+                                                                    <li><a href="/world/en/S-4213-trucking_except_local/">Trucking, except local</a></li>
+                                                                    <li><a href="/world/en/S-7011-hotels_and_motels/">Hotels and motels</a></li>
+                                                                    <li><a href="/world/en/S-1731-electrical_work/">Electrical work</a></li>
+                                                                    <li><a href="/world/en/S-5651-family_clothing_stores/">Family clothing stores</a></li>
+                                                                    <li><a href="/world/en/S-7538-general_automotive_repair_shops/">General automotive repair shops</a></li>
+                                                                    <li><a href="/world/en/S-8721-accounting_auditing_and_bookkeeping/">Accounting, auditing, and bookkeeping</a></li>
+                                                                    <li><a href="/world/en/S-8299-schools_and_educational_services_nec/">Schools and educational services, nec</a></li>
+                                                                    <li><a href="/world/en/S-8011-offices_and_clinics_of_medical_doctors/">Offices and clinics of medical doctors</a></li>
+                                                                    <li><a href="/world/en/S-8999-services_nec/">Services, nec</a></li>
+                                                                    <li><a href="/world/en/S-0116-soybeans/">Soybeans</a></li>
+                                                                    <li><a href="/world/en/S-7699-repair_services_nec/">Repair services, nec</a></li>
+                                                                    <li><a href="/world/en/S-5963-direct_selling_establishments/">Direct selling establishments</a></li>
+                                                                    <li><a href="/world/en/S-8641-civic_and_social_associations/">Civic and social associations</a></li>
+                                                                    <li><a href="/world/en/S-4731-freight_transportation_arrangement/">Freight transportation arrangement</a></li>
+                                                                    <li><a href="/world/en/S-5531-auto_and_home_supply_stores/">Auto and home supply stores</a></li>
+                                                                    <li><a href="/world/en/S-5122-drugs_proprietaries_and_sundries/">Drugs, proprietaries, and sundries</a></li>
+                                                                    <li><a href="/world/en/S-7241-barber_shops/">Barber shops</a></li>
+                                                            </ul>
+                                                            <a class="ourdata__button" href="/company-search/by-industry/en/">View all</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown ourdata">
+                                        <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            OUR DATA
+                                        </a>
+                                        <div class="navbar__megamenu dropdown-menu">
+                                            <div clas="container-fluid">
+                                                <div class="navbar__megamenu--row row">
+                                                    <div class="navbar__megamenu--column col-12 col-md-12">
+                                                        <div class="navbar__megamenu--header">OUR DATA</div>
+                                                        <p class="ourdata__ourdata-text">Explore the important information about the business data available in our app.</p>
+                                                    </div>
+                                                    <div class="navbar__megamenu--column col-12 col-md-6">
+                                                        
+                                                        <ul>
+                                                            
+                                                            <li>
+                                                                <a href="/country-coverage/world/en/" class="ourdata__coverage">Country coverage <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                <div class="ourdata__coverage-content ourdata__mobile" style="display:none;">
+                                                                    <ul class="long-list-animated">
+                                                                            <li><a href="/country-coverage/usa/en/">USA</a></li>
+                                                                            <li><a href="/country-coverage/india/en/">India</a></li>
+                                                                            <li><a href="/country-coverage/brazil/en/">Brazil</a></li>
+                                                                            <li><a href="/country-coverage/france/en/">France</a></li>
+                                                                            <li><a href="/country-coverage/uk/en/">UK</a></li>
+                                                                            <li><a href="/country-coverage/australia/en/">Australia</a></li>
+                                                                            <li><a href="/country-coverage/italy/en/">Italy</a></li>
+                                                                            <li><a href="/country-coverage/japan/en/">Japan</a></li>
+                                                                            <li><a href="/country-coverage/germany/en/">Germany</a></li>
+                                                                            <li><a href="/country-coverage/poland/en/">Poland</a></li>
+                                                                            <li><a href="/country-coverage/spain/en/">Spain</a></li>
+                                                                            <li><a href="/country-coverage/canada/en/">Canada</a></li>
+                                                                            <li><a href="/country-coverage/netherlands/en/">Netherlands</a></li>
+                                                                            <li><a href="/country-coverage/southafrica/en/">South Africa</a></li>
+                                                                            <li><a href="/country-coverage/russia/en/">Russia</a></li>
+                                                                            <li><a href="/country-coverage/indonesia/en/">Indonesia</a></li>
+                                                                            <li><a href="/country-coverage/peru/en/">Peru</a></li>
+                                                                            <li><a href="/country-coverage/belgium/en/">Belgium</a></li>
+                                                                            <li><a href="/country-coverage/argentina/en/">Argentina</a></li>
+                                                                            <li><a href="/country-coverage/hongkong/en/">Hong Kong</a></li>
+                                                                            <li><a href="/country-coverage/norway/en/">Norway</a></li>
+                                                                            <li><a href="/country-coverage/vietnam/en/">Vietnam</a></li>
+                                                                            <li><a href="/country-coverage/sweden/en/">Sweden</a></li>
+                                                                            <li><a href="/country-coverage/mexico/en/">Mexico</a></li>
+                                                                            <li><a href="/country-coverage/turkey/en/">Turkey</a></li>
+                                                                            <li><a href="/country-coverage/switzerland/en/">Switzerland</a></li>
+                                                                            <li><a href="/country-coverage/thailand/en/">Thailand</a></li>
+                                                                            <li><a href="/country-coverage/saudiarabia/en/">Saudi Arabia</a></li>
+                                                                            <li><a href="/country-coverage/unitedarabemirates/en/">United Arab Emirates</a></li>
+                                                                            <li><a href="/country-coverage/malaysia/en/">Malaysia</a></li>
+                                                                    </ul>
+                                                                    <a class="ourdata__button" href="/country-coverage/world/en/">View all</a>
+                                                                </div>
+                                                            </li>
+                                                            <li>
+                                                                <a href="/industry-coverage/world/en/" class="ourdata__sectors">Industry Coverage <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                <div class="ourdata__sectors-content ourdata__mobile" style="display:none;">
+                                                                    <ul class="long-list-animated">
+                                                                            <li><a href="/industry-coverage/world/en/S-5199-nondurable_goods_nec/">Nondurable goods, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7389-business_services_nec/">Business services, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5999-miscellaneous_retail_stores_nec/">Miscellaneous retail stores, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5411-grocery_stores/">Grocery stores</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8742-management_consulting_services/">Management consulting services</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7291-tax_return_preparation_services/">Tax return preparation services</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5812-eating_places/">Eating places</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-4121-taxicabs/">Taxicabs</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-6719-holding_companies_nec/">Holding companies, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-1711-plumbing_heating_air_conditioning/">Plumbing, heating, air-conditioning</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7379-computer_related_services_nec/">Computer related services, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8699-membership_organizations_nec/">Membership organizations, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8711-engineering_services/">Engineering services</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-4213-trucking_except_local/">Trucking, except local</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7011-hotels_and_motels/">Hotels and motels</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-1731-electrical_work/">Electrical work</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5651-family_clothing_stores/">Family clothing stores</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7538-general_automotive_repair_shops/">General automotive repair shops</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8721-accounting_auditing_and_bookkeeping/">Accounting, auditing, and bookkeeping</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8299-schools_and_educational_services_nec/">Schools and educational services, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8011-offices_and_clinics_of_medical_doctors/">Offices and clinics of medical doctors</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8999-services_nec/">Services, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-0116-soybeans/">Soybeans</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7699-repair_services_nec/">Repair services, nec</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5963-direct_selling_establishments/">Direct selling establishments</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-8641-civic_and_social_associations/">Civic and social associations</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-4731-freight_transportation_arrangement/">Freight transportation arrangement</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5531-auto_and_home_supply_stores/">Auto and home supply stores</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-5122-drugs_proprietaries_and_sundries/">Drugs, proprietaries, and sundries</a></li>
+                                                                            <li><a href="/industry-coverage/world/en/S-7241-barber_shops/">Barber shops</a></li>
+                                                                    </ul>
+                                                                    <a class="ourdata__button" href="/industry-coverage/world/en/">View all</a>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="navbar__megamenu--column col-12 col-md-6 ourdata__desktop">
+                                                        <div class="ourdata__ourdata-content">
+                                                            <img src="/Content/v2023/img/our-data-menu.jpg" />
+                                                        </div>
+                                                        <div class="ourdata__coverage-content ourdata__desktop" style="display:none;">
+                                                            <ul class="long-list-animated">
+                                                                    <li><a href="/country-coverage/usa/en/">USA</a></li>
+                                                                    <li><a href="/country-coverage/india/en/">India</a></li>
+                                                                    <li><a href="/country-coverage/brazil/en/">Brazil</a></li>
+                                                                    <li><a href="/country-coverage/france/en/">France</a></li>
+                                                                    <li><a href="/country-coverage/uk/en/">UK</a></li>
+                                                                    <li><a href="/country-coverage/australia/en/">Australia</a></li>
+                                                                    <li><a href="/country-coverage/italy/en/">Italy</a></li>
+                                                                    <li><a href="/country-coverage/japan/en/">Japan</a></li>
+                                                                    <li><a href="/country-coverage/germany/en/">Germany</a></li>
+                                                                    <li><a href="/country-coverage/poland/en/">Poland</a></li>
+                                                                    <li><a href="/country-coverage/spain/en/">Spain</a></li>
+                                                                    <li><a href="/country-coverage/canada/en/">Canada</a></li>
+                                                                    <li><a href="/country-coverage/netherlands/en/">Netherlands</a></li>
+                                                                    <li><a href="/country-coverage/southafrica/en/">South Africa</a></li>
+                                                                    <li><a href="/country-coverage/russia/en/">Russia</a></li>
+                                                                    <li><a href="/country-coverage/indonesia/en/">Indonesia</a></li>
+                                                                    <li><a href="/country-coverage/peru/en/">Peru</a></li>
+                                                                    <li><a href="/country-coverage/belgium/en/">Belgium</a></li>
+                                                                    <li><a href="/country-coverage/argentina/en/">Argentina</a></li>
+                                                                    <li><a href="/country-coverage/hongkong/en/">Hong Kong</a></li>
+                                                                    <li><a href="/country-coverage/norway/en/">Norway</a></li>
+                                                                    <li><a href="/country-coverage/vietnam/en/">Vietnam</a></li>
+                                                                    <li><a href="/country-coverage/sweden/en/">Sweden</a></li>
+                                                                    <li><a href="/country-coverage/mexico/en/">Mexico</a></li>
+                                                                    <li><a href="/country-coverage/turkey/en/">Turkey</a></li>
+                                                                    <li><a href="/country-coverage/switzerland/en/">Switzerland</a></li>
+                                                                    <li><a href="/country-coverage/thailand/en/">Thailand</a></li>
+                                                                    <li><a href="/country-coverage/saudiarabia/en/">Saudi Arabia</a></li>
+                                                                    <li><a href="/country-coverage/unitedarabemirates/en/">United Arab Emirates</a></li>
+                                                                    <li><a href="/country-coverage/malaysia/en/">Malaysia</a></li>
+                                                            </ul>
+                                                            <a class="ourdata__button" href="/country-coverage/world/en/">View all</a>
+                                                        </div>
+                                                        <div class="ourdata__sectors-content ourdata__desktop" style="display:none;">
+                                                            <ul class="long-list-animated">
+                                                                    <li><a href="/industry-coverage/world/en/S-5199-nondurable_goods_nec/">Nondurable goods, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7389-business_services_nec/">Business services, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5999-miscellaneous_retail_stores_nec/">Miscellaneous retail stores, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5411-grocery_stores/">Grocery stores</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8742-management_consulting_services/">Management consulting services</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7291-tax_return_preparation_services/">Tax return preparation services</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5812-eating_places/">Eating places</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-4121-taxicabs/">Taxicabs</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-6719-holding_companies_nec/">Holding companies, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-1711-plumbing_heating_air_conditioning/">Plumbing, heating, air-conditioning</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7379-computer_related_services_nec/">Computer related services, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8699-membership_organizations_nec/">Membership organizations, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8711-engineering_services/">Engineering services</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-4213-trucking_except_local/">Trucking, except local</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7011-hotels_and_motels/">Hotels and motels</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-1731-electrical_work/">Electrical work</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5651-family_clothing_stores/">Family clothing stores</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7538-general_automotive_repair_shops/">General automotive repair shops</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8721-accounting_auditing_and_bookkeeping/">Accounting, auditing, and bookkeeping</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8299-schools_and_educational_services_nec/">Schools and educational services, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8011-offices_and_clinics_of_medical_doctors/">Offices and clinics of medical doctors</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8999-services_nec/">Services, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-0116-soybeans/">Soybeans</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7699-repair_services_nec/">Repair services, nec</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5963-direct_selling_establishments/">Direct selling establishments</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-8641-civic_and_social_associations/">Civic and social associations</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-4731-freight_transportation_arrangement/">Freight transportation arrangement</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5531-auto_and_home_supply_stores/">Auto and home supply stores</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-5122-drugs_proprietaries_and_sundries/">Drugs, proprietaries, and sundries</a></li>
+                                                                    <li><a href="/industry-coverage/world/en/S-7241-barber_shops/">Barber shops</a></li>
+                                                            </ul>
+                                                            <a class="ourdata__button" href="/industry-coverage/world/en/">View all</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/Pricing">Pricing</a>
+                                    </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/Contact">Contact us</a>
+                                </li>
+
+                                                                    <li class="nav-item dropdown language__dropdown">
+                                        <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            EN
+                                        </a>
+                                        <div class="navbar__megamenu dropdown-menu">
+                                            <div clas="container-fluid">
+                                                <div class="navbar__megamenu--row row">
+                                                    <div class="navbar__megamenu--column col-12 col-md-6">
+                                                        <ul>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=de" class="ourdata__coverage directlink">DE <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=en" class="ourdata__coverage directlink">EN <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=es" class="ourdata__coverage directlink">ES <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=fr" class="ourdata__coverage directlink">FR <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=it" class="ourdata__coverage directlink">IT <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=nl" class="ourdata__coverage directlink">NL <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                                <li>
+                                                                    <a href="/Abuse?languageCode=pt" class="ourdata__coverage directlink">PT <img src="/Content/v2023/img/Search-criteria-arrow.svg" /></a>
+                                                                </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                            </ul>
+                            <div class="navbar__mobile-info">
+                                    <button class="navbar__button--login" href="/Account/Login">Login</button>
+                                                            </div>
+                                    <button class="navbar__button--tryit" href="/Account/Register">Try it for free</button>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="page-header__row-two row">
+                <div class="page-header__button d-flex col col-12 col-xl-12">
+                            <button class="page-header__button--one" href="/Account/Register">Try it for free</button>
+                        <button class="page-header__button--two icon" href="/Account/Login">Login</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main>
+        
+
+
+
+
+
+
+<div class="breadcrumbcol container-fluid">
+    <div class="breadcrumbcol__container container">
+        <div class="breadcrumbcol__row row">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumbcol__breadcrumb breadcrumb">
+                    <li class="breadcrumbcol__item breadcrumb-item"><a>Home</a></li>
+                    <li class="breadcrumbcol__item breadcrumb-item active" aria-current="page">Abuse Page</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+</div>
+<div class="abuse-info">
+    <div class="abuse-info__container container">
+        <div class="abuse-info__row-one row">
+            <div class="abuse-info__head col-12">
+                <h1 class="abuse-info__headerone">Ooops...</h1>
+                <p class="abuse-info__headertwo">Looks like our computer has identified that the way you use our website does not respect our general terms and conditions.</p>
+            </div>
+        </div>
+        <div class="abuse-info__row row">
+            <div class="abuse-info__col col-6">
+                <h3 class="abuse-info__header-small">
+                    Read our term and conditions
+                </h3>
+                <div class="abuse-info__iframe-box">
+                    <div class="abuse-info__iframe-content">
+                        <h4>STANDARD TERMS AND CONDITIONS</h4>
+                        <h5>1. Offers and orders</h5>
+
+                        <p>All offers, sales and/or supplies of products and/or services by INFOBEL S.A. are governed by the present standard terms and conditions to the exclusion of those of the customer. Any order implies the customer’s acceptance of the present standard terms and conditions and the waiver of its own terms and conditions. Any variation must be notified in writing and requires INFOBEL S.A.’s explicit written consent. Orders will be definitive once they have been approved by INFOBEL S.A.’s management. INFOBEL S.A. is released from all obligations in the event of force majeure. Any offers, sales and/or supplies of products and/or services originating from a third party natural or legal person and obtainable via INFOBEL S.A.’s online products and services are not governed by the present standard terms and conditions. INFOBEL S.A. is not in any way party to agreements concluded with third parties relating to the offers, sales and/or supplies of products and/or services originating from third party natural or legal persons and obtainable via its website.</p>
+
+                        <h5>2. Conclusion of the contract</h5>
+
+                        <p>All sales or supplies of INFOBEL S.A.’s products and/or services are deemed to be concluded in BRUSSELS, BELGIUM.</p>
+
+                        <h5>3. Prices</h5>
+
+                        <p>All prices referred to in INFOBEL S.A.’s offers are in Euros and exclude VAT. The cost of packaging, shipping, taxes or other associated costs are borne by the customer. These prices have been set on the basis of actual costs at the date of the order. If there are increases in the cost of materials and/or wages and/or other elements of the price, INFOBEL S:A is entitled to amend its sale prices.</p>
+
+                        <h5>4. Delivery, supply, acceptance and receipt</h5>
+
+                        <p>Delivery, supply, acceptance, and receipt of the products and/or services are deemed to have taken in INFOBEL S.A.’s warehouses before dispatch. The products are transported at the customer’s expense except where the delivery is made by INFOBEL S.A.’s vehicles. Products are always transported at the customer’s risk. The customer may not refuse part deliveries. The lack of part of the delivery of the products and/or services does not entitle the customer to reject all the delivery.</p>
+
+                        <h5>5. Lead times</h5>
+
+                        <p>Lead times are stated for information and will be observed as far as possible. For INFOBEL S.A, delay in the fulfilment of an order cannot lead to cancellation of the orders concerned nor confer the right on the customer to obtain supplies from elsewhere at INFOBEL S.A.’s expense or lead to the imposition of penalties or interest. Lead times run from the date of receipt of the advance payment specified in the order.</p>
+
+                        <h5>6. Complaints</h5>
+
+                        <p>To be admissible, any complaint relating to INFOBEL S.A.’s invoices, products or services must be submitted in writing within eight days following the date of receipt or delivery.</p>
+
+                        <h5>7. Payment terms</h5>
+
+                        <p>Unless otherwise agreed, invoices are payable to the registered office of INFOBEL S.A. in BRUSSELS either before delivery or in full in cash. In any event, in the event of default, interest of 12% per annum will be charged by right without prior notice of default. Furthermore, any invoice still outstanding shall be right and without prior notice of default be increased by a fixed penalty of 15% subject to a minimum of 100 Euros.</p>
+
+                        <h5>8. Reservation of title</h5>
+
+                        <p>INFOBEL S.A. reserves title in the goods sold until actual payment in full of the principal price and incidentals. In the event of resale, INFOBEL S.A. also reserves the option to claim the price of the goods held by the downstream buyer. Reservation of title is carried forward to the resale price. As soon as goods are delivered, risks of any nature including instances of force majeure and safeguarding of the goods are transferred to the buyer. Default on a single amount due may lead to the goods being reclaimed. In addition, the customer shall permit the goods supplied to be recovered at any time regardless of where they are located and grants the seller the right to enter the premises occupied by the buyer.</p>
+
+                        <h5>9. Jurisdiction and applicable law</h5>
+
+                        <p>The courts and tribunals of BRUSSELS have sole jurisdiction in the event of a dispute. However, INFOBEL S.A reserves the right to take action against all customers in any other relevant jurisdictions. Belgian law is applicable to the relationships between the parties.</p>
+
+                        <h5>10. Cancellation</h5>
+
+                        <p>Cancellation of an order is only possible with INFOBEL S.A.’s consent. In the event of cancellation, fixed-rate compensation shall be due from the buyer at a rate of 50% of the order price (including VAT) subject to INFOBEL S.A.’s right to claim greater compensation if a greater loss can be demonstrated.</p>
+
+                        <h5>11. Commercial/other intellectual property</h5>
+
+                        <p>INFOBEL S.A and/or its suppliers are the sole owner of all the core and application software. This software shall be used exclusively under licence by the customer for its own purposes and only internally. The customer is therefore strictly forbidden to transfer this software in any manner whatsoever to third parties, whether this be in return for payment or free of charge or to make copies of it expect in so far as this proves necessary for security reasons. In the event of breach of the above mentioned obligations, INFOBEL S.A reserves the right to rescind the contract without prior notice and to cease to provide all supplementary assistance, without prejudice to its entitlement to compensation and interest or to recover compensation and interest demanded by INFOBEL S.A .’s suppliers or the owners of the commercial or other intellectual property rights.</p>
+
+                        <h5>12. Personal data</h5>
+
+                        <p>
+                            The customer authorizes INFOBEL S.A to use the invoicing data concerning him/it to offer products and services that might meet his/its needs. If the customer is a natural person, he is entitled to request without charge to inspect his data at any time and to refuse to permit their processing unless this processing is necessary to the fulfilment of the contract or arises from a legal obligation. The customer is entitled to delete incorrect, incomplete or irrelevant data free of charge. To this end, he may submit his request:
+                            1. By fax sent to number +32 2 379 29 88 or by webform to the address0 <a href="https://dpo.infobel.com" target="_blank">https://dpo.infobel.com</a>. It is essential for the request to be accompanied by a copy of an identity document and, for requests originating from legal persons, by evidence of the person’s authority to represent the legal person submitting them.
+                            2. By ordinary post (see address below) accompanied by a copy of an identity document and, for requests originating from legal persons, by evidence of the person’s authority to represent the legal person submitting them.
+                            DPO – INFOBEL S.A.
+                            Avenue Louise 231,
+                            1050 BRUSSELS (Belgium)
+                            The data shall be retained until they are removed or updated.
+                            If the customer is a natural person, he is entitled to submit a complaint relating to his data to the Data Protection Authority (DPA) or to any other supervisory authority with jurisdiction under Regulation (EU) 2016/679 concerning the protection of natural persons with regard to processing of their personal data and the free circulation of data.
+                        </p>
+
+                        <h5>13. Liability</h5>
+
+                        <p>In the event of a complaint within the period specified in Article 6, INFOBEL S.A’s liability is limited to the repair of the product and/or service or, if such repair proves impossible, to his replacement by a similar product and/or to reimbursement of the purchase price. INFOBEL S.A shall not in any event be liable for the indirect consequences resulting from the lack of availability of a product and/or service as a result of the defects shown by this product and/or service. In addition, within the context of the sale of products or services including personal data, the customer undertakes to observe the provisions of Regulation (EU) 2016/679 concerning the protection of natural persons with regard to the processing of their personal data and the free circulation of data.. INFOBEL S.A cannot be held liable for the use of these data and the customer accepts full liability and the consequences of this use in the event of any claim or complaint.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="abuse-info__col abuse-info__right-form col-6">
+                <h3 class="abuse-info__header-small">
+                    Accept the conditions
+                </h3>
+                <div class="abuse-info__text-form">
+                    <p><strong>To be able to use the directory services of Infobel</strong> you must first accept the conditions of use by clicking "I am not a robot".</p>
+                    <p>Before you do that, <strong class="abuse-info__strong">have a look at the solutions we offer</strong>, you might find a solution that will save you time and effort!</p>
+                </div>
+                <div class="abuse-info__form">
+                    <form id="abuse-validation-form" novalidate="novalidate">
+                        
+                        <div id="google_capcha_abuse" class="captcha-container abuse g-recaptcha"></div>
+                        <div class="abuse-info__form-info">By clicking "I'm not a robot", I confirm the acceptation of the terms and conditions of use. <img src="/Content/v2023/img/form-info.svg" />
+                        <br />You will be automatically redirected once the captcha is validated.</div>
+                        
+                    </form>
+                    <div class="abuse-info__after-form"><a href="https://www.infobelpro.com/">Discover our products</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="terms-policy abuse-terms container-fluid">
+    <div class="terms-policy__container container">
+        <div class="terms-policy__row-one row">
+            <div class="terms-policy__head col-12">
+                <h1 class="terms-policy__headerone">Terms & conditions</h1>
+                <p class="terms-policy__headertwo">STANDARD TERMS AND CONDITIONS</p>
+            </div>
+            <div class="terms-policy__content col col-12">
+                <div class="terms-policy__info">
+                    <h3 class="terms-policy__header">
+                        1. Offers and orders
+                    </h3>
+                    <p class="terms-policy__text">
+                        All offers, sales and/or supplies of products and/or services by INFOBEL S.A. are governed by the present standard terms and conditions to the exclusion of those of the customer. Any order implies the customer’s acceptance of the present standard terms and conditions and the waiver of its own terms and conditions. Any variation must be notified in writing and requires INFOBEL S.A.’s explicit written consent. Orders will be definitive once they have been approved by INFOBEL S.A.’s management. INFOBEL S.A. is released from all obligations in the event of force majeure. Any offers, sales and/or supplies of products and/or services originating from a third party natural or legal person and obtainable via INFOBEL S.A.’s online products and services are not governed by the present standard terms and conditions. INFOBEL S.A. is not in any way party to agreements concluded with third parties relating to the offers, sales and/or supplies of products and/or services originating from third party natural or legal persons and obtainable via its website.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        2. Conclusion of the contract
+                    </h3>
+                    <p class="terms-policy__text">
+                        All sales or supplies of INFOBEL S.A.’s products and/or services are deemed to be concluded in BRUSSELS, BELGIUM.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        3. Prices
+                    </h3>
+                    <p class="terms-policy__text">
+                        All prices referred to in INFOBEL S.A.’s offers are in Euros and exclude VAT. The cost of packaging, shipping, taxes or other associated costs are borne by the customer. These prices have been set on the basis of actual costs at the date of the order. If there are increases in the cost of materials and/or wages and/or other elements of the price, INFOBEL S:A is entitled to amend its sale prices.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        4. Delivery, supply, acceptance and receipt
+                    </h3>
+                    <p class="terms-policy__text">
+                        Delivery, supply, acceptance, and receipt of the products and/or services are deemed to have taken in INFOBEL S.A.’s warehouses before dispatch. The products are transported at the customer’s expense except where the delivery is made by INFOBEL S.A.’s vehicles. Products are always transported at the customer’s risk. The customer may not refuse part deliveries. The lack of part of the delivery of the products and/or services does not entitle the customer to reject all the delivery.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        5. Lead times
+                    </h3>
+                    <p class="terms-policy__text">
+                        Lead times are stated for information and will be observed as far as possible. For INFOBEL S.A, delay in the fulfilment of an order cannot lead to cancellation of the orders concerned nor confer the right on the customer to obtain supplies from elsewhere at INFOBEL S.A.’s expense or lead to the imposition of penalties or interest. Lead times run from the date of receipt of the advance payment specified in the order.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        6. Complaints
+                    </h3>
+                    <p class="terms-policy__text">
+                        To be admissible, any complaint relating to INFOBEL S.A.’s invoices, products or services must be submitted in writing within eight days following the date of receipt or delivery.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        7. Payment terms
+                    </h3>
+                    <p class="terms-policy__text">
+                        Unless otherwise agreed, invoices are payable to the registered office of INFOBEL S.A. in BRUSSELS either before delivery or in full in cash. In any event, in the event of default, interest of 12% per annum will be charged by right without prior notice of default. Furthermore, any invoice still outstanding shall be right and without prior notice of default be increased by a fixed penalty of 15% subject to a minimum of 100 Euros.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        8. Reservation of title
+                    </h3>
+                    <p class="terms-policy__text">
+                        INFOBEL S.A. reserves title in the goods sold until actual payment in full of the principal price and incidentals. In the event of resale, INFOBEL S.A. also reserves the option to claim the price of the goods held by the downstream buyer. Reservation of title is carried forward to the resale price. As soon as goods are delivered, risks of any nature including instances of force majeure and safeguarding of the goods are transferred to the buyer. Default on a single amount due may lead to the goods being reclaimed. In addition, the customer shall permit the goods supplied to be recovered at any time regardless of where they are located and grants the seller the right to enter the premises occupied by the buyer.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        9. Jurisdiction and applicable law
+                    </h3>
+                    <p class="terms-policy__text">
+                        The courts and tribunals of BRUSSELS have sole jurisdiction in the event of a dispute. However, INFOBEL S.A reserves the right to take action against all customers in any other relevant jurisdictions. Belgian law is applicable to the relationships between the parties.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        10. Cancellation
+                    </h3>
+                    <p class="terms-policy__text">
+                        Cancellation of an order is only possible with INFOBEL S.A.’s consent. In the event of cancellation, fixed-rate compensation shall be due from the buyer at a rate of 50% of the order price (including VAT) subject to INFOBEL S.A.’s right to claim greater compensation if a greater loss can be demonstrated.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        11. Commercial/other intellectual property
+                    </h3>
+                    <p class="terms-policy__text">
+                        INFOBEL S.A and/or its suppliers are the sole owner of all the core and application software. This software shall be used exclusively under licence by the customer for its own purposes and only internally. The customer is therefore strictly forbidden to transfer this software in any manner whatsoever to third parties, whether this be in return for payment or free of charge or to make copies of it expect in so far as this proves necessary for security reasons. In the event of breach of the above mentioned obligations, INFOBEL S.A reserves the right to rescind the contract without prior notice and to cease to provide all supplementary assistance, without prejudice to its entitlement to compensation and interest or to recover compensation and interest demanded by INFOBEL S.A .’s suppliers or the owners of the commercial or other intellectual property rights.
+                    </p>
+                    <h3 class="terms-policy__header">
+                        12. Personal data
+                    </h3>
+                    <p class="terms-policy__text">
+                        The customer authorizes INFOBEL S.A to use the invoicing data concerning him/it to offer products and services that might meet his/its needs. If the customer is a natural person, he is entitled to request without charge to inspect his data at any time and to refuse to permit their processing unless this processing is necessary to the fulfilment of the contract or arises from a legal obligation. The customer is entitled to delete incorrect, incomplete or irrelevant data free of charge. <br><span class="underline-text">To this end, he may submit his request:</span><br><br> 1. By fax sent to number +32 2 379 29 88 or by webform to the address <a href="https://dpo.infobel.com/" class="link-color">https://dpo.infobel.com/</a>. It is essential for the request to be accompanied by a copy of an identity document and, for requests originating from legal persons, by evidence of the person’s authority to represent the legal person submitting them.<br><br> 2. By ordinary post (see address below) accompanied by a copy of an identity document and, for requests originating from legal persons, by evidence of the person’s authority to represent the legal person submitting them. DPO – INFOBEL S.A. Avenue Louise 231, 1050 BRUSSELS (Belgium) The data shall be retained until they are removed or updated. If the customer is a natural person, he is entitled to submit a complaint relating to his data to the Data Protection Authority (DPA) or to any other supervisory authority with jurisdiction under Regulation (EU) 2016/679 concerning the protection of natural persons with regard to processing of their personal data and the free circulation of data.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <a id="feebackBtn" data-bs-toggle="modal" data-bs-target="#feedbackModal" title="Dear user - your feedback matters!"><img src="/Content/v2023/img/reactions.svg" /></a>
+
+
+    <footer class="footer container-fluid">
+        <div class="footer__container container">
+            <div class="footer__row footer__row-first row">
+                <div class="footer__applications col col-12 col-lg-4 col-xl-4">
+                    <p class="footer__applications--title">All our applications</p>
+                    <div class="footer__applications--row row">
+                        <div class="footer__applications--box col col-6 col-xl-6">
+                            <a href=https://get.infobelpro.com/>
+                                <div class="footer__applications--content footer__applications--boxget ">
+                                    <img src="/Content/v2023/img/get_icon.svg" />
+                                    <div class="footer__applications--right">
+                                        <img src="/Content/v2023/img/get_app_logo-1.svg" />
+                                        <p class="footer__applications--text footer__applications--get">
+                                            buy and extract data
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="footer__applications--box col col-6 col-xl-6">
+                            <a >
+                                <div class="footer__applications--content footer__applications--boxsearch currentApp">
+                                    <img src="/Content/v2023/img/search_icon.svg" />
+                                    <div class="footer__applications--right">
+                                        <img src="/Content/v2023/img/search_app_logo-1.svg" />
+                                        <p class="footer__applications--text footer__applications--search">
+                                            access and find data
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="footer__applications--box col col-6 col-xl-6">
+                            <a href=https://improve.infobelpro.com/>
+                                <div class="footer__applications--content footer__applications--boximprove ">
+                                    <img src="/Content/v2023/img/improve_icon.svg" />
+                                    <div class="footer__applications--right">
+                                        <img src="/Content/v2023/img/improve_app_logo.svg" />
+                                        <p class="footer__applications--text footer__applications--improve">
+                                            enrich your data
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="footer__applications--box col col-6 col-xl-6">
+                            <a href="https://www.infobelpro.com/en/promote-products">
+                                <div class="footer__applications--content footer__applications--boxpromote">
+                                    <img src="/Content/v2023/img/promote_icon.svg" />
+                                    <div class="footer__applications--right">
+                                        <img src="/Content/v2023/img/promote_app_logo.svg" />
+                                        <p class="footer__applications--text footer__applications--promote">
+                                            list your business
+                                        </p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__menu col col-12 col-xl-4 col-lg-4">
+                    <div class="footer__menu--boxlogo">
+                        <img class="footer__menu--logo" src="/Content/v2023/img/search_app_logo.svg" />
+                    </div>
+                    <div class="footer__menu--row row">
+                        <div class="footer__menu--box col col-3 col-xl-3">
+                            <p class="footer__menu--title">
+                                APP GUIDE
+                            </p>
+                            <ul class="footer__menu--list">
+                                <li><a href="/#overview">Overview</a></li>
+                                <li><a href="/#features">Features</a></li>
+                                <li><a href="/#functionality">Functionality</a></li>
+                                <li><a href="/#stepbystep">Step-by-Step</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer__menu--box col col-3 col-xl-3">
+                            <p class="footer__menu--title" style="text-transform: uppercase;">
+                                OUR DATA
+                            </p>
+                            <ul class="footer__menu--list">
+                                <li><a href="https://www.infobelpro.com/en/">About</a></li>
+                                <li><a href="/country-coverage/world/en/">Country coverage</a></li>
+                                <li><a href="/industry-coverage/world/en/">Industry Coverage</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer__menu--box col col-6 col-xl-6">
+                            <p class="footer__menu--title">
+                                OTHERS
+                            </p>
+                            <ul class="footer__menu--list footer__menu--list50">
+                                    <li><a href="/Pricing">Pricing</a></li>
+                                    <li><a href="/Contact">Contact us</a></li>
+                                    <li><a href="/Contact">APP Support</a></li>
+                                </ul>
+                            <ul class="footer__menu--list footer__menu--list50">
+                                    <li><a>FAQ</a></li>
+                                    <li><a href="/Account/Register">Try it for free</a></li>
+                                    <li><a href="/Account/Login">Login</a></li>
+                                </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__solutions col col-2 col-xl-2 col-lg-2">
+                    <div class="footer__solutions--boxlogo">
+                        <img class="footer__solutions--logo" src="/Content/v2023/img/infobelpro_logo.svg" />
+                    </div>
+                    <div class="footer__solutions--box col col-12 col-xl-12">
+                        <p class="footer__solutions--title" style="text-transform: uppercase;">
+                            All solutions
+                        </p>
+                        <ul class="footer__solutions--list">
+                            <li><a href="https://www.infobelpro.com/en/">Business data</a></li>
+                                <li><a href="https://www.infobelpro.com/en/all-our-solutions">B2B solutions</a></li>
+                            <li><a href="https://www.infobelpro.com/en/data-apis">APIs and integrations</a></li>
+                                <li><a href="https://www.infobelpro.com/en/#applications">Applications</a></li>
+                                <li><a href="https://www.infobelpro.com/en/partners-solutions">Partner with us</a></li>
+                            </ul>
+                    </div>
+                </div>
+                <div class="footer__social col col-2 col-xl-2 col-lg-2">
+                    <div class="footer__social--box col col-12 col-xl-12">
+                        <p class="footer__social--title" style="text-transform: uppercase;">
+                            Follow us
+                        </p>
+                        <div class="footer__social--icons">
+                            <a rel="me" href="https://www.facebook.com/Infobel/" class="footer__social--link"><img src="/Content/v2023/img/Facebook1.svg" /></a>
+                            <a rel="me" href="https://be.linkedin.com/company/infobelpro" class="footer__social--link"><img src="/Content/v2023/img/Linkedin1.svg" /></a>
+                            <a rel="me" href="https://www.instagram.com/infobelcorporate/" class="footer__social--link"><img src="/Content/v2023/img/Instagram1.svg" /></a>
+                            <a rel="me" href="https://x.com/Infobel" class="footer__social--link"><img src="/Content/v2023/img/twitter_x.svg" style="width:26px;" /></a>
+                            <a rel="me" href="https://www.youtube.com/@infobelpro1401" class="footer__social--link"><img src="/Content/v2023/img/Youtube1.svg" /></a>
+                            <a href="https://goo.gl/maps/RgqWVvKPHwBrrv5F8" class="footer__social--link"><img src="/Content/v2023/img/Google-Map1.svg" /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__row row">
+                <div class="col footer__bottom-bar">
+                    <p class="footer__copyright">&#169; 1995-2026 Infobel corporate - All rights reserved <span class="footer__none">&bull;</span> <span class="footer__fullone"><a href="/TermsAndConditions" class="footer__terms">Terms &amp; conditions</a> &bull; <a href="/PrivacyPolicy" class="footer__terms">Privacy policy</a></span><span class="footer__span"></span> <span class="footer__full"><strong>Infobel s.a.</strong> 231 Avenue Louise 1050 Bruxelles - Belgique</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+
+    <div class="modal-payment modal fade" id="feedbackModal" tabindex="-1" aria-labelledby="feedbackLabel" aria-hidden="true">
+        <div class="modal-payment__dialog modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-payment__content modal-content">
+                <div class="modal-payment__body modal-body form">
+                    <h5 class="modal-payment__title modal-title" id="feedbackLabel">Dear user - your feedback matters!</h5>
+                    <button type="button" class="modal-payment__close btn-close setWelcomeCookie" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                    <div class="feeback-smiley-box">
+                        <a class="feeback-smiley-btn" value="1"><img src="/Content/v2023/img/reaction_happy.svg" /></a>
+                        <a class="feeback-smiley-btn" value="2"><img src="/Content/v2023/img/reaction_neutral.svg" /></a>
+                        <a class="feeback-smiley-btn" value="3"><img src="/Content/v2023/img/reaction_sad.svg" /></a>
+                    </div>
+
+                    <div class="modal-form">
+                        <div class="row" style="text-align:center;">
+                            <div class="col col-12 col-xl-12">
+                                Please tell us about your experience with the Search application.<br>Your feedback will help us improve it!
+                            </div>
+                        </div>
+                        <br />
+                        <div class="row">
+                            <div class="form-box__box col col-12 col-xl-12">
+                                <textarea name="Message" class="form-box__input form-box__textarea form-control" id="feedbackMessage" placeholder="" required></textarea>
+                                <label class="form-box__label form-label">*Your feedback...</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="badges__whitebox--button-box" style="padding: 0px;">
+                        <a class="btn badges__whitebox--button-color disabled" id="sendFeedback">Send</a>
+                    </div>
+                </div>
+                <div class="modal-payment__body modal-body thanks" style="display: none;">
+                    <h5 class="modal-payment__title modal-title" style=" line-height: 30px;" id="feedbackLabel">Dear user,<br><br><span class="feedback-message-content">Thank you for your feedback!<br>Your message has been sent to our team.<br><br>At any moment, feel free to reach out to us again,</span><br><br>Search.app Team</h5>
+                    <button type="button" class="modal-payment__close btn-close setWelcomeCookie" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/numeral.js/2.0.6/numeral.min.js"></script>
+    <!-- Cookie Consent -->
+    <script src="//choices.consentframework.com/js/pa/21931/c/YoRz2/cmp?lang=en" async></script>
+
+    <script>
+
+        var GlobalVars = {
+            ModuleName: 'SEARCH',
+            VatValue: '21',
+            LoggedEmail: '',
+            StripePublishableKey: 'pk_live_OjCCPQBM0N2Xhf3oUKNUmoyU',
+            CurrentCulture: 'en-US',
+            CurrentLanguage: 'EN',
+            Languages: '[{"ISOCode":"de","NumberGroupSeparator":".","NumberDecimalSeparator":","},{"ISOCode":"en","NumberGroupSeparator":",","NumberDecimalSeparator":"."},{"ISOCode":"es","NumberGroupSeparator":".","NumberDecimalSeparator":","},{"ISOCode":"fr","NumberGroupSeparator":" ","NumberDecimalSeparator":","},{"ISOCode":"it","NumberGroupSeparator":".","NumberDecimalSeparator":","},{"ISOCode":"nl","NumberGroupSeparator":".","NumberDecimalSeparator":","},{"ISOCode":"pt","NumberGroupSeparator":".","NumberDecimalSeparator":","}]',
+            MaxClickablePage: '50',
+            BasicSearchRecordLimit: '10',
+            PreventForward: false,
+            IsMobile: false
+        };
+
+        if (navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPad/i) || navigator.userAgent.match(/Android/i) || navigator.userAgent.match(/Mobile/i)) {
+            GlobalVars.IsMobile = true;
+        }
+        
+
+    </script>
+
+    
+    <script>
+        var PageUrls = {
+            CheckCaptcha: '/Landing/CheckCaptcha',
+            LogAbuseValid: '/Landing/LogAbuseValid',
+            ReturnUrl: '/',
+        };
+
+        var PageVars = {
+            ReCaptchaPublicKey: '6LesO7AaAAAAAH2bGi4VgExeMmhmNseB1XnDy5MT'
+        };
+
+        var Resources = {
+        };
+    </script>
+    <script src="https://www.google.com/recaptcha/api.js?onload=onloadCallback&amp;render=explicit&amp;hl=en" defer></script>
+
+    <script src="/Scripts/jquery.validate.min.js"></script>
+    <script type='text/javascript' src='/Scripts/custom/abuse.js?v=20260317095148'></script>
+
+
+    <script type="text/javascript">
+
+        $(document).on('change', '.selectpicker', function (e) {
+            var language = $(this).val();
+            //if (!$(this).hasClass('selected')) {
+            $.ajax({
+                url: '/Landing/SetLanguage?language=' + language,
+                success: function () {
+                    //var regex = /.+\/[a-z]{2}(\?.+)?/;
+                    var pathName = window.location.pathname;
+                    var removeEndingSlash = false;
+                    if (!pathName.endsWith('/')) {
+                        pathName += '/';
+                        removeEndingSlash = true;
+                    }
+                    var newUrl = pathName.replace('/' + GlobalVars.CurrentLanguage.toLowerCase() + '/', '/' + language.toLowerCase() + '/');
+                    if (removeEndingSlash) {
+                        newUrl = newUrl.substring(0, newUrl.length - 1);
+                    }
+
+                    if (newUrl != window.location.pathname) window.history.replaceState($(document).find("title").text(), $(document).find("title").text(), newUrl + window.location.search);
+
+                    location.reload();
+                }
+            });
+            //}
+        });
+
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "100%";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+
+        $(document).ready(function () {
+
+            //if ($('#welcomeModal').modal != undefined) {
+            //    $('#welcomeModal').modal('show');
+            //}
+
+            //$("#welcomeModal").on("hidden.bs.modal", function () {
+            //    // put your default event here
+            //});
+
+            //$('.setWelcomeCookie').on('click', function (e) {
+            //    e.preventDefault();
+            //    e.stopPropagation();
+            //    var href = $(this).attr('href');
+            //    $.ajax({
+            //        url: '/Landing/SetWelcomeCookie',
+            //        success: function () {
+            //            $('#welcomeModal').modal('hide');
+            //            if (href && href != '#') window.location = href;
+            //            //else location.reload();
+            //        }
+            //    });
+            //});
+
+
+            $("#feedbackModal").on("hidden.bs.modal", function () {
+                $('.feeback-smiley-btn.selected').removeClass('selected');
+                $('.feeback-smiley-btn.unselected').removeClass('unselected');
+                $('#feedbackMessage').val('');
+
+                $("#feedbackModal .modal-body.form").show();
+                $("#feedbackModal .modal-body.thanks").hide();
+            });
+
+            $('.feeback-smiley-btn').on('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                $('.feeback-smiley-btn.selected').removeClass('selected');
+                $(this).addClass('selected').removeClass('unselected');
+                $('.feeback-smiley-btn').not('.selected').addClass('unselected');
+
+                checkFeedbackForm();
+            });
+
+            var checkFeedbackForm = function () {
+                var happiness = $('.feeback-smiley-btn.selected').attr('value');
+                var message = $('#feedbackMessage').val();
+
+                if (happiness && message) $('#sendFeedback').removeClass('disabled');
+                else $('#sendFeedback').addClass('disabled');
+            }
+
+            $('#feedbackMessage').on('change focusout keyup', function (e) {
+                checkFeedbackForm();
+            });
+
+            $('#sendFeedback').on('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+
+                $('#sendFeedback').addClass('disabled');
+
+                var happiness = $('.feeback-smiley-btn.selected').attr('value');
+                var message = $('#feedbackMessage').val();
+
+                $.ajax({
+                    url: '/Contact/Feedback',
+                    type: 'POST',
+                    data: { happiness: happiness, message: message, url: window.location.href },
+                    success: function () {
+                        $("#feedbackModal .modal-body.form").hide();
+                        $("#feedbackModal .modal-body.thanks").show();
+                    }
+                });
+            });
+
+            function toggleDropdown(e) {
+                const _d = $(e.target).closest('.dropdown'),
+                    _m = $('.dropdown-menu', _d)
+                setTimeout(
+                    function () {
+                        const shouldOpen = e.type !== 'click' && _d.is(':hover')
+                        _m.toggleClass('show', shouldOpen)
+                        _d.toggleClass('show', shouldOpen)
+                        $('[data-toggle="dropdown"]', _d).attr('aria-expanded', shouldOpen)
+                    },
+                    e.type === 'mouseleave' ? 50 : 0
+                )
+            }
+            $('body')
+                .on('mouseenter mouseleave', '.dropdown', toggleDropdown)
+                .on('click', '.dropdown-menu a', toggleDropdown)
+        });
+
+        $('button').on('click', function (e) {
+            var href = $(this).attr('href');
+            if (href) {
+                if (e.ctrlKey) window.open(href, '_blank');
+                else window.location.href = href;
+            }
+        });
+        $('.clickable').on('click', function (e) {
+            var href = $(this).attr('href');
+            if (href) {
+                if (e.ctrlKey) window.open(href, '_blank');
+                else window.location.href = href;
+            }
+        });
+        $(document).on('click', '.clickable', function (e) {
+            var href = $(this).attr('href');
+            if (href) {
+                if (e.ctrlKey) window.open(href, '_blank');
+                else window.location.href = href;
+            }
+        });
+
+
+        function resetDisplay() {
+            //$('.ourdata__ourdata-text, .ourdata__ourdata-content').show();
+            $('.ourdata__ourdata-content').show();
+            //$('.ourdata__about-text, .ourdata__coverage-text, .ourdata__sectors-text, .ourdata__coverage-content, .ourdata__sectors-content').hide();
+            $('.ourdata__coverage-content, .ourdata__sectors-content').hide();
+            $('.ourdata__about, .ourdata__coverage, .ourdata__sectors').removeClass('hover-effect-ourdata');
+        }
+
+        $('.nav-item.dropdown').on('mouseenter', function () {
+            if (!$(this).hasClass('ourdata__about') && !$(this).hasClass('ourdata__coverage') && !$(this).hasClass('ourdata__sectors')) {
+                resetDisplay();
+            }
+        });
+
+        function showOutDataContent(e) {
+            if (!GlobalVars.IsMobile && $(this).hasClass('hover-effect-ourdata')) return;
+
+            e.stopPropagation();
+            e.preventDefault();
+
+            if (GlobalVars.IsMobile && $(this).hasClass('directlink')) {
+                var href = $(this).attr('href');
+                if (href) {
+                    window.location = href;
+                    return;
+                }
+            }
+
+            var alreadyOpen = $(this).hasClass('hover-effect-ourdata');
+
+            resetDisplay();
+
+            if (!GlobalVars.IsMobile || !alreadyOpen) {
+                $(this).addClass('hover-effect-ourdata');
+
+                if ($(this).hasClass('ourdata__about')) {
+                    //$('.ourdata__ourdata-text, .ourdata__coverage-text, .ourdata__sectors-text, .ourdata__sectors-content, .ourdata__coverage-content').hide();
+                    //$('.ourdata__about-text, .ourdata__ourdata-content').show();
+                    $('.ourdata__sectors-content, .ourdata__coverage-content').hide();
+                    $('.ourdata__ourdata-content').show();
+                } else if ($(this).hasClass('ourdata__coverage')) {
+                    //$('.ourdata__ourdata-text, .ourdata__about-text, .ourdata__sectors-text, .ourdata__ourdata-content, .ourdata__sectors-content').hide();
+                    //$('.ourdata__coverage-text, .ourdata__coverage-content').show();
+                    $('.ourdata__ourdata-content, .ourdata__sectors-content').hide();
+                    $('.ourdata__coverage-content').show();
+                } else if ($(this).hasClass('ourdata__sectors')) {
+                    //$('.ourdata__ourdata-text, .ourdata__about-text, .ourdata__coverage-text, .ourdata__ourdata-content, .ourdata__coverage-content').hide();
+                    //$('.ourdata__sectors-text, .ourdata__sectors-content').show();
+                    $('.ourdata__ourdata-content, .ourdata__coverage-content').hide();
+                    $('.ourdata__sectors-content').show();
+                }
+            }
+        }
+        resetDisplay();
+
+        if (GlobalVars.IsMobile) {
+            $('.ourdata__about, .ourdata__coverage, .ourdata__sectors').on('click', showOutDataContent);
+        }
+        else {
+            $('.ourdata__about, .ourdata__coverage, .ourdata__sectors').on('mouseenter', showOutDataContent);
+        }
+
+
+        $('ul.long-list-animated li a').mouseover(function () {
+            //if (this.scrollWidth > this.parentNode.offsetWidth) {
+            if (this.offsetWidth > this.parentNode.offsetWidth) {
+                $(this).animate({ 'left': '-' + (this.offsetWidth - this.parentNode.offsetWidth) + 'px' }, (this.offsetWidth - this.parentNode.offsetWidth) * 50, function () { /*this.style.left = '0px';*/ });
+            }
+        }).mouseout(function () {
+            $(this).stop();
+            this.style.left = '0px';
+        });
+
+    </script>
+
+    <script type="text/javascript">
+        _linkedin_partner_id = "2387948";
+        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script>
+    <script type="text/javascript">
+        (function () {
+            var s = document.getElementsByTagName("script")[0];
+            var b = document.createElement("script");
+            b.type = "text/javascript"; b.async = true;
+            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+            s.parentNode.insertBefore(b, s);
+        })();
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2387948&fmt=gif" />
+    </noscript>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6de2d832ef4a11f',t:'MTc5NzkzMjU1OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6de2d832ef4a11f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

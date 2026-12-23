@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <title>Esta Kapital Fintek | Fintech P2P Lending Indonesia</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+        <meta name="description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat.">
+        <meta name="keywords" content="Fintek, Fintech, Investasi, Investor, UKM, UMKM, Pinjaman, Peer to Peer, Borrower, Lender">
+        <meta name="robots" content="all" />
+        <meta name="author" content="PT Esta Kapital Fintek">
+        <meta property="og:url" content="https://estakapital.co.id" />
+        <meta property="og:title" content="Investasi Terarah Pada UMKM Untuk Ekonomi Indonesia Yang Lebih Merata" />
+        <meta content="id_ID" property="og:locale">
+        <meta content="website" property="og:type">
+        <meta property="og:description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat" />
+        <meta content="https://estakapital.co.id/assets/img/logo-dark1.png" property="og:image" />
+        <meta property="og:site_name" content="Estakapital" />
+        <meta property="og:type" content="website" />
+        <!-- App Favicon -->
+        <link rel="shortcut icon" href="https://estakapital.co.id/assets/img/icon.png">
+        <!-- GLOBAL MANDATORY STYLES -->
+        <link href="https://estakapital.co.id/assets/vendor/simple-line-icons/simple-line-icons.min.css" rel="stylesheet" type="text/css"/>
+        <link href="https://estakapital.co.id/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+        <link href="https://estakapital.co.id/assets/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+        <!-- PAGE LEVEL PLUGIN STYLES -->
+        <link href="https://estakapital.co.id/assets/css/animate.css" rel="stylesheet">
+        <link href="https://estakapital.co.id/assets/css/style.css?v=" rel="stylesheet">
+        <link href="https://estakapital.co.id/assets/vendor/swiper/css/swiper.min.css" rel="stylesheet" type="text/css"/>
+
+        <!-- THEME STYLES -->
+        <link href="https://estakapital.co.id/assets/css/layout.min.css?v=" rel="stylesheet" type="text/css"/>
+        <link href="https://estakapital.co.id/assets/css/layout.css?v=" rel="stylesheet" type="text/css"/>
+        <link rel="stylesheet" href="https://estakapital.co.id/assets/css/colorbox.css" />
+        <link href="https://estakapital.co.id/assets/front2019/css/aos.css" rel="stylesheet">
+        
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"yKdGnSh3QkXn3OEWS3kvXrRkZOlRQ2mRqbUElWUB"};
+    </script>
+     <style type="text/css">
+      a[href^=tel] {
+    color: inherit;
+    text-decoration: none;
+}
+    .page-on-scroll .header .btn-header{
+    background-color:transparent; 
+    color: #f89b28; 
+    border: 1px solid #f89b28; 
+    border-radius: 2px;
+    }
+    .page-on-scroll .header .btn-header:hover{
+    background-color:#f89b28;
+    border: 1px solid #f89b28; 
+    color: #fff;
+    border-radius: 2px;
+    }
+    .btn-header{
+    background-color: #29262600;
+    color: #515769;
+    border: 1px solid #a9a6a3;
+    border-radius: 2px;
+    font-size: 15px;
+    }
+    .btn-header:hover{
+    background-color:#f89b28 !important;
+    border: 1px solid #ffffff; 
+    color: #fff;
+    border-radius: 2px;
+    }
+    /* .header{
+     background:#bfbebe;
+     background:-webkit-linear-gradient(top,#bfbebe 0%,#d8d7d7 75%);
+     background:-moz-linear-gradient(top,#bfbebe 0%,#d8d7d7 75%);
+     background:-o-linear-gradient(top,#bfbebe 0%,#d8d7d7 75%);
+     background:-ms-linear-gradient(top,#bfbebe 0%,#d8d7d7 75%); filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#bfbebe',endColorstr='#d8d7d7',GradientType=0);
+    } */
+    #slide-top{
+        opacity: 0;
+    }
+    #faq_floating_fab {
+    box-sizing: content-box;
+    padding: 5px 0px 0px 5px;
+    font-family: arial;
+    font-size: 12px;
+    transition: 1s;
+    position: fixed;
+    bottom: 40px;
+    right: 10px;
+    z-index: 2147483647;
+    }
+    #faq_floating_fab #icon {
+    background: url(assets/img/icon/faq.png) no-repeat center;
+    }
+    #faq_floating_fab .faq-icon {
+    -webkit-border-radius: 47px;
+    /* border-radius: 47px; */
+    /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+    -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+    /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+    text-decoration: none;
+    height: 60px;
+    width: 60px;
+    font-weight: bold;
+    /* color: #ffffff; */
+    display: block;
+    padding: 10px;
+    }
+    #whatsapp-cs {
+    box-sizing: content-box;
+    padding: 5px 0px 0px 5px;
+    font-family: arial;
+    font-size: 12px;
+    transition: 1s;
+    position: fixed;
+    /* bottom: 55px;
+    right: 5px; */
+    bottom: 35px;
+    /* bottom: 92px; */
+    right: 10px;
+    z-index: 2147483647;
+    }
+    #whatsapp-cs #icon-wa {
+    background: url(assets/img/icon/whatsapp-cs.png) no-repeat center;
+    }
+    #whatsapp-cs .wacs-icon {
+    -webkit-border-radius: 47px;
+    /* border-radius: 47px; */
+    /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+    -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+    /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+    text-decoration: none;
+    height: 60px;
+    width: 60px;
+    font-weight: bold;
+    /* color: #ffffff; */
+    display: block;
+    padding: 10px;
+    }
+    ul>li>ul{
+	display: none;
+    }
+    ul>li:hover>ul{
+	display: block;
+    }
+
+    /* fab */
+.triggerButton { display: none; }
+
+.triggerButton + label {
+    background: url(assets/img/icon/customer-service.png) no-repeat center;
+  cursor: pointer;
+  position: relative;
+      right: 5px;
+    height: 50px;
+    width: 50px;
+  border-radius: 50%;
+  z-index: 2147483648;
+}
+
+.triggerButton:checked + label:before { transform: rotatez(-45deg); }
+
+.triggerButton:checked + label:after { transform: rotatez(-45deg); }
+
+.one, .two, .three {
+  cursor: pointer;
+  position: absolute;
+  right: 1em;
+  bottom: 1em;
+  padding: 1em;
+  width: 50px;
+    height: 50px;
+  border-radius: 50%;
+  opacity: 0;
+  z-index: 1;
+  transform: rotateZ(90deg);
+  font-size: 1em;
+  color: #fff;
+  transition-property: all;
+  transition-duration: .35s;
+  transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.triggerButton:checked ~ .one, .triggerButton:checked ~ .two, .triggerButton:checked ~ .three { opacity: 1; }
+
+.triggerButton:checked ~ .one {
+  background: url(assets/img/icon/whatsapp-cs.png) no-repeat center;
+  transform: translateX(-5em);
+  transition-delay: .2s;
+}
+
+.triggerButton:checked ~ .two {
+  background: url(assets/img/icon/call-cs.png) no-repeat center;
+  transform: translateX(-3.5em) translateY(-4.2em);
+  transition-delay: .1s;
+  background-size: 44px;
+}
+
+.triggerButton:checked ~ .three {
+  background: url(assets/img/icon/phone.png) no-repeat center;
+  transform: translateX(0.5em) translateY(-6.2em);
+}
+
+.triggerButton:checked ~.one:hover, .triggerButton:checked ~ .two:hover, .triggerButton:checked ~ .three:hover { opacity: .9; }
+
+@media (min-width: 481px) and (max-width: 767px) {
+  .imageafpi {
+      padding-top: 5%;
+  }
+  .panel-title {
+      font-size: 14px !important;
+  }
+  .panel-topic_item-title h4 {
+      font-size: 18px !important;
+  }
+  .panel-topic_item-thumb img {
+      width: 25px !important;
+  }
+  
+}
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 479px
+*/
+
+@media (min-width: 320px) and (max-width: 480px) {
+  
+    .imageafpi {
+      padding-top: 5%;
+  }
+  .panel-title {
+      font-size: 14px !important;
+  }
+  .panel-topic_item-title h4 {
+      font-size: 18px !important;
+  }
+  .panel-topic_item-thumb img {
+      width: 25px !important;
+  }
+  
+}
+.header .logo-img-active {
+    display: inline-block;
+}
+.navbar-brand {
+    height: auto;
+    padding: unset !important;
+}
+.header .logo-img {
+    width: 120px !important;
+}
+ .transparents:hover .btn-warning {
+    color:  #ff9607;
+}
+    </style>
+    <link rel="stylesheet" href="https://estakapital.co.id/assets/css3/font-awesome.min.css">
+<link rel="stylesheet" href="https://estakapital.co.id/assets/css3/style.css">
+<link rel="stylesheet" href="https://estakapital.co.id/assets/css/circle-style.css">
+<link rel="stylesheet" href="https://estakapital.co.id/assets/css/faq.css?v=1">
+<link rel="stylesheet" href="https://estakapital.co.id/assets/js/ninja-slider/slippry.css">
+<script src="https://estakapital.co.id/assets/js/modernizr.custom.79639.js"></script>
+<style type="text/css">
+		@media (max-width:375px){
+			.core .img{width:150px;}
+			.core .panah{display:none;}
+			.core .text{width:200px;}
+			.fotok{
+				width:200px !important; 
+				height:230px !important;
+				padding-left: 15px;
+				padding-right: 10px !important;
+			}
+			.tulisan{
+				padding-right:15px;
+				padding-left: 15px;
+			}
+		}
+
+		@media (max-width:414px){
+			.core .img{width:150px;}
+			.core .text1{width:140px; margin-right:60px;}
+			.core .panah{display:none;}
+			.core .text{width:200px;}
+			.fotok{
+				width:200px !important; 
+				height:230px !important;
+				padding-left: 15px;
+				padding-right: 10px !important;
+			}
+			.tulisan{
+				padding-right:15px;
+				padding-left: 15px;
+			}
+		}
+		@media (max-width:320px){
+			.core .img{width:150px;}
+			.core .panah{display:none;}
+			.core .text{width:200px;}
+			.fotok{
+				width:200px !important; 
+				height:230px !important;
+				padding-left: 15px;
+				padding-right: 10px !important;
+			}
+			.tulisan{
+				padding-right:15px;
+				padding-left: 15px;
+			}
+		}
+		</style>
+		<style>
+		.separetorc{
+			border-bottom: 2px solid #848688;
+			overflow: hidden;
+			padding:3px 0px;
+			width: 100%;
+			margin: 0 auto;
+			margin-bottom: 20px;	
+		}
+		</style>
+		<style>
+		.separetora{
+			border-bottom: 3px solid #f89b28;
+			overflow: hidden;
+			padding:3px 0px;
+			width: 5%;
+			margin: 0 auto;
+			margin-bottom: 20px;	
+        }
+        p {
+            text-align: justify;
+        }
+		</style>
+   
+</head>
+<body id="body" data-spy="scroll" data-target=".header" style="background-color:#f1f1f1;">
+<div id="whatsapp-cs">
+  <input id="triggerButton" class="triggerButton" type="checkbox" />
+  <label for="triggerButton"></label>
+  <div class="one" onclick="window.open('https://api.whatsapp.com/send?phone=6282213366783', '_blank')"></div>
+  <div class="two" onclick="window.open('tel:+6282123560303', '_blank')"></div>
+  
+</div>
+<header class="header navbar-fixed-top">
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation">
+        <div class="container fluid">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="menu-container js_nav-item">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".nav-collapse">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="toggle-icon"></span>
+                </button>
+
+                <!-- Logo -->
+                <div class="navbar-brand">
+                    <a  href="https://estakapital.co.id">
+                       <img width="10%" class="logo-img logo-img-active" src="https://estakapital.co.id/assets/front2019/images/logo-dark1.png" alt="Esta Kapital Fintek">
+                    </a>
+                    <img width="10%" class="logo-img logo-img-active" src="https://estakapital.co.id/assets/front2019/images/portrait/terdaftar-dan-diawasi-ojk.png" alt="Esta Kapital Fintek">
+              </div>
+                <!-- End Logo -->
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse nav-collapse">
+                <div class="menu-container">
+                    <ul class="nav navbar-nav navbar-nav-right">
+                        
+                        <li class="mode-on-mobile">
+                            <a style="display: inline-block; padding-right: unset !important;" href="https://estakapital.co.id/registrasi-lender"><button class="btn btn-md btn-warning" style="background-color: #ff9607; border: 1px solid #ff9607;" ><font> &nbsp Daftar &nbsp </font></button></a>
+                            <a style="display: inline-block; padding-left: unset !important;" href="https://estakapital.co.id/login"><button class="btn transparents btn-md btn-warning" style="background-color: transparent; color: #000;border: 1px solid #ff9607; "><font> &nbsp Masuk &nbsp </font></button></a>
+                        </li>
+                        <li>
+                        <a href="#" class="dropdown-toggle nav-item-child nav-item-hover" ><font style="color:#515769;">Pendanaan</font></a>
+                        <ul class="dropdown-menu dropdown-menu-trans">
+                            <li class="dropdown-submenu"><a href="https://estakapital.co.id/individu"><font style="color:#515769;">Individu</font></a></li>
+                            <li class="dropdown-submenu"><a href="https://estakapital.co.id/institusi"><font style="color:#515769;">Institusi</font></a></li>
+                            <li class="dropdown-submenu"><a href="https://estakapital.co.id/kemitraan"><font style="color:#515769;">Kemitraan</font></a></li>
+                        </ul>
+                        </li>
+                        
+                        <li><a class="nav-item-child nav-item-hover" href="https://estakapital.co.id/tentang-kami"><font style="color:#515769;">Profile</font></a></li>
+                        <li><a class="nav-item-child nav-item-hover" href="https://estakapital.co.id/hubungi-kami"><font style="color:#515769;">Hubungi Kami</font></a></li>
+                        
+                        <li class="mode-off-mobile"><a class="nav-item-child nav-item-main" href="https://estakapital.co.id/registrasi-lender"><button class="btn btn-md btn-warning" style="background-color: #ff9607; border: 1px solid #ff9607;" ><font> &nbsp Daftar &nbsp </font></button></a></li>
+                        <li class="mode-off-mobile"><a class="nav-item-child nav-item-main" href="https://estakapital.co.id/login"><button class="btn transparents btn-md btn-warning" style="background-color: transparent; color: #000;border: 1px solid #ff9607; "><font> &nbsp Masuk &nbsp </font></button></a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- End Navbar Collapse -->
+        </div>
+    </nav>
+    <!-- Navbar -->
+</header>
+
+        <!--========== END HEADER ==========-->
+ 
+            <!--========== SLIDER ==========-->
+        
+		
+        <!--========== END SLIDER ==========-->
+
+		<div id="products" class="faq_column">
+			<div class="m_navigation_select hidden-md hidden-lg">
+				<select onchange="this.options[this.selectedIndex].value &amp;&amp; (window.location = this.options[this.selectedIndex].value);">
+					<option value="https://estakapital.co.id/faq">UMUM</option>
+					<option value="https://estakapital.co.id/faq-pendaftaran" >PENDAFTARAN</option>
+					<option value="https://estakapital.co.id/faq-pemberian-pinjaman">PEMBERIAN PINJAMAN</option>
+					<option value="https://estakapital.co.id/faq-angsuran">ANGSURAN</option>
+					<option value="https://estakapital.co.id/faq-regulasi">REGULASI</option>
+					<option value="https://estakapital.co.id/faq-administrasi">ADMINISTRASI</option>
+					<option value="https://estakapital.co.id/faq-bantuan">BANTUAN</option>
+					<option value="https://estakapital.co.id/faq-pengaduan" selected>PENGADUAN</option>
+				</select>
+				<i class="fa fa-caret-down" aria-hidden="true"></i>
+			</div>
+            <div class="section archive p-t-30">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-3">
+								<div class="archive_sidebar">
+									<ul class="archive_sidebar-nav hidden-xs hidden-sm">
+										<li class="sub-nav"> 
+											<a href="https://estakapital.co.id/faq"> UMUM </a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-pendaftaran"> PENDAFTARAN </a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-pemberian-pinjaman">PEMBERIAN PINJAMAN</a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-angsuran">	ANGSURAN </a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-regulasi">	REGULASI </a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-administrasi">	ADMINISTRASI</a>
+										</li>
+										<li class="sub-nav ">
+											<a href="https://estakapital.co.id/faq-bantuan">	BANTUAN	 </a>
+										</li>
+										<li class="sub-nav cat-current">
+											<a href="https://estakapital.co.id/faq-pengaduan">PENGADUAN </a>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<div class="col-md-9">
+								<div class="archive_content">
+									<article>
+										<header class="post-single_content-header entry-header page-title">
+											<div class="panel-topic_item archive">
+												<div class="panel-topic_item-thumb">
+													<img src="assets/img/icon/faq-icon/pengaduan.png">												</div>
+												<div class="panel-topic_item-title">
+													<h4>PENGADUAN</h4>
+													<p>Seputar Esta Kapital</p>
+												</div>
+											</div>
+										</header>
+										<div class="clear"></div>
+										<div class="archive_content-full">
+											<div class="entry-content">
+												<div class="panel-group" id="accordion">
+													<div class="panel panel-default">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a class="accordion-toggle collapsed" data-toggle="collapse" data-parent="#accordion" href="#list_0" aria-expanded="false">
+                                                                    MEDIA PENGADUAN
+                                                                </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="list_0" class="panel-collapse collapse" aria-expanded="false">
+                                                            <div class="panel-body">
+                                                                <p class="p1">Untuk menyampaikan segala macam bentuk aduan dan/atau pertanyaan yang Anda miliki terkait layanan Esta Kapital, Anda dapat memanfaatkan 6 saluran resmi yang dikelola oleh Tim Esta Kapital:</p>
+                                                                <p class="p1">
+                                                                    <ul>
+                                                                        <li>Formulir pada laman “Hubungi Kami”
+                                                                            <p>Formulir ini dapat Anda temukan pada laman <b>Hubungi Kami</b> di dalam website Esta Kapital. Dalam menggunakan layanan ini, sertakan juga identitas diri Anda berupa nama jelas, nomor telepon, dan alamat <i>e-mail</i> agar tim kami mudah untuk menghubungi Anda kembali.</p>
+                                                                        </li>
+                                                                        <li>Live Chat
+                                                                            <p>Layanan <i>live chat</i> dapat Anda temui pada laman utama website Esta Kapital. Melalui layanan <i>live chat</i>, Anda dapat berkomunikasi secara langsung dengan Tim CS Esta Kapital. Layanan ini tersedia selama jam kerja operasional Esta Kapital, hari <b>Senin – Jumat pukul 08.00 – 17.00 WIB</b> .</p>
+                                                                        </li>
+                                                                        <li>Telepon
+                                                                            <p>Anda dapat berkomunikasi secara langsung dengan Tim CS Esta kapital melalui layanan telepon di nomor <b>(021) 8063-4563</b> atau <b>0812-1198-0913</b> pada jam kerja operasional Esta Kapital, hari <b>Senin – Jumat pukul 08.00 – 17.00 WIB</b>.</p>
+                                                                        </li>
+                                                                        <li> Email
+                                                                            <p>Pengaduan, kritik, dan saran Anda dapat disampaikan melalui email <a href="mailto@support@estakapital.co.id" style="color: blue;">support@estakapital.co.id</a> dengan menyertakan identitas diri Anda secara lengkap, berupa nama jelas dan nomor telepon, serta pastikan Anda menceritakan kronologis kejadian secara lengkap dalam menggunakan layanan Esta Kapital.</p>
+                                                                        </li>
+                                                                        <li> WhatsApp
+                                                                            <p>Anda dapat menyampaikan pengaduan, kritik, dan saran secara langsung kepada Tim CS melalui pesan WhatsApp di nomor <b>0822-1336-6783</b> pada jam kerja operasional Esta Kapital, hari <b>Senin – Jumat pukul 08.00 – 17.00 WIB</b>.</p>
+                                                                        </li>
+                                                                        <li> Media Sosial
+                                                                            <p>Untuk mempermudah Anda dalam menyampaikan pengaduan, kritik, dan saran, Anda dapat menyampaikan melalui media sosial Esta Kapital, dengan akun:</p>
+                                                                            <p>
+                                                                                <ul>
+                                                                                    <li> Instagram	:	@estakapitalfintek</li>
+                                                                                    <li> Facebook	:	Esta Kapital Fintek</li>
+                                                                                    <li> Youtube	:	Esta Kapital</li>
+                                                                                    <li> LinkedIn	:	PT Esta Kapital Fintek</li>
+                                                                                </ul>
+                                                                            </p>
+                                                                        </li>
+                                                                    </ul>
+                                                                </p>
+                                                                <p class="p1">
+                                                                    Dalam hal menyampaikan pengaduan, keluhan, kritik, dan saran, <b>Anda tidak dibatasi atas isi materi yang akan Anda sampaikan</b>. Sehingga , kami akan sangat senang untuk menerima segala masukan yang Anda berikan.
+                                                                </p>
+                                                            </div>
+                                                        </div>
+													</div>
+													<div class="panel panel-default">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a class="accordion-toggle collapsed" data-toggle="collapse" data-parent="#accordion" href="#list_1" aria-expanded="false">
+                                                                    WAKTU PENYELESAIAN PENGADUAN
+                                                                </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="list_1" class="panel-collapse collapse" aria-expanded="false">
+                                                            <div class="panel-body">
+                                                                <p class="p1">Dalam menangani pengaduan Anda, kami akan berupaya menyelesaikannya sesuai jangka waktu yang telah kami tetapkan. Antara lain:</p>
+                                                                <p class="p1">
+                                                                    <ul>
+                                                                        <li> Pengaduan secara tertulis akan diselesaikan selambat-lambatnya 20 (dua puluh) hari kerja setelah tanggal pengaduan tertulis disampaikan. Dalam kondisi tertentu jangka waktu dapat diperpanjang paling lama 20 (dua puluh) hari kerja berikutnya dengan pemberitahuan kepada Anda.
+                                                                        </li>
+                                                                        <li> Pengaduan secara lisan yang diterima oleh Tim CS akan diselesaikan selambat-lambatnya 2 (dua) hari kerja setelah pengaduan diterima.
+                                                                        </li>
+                                                                    </ul>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+													</div>
+													<div class="panel panel-default">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title">
+                                                                <a class="accordion-toggle collapsed" data-toggle="collapse" data-parent="#accordion" href="#list_2" aria-expanded="false">
+                                                                    PENYELESAIAN PENGADUAN
+                                                                </a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="list_2" class="panel-collapse collapse" aria-expanded="false">
+                                                            <div class="panel-body">
+                                                                <p class="p1">Segala aduan yang Anda sampaikan akan diterima oleh Tim CS, selanjutnya akan diteruskan kepada Unit Terkait untuk dilakukan proses penyelesaian pengaduan. Tim CS akan menginformasikan kepada Anda apabila pengaduan Anda telah berhasil diselesaikan oleh Unit Terkait. Namun, apabila Anda masih merasa dirugikan setelah adanya penyelesaian dari Tim Esta Kapital, maka kami akan berusaha membawa pengaduan Anda kepada pihak lain sebagai mediator untuk membantu menyelesaikan permasalahan tersebut.</p>
+                                                            </div>
+                                                        </div>
+													</div>
+											    </div>
+										    </div><!-- .entry-content -->
+
+											
+									
+										</div>
+									</article>
+									
+								</div>
+								
+							</div>
+						</div>
+					</div>
+				</div>
+        </div>
+
+</section>
+
+<!--========== END PAGE LAYOUT ==========-->
+        <style>
+        .separetor7{
+            border-bottom: 2px solid #fff;
+            overflow: hidden;
+            padding:3px 0px;
+            width: 100%;
+            margin: 0 auto;
+            margin-bottom: 20px;    
+        }
+    </style>
+    <style>
+    .faico{margin:0; padding:0; list-style:none;}
+    .faico li{display:inline-block; margin:8px 5px 0 0; padding:0; line-height:normal;}
+    .faico li:last-child{margin-right:0;}
+    .faico a{display:inline-block; width:36px; height:36px; line-height:36px; font-size:18px; text-align:center;}
+
+    .faico a{color:#fff; background-color:transparent; border: 2px solid #fff; border-radius:50%;}
+    .faico a:hover{color:#FFFFFF;}
+
+    .faicon-facebook:hover{background-color:#3B5998; border-radius:50%;}
+    .faicon-twitter:hover{background-color:#efc31e; border-radius:50%;}
+    .faicon-youtube:hover{background-color:#ff0000; border-radius:50%;}
+    </style>
+
+<!--========== FOOTER ==========-->
+<footer class="footer" style="background-image:url(assets/img/background/end.png);">
+    <!-- Links -->
+    <div class="section-seperator">
+        <div class="content-md container" style="padding-bottom: 0px;">
+            <div class="row">
+                <div class="col-sm-12 sm-margin-b-30" style="margin-left:50px;">
+                    <div class="col-sm-4" style="margin-bottom:30px;">
+                        <p style="color:#fff;"> <b>PT Esta Kapital Fintek telah <br>terdaftar dan diawasi oleh :</b></p>
+                        <a href="https://www.ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/OJK-Certifies-Esta-Kapital-Fintek-as-Registered-IT-Based-Money-Lending-Services-Provider.aspx" target="_blank">
+                            <img src="assets/img/clients/ojk.png" width="180" style="margin-top:-10px;" />
+                            <p style="color: #fff;margin-bottom: 5px;line-height: 1;font-weight: bold;margin-left: 30px;">S-5961/NB.111/2017</p>
+                        </a>
+                        <ul class="faico clear" style="margin-left:25px;">
+                            <li><a class="faicon-facebook" href="https://www.facebook.com/estakapitalfintek/"><i class="fa fa-facebook fa-1x"></i></a></li>
+                            <li><a class="faicon-twitter" href="https://www.instagram.com/estakapitalfintek/"><i class="fa fa-instagram fa-1x"></i></a></li>
+                            <li>
+                                <a class="faicon-youtube" href="https://www.youtube.com/channel/UCHyCdsmXOU56X89Vz2_4NWQ"><img src="assets/img/icon/youtube-icon-footer.png" style="width: 25px;padding-bottom: 5px;"></a>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    <div class="col-sm-4" style="color: #fff !important;">
+                        <!-- List -->
+                        <h5 style="color: #fff !important;font-size: 18px;
+                        font-weight: 400;">HUBUNGI KAMI</h5>
+                        <div class="row" >
+                            <div class="col-md-1"  style="padding-right:0" ><i class="fa fa-map-marker"></i></div>
+                            <div class="col-md-11"  style="padding:0 1rem" >Wisma D'Esta Komplek Komersial Sektor II Blok AH No. 7A BSD City Tangerang Selatan 15318.</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-1"  style="padding-right:0" ><i class="fa fa-phone"></i></div>
+                            <div class="col-md-11"  style="padding:0 1rem" >021-80634563</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-1"  style="padding-right:0" ><i class="fa fa-phone"></i></div>
+                            <div class="col-md-11"  style="padding:0 1rem" >082123560303</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-1"  style="padding-right:0" ><i class="fa fa-whatsapp"></i></div>
+                            <div class="col-md-11"  style="padding:0 1rem" >082213366783</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-1"  style="padding-right:0" ><i class="fa fa-envelope"></i></div>
+                            <div class="col-md-11"  style="padding:0 1rem" >support@estakapital.co.id</div>
+                        </div>
+                        <!-- End List -->
+                    </div>
+                    <div class="col-sm-4 col-sm-6 col-lg-4 px-5 text-left" >
+                        <img src="https://estakapital.co.id/assets/front2019/images/mitra/afpi_Asosiasi_Fintech_Pendanaan_Bersama_Indonesia.png" alt="AFPI" width="225" class="img-fluid">
+                        <img src="https://estakapital.co.id/assets/front2019/images/mitra/SSL-Secure-Connection.png" alt="SSL Secure Connection" width="225" class="img-fluid">
+                    </div>
+                </div>
+                <div class="separetor7"></div>
+                <div class="col-sm-12 sm-margin-b-30">
+                    <div class="textwidget">
+                        <p style="text-align: left;color: #fff;">PERHATIAN:</p>
+                        <p style="color: #fff;">Biaya-biaya (flat p.a.): Bunga Bersih: 8-12%, Biaya Jasa Platform: 1%, Collection Fee : 10-14%, Admin Fee : 8-10%, Training Fee : 8-13%</p>
+                        <ol class="">
+                            <li style="color: #fff;">Layanan Pinjam-Meminjam melalui Teknologi Informasi (online) ini merupakan kesepakatan perdata dan keputusan antara
+                               Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko dan akibat hukum sepenuhnya ditanggung oleh
+                               masing-masing pihak.</li>
+                            <li style="color: #fff;">Risiko kredit atau gagal bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam-meminjam sepenuhnya
+                               ditanggung oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal
+                               bayar yang terjadi.</li>
+                            <li style="color: #fff;">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi pinjaman dan/atau Penerima pinjaman) mengakses,
+                               memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di
+                               dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun
+                               lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna,
+                               dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan
+                               sebelum memperoleh persetujuan yang dimaksud.</li>
+                            <li style="color: #fff;">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman mengenai pinjam-meminjam yang memadai disarankan
+                               untuk tidak menggunakan layanan ini.
+                            </li>
+                            <li style="color: #fff;">Penerima Pinjaman wajib mempertimbangkan tingkat suku bunga pinjaman berikut biaya-biaya lain sesuai dengan kemampuan
+                               dalam melunasi pinjaman.
+                            </li>
+                            <li style="color: #fff;">Setiap kecurangan yang terjadi atau dilakukan secara sengaja akan tercatat secara digital di dunia maya dan berpotensi
+                               dapat diketahui masyarakat luas, serta dapat menjadi alat bukti hukum yang sah menurut peraturan mengenai informasi
+                               dan transaksi elektronik dalam proses hukum.
+                            </li>
+                            <li style="color: #fff;">Pengguna layanan ini disarankan untuk terlebih dahulu membaca dan memahami seluruh informasi yang diberikan sebelum
+                               membuat keputusan untuk bergabung menjadi Pemberi atau Penerima Pinjaman.
+                            </li>
+                            <li style="color: #fff;">Pemerintah dalam hal ini Otoritas Jasa Keuangan (OJK), tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan
+                               oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna)
+                               terhadap ketentuan Perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi pinjaman
+                               dan/atau Penerima pinjaman.
+                            </li>
+                            <li style="color: #fff;">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau
+                               yang melibatkan Penyelenggara, Pemberi pinjaman dan/atau Penerima pinjaman wajib dilakukan melalui escrow account
+                               dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016
+                               tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap
+                               ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara
+                               wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran
+                               hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum
+                               Perdata.
+                            </li>
+                         </ol>
+                         <p style="color: #fff;">
+                            PT Esta Kapital Fintek merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia, sebagai penyelenggara layanan
+                            pinjam-meminjam uang berbasis teknologi informasi, atau Peer to Peer (P2P) Fintech Lending, telah terdaftar secara
+                            resmi di Otoritas Jasa Keuangan (OJK) dengan nomor registrasi S-5961/NB.111/2017 , pada 8 Desember 2017.
+                         </p>
+                         <p style="color: #fff;">
+                            Dengan demikian, pelaksanaan kegiatannya diawasi secara ketat berdasarkan Peraturan OJK Nomor 77/01-2016 mengenai Layanan
+                            Pinjam-Meminjam Uang Berbasis Teknologi Informasi.
+                         </p>
+                         <p style="color: #fff;">
+                            Pendanaan dan pinjaman yang ditempatkan di rekening Esta Kapital Fintek adalah tidak dan tidak akan dianggap sebagai simpanan
+                            yang diselenggarakan oleh Esta Kapital Fintek seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan
+                            di Indonesia. Esta Kapital Fintek tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang
+                            terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs estakapital.co.id.
+                         </p>
+                    </div>
+
+                </div>
+                <div class="separetor7" style="border-bottom: 0.1rem solid #fff;"></div>
+                <div class="col-sm-12" style="margin-top: -10px;">
+                    <p style="color:#fff;">&copy; 2019 PT. Esta Kapital Fintek. All Rights Reserved.</p>
+                </div>
+            </div>
+            <!--// end row -->
+        </div>
+    </div>
+    <!-- End Links -->
+</footer>
+        <!--========== END FOOTER ==========-->
+        <!--========== BACk TO TOP ==========-->
+        
+        <a href="javascript:void(0);" class="js-back-to-top back-to-top back-to-top-is-visible"><i style="font-size:16px;color:grey;" class="fa">&#xf106;</i></a>
+        <!-- JAVASCRIPTS(Load javascripts at bottom, this will reduce page load time) -->
+        <!-- CORE PLUGINS -->
+        <script src="https://estakapital.co.id/assets/vendor/jquery.min.js" type="text/javascript"></script>   
+        <script src="https://estakapital.co.id/assets/vendor/jquery-migrate.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/vendor/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+
+        <!-- PAGE LEVEL PLUGINS -->
+        <script src="https://estakapital.co.id/assets/vendor/jquery.easing.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/vendor/jquery.back-to-top.js" type="text/javascript"></script>
+        
+        <script src="https://estakapital.co.id/assets/vendor/jquery.wow.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/vendor/swiper/js/swiper.jquery.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/vendor/masonry/jquery.masonry.pkgd.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/vendor/masonry/imagesloaded.pkgd.min.js" type="text/javascript"></script>
+
+        <!-- PAGE LEVEL SCRIPTS -->
+        <script src="https://estakapital.co.id/assets/js/layout.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/js/components/wow.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/js/components/swiper.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/js/components/masonry.min.js" type="text/javascript"></script>
+        <script src="https://estakapital.co.id/assets/js/jquery.colorbox.js"></script>
+        <script src="https://estakapital.co.id/assets/front2019/js/aos.js" type="text/javascript"></script>
+        <script> 
+$(document).ready(function(){
+	var $active = $('#accordion .panel-collapse.in').prev().addClass('active');
+	$('#accordion').on('show.bs.collapse', function (e)
+	{
+		$('#accordion .panel-heading.on').removeClass('active');
+		$(e.target).prev().addClass('active');
+	});
+	$('#accordion').on('hide.bs.collapse', function (e)
+	{
+		$(e.target).prev().removeClass('active');
+	});
+    $(".iframe").colorbox({iframe:true, width:"80%", height:"80%"});
+});   
+</script>
+        
+<script src="https://estakapital.co.id/assets/js/ninja-slider/slippry.min.js" type="text/javascript"></script>
+</body>
+</html>

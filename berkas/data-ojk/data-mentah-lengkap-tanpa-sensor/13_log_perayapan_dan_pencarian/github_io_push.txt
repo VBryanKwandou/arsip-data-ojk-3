@@ -1,0 +1,5 @@
+﻿22:43:04  login GitHub: VBryanKwandou
+22:43:05  == situs 1: VBryanKwandou/arsip-data-ojk-1 (2334 berkas)
+22:43:09  repo dibuat: VBryanKwandou/arsip-data-ojk-1
+    Initialized empty Git repository in E:/github_io_skripsi/situs_1/.git/
+    error: No such remote: 'origin'
