@@ -1,4 +1,2 @@
-sumber 944 bagian 472
-80 G029__p2_alamat_perusahaan.txt cetak 0.55
-450 X032__p2_ojk_pembatalan_lpmubti.txt cetak 0.33
-SELESAI 1/2 261 asli 23 cetak 238 teks 261
+sumber 963 bagian 481
+SELESAI 1/2 269 asli 25 cetak 244 teks 269

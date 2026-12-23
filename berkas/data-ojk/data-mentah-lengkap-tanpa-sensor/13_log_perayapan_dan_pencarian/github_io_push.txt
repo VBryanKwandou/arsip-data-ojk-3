@@ -3,3 +3,47 @@
 22:43:09  repo dibuat: VBryanKwandou/arsip-data-ojk-1
     Initialized empty Git repository in E:/github_io_skripsi/situs_1/.git/
     error: No such remote: 'origin'
+12:42:55  login GitHub: VBryanKwandou
+12:43:01  == situs 1: VBryanKwandou/arsip-data-ojk-1 (2281 berkas)
+    To https://github.com/VBryanKwandou/arsip-data-ojk-1.git
+       281b8fc..08ed428  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:45:02  PUSH_SELESAI situs 1 potongan 1 (81 detik)
+    To https://github.com/VBryanKwandou/arsip-data-ojk-1.git
+       08ed428..fcce3fe  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:45:11  PUSH_SELESAI situs 1 akhir (2 detik)
+12:45:11  Pages sudah aktif: https://vbryankwandou.github.io/arsip-data-ojk-1/ status=errored
+12:45:11  == situs 2: VBryanKwandou/arsip-data-ojk-2 (2577 berkas)
+    To https://github.com/VBryanKwandou/arsip-data-ojk-2.git
+       0d1ef3e..7e973d4  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:45:22  PUSH_SELESAI situs 2 potongan 1 (6 detik)
+    Everything up-to-date
+    branch 'main' set up to track 'origin/main'.
+12:45:23  PUSH_SELESAI situs 2 akhir (1 detik)
+12:45:24  Pages sudah aktif: https://vbryankwandou.github.io/arsip-data-ojk-2/ status=building
+12:45:24  == situs 3: VBryanKwandou/arsip-data-ojk-3 (1165 berkas)
+    To https://github.com/VBryanKwandou/arsip-data-ojk-3.git
+       43eaea8..8b6ee07  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:46:40  PUSH_SELESAI situs 3 potongan 1 (43 detik)
+    Everything up-to-date
+    branch 'main' set up to track 'origin/main'.
+12:46:43  PUSH_SELESAI situs 3 akhir (2 detik)
+12:46:43  Pages sudah aktif: https://vbryankwandou.github.io/arsip-data-ojk-3/ status=building
+12:46:43  == situs 0: VBryanKwandou/VBryanKwandou.github.io (5271 berkas)
+    To https://github.com/VBryanKwandou/VBryanKwandou.github.io.git
+       fc5c12b..df6f7b8  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:46:57  PUSH_SELESAI situs 0 potongan 1 (8 detik)
+    To https://github.com/VBryanKwandou/VBryanKwandou.github.io.git
+       df6f7b8..a2afb8b  main -> main
+    branch 'main' set up to track 'origin/main'.
+12:47:16  PUSH_SELESAI situs 0 akhir (7 detik)
+12:47:17  Pages sudah aktif: https://vbryankwandou.github.io/ status=errored
+12:47:17  SITUS VBryanKwandou/arsip-data-ojk-1 -> https://vbryankwandou.github.io/arsip-data-ojk-1/
+12:47:17  SITUS VBryanKwandou/arsip-data-ojk-2 -> https://vbryankwandou.github.io/arsip-data-ojk-2/
+12:47:17  SITUS VBryanKwandou/arsip-data-ojk-3 -> https://vbryankwandou.github.io/arsip-data-ojk-3/
+12:47:17  SITUS VBryanKwandou/VBryanKwandou.github.io -> https://vbryankwandou.github.io/
+12:47:17  SELESAI_GITHUB_IO
