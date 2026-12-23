@@ -1,2 +1,3 @@
-sumber 963 bagian 481
-SELESAI 1/2 269 asli 25 cetak 244 teks 269
+sumber 992 bagian 496
+130 S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt asli
+SELESAI 1/2 284 asli 38 cetak 246 teks 284
