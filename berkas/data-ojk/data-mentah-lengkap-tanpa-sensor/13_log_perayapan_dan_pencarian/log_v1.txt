@@ -1,3 +1,3 @@
-sumber 1119 bagian 559
-450 S082__appstore_1350403324.txt cetak 0.29
-SELESAI 1/2 344 asli 43 cetak 301 teks 344
+sumber 1151 bagian 575
+90 G022__p2_wb_20190408_beranda.txt cetak 0.97
+SELESAI 1/2 359 asli 43 cetak 316 teks 359

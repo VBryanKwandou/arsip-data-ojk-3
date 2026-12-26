@@ -1,0 +1,28 @@
+== audit keluaran agen 00:45:50
+isian_P13b_1.json lolos 1 salah 0
+isian_P13b_10.json lolos 3 salah 0
+isian_P13b_11.json lolos 6 salah 0
+isian_P13b_3.json lolos 5 salah 0
+isian_P13b_6.json lolos 1 salah 0
+isian_P13b_7.json lolos 2 salah 0
+isian_P13b_9.json lolos 6 salah 0
+isian_P13c_linkedin.json lolos 20 salah 0
+isian_P13d_biaya.json lolos 10 salah 0
+isian_P13d_lk.json lolos 1 salah 0
+== bukti pdf 00:46:28
+SELESAI 0/2 347 asli 45 cetak 301 teks 347
+SELESAI 1/2 359 asli 43 cetak 316 teks 359
+== gabung, uji buta, paket 00:52:48
+== gabung 120
+audit {'lolos': 3515, 'kutipan_tidak_ditemukan': 19}
+gagal 30 rerata isian 11.0 >=7 isian: 26 0 isian: 0
+sukses 90 rerata isian 13.5 >=7 isian: 90 0 isian: 0
+== gabung 50
+audit {'lolos': 3515, 'kutipan_tidak_ditemukan': 19}
+aktif_tambahan 4 rerata isian 11.8 >=7 isian: 4 0 isian: 0
+keluar_tambahan 46 rerata isian 7.8 >=7 isian: 30 0 isian: 0
+== buta 120
+ringkasan 120 kebocoran tersisa 0
+== buta 50
+ringkasan 50 kebocoran tersisa 0
+== paket

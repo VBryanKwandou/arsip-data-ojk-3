@@ -1,2 +1,3 @@
-sumber 1119 bagian 560
-SELESAI 0/2 333 asli 45 cetak 287 teks 333
+sumber 1151 bagian 576
+60 G010__p2_wb_20200805_tentang_kami.txt cetak 0.97
+SELESAI 0/2 347 asli 45 cetak 301 teks 347
