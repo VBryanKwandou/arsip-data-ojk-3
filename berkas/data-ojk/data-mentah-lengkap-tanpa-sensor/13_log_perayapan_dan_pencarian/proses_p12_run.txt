@@ -69,3 +69,41 @@ ringkasan 120 kebocoran tersisa 0
 == buta 50
 ringkasan 50 kebocoran tersisa 0
 == paket
+mentah {'01_dataset_90_sukses_30_gagal': 172, '02_populasi_170': 4, '03_profil_hasil_gabung': 8, '04_sumber_halaman_teks': 2223, '05_bukti_pdf': 3726, '06_dokumen_resmi_pdf': 223, '07_ojk_go_id': 405, '08_pse_komdigi': 511, '09_tangkapan_situs_resmi': 520, '10_arsip_situs_wayback': 323, '11_isian_agen_mentah_per_batch': 88, '12_tugas_dan_instruksi_agen': 87, '13_log_perayapan_dan_pencarian': 79, '14_skrip': 75, '15_aturan': 7, '16_data_uji_18_entitas': 1375, '17_kunci_uji_buta': 2, '18_bahan_mentah_asli_html_pdf': 843, '19_unduhan_manual_browser_fisik': 223} 92 detik
+tersensor {'buta_120': 122, 'data_uji_18': 18, 'buta_50': 52}
+berkas lama dihapus 0
+data-mentah-lengkap-tanpa-sensor 10890 berkas 3440.3 MB
+uji-buta-tersensor 192 berkas 0.5 MB
+SELESAI 153 detik
+JALANKAN_FINAL_SELESAI 17:48:32
+== peta penguji 17:48:32
+ditulis C:\Users\arche\Documents\Referensi Usulan TA 2361021\data-ojk\00_BACA_DULU_PENGUJI.md txt 2223 pdf 3720 dok 223 aturan_pdf 234 pasal 237
+== unggah GitHub 17:48:35
+17:48:37  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+17:48:39  login GitHub: VBryanKwandou
+17:48:46  main GitHub 1b1592c658d188bda3ec0fab4d4a10fca5e13114 ; main lokal 1b1592c658d188bda3ec0fab4d4a10fca5e13114
+17:48:47  identitas di GitHub sebelum ditimpa (42 commit): V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+17:48:48  identitas semua commit lokal sudah satu; tulis ulang dilewati
+17:48:48  identitas setelah tulis ulang: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+17:48:48  main lokal 1b1592c658d188bda3ec0fab4d4a10fca5e13114 -> 1b1592c658d188bda3ec0fab4d4a10fca5e13114 (pohon sama)
+17:48:51  PUSH_RIWAYAT_SATU_AUTHOR_SELESAI 1b1592c658d188bda3ec0fab4d4a10fca5e13114
+17:48:52  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/07_ojk_go_id
+17:48:52  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback
+17:48:59  commit bf77177  Data mentah tanpa sensor: PDF bukti per berkas sumber (lanjutan)  (112 berkas, 9.0 MB)
+17:49:06  PUSH_SELESAI bf77177 (7 detik)
+17:49:08  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi
+17:49:08  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf
+17:49:08  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi
+17:49:12  commit 3808def  Data mentah tanpa sensor: berkas lain  (117 berkas, 2.8 MB)
+17:49:21  PUSH_SELESAI 3808def (9 detik)
+17:49:24  commit a69f280  Putaran 12: keanggotaan AFPI untuk 49 entitas dari daftar anggota situs AFPI (arsip Wayback 2021 dan data members_data 2026), tahun berdiri 7 entitas dari basis data anggota AFPI (arsip 2023; kolom kredensial dan kontak pribadi dihapus); putaran 11: situs resmi Amartha dan AdaKami, LK audit Minjem 2023 dan Samir 2022 dipulihkan utuh dari salinan terpotong 1 MiB, laporan keuangan ALAMI 2022 setelah captcha dicentang pengguna (#57); antrean unduhan manual 57 permintaan: 53 berhasil, 3 domain mati (DNS), 1 diblokir WAF  (25 berkas berubah atau terhapus)
+17:49:29  PUSH_SELESAI a69f280 (5 detik)
+17:49:30  identitas semua commit main: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com> ; jumlah commit 45
+17:49:31  berkas data-ojk yang belum masuk git: 0
+17:49:32  berkas terlacak di repo: 12395
+17:49:33  main lokal a69f2801f38e84e9b4bb2873e6b6977cd4bca2bc ; GitHub a69f2801f38e84e9b4bb2873e6b6977cd4bca2bc	refs/heads/main
+17:49:34  repo: private=True ukuran_KB=1659160 default=main
+17:49:34  cabang di GitHub: main
+17:49:35  commit di GitHub: 45 ; identitas: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com> | akun=VBryanKwandou
+17:49:35  SELESAI_SEMUA
+PROSES_P4_SELESAI 17:49:36
