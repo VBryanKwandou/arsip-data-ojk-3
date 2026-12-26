@@ -1,2 +1,3 @@
-sumber 992 bagian 496
-SELESAI 0/2 276 asli 37 cetak 238 teks 276
+sumber 1026 bagian 513
+150 S013__p2_lk_audited_2025.txt cetak 0.66
+SELESAI 0/2 285 asli 43 cetak 241 teks 285

@@ -1,3 +1,4 @@
-sumber 992 bagian 496
-130 S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt asli
-SELESAI 1/2 284 asli 38 cetak 246 teks 284
+sumber 1026 bagian 513
+0 A001__p2_r3_faq_koinp2p.txt cetak 0.83
+30 G004__p2_wb_20220624_lk_2021.txt asli
+SELESAI 1/2 297 asli 41 cetak 256 teks 297
