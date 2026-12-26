@@ -1,2 +1,3 @@
-sumber 1099 bagian 549
-SELESAI 1/2 334 asli 43 cetak 291 teks 334
+sumber 1119 bagian 559
+450 S082__appstore_1350403324.txt cetak 0.29
+SELESAI 1/2 344 asli 43 cetak 301 teks 344

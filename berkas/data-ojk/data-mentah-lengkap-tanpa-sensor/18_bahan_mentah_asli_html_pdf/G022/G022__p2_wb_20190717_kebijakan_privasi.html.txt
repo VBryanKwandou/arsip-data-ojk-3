@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="icon" href="img/index.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/FAQ.css">
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/jquery.i18n.properties.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/index.js"></script>
+    <title>Kebijakan Privasi</title>
+</head>
+
+<body>
+    <!-- 头部开始 -->
+    <div class="header">
+        <div class="con">
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="图片加载失败" title="RUPIAH ONE">
+            </a>
+            <nav>
+                <ul class="lg-nav">
+                    <li>
+                        <a href="index.html#sec_0" data-locale="nav__1"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_1" data-locale="nav__2"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_2" data-locale="nav__3"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_2_1" data-locale="nav__2_1"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_3_1" data-locale="nav__8"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_3" data-locale="nav__4"></a>
+                    </li>
+                    <li>
+                        <a href="index.html#sec_4" data-locale="nav__5"></a>
+                    </li>
+                    <li class="active">
+                        <a href="kebijakanPrivasi.html" data-locale="nav__6"></a>
+                    </li>
+                    <li>
+                        <a href="FAQ.html" data-locale="nav__7"></a>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <!-- 头部结束 -->
+    <div class="main">
+        <ul>
+            <!--<li>-->
+            <!--<h2 data-locale="W__1"></h2>-->
+            <!--<p data-locale="D__1"></p>-->
+            <!--</li>-->
+            <!--<li>-->
+            <!--<h2 data-locale="W__2"></h2>-->
+            <!--<p data-locale="D__2"></p>-->
+            <!--</li>-->
+            <!--<li>-->
+            <!--<h2 data-locale="W__3"></h2>-->
+            <!--<p data-locale="D__3-1"></p>-->
+            <!--<p data-locale="D__3-2"></p>-->
+            <!--<p data-locale="D__3-3"></p>-->
+            <!--</li>-->
+            <li>
+                <p>PT. Finlink Technology Indonesia membangun aplikasi Rupiah One sebagai aplikasi komersial. LAYANAN ini disediakan
+                    oleh PT. Finlink Technology Indonesia dan dimaksudkan untuk digunakan sebagaimana mestinya.</p>
+                <p>Halaman ini digunakan untuk memberikan informasi kepada pengguna mengenai kebijakan kami dalam mengumpulkan,
+                    menggunakan, mengungkapkan dan melindungi informasi pribadi pengguna yang memutuskan untuk menggunakan
+                    Layanan kami.</p>
+                <p>Jika Anda memilih untuk menggunakan Layanan kami, maka Anda menyetujui pengumpulan dan penggunaan informasi
+                    yang terkait dengan kebijakan ini. Informasi pribadi yang kami kumpulkan digunakan untuk menyediakan
+                    dan meningkatkan Layanan. Kami tidak akan menggunakan atau membagikan informasi pribadi Anda kepada siapa
+                    pun kecuali seperti yang dijelaskan dalam Kebijakan Privasi ini.</p>
+                <p>Jika Anda tidak menyetujui Kebijakan Privasi ini, kami sarankan untuk berhenti mengakses dan menggunakan
+                    Layanan aplikasi kami.</p>
+                <p>Ketentuan yang digunakan dalam Kebijakan Privasi ini memiliki arti yang sama seperti yang berada dalam Syarat
+                    dan Ketentuan kami, yang dapat di akses pada aplikasi Rupiah One kecuali jika ditentukan lain dalam Kebijakan
+                    Privasi ini.</p>
+            </li>
+            <li>
+                <h2>1.Pengumpulan dan Penggunaan Informasi</h2>
+                <p>Untuk pengalaman penggunaan aplikasi yang lebih baik, kami mungkin akan meminta Anda untuk memberikan kami
+                    informasi pribadi yang dapat diidentifikasi, termasuk didalamnya namun tidak terbatas pada akses Lokasi,
+                    Data Kontak, akses Kamera, Daftar Panggilan, dan Pesan Singkat. Informasi yang kami minta akan disimpan
+                    dan digunakan seperti yang dijelaskan dalam Kebijakan Privasi ini.</p>
+                <p>Aplikasi Rupiah One tidak menggunakan layanan pihak ketiga dalam mengumpulkan informasi yang digunakan untuk
+                    mengidentifikasi Anda.</p>
+            </li>
+            <li>
+                <h2>2.Data Log</h2>
+                <p>Kami ingin menginformasikan kepada Anda bahwa setiap kali Anda menggunakan Layanan kami, untuk mencegah terjadinya
+                    kerusakan sistem, kami mengumpulkan data dan informasi pada ponsel Anda yang disebut Data Log. Data Log
+                    ini mencakup informasi seperti alamat protokol internet (“IP Address”), nama perangkat, versi sistem
+                    operasi, konfigurasi aplikasi (hanya saat menggunakan Layanan kami), waktu dan tanggal penggunaan Layanan,
+                    dan statistik lainnya.</p>
+            </li>
+            <li>
+                <h2>3.Cookies</h2>
+                <p>Cookie adalah file dengan sejumlah kecil data yang biasanya digunakan sebagai pengidentifikasi unik secara
+                    anonim. Cookie ini dikirim ke perangkat Anda ketika Anda menggunakan aplikasi dan disimpan dalam memori
+                    internal perangkat.</p>
+                <p>Layanan ini tidak mengunakan “cookie” ini secara eksplisit. Namun, aplikasi mungkin akan menggunakan kode
+                    dan pustaka yang menggunankan “cookie” tersebut untuk mengumpulkan informasi dan meningkatkan layanan
+                    mereka. Anda memiliki pilihan untuk menghapus cookie yang tersimpan dalam perangkat Anda. Jika Anda menghapus
+                    cookie kami, Anda mungkin akan mengalami kendala dalam menggunakan Layanan kami.</p>
+            </li>
+            <li>
+                <h2>4.Penyedia Layanan</h2>
+                <p>Kami mungkin saja menggunakan Layanan dari pihak ketiga baik dari perusahaan atau pun individu karena alasan
+                    berikut:
+                </p>
+                <p>* Untuk memfasilitasi Layanan kami;</p>
+                <p>* Untuk menyediakan Layanan atas nama kami;</p>
+                <p>* Untuk melakukan layanan-layanan yang berada dalam cakupan Layanan kami;</p>
+                <p>* Untuk membantu kami dalam menganalisa bagaimana Layanan kami digunakan.</p>
+                <p>Kami ingin menginformasikan kepada pengguna Layanan ini bahwa pihak ketiga ini memiliki akses ke Informasi
+                    Pribadi Anda. Alasannya adalah untuk melakukan tugas yang ditugaskan kepada mereka atas nama kami. Namun,
+                    mereka berkewajiban untuk tidak mengungkapkan atau menggunakan informasi untuk tujuan lain apa pun.</p>
+            </li>
+            <li>
+                <h2>5.Keamanan</h2>
+                <p>Kami menghargai kepercayaan Anda dalam memberikan kami informasi pribadi Anda, sehingga kami berusaha menggunakan
+                    sarana yang dapat diterima khalayak umum dalam rangka melindungi informasi pribadi Anda. Tetapi perlu
+                    diingat bahwa tidak ada metode transmisi melalui internet, atau metode penyimpanan elektronik akan 100%
+                    aman dan dapat dihandalkan, dan kami tidak bisa menjamin keamanan mutlak informasi pribadi Anda.</p>
+            </li>
+            <li>
+                <h2>6.Kebijakan Privasi Untuk Anak-Anak</h2>
+                <p>Layanan ini tidak diperuntukkan bagi siapa pun yang berada dibawah usia 18 tahun dan tidak memiliki bukti
+                    identitas resmi. Kami tidak dengan sengaja mengumpulkan informasi identitas pribadi dari anak-anak dibawah
+                    usia 18 tahun. Dalam kasus bila kami menemukan bahwa anak dibawah usia 18 tahun telah memberikan kami
+                    informasi pribadi mereka, kami akan segera menghapus informasi tersebut dari server kami. Jika Anda adalah
+                    orang tua atau wali dan Anda sadar bahwa anak Anda telah memberikan kami informasi pribadi mereka, silahkan
+                    hubungi kami sehingga kami dapat melakukan tindakan yang diperlukan.</p>
+            </li>
+            <li>
+                <h2>7.Perubahan terhadap Kebijakan Privasi ini</h2>
+                <p>Kami dapat mengubah Kebijakan Privasi ini dari waktu ke waktu. Dengan demikian, Anda disarankan untuk meninjau
+                    halaman ini secara berkala untuk setiap perubahan yang terjadi. Kami akan memberi tahu Anda tentang perubahan
+                    apa pun dengan menayangkan Kebijakan Privasi baru di halaman ini. Perubahan tersebut efektif segera setelah
+                    ditayangkan pada halaman ini.</p>
+            </li>
+            <li>
+                <h2>8.Hubungi Kami</h2>
+                <p>Bila Anda membutuhkan informasi lebih lanjut, kunjungi halaman Bantuan pada Platform Kami. Untuk menghubungi
+                    Kami, kunjungi halaman Layanan CS pada Platform Kami.</p>
+            </li>
+        </ul>
+    </div>
+    <!--客服 开始-->
+    <div class="service"></div>
+    <!--客服 结束-->
+</body>
+
+</html>

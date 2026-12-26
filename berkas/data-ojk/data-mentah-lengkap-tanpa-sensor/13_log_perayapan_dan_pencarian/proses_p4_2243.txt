@@ -1,0 +1,14 @@
+== audit keluaran agen 22:43:43
+isian_P4_1.json lolos 12 salah 0
+isian_P4_10.json lolos 19 salah 0
+isian_P4_11.json lolos 18 salah 0
+isian_P4_12.json lolos 10 salah 0
+isian_P4_13.json lolos 12 salah 0
+isian_P4_14.json lolos 17 salah 0
+isian_P4_15.json lolos 12 salah 0
+isian_P4_2.json lolos 15 salah 0
+isian_P4_3.json lolos 13 salah 0
+isian_P4_4.json lolos 22 salah 0
+isian_P4_5.json lolos 28 salah 0
+isian_P4_6.json lolos 19 salah 0
+isian_P4_7.json 

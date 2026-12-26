@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Pemberi pinjaman</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="common/css/animate.min.css">
+		<link rel="stylesheet" href="css/manageMoney.css">
+		<link rel="stylesheet" href="css/calculatorLoan.css">
+	</head>
+
+	<body>
+		<div class="bg">
+			<div class="headTop">
+				<div class="w">
+					<div class="blWord"><!--<span class="blink">Kami dalam proses registrasi OJK</span>--></div>
+					<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+						<p>TKB90=<span>100%</span></p>
+					</div>
+				</div>
+			</div>
+			<div class="w">
+				<div class="head">
+					<a href="index.html" alt="" title="">
+						<div class="logo fl">
+						</div>
+					</a>
+					<ul class="navlist">
+						<li class="navitem">
+							<a class="navlink" href="borrow.html">Peminjam</a>
+						</li>
+						<li class="navitem active">
+							<a class="navlink" href="manageMoney.html">Pemberi pinjaman</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="information.html">Informasi</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="problem.html">FAQ</a>
+						</li>
+						<li class="navitem contactus">
+							<a class="navlink" href="javascript:;">Tentang kami</a>
+
+							<ul class="contactlist">
+								<li class="contactitem">
+									<a class="contactlink" href="team.html">
+										Tim Jayindo
+									</a>
+								</li>
+								<li class="contactitem">
+									<a class="contactlink" href="contactUs.html">
+										Hubungi kami
+									</a>
+								</li>
+							</ul>
+						</li>
+						<!--<li class="navitem">
+							<a class="navlink" href="login.html">Daftar</a>
+						</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="w">
+				<!-- 计算器 -->
+				<div class="calculator animated slideInRight">
+					<div class="calculator__inner">
+						<div class="form-group">
+							<div class="row">
+								<label>Jumlah memberikan pinjaman</label>
+								<!-- <input name="amount" id="amount" type="number" placeholder=""> -->
+								<select name="amount" id="amount">
+									<option value="20000000">20.000.000</option>
+									<option value="30000000">30.000.000</option>
+									<option value="40000000">40.000.000</option>
+									<option value="50000000">50.000.000</option>
+									<option value="60000000">60.000.000</option>
+									<option value="70000000">70.000.000</option>
+									<option value="80000000">80.000.000</option>
+									<option value="90000000">90.000.000</option>
+									<option value="100000000">100.000.000</option>
+								</select>
+							</div>
+							<div class="row">
+								<label>Tenor</label>
+								<select name="month" id="month">
+									<option value="3">3 bulan</option>
+									<option value="6">6 bulan</option>
+									<option value="9">9 bulan</option>
+									<option value="12">12 bulan</option>
+								</select>
+							</div>
+						</div>
+						<div class="result">
+							<div class="row">
+								<label>Suku bunga</label>
+								<span id="interest"></span>
+							</div>
+							<div class="row">
+								<label>Jumlah pengembalian</label>
+								<span id="total"></span>
+							</div>
+							<div class="row">
+								<label>Jumlah pengembalian per periode</label>
+								<span id="term"></span>
+							</div>
+							<div class="row">
+								<label>Biaya layanan</label>
+								<span id="fees"></span>
+							</div>
+						</div>
+						<button class="calculate-btn">Perhitungan</button>
+					</div>
+				</div>
+
+				<div class="fontImg">
+					<img src="img/font15.png" alt="">
+				</div>
+				<div class="font">
+					<p class=" animated fadeInDown">Perkenalan produk:</p>
+					<p class=" animated fadeInDown">Hanya peminjam yang memenuhi syarat yang lulus pemeriksaan <i>credit scoring</i> kami yang dapat mendaftar untuk pinjaman di aplikasi ‘SolusiKita’ kami. Pemberi pinjaman dapat melihat informasi pinjaman yang tercantum dan informasi peminjam.</p>
+				</div>
+			</div>
+			<div class="nav">
+				<div class="w">
+					<ul>
+						<li class="animated fadeInDown">
+							<p class="title">
+								<img src="img/font3.png" alt="">
+							</p>
+							<div class="navFont">
+								<p>Unduh <i style="font-style: italic;">Apk</i></p>
+								<p>Unduh <i style="font-style: italic;">Apk</i> dari <i>Google Play Store</i> dan masuk.</p>
+							</div>
+							<img src="img/left.png" alt="" class="fr">
+						</li>
+						<li class="animated fadeInDown">
+							<p class="title">
+								<img src="img/font4.png" alt="">
+							</p>
+							<div class="navFont">
+								<p>Jelajahi daftar pinjaman</p>
+								<p>Pendana dapat mengevaluasi pinjaman berdasarkan informasi yang diberikan oleh peminjam.</p>
+							</div>
+							<img src="img/left.png" alt="" class="fr">
+						</li>
+						<li class="animated fadeInDown">
+							<p class="title">
+								<img src="img/font5.png" alt="">
+							</p>
+							<div class="navFont">
+								<p>Penawaran pinjaman dana</p>
+								<p>Pendana menentukan jumlah dana untuk tawaran pinjaman yang dipilih.</p>
+							</div>
+							<img src="img/left.png" alt="" class="fr">
+						</li>
+						<li class="animated fadeInDown">
+							<p class="title">
+								<img src="img/font6.png" alt="">
+							</p>
+							<div class="navFont">
+								<p>Menerima pembayaran pinjaman</p>
+								<p>Pendana menerima pembayaran pinjaman dengan bunga dan meminjamkan penawaran pinjaman lainnya.</p>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="foot">
+				<span>Copyright © 2018 Jayindo</span>
+			</div>
+		</div>
+		<!-- <div class="nav">
+        <div class="w">
+            <ul>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font3.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Download APP</p>
+                        <p>Download APP from APP Store and sign in.</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font4.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Browse the list of loans</p>
+                        <p>The pemberi pinjaman assess the loan based on the information given by the borrowers</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font5.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Financing the loan offer</p>
+                        <p>The pemberi pinjaman determine the amount of funding on the selected loan offers.</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font6.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Receiving loan repayments</p>
+                        <p>The pemberi pinjaman receive loan repayment with inteinterest and refinance other loan offers.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div> -->
+		<!-- 底部  -->
+		<!-- <div class="foot">
+        <span>Copyright © 2018 Jayindo</span>
+    </div> -->
+
+		<!-- Start of jayindosupport Zendesk Widget script -->
+		<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+		</script>
+		<!-- End of jayindosupport Zendesk Widget script -->
+		<script type="text/javascript">
+			zE('webWidget', 'setLocale', 'id');
+		</script>
+
+		<script src="js/jquery.min.js"></script>
+				<script>
+			(function() {
+
+				var initData = {
+					interest: 0, 
+					total: 0,
+					term: 0,
+					fees: 0,
+				}
+
+				function formatAmount (num) {
+					if (typeof num !== 'number') {
+						number = Number(num)
+					}
+					return (num + '').replace(/\d{1,3}(?=(\d{3})+(\.\d*)?$)/g, '$&.');
+				}
+
+				function initResult(data) {
+					for (var i in data) {
+						$('#' + i).text(formatAmount(data[i]))
+					}
+				}
+
+				function calculate(amount, month) {
+					var _interest = Number(amount) * 0.02 * Number(month);
+					var _total = Number(amount) + _interest;
+					var _term = _total / Number(month);
+
+					return { 
+						interest: parseInt(_interest), 
+						total: parseInt(_total), 
+						term: parseInt(_term),
+						fees: 0, 
+					};
+				}
+
+				function initEvent() {
+					$('.calculate-btn').click(function() {
+					
+						var amount = $('#amount').val();
+						var month = $('#month').val();
+
+						if (!amount || !month) {
+							return ;
+						}
+
+						var result = calculate(amount, month);
+						initResult(result);
+
+					})
+				}
+				
+				initResult(initData);
+				initEvent();
+
+			})()
+		</script>
+	</body>
+
+</html>

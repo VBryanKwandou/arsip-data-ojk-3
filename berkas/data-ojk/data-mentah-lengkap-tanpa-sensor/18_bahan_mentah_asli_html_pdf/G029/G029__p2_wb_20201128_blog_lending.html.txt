@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+		<link rel="pingback" href="https://blog.ikredo.id/xmlrpc.php">
+		<title>FINTEK LENDING MANA YANG SESUAI UNTUK SAYA? - iKredo Blog Tips</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v11.1.1 - https://yoast.com/wordpress/plugins/seo/ -->
+<meta name="description" content="Saat ini di Indonesia ada +/-106 perusahaan penyelenggara jasa Pinjaman Online (P2P Lending) yang telah terdaftar (data OJK as per April 2019)."/>
+<link rel="canonical" href="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="FINTEK LENDING MANA YANG SESUAI UNTUK SAYA? - iKredo Blog Tips" />
+<meta property="og:description" content="Saat ini di Indonesia ada +/-106 perusahaan penyelenggara jasa Pinjaman Online (P2P Lending) yang telah terdaftar (data OJK as per April 2019)." />
+<meta property="og:url" content="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/" />
+<meta property="og:site_name" content="iKredo Blog" />
+<meta property="article:publisher" content="https://www.facebook.com/ikredo.fintek.5" />
+<meta property="article:tag" content="P2P Lending" />
+<meta property="article:tag" content="Pemilihan Pinjaman" />
+<meta property="article:tag" content="Pinjaman Online" />
+<meta property="article:section" content="Tips" />
+<meta property="article:published_time" content="2019-05-17T02:46:39+00:00" />
+<meta property="article:modified_time" content="2019-05-17T06:09:35+00:00" />
+<meta property="og:updated_time" content="2019-05-17T06:09:35+00:00" />
+<meta property="og:image" content="https://blog.ikredo.id/wp-content/uploads/2019/05/jon-tyson-1109705-unsplash-1024x907.jpg" />
+<meta property="og:image:secure_url" content="https://blog.ikredo.id/wp-content/uploads/2019/05/jon-tyson-1109705-unsplash-1024x907.jpg" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="907" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Saat ini di Indonesia ada +/-106 perusahaan penyelenggara jasa Pinjaman Online (P2P Lending) yang telah terdaftar (data OJK as per April 2019)." />
+<meta name="twitter:title" content="FINTEK LENDING MANA YANG SESUAI UNTUK SAYA? - iKredo Blog Tips" />
+<meta name="twitter:site" content="@ikredofintek" />
+<meta name="twitter:image" content="https://blog.ikredo.id/wp-content/uploads/2019/05/jon-tyson-1109705-unsplash.jpg" />
+<meta name="twitter:creator" content="@ikredofintek" />
+<script type='application/ld+json' class='yoast-schema-graph yoast-schema-graph--main'>{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://blog.ikredo.id/#organization","name":"iKredo","url":"https://blog.ikredo.id/","sameAs":["https://www.facebook.com/ikredo.fintek.5","https://www.instagram.com/ikredofintek/","https://www.youtube.com/channel/UCq405fF12VLZJ_YdIzAhf3g","https://twitter.com/ikredofintek"],"logo":{"@type":"ImageObject","@id":"https://blog.ikredo.id/#logo","url":"https://blog.ikredo.id/wp-content/uploads/2019/05/appicon.png","width":1024,"height":1024,"caption":"iKredo"},"image":{"@id":"https://blog.ikredo.id/#logo"}},{"@type":"WebSite","@id":"https://blog.ikredo.id/#website","url":"https://blog.ikredo.id/","name":"iKredo Blog","publisher":{"@id":"https://blog.ikredo.id/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://blog.ikredo.id/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"WebPage","@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#webpage","url":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/","inLanguage":"en-US","name":"FINTEK LENDING MANA YANG SESUAI UNTUK SAYA? - iKredo Blog Tips","isPartOf":{"@id":"https://blog.ikredo.id/#website"},"image":{"@type":"ImageObject","@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#primaryimage","url":"https://blog.ikredo.id/wp-content/uploads/2019/05/jon-tyson-1109705-unsplash.jpg","width":2936,"height":2601},"primaryImageOfPage":{"@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#primaryimage"},"datePublished":"2019-05-17T02:46:39+00:00","dateModified":"2019-05-17T06:09:35+00:00","description":"Saat ini di Indonesia ada +/-106 perusahaan penyelenggara jasa Pinjaman Online (P2P Lending) yang telah terdaftar (data OJK as per April 2019)."},{"@type":"Article","@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#article","isPartOf":{"@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#webpage"},"author":{"@id":"https://blog.ikredo.id/author/blogadmin/#author","name":"blogadmin"},"publisher":{"@id":"https://blog.ikredo.id/#organization"},"headline":"FINTEK LENDING MANA YANG SESUAI UNTUK SAYA?","datePublished":"2019-05-17T02:46:39+00:00","dateModified":"2019-05-17T06:09:35+00:00","commentCount":0,"mainEntityOfPage":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#webpage","image":{"@id":"https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#primaryimage"},"keywords":"P2P Lending,Pemilihan Pinjaman,Pinjaman Online","articleSection":"Tips"},{"@type":"Person","@id":"https://blog.ikredo.id/author/blogadmin/#author","name":"blogadmin","image":{"@type":"ImageObject","@id":"https://blog.ikredo.id/#personlogo","url":"https://secure.gravatar.com/avatar/df11c27e78e2c462518f8c50d7199d6a?s=96&d=mm&r=g","caption":"blogadmin"},"sameAs":[]}]}</script>
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="iKredo Blog &raquo; Feed" href="https://blog.ikredo.id/feed/" />
+<link rel="alternate" type="application/rss+xml" title="iKredo Blog &raquo; Comments Feed" href="https://blog.ikredo.id/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="iKredo Blog &raquo; FINTEK LENDING MANA YANG SESUAI UNTUK SAYA? Comments Feed" href="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/12.0.0-1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/12.0.0-1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/blog.ikredo.id\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.2"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55357,56424,55356,57342,8205,55358,56605,8205,55357,56424,55356,57340],[55357,56424,55356,57342,8203,55358,56605,8203,55357,56424,55356,57340]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css'  href='https://blog.ikredo.id/wp-includes/css/dist/block-library/style.min.css?ver=5.2' type='text/css' media='all' />
+<link rel='stylesheet' id='type-fonts-css'  href='//fonts.googleapis.com/css?family=Nunito+Sans%3A400%2C700%2C300%2C400italic%2C700italic%7CPoppins%3A400%2C700&#038;subset=latin%2Clatin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='type-material-icons-css'  href='//fonts.googleapis.com/icon?family=Material+Icons' type='text/css' media='all' />
+<link rel='stylesheet' id='type-social-icons-css'  href='https://blog.ikredo.id/wp-content/themes/type/fonts/socicon.min.css?ver=3.5.2' type='text/css' media='all' />
+<link rel='stylesheet' id='type-style-css'  href='https://blog.ikredo.id/wp-content/themes/type/style.css?ver=1.1.1' type='text/css' media='all' />
+<style id='type-style-inline-css' type='text/css'>
+
+			@media screen and (min-width: 600px) {
+			.site-logo {max-width: 140px;}
+			}.header-image {padding-top: 5px;padding-bottom: 5px;}
+		.header-image:before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: 100%;
+		height: 100%;
+		background-color: #000;
+		}.header-image:before {opacity: 0.20;}.site-description {color: #ffffff;}
+		@media screen and (min-width: 960px) {
+		.main-navigation > ul > li > a {color: #222222;}
+		}.site-footer {background-color: #0a0a0a;}
+			.site-info, .site-credits  {
+			color: rgba(255,255,255,.8);
+			}
+			.site-info a, .site-credits a,
+			.site-info a:hover, .site-credits a:hover {
+			color: #ffffff;
+			}.site-footer .widget-area {background-color: #1b2126;}
+</style>
+<link rel='stylesheet' id='type-blocks-style-css'  href='https://blog.ikredo.id/wp-content/themes/type/inc/css/blocks.css?ver=20190115' type='text/css' media='all' />
+<script type='text/javascript' src='https://blog.ikredo.id/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='https://blog.ikredo.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<link rel='https://api.w.org/' href='https://blog.ikredo.id/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://blog.ikredo.id/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://blog.ikredo.id/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.2" />
+<link rel='shortlink' href='https://blog.ikredo.id/?p=33' />
+<link rel="alternate" type="application/json+oembed" href="https://blog.ikredo.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.ikredo.id%2F2019%2F05%2Ffintek-lending-mana-yang-sesuai-untuk-saya%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://blog.ikredo.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.ikredo.id%2F2019%2F05%2Ffintek-lending-mana-yang-sesuai-untuk-saya%2F&#038;format=xml" />
+		<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>
+			<style type="text/css">
+			.site-title a, .site-title a:hover {
+			color: #ffffff;
+		}
+		</style>
+			<style type="text/css" id="wp-custom-css">
+			.site-description {
+	text-transform: none !important;
+	font-size: 1.8em !important;
+}
+
+.social-links {
+	margin-top: 20px  !important;
+}
+
+.footer-copy {
+	padding: 20px 0 15px 0 !important;
+}
+
+.site-title {
+	display: none !important;
+}		</style>
+		</head>
+<body class="post-template-default single single-post postid-33 single-format-standard header-layout1 fimg-classic content-centered">
+
+<div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#main">Skip to content</a>
+	
+	<div class="mobile-navbar clear">
+		<a id="menu-toggle" class="menu-toggle" href="#mobile-navigation" title="Menu"><span class="button-toggle"></span></a>
+					<div class="top-search">
+				<span id="top-search-button" class="top-search-button"><i class="search-icon"></i></span>
+				
+<form role="search" method="get" class="search-form clear" action="https://blog.ikredo.id/">
+	<label>
+		<span class="screen-reader-text">Search for:</span>
+		<input type="search" id="s" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+	</label>
+	<button type="submit" class="search-submit">
+		<i class="material-icons md-20 md-middle">&#xE8B6;</i> <span class="screen-reader-text">
+		Search</span>
+	</button>
+</form>
+			</div>
+			</div>
+	<div id="mobile-sidebar" class="mobile-sidebar"> 
+		<nav id="mobile-navigation" class="main-navigation mobile-navigation" role="navigation" aria-label="Main Menu"></nav>
+	</div>
+	
+	<header id="masthead" class="site-header has-header-image" role="banner">
+		
+	<div class="site-title-centered">
+		
+				<div class="header-image" style="background-image: url(https://blog.dev.ikredo.id/wp-content/uploads/2019/05/cropped-patrick-fore-381200-unsplash-1.jpg)">
+			<div class="header-image-container">
+					
+				<div class="site-branding">
+								<p class="site-title"><a href="https://blog.ikredo.id/" rel="home">iKredo Blog</a></p>
+													<p class="site-description">Bersama Kami Membangun UKM Indonesia</p>
+														</div><!-- .site-branding -->
+				
+				
+	<div id="social-links" class="social-links">
+		<ul id="social-menu" class="social-menu"><li id="menu-item-12" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12"><a href="https://www.facebook.com/ikredo.fintek.5"><span class="screen-reader-text">facebook</span></a></li>
+<li id="menu-item-10" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10"><a href="https://www.instagram.com/ikredofintek/"><span class="screen-reader-text">instagram</span></a></li>
+<li id="menu-item-11" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11"><a href="https://twitter.com/ikredofintek"><span class="screen-reader-text">twitter</span></a></li>
+<li id="menu-item-13" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13"><a href="https://www.youtube.com/channel/UCq405fF12VLZJ_YdIzAhf3g"><span class="screen-reader-text">youtube</span></a></li>
+</ul>	</div>			
+					</div>
+		</div><!-- .header-image-->
+			
+		<div class="main-navbar">
+			<div class="container">
+				
+	<nav id="site-navigation" class="main-navigation" role="navigation" aria-label="Main Menu">
+		<ul id="main-menu" class="main-menu"><li id="menu-item-22" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-22"><a href="http://ikredo.id">ikredo.id</a></li>
+<li id="menu-item-21" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-21"><a href="https://blog.ikredo.id">Home</a></li>
+<li id="menu-item-20" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-20"><a href="https://blog.ikredo.id/category/tips/">Tips</a></li>
+</ul>	</nav>
+										<div class="top-search">
+						<span id="top-search-button" class="top-search-button"><i class="search-icon"></i></span>
+						
+<form role="search" method="get" class="search-form clear" action="https://blog.ikredo.id/">
+	<label>
+		<span class="screen-reader-text">Search for:</span>
+		<input type="search" id="s" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+	</label>
+	<button type="submit" class="search-submit">
+		<i class="material-icons md-20 md-middle">&#xE8B6;</i> <span class="screen-reader-text">
+		Search</span>
+	</button>
+</form>
+					</div>
+							</div>
+		</div>
+		
+	</div>
+		</header><!-- #masthead -->
+	
+		
+	<div id="content" class="site-content">
+		<div class="container">
+			<div class="inside">
+
+	
+		
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+	
+		
+<article id="post-33" class="post-33 post type-post status-publish format-standard has-post-thumbnail hentry category-tips tag-p2p-lending tag-pemilihan-pinjaman tag-pinjaman-online">
+		
+		
+		<header class="entry-header">
+			<div class="entry-meta entry-category">
+				<span class="cat-links"><a href="https://blog.ikredo.id/category/tips/" rel="category tag">Tips</a></span>
+			</div>
+			<h1 class="entry-title"><span>FINTEK LENDING MANA YANG SESUAI UNTUK SAYA?</span></h1>			<div class="entry-meta">
+				<span class="posted-on"><span class="screen-reader-text">Posted on</span><a href="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/" rel="bookmark"><time class="entry-date published" datetime="2019-05-17T02:46:39+00:00">May 17, 2019</time><time class="updated" datetime="2019-05-17T06:09:35+00:00">May 17, 2019</time></a></span><span class="byline"><span class="author vcard"><img alt='' src='https://secure.gravatar.com/avatar/df11c27e78e2c462518f8c50d7199d6a?s=24&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/df11c27e78e2c462518f8c50d7199d6a?s=48&#038;d=mm&#038;r=g 2x' class='avatar avatar-24 photo' height='24' width='24' /><span class="screen-reader-text">Author</span><a class="url fn n" href="https://blog.ikredo.id/author/blogadmin/">blogadmin</a></span></span>			</div>
+		</header><!-- .entry-header -->
+					<figure class="entry-thumbnail">
+				<img width="1200" height="580" src="https://blog.ikredo.id/wp-content/uploads/2019/05/jon-tyson-1109705-unsplash-1200x580.jpg" class="attachment-type-fullwidth size-type-fullwidth wp-post-image" alt="" />			</figure>
+				
+	
+	<div class="entry-content">
+		
+<p>Saat ini
+di Indonesia ada +/-106 perusahaan penyelenggara jasa Pinjaman Online (P2P
+Lending) yang telah terdaftar (data OJK as per April 2019). Setiap perusahaan
+memiliki struktur pinjaman yang unik baik dalam hal :</p>
+
+
+
+<ul><li>Registrasi Calon Nasabah secara online,</li><li>Syarat-syarat pengajuan pinjaman,</li><li>Maksimal Plafon,</li><li>Bunga Pinjaman, </li><li>Jangka Waktu Pengembalian, dan lain-lain</li></ul>
+
+
+
+<p>Dengan demikian tentunya akan menjadi pertanyaan buat kita: perusahaan P2P mana yang cocok buat kebutuhan kita? Nah, untuk menjawab hal ini, sebenarnya dikembalikan kepada kita sendiri. Cara yang paling mudah menjawab adalah dimulai dengan bertanya kepada diri sendiri:</p>
+
+
+
+<ol><li><strong><em>Untuk Apa? </em></strong>Pinjaman diajukan untuk kebutuhan apa? Moda usaha? Biaya sekolah? Biaya Rumah Sakit/berobat? Bayar DP? Tutup kartu kredit? Intinya multiguna dan lebih bersifat penalangan kebutuhan mendesak. Pertanyaan pertama ini akan membawa kita kepada perusahaan P2P mana yang menyediakan plafon yang sesuai dengan kebutuhan;</li><li><strong><em>Butuh Berapa?</em></strong> Pertanyaan ini sudah mulai konvergen dan mengarah kepada jumlah hutang yang akan kita ambil. Dari sini kita bisa pilih perusahaan P2P mana yang menyediakan rentang plafon sesuai dengan jumlah kebutuhan hutang kita;</li><li><strong><em>Bagaimana Angsurannya? </em></strong>Pertanyaan ini akan berkaitan dengan kewajiban      pengembalian pokok dan bunga kepada perusahaan P2P. Selain masalah jumlah      angsuran per periode, juga harus ditelaah bagaimana ketentuan dalam hal membayar kembali pinjaman di perusahaan P2P tersebut. Apakah diangsur bulanan atau dibayar sekaligus pokok dan bunga saat jatuh tempo dan lain-lain. Bagaimana angsuran dibayar dan berapa jumlahnya per periode pembayaran biasanya akan menjadi saringan terakhir kita di dalam memilih perusahaan P2P yang sesuai.</li></ol>
+
+
+
+<h4><strong>PARAMETER
+PENGEMBALIAN PINJAMAN</strong></h4>
+
+
+
+<p>Yang
+dimaksud dengan parameter pengembalian pinjaman adalah variable-variable yang
+akan menggambarkan secara kuantitatif besarnya hutang, jangka waktu
+pengembalian, bunga pinjaman dan angsuran per pembayaran. Yang harus menjadi
+perhatian khusus dalam hal ini adalah :</p>
+
+
+
+<ol><li><strong><em>Besarnya Hutang/Plafon/Limit. </em></strong>Sebagian perusahaan P2P mungkin memiliki plafon yang tersedia relatif kecil (misalnya maksimal Rp 5 juta, Rp 6 juta, Rp 10 juta rupiah). Nah, jika perusahaan P2P memiliki plafond relatif kecil, biasanya mereka akan meminta pengembalian dalam jangka waktu yang singkat misalkan 1 bulan atau 3 bulan. Limit yang kecil ini <strong><em>lebih cocok bagi mereka yang memang pola pendapatannya tertentu dan bukan rutin. Contohnya, pengusaha kecil dan UKM yang sudah memiliki siklus cashflow tersendiri. </em></strong>Sebaliknya Untuk perusahaan P2P yang memiliki plafond besar misalkan Rp 50 juta, Rp 100 juta bahkan Rp 2 milyar biasanya adalah P2P yang memiliki jangka waktu lebih panjang misalkan 1 tahun, 2 tahun atau mungkin 3 tahun. <strong><em>Plafon yang lebih besar dan/atau jangka waktu panjang ini lebih cocok untuk pendanaan usaha atau mereka yang pola income nya adalah rutin seperti bulanan, mingguan, harian, dan lain-lain. Jadi intinya cashflownya rutin (fixed income);</em></strong></li><li><strong><em>Jangka Waktu Pinjaman. </em></strong>Jangka waktu pinjaman masih berkaitan langsung dengan Besarnya Hutang sebagaimana penjelasan no. 1 di atas;</li><li><strong><em>Bunga Pinjaman. </em></strong>Bunga masih terkait dengan jangka waktu pengembalian. Bunga murah biasanya untuk jangka waktu yang pendek dan bunga mahal biasanya untuk jangka waktu yang lebih panjang. Bagaimana mengukur paling tidak secara kualitatif dalam hal murah atau mahal? Mudah. Cukup bandingkan dengan bunga KTA bank. Semakin dekat dengan bunga pinjaman bank umumnya bisa dikatagorikan murah;</li><li><strong><em>Angsuran per pembayaran. </em></strong>Yang penting tentang angsuran bukanlah hanya      menyesuaikan jumlahnya dengan kemampuan membayar atau anggaran kita namun      juga seberapa pendek periode pembayaran tersebut. Yang harus dihindari jangan sampai jangka waktunya lebih pendek atau cepat dari siklus pendapatan kita.</li></ol>
+
+
+
+<h4><strong>CONTOH
+ILUSTRASI KASUS</strong></h4>
+
+
+
+<p>(1) Anda
+adalah karyawan sebuah perusahaan. Saat ini anda membutuhkan dana pendidikan
+anak anda untuk masuk sekolah. Gaji anda saat ini Rp 8 juta/bulan bersih dan
+anda hanya ingin menyisihkan Rp 400rb/bulan untuk angsurannya. Jika biaya total
+masuk sekolah adalah Rp 9 juta, perusahaan fintech mana yang sesuai buat
+kebutuhan anda? :</p>
+
+
+
+<ul><li>(a)
+     Maksimal plafon Rp 20 juta, bunga 20% eff per tahun jangka waktu 3 tahun</li><li>(b)
+     Maksimal plafon Rp 15 juta, bunga 15% eff per tahun jangka waktu 2 tahun</li><li>(c)
+     Maksimal plafon Rp 10 juta, bunga 10% eff per tahun jangka waktu 1 tahun</li></ul>
+
+
+
+<p>Karena
+memiliki gaji bulanan, maka tidak masalah jika anda ambil pinjaman online dari
+perusahaan P2P yang memberikan jangka waktu lebih panjang perhatikan tabel
+angsuran berikut (angsuran dalam juta/bulan)</p>
+
+
+
+<figure class="wp-block-image"><img src="https://blog.ikredo.id/wp-content/uploads/2019/05/Untitled-1-1024x199.jpg" alt="" class="wp-image-39" srcset="https://blog.ikredo.id/wp-content/uploads/2019/05/Untitled-1-1024x199.jpg 1024w, https://blog.ikredo.id/wp-content/uploads/2019/05/Untitled-1-300x58.jpg 300w, https://blog.ikredo.id/wp-content/uploads/2019/05/Untitled-1-768x149.jpg 768w, https://blog.ikredo.id/wp-content/uploads/2019/05/Untitled-1.jpg 1080w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p>Dari
+tabel di atas yang paling sesuai untuk anda adalah perusahaan (a)</p>
+
+
+
+<p>(2) Anda
+seorang pengusaha garment UKM. Anda baru saja dapat order dengan nilai 6 juta
+dimana dari harga jual 6 juta, profit margin anda adalah 30%. Siklus bisnis
+anda : dari sejak ada dana, membayar ke supplier, produksi dan terjual memakan
+waktu 14 hari. Perusahaan P2P mana yang sesuai? :</p>
+
+
+
+<p>(a)
+Maksimal plafond 5 juta, bunga 20% eff per tahun jangka waktu maksimal 2 bulan</p>
+
+
+
+<p>(b)
+Maksimal plafond 4 juta, bunga 15% eff per tahun jangka waktu maksimal 2 bulan</p>
+
+
+
+<p>(c)
+Maksimal plafond 10 juta, bunga 10% eff per tahun jangka waktu maksimal 7 hari</p>
+
+
+
+<p>Jawab:
+jika harga jual 6 juta dan margin 30% maka harga modal adalah 70%* 6 = 4.2
+juta. Dengan demikian perusahaan (b) dan (c) tidak sesuai karena maksimal
+plafond 4 juta untuk (b) dan jangka waktu terlalu pendek untuk (c). Karena
+siklus pendapatan adalah 14 hari , maka jangka waktu 1 bulan sudah cukup. </p>
+
+
+
+<p>Untuk
+perusahaan (a) : total bayar jatuh tempo = 4.2+20%/12*4.2=4.27 juta</p>
+
+
+
+<p>Yang
+paling layak adalah hanya (a)</p>
+
+
+
+<h4><strong>KESIMPULAN
+:</strong></h4>
+
+
+
+<p>Di dalam
+pemilihan perusahaan P2P yang sesuai dengan kebutuhan, harap memperhatikan :</p>
+
+
+
+<ol><li>Perhatikan maksimal plafon. Apakah sesuai dengan jumlah yang kita butuhkan;</li><li>Perhatikan jangka waktu pengembalian. Apakah sesuai dengan siklus pendapatan kita;</li><li>Perhatikan tarif bunga dan angsuran yang harus dibayar. Apakah sesuai dengan anggaran yang kita miliki</li><li>Sejauh mungkin hindari tunggakan. Karena data di dalam KTP anda akan membuat anda      akan tercatat di Pusdafil Fintech memiliki tunggakan dan menyulitkan anda untuk mencari pinjaman di lembaga keuangan manapun.</li></ol>
+
+
+
+<p>Ditulis oleh: Arya Indrajana </p>
+	</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="tags-links">Tagged <a href="https://blog.ikredo.id/tag/p2p-lending/" rel="tag">P2P Lending</a>, <a href="https://blog.ikredo.id/tag/pemilihan-pinjaman/" rel="tag">Pemilihan Pinjaman</a>, <a href="https://blog.ikredo.id/tag/pinjaman-online/" rel="tag">Pinjaman Online</a></span><span class="comments-link"><i class="material-icons">comment</i><a href="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#respond">Leave a Comment<span class="screen-reader-text"> on FINTEK LENDING MANA YANG SESUAI UNTUK SAYA?</span></a></span>	</footer><!-- .entry-footer -->
+	
+</article><!-- #post-## -->
+
+
+	<nav class="navigation post-navigation" role="navigation">
+		<h2 class="screen-reader-text">Post navigation</h2>
+		<div class="nav-links"><div class="nav-next"><a href="https://blog.ikredo.id/2019/05/mengelola-risiko-investasi-p2p-2/" rel="next">Mengelola risiko investasi P2P</a></div></div>
+	</nav>
+<div id="comments" class="comments-area">
+
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/#respond" style="display:none;">Cancel reply</a></small></h3>			<form action="https://blog.ikredo.id/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate>
+				<p class="comment-notes"><span id="email-notes">Your email address will not be published.</span> Required fields are marked <span class="required">*</span></p><p class="comment-form-comment"><label for="comment">Comment</label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required="required"></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" required='required' /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" required='required' /></p>
+<p class="comment-form-url"><label for="url">Website</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /><label for="wp-comment-cookies-consent">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" /> <input type='hidden' name='comment_post_ID' value='33' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p>			</form>
+			</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+
+			</div><!-- .inside -->
+		</div><!-- .container -->
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo">
+		
+					<div class="widget-area" role="complementary">
+				<div class="container">
+					<div class="row">
+						<div class="col-4 col-md-4" id="footer-area-1">
+							<aside id="text-3" class="widget widget_text"><h3 class="widget-title"><span>PT. INVESTDANA FINTEK NUSANTARA</span></h3>			<div class="textwidget"><p>Kencana Tower 7th Floor, Suite F<br />
+Jl. Meruya Ilir Raya No. 88 Kebon Jeruk<br />
+Jakarta 11620, Indonesia</p>
+</div>
+		</aside>						</div>	
+						<div class="col-4 col-md-4" id="footer-area-2">
+									<aside id="recent-posts-4" class="widget widget_recent_entries">		<h3 class="widget-title"><span>RECENT POSTS</span></h3>		<ul>
+											<li>
+					<a href="https://blog.ikredo.id/2019/05/mengelola-risiko-investasi-p2p-2/">Mengelola risiko investasi P2P</a>
+											<span class="post-date">May 17, 2019</span>
+									</li>
+											<li>
+					<a href="https://blog.ikredo.id/2019/05/fintek-lending-mana-yang-sesuai-untuk-saya/">FINTEK LENDING MANA YANG SESUAI UNTUK SAYA?</a>
+											<span class="post-date">May 17, 2019</span>
+									</li>
+					</ul>
+		</aside>						</div>
+						<div class="col-4 col-md-4" id="footer-area-3">
+							<aside id="media_image-3" class="widget widget_media_image"><img width="300" height="135" src="https://blog.ikredo.id/wp-content/uploads/2019/05/ojknew.0a82927-1-e1557806451604-300x135.png" class="image wp-image-15  attachment-medium size-medium" alt="" style="max-width: 100%; height: auto;" srcset="https://blog.ikredo.id/wp-content/uploads/2019/05/ojknew.0a82927-1-e1557806451604-300x135.png 300w, https://blog.ikredo.id/wp-content/uploads/2019/05/ojknew.0a82927-1-e1557806451604.png 660w" sizes="(max-width: 300px) 100vw, 300px" /></aside><aside id="text-6" class="widget widget_text">			<div class="textwidget"><div style="display: flex; align-items: center; margin-top: -20px; margin-left: 20px;">
+<p>S-1117/NB.213/2018</p>
+</div>
+</div>
+		</aside>						</div>
+					</div>
+				</div><!-- .container -->
+			</div><!-- .widget-area -->
+				
+				
+		<div class="footer-copy">
+			<div class="container">
+				<div class="row">
+					<div class="col-6 col-sm-12">
+						<div class="site-credits">&copy; 2020 Investdana Fintek Nusantara</div>
+					</div>
+					<div class="col-6 col-sm-12">
+						<div class="site-info">
+							<!-- <a href="https://wordpress.org/">Powered by WordPress</a>
+							<span class="sep"> / </span>
+							<a href="https://www.designlabthemes.com/" rel="nofollow">Theme by Design Lab</a>
+						</div>.site-info -->
+					</div>
+				</div>
+			</div><!-- .container -->
+		</div><!-- .footer-copy -->
+		
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<script type='text/javascript' src='https://blog.ikredo.id/wp-content/themes/type/js/skip-link-focus-fix.js?ver=20151215'></script>
+<script type='text/javascript' src='https://blog.ikredo.id/wp-includes/js/comment-reply.min.js?ver=5.2'></script>
+<script type='text/javascript' src='https://blog.ikredo.id/wp-content/themes/type/js/main.js?ver=20171003'></script>
+<script type='text/javascript' src='https://blog.ikredo.id/wp-includes/js/wp-embed.min.js?ver=5.2'></script>
+
+</body>
+</html>

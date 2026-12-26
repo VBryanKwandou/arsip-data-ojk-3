@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Kegiatan</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="css/event.css">
+	</head>
+
+	<body>
+		<div class="bg">
+			<div class="headTop">
+				<div class="w">
+					<div class="blWord">
+						<!--<span class="blink">Kami dalam proses registrasi OJK</span>--></div>
+					<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+						<p>TKB90=<span>95%</span></p>
+					</div>
+				</div>
+			</div>
+			<div class="w">
+				<div class="head">
+					<a href="index.html" alt="" title="">
+						<div class="logo fl">
+						</div>
+					</a>
+					<ul class="navlist">
+						<li class="navitem">
+							<a class="navlink" href="borrow.html">Peminjam</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="manageMoney.html">Pemberi pinjaman</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="information.html">Informasi</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="problem.html">FAQ</a>
+						</li>
+						<li class="navitem contactus">
+							<a class="navlink" href="javascript:;">Tentang kami</a>
+
+							<ul class="contactlist">
+								<li class="contactitem">
+									<a class="contactlink" href="team.html">
+										Tim Jayindo
+									</a>
+								</li>
+								<li class="contactitem">
+									<a class="contactlink" href="contactUs.html">
+										Hubungi kami
+									</a>
+								</li>
+							</ul>
+						</li>
+						<li class="navitem active">
+							<a class="navlink" href="event.html">Kegiatan</a>
+						</li>
+						<!--<li class="navitem">
+							<a class="navlink" href="login.html">Daftar</a>
+						</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="w">
+				<div class="img">
+					<img src="img/font19.png" alt="">
+				</div>
+			</div>
+		</div>
+		<div class="nav">
+			<div class="w">
+				<h2 class="event_title">Kegiatan Sosialisasi 2020</h2>
+				<table class="event_table">
+					<tbody>
+						<tr>
+							<th width="3%">No</th>
+							<th width="15%">Tanggal</th>
+							<th width="44%">Tema Kegiatan</th>
+							<th width="20%">Lokasi</th>
+							<th width="18%">Estimasi Jumlah Orang Yang Terlibat</th>
+						</tr>
+						<tr>
+							<td>1</td>
+							<td>22 September 2020</td>
+							<td>Peran Fintech P2P Lending di Industri Keuangan saat ini</td>
+							<td>Brebes, Jawa Tengah</td>
+							<td>150 Orang</td>
+						</tr>
+						<tr>
+							<td>2</td>
+							<td>8 Oktober 2020</td>
+							<td>Menyambut Bulan Inklusi Keuangan Bersama Fintech</td>
+							<td>Palembang, Sumatera Selatan</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>3</td>
+							<td>16 Oktober 2020</td>
+							<td>Pertumbuhan Fintech di Masa Pandemi</td>
+							<td>Lampung</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>4</td>
+							<td>17 Oktober 2020</td>
+							<td>Peran Fintech Dalam Mendukung Inklusi Keuangan di Indonesia</td>
+							<td>Banjarmasin, Kalimantan Selatan</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>5</td>
+							<td>20 Oktober 2020</td>
+							<td>Teknologi Finansial Sebagai Kunci Perwujudan Inklusi Keuangan Indonesia</td>
+							<td>Mataram, Nusa Tenggara Barat</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>6</td>
+							<td>26 Oktober 2020</td>
+							<td>Fintech P2P Lending Sebagai Alternatif Solusi Finansial di Masa Pandemi</td>
+							<td>Malang, Jawa Timur</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>7</td>
+							<td>3 November 2020</td>
+							<td>Mengenal Fintech P2P Lending Dan Manfaatnya Selama Masa Pandemi</td>
+							<td>Bangka Belitung</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>8</td>
+							<td>15 November 2020</td>
+							<td>Teknologi Finansial Dalam Mendukung UMKM Selama Pandemi</td>
+							<td>Semarang, Jawa Tengah</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>9</td>
+							<td>17 November 2020</td>
+							<td>Bagaimana Memulai Bisnis dan Peran Fintech Membantu Perkembangannya di Masa Pandemi</td>
+							<td>Ambon, Maluku</td>
+							<td>150 Orang</td>
+						</tr>
+						<tr>
+							<td>10</td>
+						    <td>28 November 2020</td>
+							<td>Inovasi Keuangan Era Digital Bersama Dengan Fintech Untuk Modal Usaha</td>
+							<td>Labuan Bajo, Nusa Tenggara Timur</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>11</td>
+							<td>4 Desember 2020</td>
+							<td>Mengenal Sistem Peer to Peer Lending Pada Praktik Fintech Indonesia</td>
+							<td>Bandung, Jawa Barat</td>
+							<td>150 Orang</td>
+						</tr>
+						<tr>
+							<td>12</td>
+							<td>5 Desember 2020</td>
+							<td>Mengenal Inovasi Keuangan  Bersama Finasial Teknologi (Fintech) P2P Lending</td>
+							<td>Batam, Kepulauan Riau</td>
+							<td>150 Orang</td>
+						</tr>
+						<tr>
+							<td>13</td>
+							<td>10 Desember 2020</td>
+							<td>Mewujudkan Akses Keuangan ke Seluruh Indonesia Dengan Fintech P2P Lending</td>
+							<td>Palangkaraya, Kalimantan Tengah</td>
+							<td>150 Orang</td>
+						</tr>
+					</tbody>
+				</table>
+				<h2 class="event_title">Kegiatan Sosialisasi 2021</h2>
+				<table class="event_table">
+					<tbody>
+						<tr>
+							<th width="3%">No</th>
+							<th width="15%">Tanggal</th>
+							<th width="44%">Tema Kegiatan</th>
+							<th width="20%">Lokasi</th>
+							<th width="18%">Estimasi Jumlah Orang Yang Terlibat</th>
+						</tr>
+						<tr>
+							<td>1</td>
+							<td>April 2021</td>
+							<td>Bagaimana Memulai Bisnis dan Peran Fintech Membantu Perkembangannya di Masa Pandemi</td>
+							<td>Jakarta</td>
+							<td>100 Orang</td>
+						</tr>
+						<tr>
+							<td>2</td>
+							<td>Mei 2021</td>
+							<td>Perkembangan Bisnis Model Fintech Lending Tahun 2021</td>
+							<td>Bengkulu</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>3</td>
+							<td>Juni 2021</td>
+							<td>Peran Fintech Dalam Mendukung UMKM</td>
+							<td>Solo, Jawa Tengah</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>4</td>
+							<td>Juni 2021</td>
+							<td>Tantangan dan Peluang Fintech Lending di Indonesia Tahun 2021</td>
+							<td>Bali</td>
+							<td>150 Orang</td>
+						</tr>
+						<tr>
+							<td>5</td>
+							<td>Juli 2021</td>
+							<td>Teknologi Finansial Dalam Mendukung UMKM Selama Pandemi</td>
+							<td>Medan, Sumatera Utara</td>
+							<td>125 Orang</td>
+						</tr>
+						<tr>
+							<td>6</td>
+							<td>Juli 2021</td>
+							<td>Mengenal Industri Fintech Peer-to-Peer Lending</td>
+							<td>Padang, Sumatera Barat</td>
+							<td>100 Orang</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<!-- 底部  -->
+		<div class="foot">
+			<span>Copyright © 2021 Jayindo</span>
+		</div>
+
+		<!-- Start of jayindosupport Zendesk Widget script -->
+		<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+		</script>
+		<!-- End of jayindosupport Zendesk Widget script -->
+		<script type="text/javascript">
+			zE('webWidget', 'setLocale', 'id');
+		</script>
+	</body>
+
+</html>

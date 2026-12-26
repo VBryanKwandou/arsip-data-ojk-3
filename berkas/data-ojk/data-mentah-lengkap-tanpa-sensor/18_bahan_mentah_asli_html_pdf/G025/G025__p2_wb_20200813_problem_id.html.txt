@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>FAQ</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="css/problem.css">
+	</head>
+
+	<body>
+		<div class="bg">
+			<div class="headTop">
+				<div class="w">
+					<div class="blWord"><!--<span class="blink">Kami dalam proses registrasi OJK</span>--></div>
+					<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+						<p>TKB90=<span>100%</span></p>
+					</div>
+				</div>
+			</div>
+			<div class="w">
+				<div class="head">
+					<a href="index.html" alt="" title="">
+						<div class="logo fl">
+						</div>
+					</a>
+					<ul class="navlist">
+						<li class="navitem">
+							<a class="navlink" href="borrow.html">Peminjam</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="manageMoney.html">Pemberi pinjaman</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="information.html">Informasi</a>
+						</li>
+						<li class="navitem active">
+							<a class="navlink" href="problem.html">FAQ</a>
+						</li>
+						<li class="navitem contactus">
+							<a class="navlink" href="javascript:;">Tentang kami</a>
+
+							<ul class="contactlist">
+								<li class="contactitem">
+									<a class="contactlink" href="team.html">
+										Tim Jayindo
+									</a>
+								</li>
+								<li class="contactitem">
+									<a class="contactlink" href="contactUs.html">
+										Hubungi kami
+									</a>
+								</li>
+							</ul>
+						</li>
+						<!--<li class="navitem">
+							<a class="navlink" href="login.html">Daftar</a>
+						</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="w">
+				<div class="img">
+					<img src="img/font17.png" alt="">
+				</div>
+			</div>
+		</div>
+		<div class="nav">
+			<div class="w">
+				<ul>
+					<li>
+						<p class="title">Umum</p>
+						<p class="conTitle">Apa itu Jayindo?</p>
+						<p class="cont">Didirikan pada tahun 2018, Jayindo merupakan sebuah <i>platform</i> keuangan berbasis <i>internet</i> yang menghubungkan para peminjam dan pendana. Profesionalisme dan otonomi adalah ciri khas perusahaan kami. Dengan teknologi kami yang canggih dan prosedur manajemen risiko yang sangat efektif, kami berkomitmen untuk memberikan pengalaman pengguna yang optimal.</p>
+						<p class="conTitle">Bagaimana cara saya menghubungi Jayindo?</p>
+						<p class="cont">Anda dapat menghubungi
+							<a href="#">0812-1399-3739</a>atau kirim email ke
+							<a href="mailto:info.solusikita@gmail.com">info.solusikita@gmail.com</a>.
+						</p>
+					</li>
+					<li>
+						<p class="title">Meminjam</p>
+						<p class="conTitle">Apa syarat pinjaman?</p>
+						<p class="cont">Tenor pinjaman perusahaan mulai dari 3 s.d 12 bulan.Tenor pinjaman individu tersedia hingga 91 hari.</p>
+						<p class="conTitle">Berapa biaya Jayindo?</p>
+						<p class="cont">Pada tahap ini, kami tidak membebankan pendana biaya apa pun.
+						</p>
+						<p class="conTitle">Apa saja syarat untuk menjadi pemberi pinjaman?</p>
+						<p class="cont">Individu harus berusia 21 tahun ke atas,Perusahaan atau organisasi lainnya dapat menghubungi kami melalui
+							<a href="#">0812-1399-3739 <!--(<i>call only</i>)--></a> 
+							<a href="mailto:info.solusikita@gmail.com">info.solusikita@gmail.com</a>.
+						</p>
+						<p class="conTitle">Kapan pinjaman baru dapat didaftarkan?</p>
+						<p class="cont">Pinjaman akan dapat didaftarkan melalui Aplikasi SolusiKita tujuh hari dalam seminggu.
+						</p>
+					</li>
+					<li>
+						<p class="title">Pinjam</p>
+						<p class="conTitle">Siapa yang dapat mengajukan pinjaman jayindo?</p>
+						<p class="cont">Individu yang berkualitas dan pemilik perusahaan, mitra atau direktur dapat mengajukan pinjaman.</p>
+						<p class="conTitle">Cara mengajukan pinjaman?</p>
+						<p class="cont">Anda dapat mencari dan mengunduh aplikasi <a href="https://play.google.com" target="_blank">SolusiKita</a> melalui Google Play dan menyelesaikan seluruh prosedur secara <i>online</i>.</p>
+						<p class="conTitle">Apakah ada jaminan yang diperlukan?</p>
+						<p class="cont">Tidak ada.
+						</p>
+						<p class="conTitle">Dapatkah saya mengajukan pinjaman lain sebelum lunas?</p>
+						<p class="cont">Jika Anda memiliki pinjaman yang sedang berlaku dengan SolusiKita, aplikasi baru Anda akan ditolak.
+						</p>
+						<p class="conTitle">Bagaimana saya membayar pinjaman?</p>
+						<p class="cont">Anda dapat memeriksa informasi pembayaran Anda melalui SolusiKita dan kami juga akan mengirimkan Anda pesan pengingat dua hari sebelum tanggal jatuh tempo. Anda dapat membayar kembali pinjaman melalui Alfamart, mobile banking, dan ATM bank-bank besar. Setelah transfer, SolusiKita akan secara otomatis melunasi pinjaman Anda saat ini, pra-lunas tidak dikenakan biaya atau penalti apa pun.
+						</p>
+						<p class="conTitle">Bagaimana dengan keamanan informasi pribadi saya?</p>
+						<p class="cont">Kami memastikan bahwa informasi pribadi Anda tidak akan terpapar ke pihak ketiga tanpa izin Anda (dengan pengecualian pembayaran yang terlambat dan memberikan layanan.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<!-- 底部  -->
+		<div class="foot">
+			<span>Copyright © 2018 Jayindo</span>
+		</div>
+
+		<!-- Start of jayindosupport Zendesk Widget script -->
+		<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+		</script>
+		<!-- End of jayindosupport Zendesk Widget script -->
+		<script type="text/javascript">
+			zE('webWidget', 'setLocale', 'id');
+		</script>
+	</body>
+
+</html>

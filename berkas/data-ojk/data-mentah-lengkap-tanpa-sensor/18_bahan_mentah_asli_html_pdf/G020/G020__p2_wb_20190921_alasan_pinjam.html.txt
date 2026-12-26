@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<!--[if IE 8]>
+<html id="ie8" lang="en-US" prefix="og: http://ogp.me/ns#">
+<![endif]-->
+<!--[if !(IE 8) ]><!-->
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://blog.tunaikita.com/xmlrpc.php" />
+
+<!--[if lt IE 9]>
+<script src="https://blog.tunaikita.com/wp-content/themes/litemag/assets/js/html5shiv.js"></script>
+<script src="https://blog.tunaikita.com/wp-content/themes/litemag/assets/js/respond.min.js"></script>
+<![endif]-->
+
+<title>6 Alasan Kenapa Kamu Harus Pinjam Uang Online di TunaiKita - Blog Tunaikita</title>
+
+<!-- This site is optimized with the Yoast SEO plugin v9.0.3 - https://yoast.com/wordpress/plugins/seo/ -->
+<link rel="canonical" href="https://blog.tunaikita.com/6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="6 Alasan Kenapa Kamu Harus Pinjam Uang Online di TunaiKita - Blog Tunaikita" />
+<meta property="og:description" content="Maraknya pinjaman uang online cepat beberapa tahun belakangan ini membuat popularitas fintech di Indonesia semakin tinggi peminatnya. Pasalnya, pinjaman online tanpa jaminan sangat membantu pihak-pihak yang sedang membutuhkan dana mendesak. Dengan banyaknya layanan fintech yang tersedia, mengharuskan kamu cermat dalam memilih penyedia pinjaman online. Nah, salah satu pinjaman online cepat terpercaya  yaitu TunaiKita. Mengapa kamu&hellip;" />
+<meta property="og:url" content="https://blog.tunaikita.com/6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita/" />
+<meta property="og:site_name" content="Blog Tunaikita" />
+<meta property="article:tag" content="Pinjaman Cepat Cair" />
+<meta property="article:tag" content="Pinjaman Online" />
+<meta property="article:tag" content="Pinjaman Online Cepat" />
+<meta property="article:tag" content="Pinjaman Tanpa Jaminan" />
+<meta property="article:tag" content="tunaikita" />
+<meta property="article:section" content="Finance" />
+<meta property="article:published_time" content="2019-06-19T09:35:35+00:00" />
+<meta property="article:modified_time" content="2019-06-25T07:47:24+00:00" />
+<meta property="og:updated_time" content="2019-06-25T07:47:24+00:00" />
+<meta property="og:image" content="https://blog.tunaikita.com/wp-content/uploads/2019/06/Blog-09-3.jpg" />
+<meta property="og:image:secure_url" content="https://blog.tunaikita.com/wp-content/uploads/2019/06/Blog-09-3.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="628" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Maraknya pinjaman uang online cepat beberapa tahun belakangan ini membuat popularitas fintech di Indonesia semakin tinggi peminatnya. Pasalnya, pinjaman online tanpa jaminan sangat membantu pihak-pihak yang sedang membutuhkan dana mendesak. Dengan banyaknya layanan fintech yang tersedia, mengharuskan kamu cermat dalam memilih penyedia pinjaman online. Nah, salah satu pinjaman online cepat terpercaya  yaitu TunaiKita. Mengapa kamu&hellip;" />
+<meta name="twitter:title" content="6 Alasan Kenapa Kamu Harus Pinjam Uang Online di TunaiKita - Blog Tunaikita" />
+<meta name="twitter:image" content="https://blog.tunaikita.com/wp-content/uploads/2019/06/Blog-09-3.jpg" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Blog Tunaikita &raquo; Feed" href="https://blog.tunaikita.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Blog Tunaikita &raquo; Comments Feed" href="https://blog.tunaikita.com/comments/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/blog.tunaikita.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.9.11"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55358,56760,9792,65039],[55358,56760,8203,9792,65039]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel='stylesheet' id='bw_style-css'  href='https://blog.tunaikita.com/wp-content/plugins/bluwidgets/style.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='https://blog.tunaikita.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.0.5' type='text/css' media='all' />
+<link rel='stylesheet' id='simple-banner-style-css'  href='https://blog.tunaikita.com/wp-content/plugins/simple-banner/simple-banner.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='app-bar-style-css'  href='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/css/app-bar.css?ver=1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='app-bar-font-awesome-style-css'  href='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/css/font-awesome.min.css?ver=4.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='app-bar-animate-style-css'  href='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/css/animate.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='app-bar-addtohomescreen-style-css'  href='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/css/addtohomescreen.css?ver=06122016' type='text/css' media='all' />
+<link rel='stylesheet' id='bluthcodes-style-css'  href='https://blog.tunaikita.com/wp-content/themes/litemag/assets/plugins/bluthcodes/style.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='fontawesome-style-css'  href='https://blog.tunaikita.com/wp-content/themes/litemag/assets/css/font-awesome.min.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-style-css'  href='https://blog.tunaikita.com/wp-content/themes/litemag/assets/css/bootstrap.min.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='bluth-style-css'  href='https://blog.tunaikita.com/wp-content/themes/tunaikita-blog/style.css?ver=4.9.11' type='text/css' media='all' />
+<link rel='stylesheet' id='bluth-googlefonts-css'  href='https://fonts.googleapis.com/css?family=Abel%3A400%7CRoboto%3A300%2C400%2C500%2C700%2C900&#038;subset=latin&#038;ver=4.9.11' type='text/css' media='all' />
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/simple-banner/simple-banner.js?ver=4.9.11'></script>
+<link rel='https://api.w.org/' href='https://blog.tunaikita.com/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://blog.tunaikita.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://blog.tunaikita.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.9.11" />
+<link rel='shortlink' href='https://blog.tunaikita.com/?p=7679' />
+<link rel="alternate" type="application/json+oembed" href="https://blog.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://blog.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F&#038;format=xml" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N4QS2JR');</script>
+<!-- End Google Tag Manager -->
+
+<meta name="google-site-verification" content="jEefzkQ1jePw-Ut6BHZQjce12pfz15IPQU0SBEealBg" /><link rel="Shortcut Icon" type="image/x-icon" href="https://blog2.tunaikita.com/wp-content/uploads/2018/08/tunaikita-header-logo-black-retina-mini.png" /><link rel="apple-touch-icon" href="https://blog2.tunaikita.com/wp-content/uploads/2018/08/tunaikita-header-logo-black-retina-mini.png" />
+<!-- BEGIN ExactMetrics v5.3.8 Universal Analytics - https://exactmetrics.com/ -->
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-97195206-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<!-- END ExactMetrics Universal Analytics -->
+
+	<style type="text/css"> #main-content.container, .container{ width: 1200px; }.menu-brand h1{font-family: "Abel",serif;}h1,h2,h3,h4,h5{font-family: "Roboto",serif;} .widget_calendar table > caption{font-family: "Roboto",serif;} body, .meta-info{font-family: "Roboto",Helvetica,sans-serif;} #header-main-menu, #header-main-menu h1,#header-main-menu h2, #header-main-menu h3, #header-main-menu h4, #header-main-menu h5{font-family: "Roboto",Helvetica,sans-serif;} 		
+			body.boxed,
+			body.boxed #wrap,
+			body.boxed #footer{
+				width: 1240px;
+			}
+			body{ 
+				background: #f9f9f9;
+				background-size: auto;
+			}
+
+			/*****************/
+	 		/*	FONTS
+			/*****************/
+				body, article .entry-content, p{
+					font-size: 16px;
+				}
+				.entry-content, article .entry-content, p{
+					line-height: 1.7;
+				}
+
+			/*****************/
+	 		/*	THEME COLORS
+			/*****************/
+							
+				#header-main-menu > ul > li > a,
+				#header-main-menu .menu > li.is-category > .child-menu-wrap > .child-post > a, 
+				#header-main-menu .menu > li.has-category-children > .child-menu-wrap > .child-items > li > a,
+				#header-main-menu .normal-menu .child-items a,
+				#header-main-menu li.super-menu .child-items .child-items a{
+					color: #333333;
+				}
+				/* full-width image captions */
+				.post-break .wp-caption-text{
+					background-color: #f9f9f9;
+				}
+
+				/* links */
+					a, a:hover, #content a:before, #content a:after, .bl_posts article .moretag:before, .bl_posts article .moretag:after{
+						border-bottom-color: #00abe2;
+						color: #00abe2;
+					}
+
+				/* theme background color */
+					.signature-animation:after, 
+					#header-main-menu > ul > li > a:after,
+					#header-main-menu li.super-menu .child-items .child-items a:after,
+					.widget_archive ul li span,
+					.widget_meta ul li span,
+					.widget_pages ul li span,
+					.widget_nav_menu ul li span,
+					.widget_categories ul li span,
+					.widget_archive ul li:after,
+					.widget_meta ul li:after,
+					.widget_pages ul li:after,
+					.widget_nav_menu ul li a:after,
+					.widget_tag_cloud a:after,
+					.widget_categories ul li:after,
+					.widget_calendar table td a:after,
+					.bl_posts article .post-image .info-category a:after,
+					.bl_posts article .post-footer .post-comments .info-comments span,
+					.bl_posts .widget-head .orderposts a.active, .bl_posts .widget-head .orderposts a:focus,
+					.bl_posts .bl_posts_information .loader .dot,
+					.bl_posts_slider .tabs a:before, .bl_posts_slider .tabs a:after,
+					.bl_posts_slider .info-category a:after,
+					.widget-head span:before, .comment-reply-title span:before,
+					.bl_posts article .post-image .post-icon
+					{
+						background-color: #00abe2;
+					}
+
+				/* theme border color */
+					#header-content,
+					#header-top,
+					#header-main-menu .menu > .normal-menu .menu-item-has-children > a,
+					.bl_posts article .post-image .info-category a:hover,
+					.bl_posts_slider .tabs a:before, .bl_posts_slider .tabs a:after,
+					.bl_posts_slider .info-category a:hover,
+					#header-main-menu > ul > li.super-menu .child-menu-wrap > .child-items,
+					.bl_tabs .tab-content img
+					{
+						border-color: #00abe2;
+					}
+				
+				/* theme font color */
+					#header-main-menu li.super-menu .child-menu-wrap .menu-item-has-children > a,
+					#header-main-menu li.super-menu .child-menu-wrap .menu-item-has-children > a:hover,
+					#header-main-menu .menu > li.is-category .child-menu-wrap .menu-item-title,
+					#header-main-menu .menu > li.is-category > .child-menu-wrap > .child-post.active > a,
+					#header-main-menu .menu > li.has-category-children .child-menu-wrap .menu-item-title,
+					#header-main-menu .menu > li.has-category-children > .child-menu-wrap > .child-items > li.active > a,
+					#header-main-menu .menu > li.has-category-children > .child-menu-wrap > .child-items > li > a:hover,
+					.widget_archive ul li:hover span,
+					.widget_meta ul li:hover span,
+					.widget_pages ul li:hover span,
+					.widget_nav_menu ul li:hover span,
+					.widget_categories ul li:hover span,
+					.bl_posts .loadmore .ajaxload,
+					button.navbar-toggle,
+					.bl_posts article:hover .post-title a,
+					.toggle-orderposts, .toggle-orderposts:hover
+					{
+						color: #00abe2;
+					}
+
+					.menu-brand-marker, .menu-brand span{
+						color: #333333;
+					}
+					#header-content{
+						background-color: #ffffff;
+					}
+
+					#header-main-menu .child-menu-wrap, 
+					#header-main-menu .menu > .normal-menu .child-items,
+					#header-main-menu > ul > li.super-menu .child-menu-wrap > .child-items > li{
+						background-color: #ffffff!important;
+					}
+
+			/*****************/
+	 		/*	HEADER / MENU
+			/*****************/
+
+				/* menu_height */
+
+					#header-content > .container > .row{
+						height: 100px;
+					}
+					#header-content.fixed  > .container > .row{
+						height: 60px;
+					}
+					#header-content{
+						background-image:url("");
+					}
+					.fixed .above_header{
+						display: none;
+					}
+					
+			/*****************/
+	 		/*	WIDGETS
+			/*****************/
+			
+				#side-bar .widget-head,
+				.bl_posts .widget-head .title-area{
+					color: #072c38;
+				}
+
+			/*****************/
+	 		/*	FOOTER
+			/*****************/
+
+				body.boxed #footer, body.full_width #footer{
+					background-color: #333333;
+				}
+
+				#footer .widget-head{
+					color: #e8f9ff;
+				}
+
+				body #footer a{
+					color: #00abe2;
+				}
+
+	  	.bl_posts_slider .swiper-container{
+  padding-bottom: 400px !important;
+}
+
+.bl_posts_information .post-image{height:200px;}
+.bl_posts_information .post-image img{
+height:100%;
+}
+.bl_posts_slider .slide-title,
+#content-title .post-title{
+    font-size: 48px !important;
+    text-transform: capitalize !important;
+}
+.bl_posts article .post-title a{
+    text-transform: capitalize !important;
+}
+.bl_posts article .moretag{
+    text-transform: inherit !important;
+}
+#content-title.full-width{
+  padding-bottom: 100px !important;
+}
+@media only screen and (max-width: 992px) {
+.menu-brand .menu-brand-marker img{
+max-height:55px !important;
+}
+
+}
+	</style>		<style type="text/css" id="wp-custom-css">
+			.wpcf7{ 
+height: 50%;
+}
+.wpcf7-form{ height: 50%;} .wpcf7-textarea{height:50%;}
+.sticky_sidebar{
+	height: 200;
+}		</style>
+	
+</head>
+<body class="post-template-default single single-post postid-7679 single-format-standard full_width">
+<!-- wrap   -->
+<main id="wrap">
+    <header id="page-header">
+        <section id="header-content">            <div class="container container-parent">                <div class="row">
+                    <div class="col-xs-12 col-sm-12 col-md-2 clearfix">						
+
+                        <a class="menu-brand" href="https://www.tunaikita.com/" title="Blog Tunaikita" rel="home" target="_blank">
+                            <div class="menu-brand-marker">                                     
+                                    <img class="big-logo" src="https://blog2.tunaikita.com/wp-content/uploads/2018/08/tunaikita-header-logo-black-retina.png" alt="Blog Tunaikita">                                        <img class="mini-logo" src="https://blog2.tunaikita.com/wp-content/uploads/2018/08/tunaikita-header-logo-black-retina-mini.png" alt="Blog Tunaikita">                            </div>
+                            
+                        </a>
+
+                        <button type="button" class="navbar-toggle visible-xs visible-sm" data-toggle="collapse" data-target=".blu-menu">
+                            <span class="sr-only">Toggle navigation</span>
+                            <i class="fa fa-bars"></i>
+                        </button>
+                    </div> 
+                    <div class="col-xs-12 col-sm-10 col-md-10 header-main-menu-container">
+                        <nav id="header-main-menu" class="blu-menu collapse navbar-collapse">
+                                                         
+                        </nav>     
+                    </div> 
+                </div>
+                            </div>
+        </section>
+    </header>
+
+    <section id="page-body">
+
+    
+		<section id="main-content" class="container container-parent"> 			 					<div id="content-title" class="col-md-12"> 
+				 					<h1 class="post-title">
+										6 Alasan Kenapa Kamu Harus Pinjam Uang Online di TunaiKita									</h1><img class="slide-author-image" src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=40&#038;d=mm&#038;r=g"><div class="meta-info"><div class="info-author"><span> <a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></span></div><div class="info-category"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a href="https://blog.tunaikita.com/category/finance/" title="View all posts in Finance">Finance</a></li></ul></div><div class="info-date"><time class="timeago tips" title="June 19, 2019" datetime="June 19, 2019">June 19, 2019</time></div><div class="info-tags"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a class="tag" href="https://blog.tunaikita.com/tag/pinjaman-cepat-cair/" title="View all posts tagged with Pinjaman Cepat Cair">Pinjaman Cepat Cair</a></li><li style="display:inline;" class="post-meta-category"><a class="tag" href="https://blog.tunaikita.com/tag/pinjaman-online/" title="View all posts tagged with Pinjaman Online">Pinjaman Online</a></li><li style="display:inline;" class="post-meta-category"><a class="tag" href="https://blog.tunaikita.com/tag/pinjaman-online-cepat/" title="View all posts tagged with Pinjaman Online Cepat">Pinjaman Online Cepat</a></li><li style="display:inline;" class="post-meta-category"><a class="tag" href="https://blog.tunaikita.com/tag/pinjaman-tanpa-jaminan/" title="View all posts tagged with Pinjaman Tanpa Jaminan">Pinjaman Tanpa Jaminan</a></li><li style="display:inline;" class="post-meta-category"><a class="tag" href="https://blog.tunaikita.com/tag/tunaikita/" title="View all posts tagged with tunaikita">tunaikita</a></li></ul></div><i class="fa fa-eye"></i> 1,117 views</div>								</div>						
+						<div id="content" class=" col-xs-12 col-sm-12 col-md-9 col-lg-9 " role="main"> 
+							<article id="post-7679" class="post-7679 post type-post status-publish format-standard has-post-thumbnail hentry category-finance tag-pinjaman-cepat-cair tag-pinjaman-online tag-pinjaman-online-cepat tag-pinjaman-tanpa-jaminan tag-tunaikita">
+								<div class="entry-container">
+									<div class="entry-image-container">		<div class="entry-image" style="max-height: none;">					<a class="lightbox" href="https://blog.tunaikita.com/wp-content/uploads/2019/06/Blog-09-3.jpg" rel="bookmark">
+						<img width="1200" height="628" src="https://blog.tunaikita.com/wp-content/uploads/2019/06/Blog-09-3.jpg" class="attachment-original size-original wp-post-image" alt="" />					</a>		</div>									</div>
+									<div class="entry-content"><p style="text-align: justify"><b>Maraknya pinjaman uang online cepat beberapa tahun belakangan ini membuat popularitas fintech di Indonesia semakin tinggi peminatnya. Pasalnya, pinjaman online tanpa jaminan sangat membantu pihak-pihak yang sedang membutuhkan dana mendesak. Dengan banyaknya layanan fintech yang tersedia, mengharuskan kamu cermat dalam memilih penyedia pinjaman online. Nah, salah satu pinjaman online cepat terpercaya  yaitu TunaiKita. Mengapa kamu harus pinjam uang di <a href="https://www.tunaikita.com/">TunaiKita</a>? Simak ulasannya berikut ini yuk!</b></p>
+<p style="text-align: justify"><span id="more-7679"></span></p>
+<p style="text-align: justify"><span style="font-weight: 400">Saat membutuhkan dana mendesak, pinjaman uang online cepat hadir sebagai penolong bagi semua kalangan, mulai dari masyarakat dari kota besar hingga kota-kota kecil di Indonesia. Selaras dengan namanya, pinjaman uang online cepat merupakan pinjaman yang cara mengajukannya melalui aplikasi ataupun website.</span></p>
+<p style="text-align: justify"><span style="font-weight: 400">Nah, layanan keuangan online termasuk dalam </span><i><span style="font-weight: 400">financial technology </span></i><span style="font-weight: 400">atau </span><i><span style="font-weight: 400">fintech. </span></i><span style="font-weight: 400">Istilah ini merepresentasikan pemanfaatan teknologi keuangan secara inovatif dan kreatif, terutama dalam memberikan produk dan layanan keuangan yang lebih efisien. Aspek paling utama dari </span><i><span style="font-weight: 400">fintech </span></i><span style="font-weight: 400">adalah solusi cepat dan mudah untuk seluruh kebutuhan kamu mengenai layanan keuangan. </span><span style="font-weight: 400">Berkembangnya fintech di Indonesia tak lepas dari tingginya minat masyarakat terhadap pinjaman uang online cepat. Dengan proses persyaratan yang mudah dan cepat, tak heran pinjaman uang online punya tempat khusus di hati masyarakat Indonesia.</span></p>
+<h1 style="text-align: justify"><b>Butuh Pinjaman Uang Online Cepat? TunaiKita Siap Bantu Kamu!</b></h1>
+<div id="attachment_7681" style="width: 570px" class="wp-caption aligncenter"><img class="size-full wp-image-7681" src="https://blog.tunaikita.com/wp-content/uploads/2019/06/Hauling-Business-101-31.png" alt="" width="560" height="315" /><p class="wp-caption-text">Source: TunaiKita</p></div>
+<p style="text-align: justify"><span style="font-weight: 400">Kamu sedang membutuhkan dana mendesak? Jangan khawatir, TunaiKita bisa menjadi pilihan sebagai solusi kebutuhan keuanganmu. TunaiKita merupakan aplikasi pinjaman </span><i><span style="font-weight: 400">online</span></i><span style="font-weight: 400"> yang sudah terdaftar di OJK sehingga terjamin keamanannya. Pinjaman yang diberikan mulai dari Rp500 ribu hingga Rp20 juta dengan tenor yang diberikan hingga 6 bulan.</span></p>
+<p style="text-align: justify"><span style="font-weight: 400">Proses pinjaman di TunaiKita pun cukup mudah dan cepat. Kamu hanya butuh mengupload foto diri langsung, Kartu Tanda Penduduk (KTP), NPWP, serta surat penghasilan atau slip gaji.</span></p>
+<p style="text-align: justify">Baca juga: <a href="https://blog.tunaikita.com/butuh-pinjaman-bulanan-online-ini-kelebihan-dan-kekurangannya/">Butuh Pinjaman Bulanan Online Langsung Cair, Ini Kelebihan Dan Kekurangannya!</a></p>
+<p style="text-align: justify"><span style="font-weight: 400">TunaiKita menyediakan beberapa produk pinjaman yang bisa kamu pilih sesuai dengan keinginanmu.  Ada dua jenis pinjaman yang ada di TunaiKita yaitu jangka pendek dan cicilan. Kamu bisa pilih sesuai dengan kebutuhanmu. Jenis pinjaman jangka pendek dan cicilan terbagi lagi dari beberapa produk. Untuk pinjaman jangka pendek terdiri dari:</span></p>
+<ul style="text-align: justify">
+<li><b>Pinjaman Jangka Pendek</b></li>
+</ul>
+<p style="text-align: justify"><span style="font-weight: 400">Untuk kamu yang ingin mengajukan pinjaman jangka pendek, TunaiKita mempunyai pilihan pinjaman sesuai kebutuhan kamu. Untuk besaran nominal pinjamanya sendiri, kamu bisa mengajukan pinjaman mulai dari Rp400 ribu hingga Rp5 juta. Dengan tenor mulai dari 10 hari hingga 30 hari. </span></p>
+<ul style="text-align: justify">
+<li><b>Pinjaman Jangka Panjang</b></li>
+</ul>
+<p style="text-align: justify"><span style="font-weight: 400">Sedangakan pinjaman jangka panjang, TunaiKita mempunyai dua produk pinjaman yang bisa kamu pilih, diantaranya:</span></p>
+<h4 style="text-align: justify"><b>1. Sakti+</b></h4>
+<p style="text-align: justify"><span style="font-weight: 400">Jumlah pengajuan yang bisa kamu ajukan mulai dari Rp. 4 juta hingga Rp. 20 juta dengan tenor 3 hingga 6 bulan. Biaya jasa harian yang dikenakan 2,75% hingga 7,75%. Sama dengan produk jangka pendek kamu juga bisa mendapatkan TK$ Rewards sebesar 2% berlaku untuk pinjaman selanjutnya.</span></p>
+<h4 style="text-align: justify"><b>2.  Premiere+</b></h4>
+<p style="text-align: justify"><span style="font-weight: 400">Produk berikutnya, jumlah pengajuan mulai dari Rp. 4 juta hingga Rp. 20 juta dengan tenor 3 hingga 6 bulan. Dengan biaya jasa harian yang dikenakan sebesar 3% hingga 8%. Dan kamu akan mendapatkan TK$ Rewards sebesar 3% yang berlaku untuk peminjaman selanjutnya.</span></p>
+<p style="text-align: justify"><span style="font-weight: 400">Nah, berikut ini alasan mengapa kamu harus memilih TunaiKita sebagai solusi keuanganmu, diantaranya:</span></p>
+<h3 style="text-align: justify"><b>1. Persyaratan yang Mudah</b></h3>
+<div id="attachment_7682" style="width: 570px" class="wp-caption aligncenter"><img class="size-full wp-image-7682" src="https://blog.tunaikita.com/wp-content/uploads/2019/06/Hauling-Business-101-25.png" alt="" width="560" height="315" /><p class="wp-caption-text">Source: Google</p></div>
+<p style="text-align: justify"><span style="font-weight: 400">Pada umumnya syarat pinjaman di bank membutuhkan syarat yang banyak dan susah. Bahkan tidak jarang untuk mengurus semua persyaratan tersebut tidak cukup dalam sehari saja. Berbeda dengan persyaratan yang diberikan oleh penyedia pinjaman online khususnya TunaiKita, kamu hanya cukup melengkapi syarat seperti identitas diri atau KTP dan NPWP (Nomor Pokok Wajib Pajak). Setelah itu kamu sudah bisa langsung mengajukan pinjaman yang tersedia pada aplikasi TunaiKita. Sangat mudah bukan?</span></p>
+<p style="text-align: justify">Baca juga: <a href="https://blog.tunaikita.com/5-resiko-tidak-bayar-pinjaman-online-kenali-dan-pahami-baik-baik/">5 Resiko Tidak Bayar Pinjaman Online, Kenali Dan Pahami Baik-Baik!</a></p>
+<h3 style="text-align: justify"><b>2. Proses yang Cepat</b></h3>
+<div id="attachment_7683" style="width: 570px" class="wp-caption aligncenter"><img class="size-full wp-image-7683" src="https://blog.tunaikita.com/wp-content/uploads/2019/06/Hauling-Business-101-19.png" alt="" width="560" height="315" /><p class="wp-caption-text">Source: Google</p></div>
+<p style="text-align: justify"><span style="font-weight: 400">Salah satu hal yang paling disenangi oleh para calon penerima pinjaman online adalah syarat dan prosesnya yang cepat dan mudah. Tidak perlu memakan waktu lama dan berbelit-belit untuk mengajukan pinjaman secara online. Begitupun TunaiKita, jika pinjaman kamu disetujui, dalam hitungan jam saja dana yang kamu ajukan sudah bisa sudah bisa langsung cair, lho!</span></p>
+<h3 style="text-align: justify"><b>3. Bunga Pinjaman yang Rendah</b></h3>
+<div id="attachment_6913" style="width: 570px" class="wp-caption aligncenter"><img class="size-full wp-image-6913" src="https://blog.tunaikita.com/wp-content/uploads/2019/05/Hauling-Business-101-2019-02-26T114359.803.png" alt="" width="560" height="315" /><p class="wp-caption-text">Source: Google</p></div>
+<p style="text-align: justify"><span style="font-weight: 400">Di sini kamu juga harus memperhatikan suku bunga pada masing-masing penyedia pinjaman online, Sobat. Untuk urusan bunga yang ditanggung oleh para nasabah yang mendapatkan pinjaman termasuk dalam bunga yang cukup. Sehingga tidak heran bila peminat pinjaman online terus bertambah setiap harinya. Selain praktis dan bisa diakses di mana saja, ternyata bunga yang ditawarkan pun cukup rendah. TunaiKita menawarkan nominal pinjaman mulai dari Rp500 ribu hingga Rp20 juta, dengan bunga mulai dari 0.7 persen per hari.</span></p>
+<h3 style="text-align: justify"><b>4. Refer and Earn</b></h3>
+<p style="text-align: justify"><span style="font-weight: 400">Ada banyak penawaran menarik yang TunaiKita tawarkan, salah satunya Refer and Earn. Dengan Refer and Earn ini kamu bisa ajak teman-temanmu untuk mengajukan pinjaman dengan membagikan kode referalmu. Semakin banyak kamu mengajak temanmu, maka kamu berkesempatan untuk mendapatkan potongan bunga pinjaman hingga Rp 960 ribu.</span></p>
+<h3 style="text-align: justify"><b>5. Banyak Hadiah Menarik</b></h3>
+<p style="text-align: justify"><span style="font-weight: 400">Selain banyak menawarkan produk pinjaman menarik, TunaiKita juga menawarkan hadiah-hadiah menarik yang bisa kamu dapatkan.  Salah satunya GEMPITA (Gebyar Meriah Persembahan TunaiKita). Sudah banyak hadiah yang diberikan TunaiKita dalam GEMPITA periode 1 hingga 4. Untuk itu, yuk segera ajukan pinjaman dan nantikan kejutan hadiah lainnya.</span></p>
+<h3 style="text-align: justify"><b>6. Customer Service yang Siap Melayani</b></h3>
+<div id="attachment_7684" style="width: 570px" class="wp-caption aligncenter"><img class="size-full wp-image-7684" src="https://blog.tunaikita.com/wp-content/uploads/2019/06/Hauling-Business-101-2019-06-19T163147.333.png" alt="" width="560" height="315" /><p class="wp-caption-text">Source: Google</p></div>
+<p style="text-align: justify"><span style="font-weight: 400">Jika Sobat memiliki kendala baik itu dalam pengajuan pinjaman, pembayaran tagihan, dan sebagainya. Kamu bisa langsung menghubungi customer service yang siap melayani kamu. Customer service TunaiKita siap membantu dari mulai pukul 08.00 pagi hingga 08.00 malam.</span></p>
+<p style="text-align: justify">Baca juga: <a href="https://blog.tunaikita.com/waspada-aplikasi-pinjaman-online-yang-nakal-kenali-ciri-cirinya/">Waspada Aplikasi Pinjaman Online Yang Nakal, Kenali Ciri-Cirinya!</a></p>
+<h3 style="text-align: justify"><b>Ajukan Pinjaman Sekarang, Rasakan Kemudahannya</b></h3>
+<p style="text-align: justify"><span style="font-weight: 400">Kamu bisa mengajukan pinjaman online terbaik di TunaiKita kapan dan dimana saja. Hanya dengan smartphone, pinjamanmu akan cair dalam hitungan jam. Kamu pun tidak perlu khawatir ketika mengajukan pinjaman di TunaiKita, karena TunaiKita sudah terdaftar dan diawasi oleh OJK (Otoritas Jasa Keuangan).</span></p>
+<p style="text-align: justify">
+</p>										<footer class="entry-meta clearfix">
+											
+<ul class="post-tags clearfix">
+	<li><a href="https://blog.tunaikita.com/tag/pinjaman-cepat-cair/" rel="tag">Pinjaman Cepat Cair</a> <a href="https://blog.tunaikita.com/tag/pinjaman-online/" rel="tag">Pinjaman Online</a> <a href="https://blog.tunaikita.com/tag/pinjaman-online-cepat/" rel="tag">Pinjaman Online Cepat</a> <a href="https://blog.tunaikita.com/tag/pinjaman-tanpa-jaminan/" rel="tag">Pinjaman Tanpa Jaminan</a> <a href="https://blog.tunaikita.com/tag/tunaikita/" rel="tag">tunaikita</a></li></ul>
+
+	<div class="article-share-area clearfix">
+		<h3>Share</h3>
+		<a title="Facebook" href="javascript:void(0);" onClick="social_share('http://www.facebook.com/sharer.php?u=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F&t=6+Alasan+Kenapa+Kamu+Harus+Pinjam+Uang+Online+di+TunaiKita');"><i class="fa fa-facebook"></i><small>facebook</small></a>		<a title="Twitter" href="javascript:void(0);" onClick="social_share('http://twitter.com/intent/tweet?url=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F&text=6+Alasan+Kenapa+Kamu+Harus+Pinjam+Uang+Online+di+TunaiKita');"><i class="fa fa-twitter"></i><small>twitter</small></a>		<a title="Google+" href="javascript:void(0);" onClick="social_share('https://plus.google.com/share?url=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F');"><i class="fa fa-google-plus"></i><small>google+</small></a>						<a title="Linkedin" href="javascript:void(0);" onClick="social_share('http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fblog.tunaikita.com%2F6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita%2F&title=6+Alasan+Kenapa+Kamu+Harus+Pinjam+Uang+Online+di+TunaiKita');"><i class="fa fa-linkedin"></i><small>linkedin</small></a>			</div>	<div class="article-like-area clearfix">
+		<div class="fb-like"><iframe src="//www.facebook.com/plugins/like.php?href=https://blog.tunaikita.com/6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita/&amp;width&amp;layout=button_count&amp;action=like&amp;show_faces=false&amp;share=false&amp;height=21&amp;appId=605249542856548" scrolling="no" frameborder="0" style="border:none; overflow:hidden; height:21px;" allowTransparency="true"></iframe></div>		<div class="twitter-like"><div class="twitter-button"><a href="https://twitter.com/share" class="twitter-share-button" data-url="https://blog.tunaikita.com/6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita/">Tweet</a></div></div>		<div class="google-like"><div class="google-plus-button"><div class="g-plusone" data-size="medium" data-href="https://blog.tunaikita.com/6-alasan-kenapa-kamu-harus-pinjam-uang-online-di-tunaikita/"></div></div></div>	</div>										</footer><!-- .entry-meta -->
+									</div><!-- .entry-content -->  
+								</div><!-- .entry-container -->
+
+							</article><!-- #post-7679 -->	<div class="single-pagination hidden-sm hidden-xs">
+									
+		<span class="nav-previous nav-image">
+			<a rel="next" href="https://blog.tunaikita.com/lakukan-5-hal-ini-untuk-mengembalikan-berat-badan-pasca-lebaran/" title="Previous:Lakukan 5 Hal Ini Untuk Mengembalikan Berat Badan Pasca Lebaran">
+				<div class="arrow"><i class="fa fa-angle-left"></i></div>
+				<div class="post-title">
+					<div class="post-image"><img height="150" width="150" src=""></div>					<span class="post-title-span">Lakukan 5 Hal Ini Untuk Mengembalikan Berat Badan Pasca...</span>
+					<span class="visible-xs visible-sm">Previous</span>
+				</div>
+			</a>
+		</span>
+		
+				<span class="nav-next nav-image">
+			<a rel="next" href="https://blog.tunaikita.com/waspada-pinjaman-ilegal-online-yang-mengatasnamakan-tunaikita/" title="Next:Waspada Pinjaman Ilegal Online yang Mengatasnamakan TunaiKita!">
+				<div class="arrow"><i class="fa fa-angle-right"></i></div>
+				<div class="post-title">
+					<span class="post-title-span">Waspada Pinjaman Ilegal Online yang Mengatasnamakan TunaiKita!</span>
+					<span class="visible-xs visible-sm">Next</span>
+					<div class="post-image"><img height="150" width="150" src=""></div>				</div>
+			</a>							
+		</span>
+			</div>								<div class="entry-author-box">
+									<div class="author-image">
+										<img src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=96&#038;d=mm&#038;r=g">
+									</div>
+									<div class="author-body">
+										<h2 class="author-name"><a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></h2>
+										<p class="author-description"></p>
+									</div>
+								</div>     	<div class="bl_posts col-md-12 col-lg-12 related_posts">
+    		<div class="row bl_posts_information" data-ajaxid="1" data-total-posts="0" data-click-count="0" data-post__not_in="[]" data-orderby="date" data-order="DESC" data-css="col-sm-6 col-md-6 col-lg-6" data-type="grid" data-args='{"post_type":["post"],"ignore_sticky_posts":1,"posts_per_page":4,"display_excerpt":"true","css_class":"col-sm-6 col-md-6 col-lg-6","display_author":"true","display_duplicates":"true","orderby":"date","order":"DESC","offset":0,"category__in":"","loadmorebutton":true,"post_status":"publish","tag__in":[412,161,411,167,947],"post__not_in":[7679]}' data-posts_per_page="4" data-offset="0"><article data-categoryslug="health" class="col-sm-6 col-md-6 col-lg-6"><div class="post-image">   <a class="post-image-link" href="https://blog.tunaikita.com/kebiasaan-bangun-siang-bisa-sebabkan-kanker-hati/"></a><div class="meta-info"><div class="info-category"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a href="https://blog.tunaikita.com/category/health/" title="View all posts in Health">Health</a></li><li style="display:inline;" class="post-meta-category"><span style="display:inline;"> and</span> <a href="https://blog.tunaikita.com/category/lifestyle/" title="View all posts in Lifestyle">Lifestyle</a></li></ul></div><div class="info-date"><time class="timeago tips" title="July 6, 2019" datetime="July 6, 2019">July 6, 2019</time></div><i class="fa fa-eye"></i> 134 views</div>    <img alt="" src="https://blog.tunaikita.com/wp-content/uploads/2019/07/Blog-07-17.jpg"></div>    <div class="post-body box pad-xs-15 pad-sm-15 pad-md-20 pad-lg-20">            <h3 class="post-title"><a href="https://blog.tunaikita.com/kebiasaan-bangun-siang-bisa-sebabkan-kanker-hati/">Kebiasaan Bangun Siang Bisa Sebabkan Kanker Hati?</a></h3>        <div class="post-content text-muted clearfix"></div>            <div class="post-footer clearfix">            <div class="post-author">                <img alt="" src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=96&#038;d=mm&#038;r=g"><h4><div class="meta-info"><div class="info-author"><span> <a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></span></div><i class="fa fa-eye"></i> 134 views</div></h4>            </div>        <a href="https://blog.tunaikita.com/kebiasaan-bangun-siang-bisa-sebabkan-kanker-hati/#comments" class="post-comments"><div class="meta-info"><i class="fa fa-eye"></i> 134 views</div>        </a>      </div>    </div></article><article data-categoryslug="finance" class="col-sm-6 col-md-6 col-lg-6"><div class="post-image">   <a class="post-image-link" href="https://blog.tunaikita.com/selamat-hari-bank-indonesia-sudahkah-kamu-mengenal-seluk-beluk-bank-indonesia-cari-tahu-yuk/"></a><div class="meta-info"><div class="info-category"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a href="https://blog.tunaikita.com/category/finance/" title="View all posts in Finance">Finance</a></li><li style="display:inline;" class="post-meta-category"><span style="display:inline;"> and</span> <a href="https://blog.tunaikita.com/category/lifestyle/" title="View all posts in Lifestyle">Lifestyle</a></li></ul></div><div class="info-date"><time class="timeago tips" title="July 5, 2019" datetime="July 5, 2019">July 5, 2019</time></div><i class="fa fa-eye"></i> 221 views</div>    <img alt="" src="https://blog.tunaikita.com/wp-content/uploads/2019/07/Blog-06-16.jpg"></div>    <div class="post-body box pad-xs-15 pad-sm-15 pad-md-20 pad-lg-20">            <h3 class="post-title"><a href="https://blog.tunaikita.com/selamat-hari-bank-indonesia-sudahkah-kamu-mengenal-seluk-beluk-bank-indonesia-cari-tahu-yuk/">Selamat Hari Bank Indonesia! Sudahkah Kamu Mengenal Seluk Beluk Bank Indonesia? Cari Tahu Yuk!</a></h3>        <div class="post-content text-muted clearfix"></div>            <div class="post-footer clearfix">            <div class="post-author">                <img alt="" src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=96&#038;d=mm&#038;r=g"><h4><div class="meta-info"><div class="info-author"><span> <a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></span></div><i class="fa fa-eye"></i> 221 views</div></h4>            </div>        <a href="https://blog.tunaikita.com/selamat-hari-bank-indonesia-sudahkah-kamu-mengenal-seluk-beluk-bank-indonesia-cari-tahu-yuk/#comments" class="post-comments"><div class="meta-info"><i class="fa fa-eye"></i> 221 views</div>        </a>      </div>    </div></article><article data-categoryslug="business" class="col-sm-6 col-md-6 col-lg-6"><div class="post-image">   <a class="post-image-link" href="https://blog.tunaikita.com/realisasikan-resolusimu-tahun-2019-dengan-7-cara-ini/"></a><div class="meta-info"><div class="info-category"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a href="https://blog.tunaikita.com/category/business/" title="View all posts in Business">Business</a></li><li style="display:inline;" class="post-meta-category"><span style="display:inline;"> and</span> <a href="https://blog.tunaikita.com/category/lifestyle/" title="View all posts in Lifestyle">Lifestyle</a></li></ul></div><div class="info-date"><time class="timeago tips" title="July 4, 2019" datetime="July 4, 2019">July 4, 2019</time></div><i class="fa fa-eye"></i> 201 views</div>    <img alt="" src="https://blog.tunaikita.com/wp-content/uploads/2019/07/Blog-11-11.jpg"></div>    <div class="post-body box pad-xs-15 pad-sm-15 pad-md-20 pad-lg-20">            <h3 class="post-title"><a href="https://blog.tunaikita.com/realisasikan-resolusimu-tahun-2019-dengan-7-cara-ini/">Realisasikan Resolusimu Tahun 2019 Dengan 7 Cara Ini!</a></h3>        <div class="post-content text-muted clearfix"></div>            <div class="post-footer clearfix">            <div class="post-author">                <img alt="" src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=96&#038;d=mm&#038;r=g"><h4><div class="meta-info"><div class="info-author"><span> <a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></span></div><i class="fa fa-eye"></i> 201 views</div></h4>            </div>        <a href="https://blog.tunaikita.com/realisasikan-resolusimu-tahun-2019-dengan-7-cara-ini/#comments" class="post-comments"><div class="meta-info"><i class="fa fa-eye"></i> 201 views</div>        </a>      </div>    </div></article><article data-categoryslug="finance" class="col-sm-6 col-md-6 col-lg-6"><div class="post-image">   <a class="post-image-link" href="https://blog.tunaikita.com/keunggulan-gunakan-pinjaman-uang-online-cepat/"></a><div class="meta-info"><div class="info-category"><ul class="unstyled"><li style="display:inline;" class="post-meta-category"><a href="https://blog.tunaikita.com/category/finance/" title="View all posts in Finance">Finance</a></li></ul></div><div class="info-date"><time class="timeago tips" title="July 3, 2019" datetime="July 3, 2019">July 3, 2019</time></div><i class="fa fa-eye"></i> 305 views</div>    <img alt="" src="https://blog.tunaikita.com/wp-content/uploads/2019/07/Blog-03-16.jpg"></div>    <div class="post-body box pad-xs-15 pad-sm-15 pad-md-20 pad-lg-20">            <h3 class="post-title"><a href="https://blog.tunaikita.com/keunggulan-gunakan-pinjaman-uang-online-cepat/">Keunggulan Gunakan Pinjaman Uang Online Cepat Yang Harus Kamu Ketahui</a></h3>        <div class="post-content text-muted clearfix"></div>            <div class="post-footer clearfix">            <div class="post-author">                <img alt="" src="https://secure.gravatar.com/avatar/b897a70d6ef683c0500e2966b15d8281?s=96&#038;d=mm&#038;r=g"><h4><div class="meta-info"><div class="info-author"><span> <a href="https://blog.tunaikita.com/author/juwita-rachmayanti/">Juwita Rachmayanti</a></span></div><i class="fa fa-eye"></i> 305 views</div></h4>            </div>        <a href="https://blog.tunaikita.com/keunggulan-gunakan-pinjaman-uang-online-cepat/#comments" class="post-comments"><div class="meta-info"><i class="fa fa-eye"></i> 305 views</div>        </a>      </div>    </div></article><input type="hidden" class="post__not_in" data-post__not_in="[7911,7891,7859,7834]"></div><div class="loadmore"><a id="a1" class="ajaxload signature-animation btn">LOAD MORE</a></div>    	</div>
+    
+						</div><!-- #content .site-content --> 				<aside id="side-bar" class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+										<div id="post_sidebar_sticky" class="sticky_sidebar">
+						<div id="adwidget_imagewidget-2" class="AdWidget_ImageWidget single-widget box pad-xs-10 pad-sm-10 pad-md-10 pad-lg-20 clearfix"><a target="_blank" href='https://go.onelink.me/app/BlogDownload' alt='Ad'><img style='width: 100%;' src='https://blog.tunaikita.com/wp-content/uploads/2019/05/unnamed-8.png' alt='Ad' /></a></div><div id="bl_googlebadge-7" class="bl_googlebadge single-widget box pad-xs-10 pad-sm-10 pad-md-10 pad-lg-20 clearfix">            <div class="widget-body" id="googlebadge">
+              </div>
+    </div>					</div>
+				</aside> 		</section> <!-- .container -->
+	</div> <!-- #primary -->
+</div> <!-- #main -->    </section>
+  </main>
+  <footer id="footer">    
+    <div class="container container-parent">
+        <div class="row">
+            <div class="col-md-12">
+                            </div>
+        </div>
+    </div>       <div id="footer_text">
+        <p>2018 PT TunaiKita Digital. All rights reserved. <a href="https://www.tunaikita.com/">www.tunaikita.com</a></p>
+    </div>
+</footer><!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N4QS2JR"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/bluwidgets/assets/bluwidgets.js?ver=1'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/blog.tunaikita.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/contact-form-7/includes/js/scripts.js?ver=5.0.5'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/js/addtohomescreen.min.js?ver=06122016'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/wp-app-bar/assets/js/scripts.js?ver=08062016'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var blu = {"site_url":"https:\/\/blog.tunaikita.com","ajaxurl":"https:\/\/blog.tunaikita.com\/wp-admin\/admin-ajax.php","fixed_header":"true","disable_timeago":"","menuhover":"","disable_push_state_notification":"","locale":{"no_search_results":"No results match your search.","searching":"Searching...","search_results":"Search Results","see_all":"see all","loading":"Loading...","no_more_posts":"No more posts","subscribe":"Subscribe!","see_more_articles":"See more articles","no_email_provided":"No email provided","thank_you_for_subscribing":"Thank you for subscribing!","ago":"ago","from_now":" from now","seconds":"s","minute":"m","minutes":"m","hour":"h","hours":"h","day":"d","days":"d","month":" month","months":" months","year":" year","years":" years"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/themes/litemag/assets/js/theme.min.js?ver=1.55'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/themes/litemag/assets/js/plugins.js?ver=1.55'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var mystickyside_name = {"mystickyside_string":"#secondary","mystickyside_content_string":"","mystickyside_margin_top_string":"10","mystickyside_margin_bot_string":"0","mystickyside_update_sidebar_height_string":"","mystickyside_min_width_string":"0"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-content/plugins/mystickysidebar/js/theia-sticky-sidebar.js?ver=1.2.3'></script>
+<script type='text/javascript' src='https://blog.tunaikita.com/wp-includes/js/wp-embed.min.js?ver=4.9.11'></script>
+</body>
+</html>

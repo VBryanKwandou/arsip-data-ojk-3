@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<!--[if lt IE 10 ]>
+<html lang="id-ID" prefix="og: http://ogp.me/ns#" class="old-ie no-js">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="id-ID" prefix="og: http://ogp.me/ns#" class="no-js">
+<!--<![endif]-->
+<head>
+	<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+		<link rel="profile" href="http://gmpg.org/xfn/11" />
+	<link rel="pingback" href="https://www.tunaikita.com/xmlrpc.php" />
+	<title>TK Manfaat - TunaiKita</title>
+<link rel="alternate" hreflang="en-us" href="https://www.tunaikita.com/en/tk-benefits/" />
+<link rel="alternate" hreflang="id-id" href="https://www.tunaikita.com/tk-manfaat/" />
+<script type="text/javascript">
+function createCookie(a,d,b){if(b){var c=new Date;c.setTime(c.getTime()+864E5*b);b="; expires="+c.toGMTString()}else b="";document.cookie=a+"="+d+b+"; path=/"}function readCookie(a){a+="=";for(var d=document.cookie.split(";"),b=0;b<d.length;b++){for(var c=d[b];" "==c.charAt(0);)c=c.substring(1,c.length);if(0==c.indexOf(a))return c.substring(a.length,c.length)}return null}function eraseCookie(a){createCookie(a,"",-1)}
+function areCookiesEnabled(){var a=!1;createCookie("testing","Hello",1);null!=readCookie("testing")&&(a=!0,eraseCookie("testing"));return a}(function(a){var d=readCookie("devicePixelRatio"),b=void 0===a.devicePixelRatio?1:a.devicePixelRatio;areCookiesEnabled()&&null==d&&(createCookie("devicePixelRatio",b,7),1!=b&&a.location.reload(!0))})(window);
+</script>
+
+<link rel="canonical" href="https://www.tunaikita.com/tk-manfaat/" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="TK Manfaat - TunaiKita" />
+<meta property="og:url" content="https://www.tunaikita.com/tk-manfaat/" />
+<meta property="og:site_name" content="TunaiKita" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="TK Manfaat - TunaiKita" />
+<script type='application/ld+json'>{"@context":"http:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/www.tunaikita.com\/","name":"TunaiKita","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.tunaikita.com\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script>
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel='stylesheet' id='contact-form-7-css'  href='https://www.tunaikita.com/wp-content/plugins/contact-form-7/includes/css/styles.css' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='https://www.tunaikita.com/wp-content/plugins/revslider/public/assets/css/settings.css' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link rel='stylesheet' id='wpml-cms-nav-css-css'  href='https://www.tunaikita.com/wp-content/plugins/wpml-cms-nav/res/css/navigation.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cms-navigation-style-base-css'  href='https://www.tunaikita.com/wp-content/plugins/wpml-cms-nav/res/css/cms-navigation-base.css' type='text/css' media='screen' />
+<link rel='stylesheet' id='cms-navigation-style-css'  href='https://www.tunaikita.com/wp-content/plugins/wpml-cms-nav/res/css/cms-navigation.css' type='text/css' media='screen' />
+<link rel='stylesheet' id='Metropolis-Black-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Black/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-BlackItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-BlackItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Bold-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Bold/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-BoldItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-BoldItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraBold-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-ExtraBold/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraBoldItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-ExtraBoldItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraLight-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-ExtraLight/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraLightItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-ExtraLightItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Light-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Light/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-LightItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-LightItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Medium-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Medium/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-MediumItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-MediumItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Regular-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Regular/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-RegularItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-RegularItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-SemiBold-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-SemiBold/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-SemiBoldItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-SemiBoldItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Thin-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-Thin/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ThinItalic-fonts-css'  href='https://www.tunaikita.com/wp-content/uploads/tunaikita-fonts/Metropolis-ThinItalic/fonts.css' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css'  href='https://www.tunaikita.com/wp-content/plugins/js_composer/assets/css/js_composer.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-web-fonts-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A400%2C600%2C700%7CRoboto%3A400%2C600%2C700&#038;ver=4.9.8' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-main-css'  href='https://www.tunaikita.com/wp-content/themes/dt-the7/css/main.min.css' type='text/css' media='all' />
+<style id='dt-main-inline-css' type='text/css'>
+body #load {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  position: fixed;
+  width: 100%;
+  z-index: 9901;
+  opacity: 1;
+  visibility: visible;
+  -webkit-transition: all .35s ease-out;
+  transition: all .35s ease-out;
+}
+body #load.loader-removed {
+  opacity: 0;
+  visibility: hidden;
+}
+.load-wrap {
+  width: 100%;
+  height: 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  text-align: center;
+}
+.load-wrap > svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%,-50%);
+  -webkit-transform: translate(-50%,-50%);
+  transform: translate(-50%,-50%);
+}
+#load {
+  background-color: #ffffff;
+}
+.uil-default rect:not(.bk) {
+  fill: #333333;
+}
+.uil-ring > path {
+  fill: #333333;
+}
+.ring-loader .circle {
+  fill: #333333;
+}
+.ring-loader .moving-circle {
+  fill: #333333;
+}
+.uil-hourglass .glass {
+  stroke: #333333;
+}
+.uil-hourglass .sand {
+  fill: #333333;
+}
+.spinner-loader .load-wrap {
+  background-image: url("data:image/svg+xml,%3Csvg width='75px' height='75px' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='xMidYMid' class='uil-default'%3E%3Crect x='0' y='0' width='100' height='100' fill='none' class='bk'%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(0 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(30 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.08333333333333333s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(60 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.16666666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(90 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.25s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(120 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.3333333333333333s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(150 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.4166666666666667s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(180 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.5s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(210 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.5833333333333334s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(240 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.6666666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(270 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.75s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(300 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.8333333333333334s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(330 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.9166666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3C/svg%3E");
+}
+.ring-loader .load-wrap {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='72' height='72' fill='%23333333'%3E   %3Cpath opacity='.25' d='M16 0 A16 16 0 0 0 16 32 A16 16 0 0 0 16 0 M16 4 A12 12 0 0 1 16 28 A12 12 0 0 1 16 4'/%3E   %3Cpath d='M16 0 A16 16 0 0 1 32 16 L28 16 A12 12 0 0 0 16 4z'%3E     %3CanimateTransform attributeName='transform' type='rotate' from='0 16 16' to='360 16 16' dur='0.8s' repeatCount='indefinite' /%3E   %3C/path%3E %3C/svg%3E");
+}
+.hourglass-loader .load-wrap {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='72' height='72' fill='%23333333'%3E   %3Cpath transform='translate(2)' d='M0 12 V20 H4 V12z'%3E      %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline'  /%3E   %3C/path%3E   %3Cpath transform='translate(8)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.2' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline'  /%3E   %3C/path%3E   %3Cpath transform='translate(14)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.4' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E   %3Cpath transform='translate(20)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.6' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E   %3Cpath transform='translate(26)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.8' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E %3C/svg%3E");
+}
+
+</style>
+<!--[if lt IE 10]>
+<link rel='stylesheet' id='dt-old-ie-css'  href='https://www.tunaikita.com/wp-content/themes/dt-the7/css/old-ie.min.css' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='dt-fontello-css'  href='https://www.tunaikita.com/wp-content/themes/dt-the7/fonts/fontello/css/fontello.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-arrow-icons-css'  href='https://www.tunaikita.com/wp-content/themes/dt-the7/fonts/icomoon-arrows-the7/style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='the7pt-static-css'  href='https://www.tunaikita.com/wp-content/themes/dt-the7/css/post-type.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-custom-old-ie-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/custom-old-ie.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-custom-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/custom.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-media-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/media.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-legacy-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/legacy.css' type='text/css' media='all' />
+<link rel='stylesheet' id='wpml.less-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/compatibility/wpml.css' type='text/css' media='all' />
+<link rel='stylesheet' id='the7pt.less-css'  href='https://www.tunaikita.com/wp-content/uploads/the7-css/post-type-dynamic.css' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css'  href='https://www.tunaikita.com/wp-content/themes/tunaikita/style.css' type='text/css' media='all' />
+<style id='style-inline-css' type='text/css'>
+#text-15,#text-9{
+padding-top: 20px;
+border-top:1px solid #96B0B9;
+width:100% !important;
+}
+.copyright-attention div.copyright-attention-inner{
+  display: grid; 
+  grid-template-columns: 50% 50%;
+  text-align: justify;
+}
+
+.copyright-attention-content{
+  padding: 0px 30px;
+}
+.copyright-attention-content>ol{
+  list-style-type: decimal; 
+  margin-left:12px;
+}
+@media only screen and (max-width: 767px) {
+    .copyright-attention div.copyright-attention-inner{
+  grid-template-columns: 100%;
+}
+}
+</style>
+<link rel='stylesheet' id='bsf-Defaults-css'  href='https://www.tunaikita.com/wp-content/uploads/smile_fonts/Defaults/Defaults.css' type='text/css' media='all' />
+<link rel='stylesheet' id='ultimate-style-css'  href='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-css/style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='ultimate-headings-style-css'  href='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-css/headings.min.css' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.tunaikita.com/wp-includes/js/jquery/jquery.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-includes/js/jquery/jquery-migrate.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-dropdown-click/script.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/tunaikita/script.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var dtLocal = {"themeUrl":"https:\/\/www.tunaikita.com\/wp-content\/themes\/dt-the7","passText":"To view this protected post, enter the password below:","moreButtonText":{"loading":"Loading...","loadMore":"Load more"},"postID":"897","ajaxurl":"https:\/\/www.tunaikita.com\/wp-admin\/admin-ajax.php","contactMessages":{"required":"One or more fields have an error. Please check and try again."},"ajaxNonce":"fc1ebaf809","pageData":{"type":"page","template":"page","layout":null},"themeSettings":{"smoothScroll":"on","lazyLoading":false,"accentColor":{"mode":"solid","color":"#00abe2"},"floatingHeader":{"showAfter":94,"showMenu":true,"height":60,"logo":{"showLogo":true,"html":"<img class=\" preload-me\" src=\"https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black.png\" srcset=\"https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black.png 130w, https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black-retina.png 260w\" width=\"130\" height=\"48\"   sizes=\"130px\" alt=\"TunaiKita\" \/>","url":"https:\/\/www.tunaikita.com\/"}},"mobileHeader":{"firstSwitchPoint":990,"secondSwitchPoint":778},"content":{"textColor":"#407080","headerColor":"#072c38"},"stripes":{"stripe1":{"textColor":"#787d85","headerColor":"#3b3f4a"},"stripe2":{"textColor":"#8b9199","headerColor":"#ffffff"},"stripe3":{"textColor":"#ffffff","headerColor":"#ffffff"}}},"VCMobileScreenWidth":"768"};
+var dtShare = {"shareButtonText":{"facebook":"Share on Facebook","twitter":"Tweet","pinterest":"Pin it","linkedin":"Share on Linkedin","whatsapp":"Share on Whatsapp","google":"Share on Google Plus","download":"Download image"},"overlayOpacity":"85"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/above-the-fold.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-js/ultimate-params.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-js/headings.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WpDisableAsyncLinks = {"wp-disable-font-awesome":"https:\/\/www.tunaikita.com\/wp-content\/themes\/dt-the7\/fonts\/FontAwesome\/css\/font-awesome.min.css"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/wp-disable/js/css-lazy-load.min.js'></script>
+<link rel="alternate" type="application/json+oembed" href="https://www.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tunaikita.com%2Ftk-manfaat%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tunaikita.com%2Ftk-manfaat%2F&#038;format=xml" />
+<meta name="generator" content="WPML ver:3.8.4 stt:1,25;" />
+		<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>
+		<meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="https://www.tunaikita.com/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]--><meta name="generator" content="Powered by Slider Revolution 5.4.6.3.1 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<script type="text/javascript">
+document.addEventListener("DOMContentLoaded", function(event) { 
+	var $load = document.getElementById("load");
+	
+	var removeLoading = setTimeout(function() {
+		$load.className += " loader-removed";
+	}, 500);
+});
+</script>
+<script type="text/javascript">function setREVStartSize(e){
+				try{ var i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;					
+					if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})					
+				}catch(d){console.log("Failure at Presize of Slider:"+d)}
+			};</script>
+<style type="text/css" data-type="vc_shortcodes-custom-css">.vc_custom_1512624226747{padding-bottom: 0px !important;}.vc_custom_1512492140377{margin-bottom: 70px !important;}.vc_custom_1512625117359{margin-bottom: -250px !important;}.vc_custom_1515074315890{margin-top: -50px !important;}.vc_custom_1512457085872{margin-top: -50px !important;}.vc_custom_1510119470336{padding-top: 0px !important;}</style><noscript><style type="text/css"> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript></head>
+<body class="page-template-default page page-id-897 transparent light-preset-color disabled-hover-icons dt-responsive-on overlay-cursor-on srcset-enabled btn-flat custom-btn-color custom-btn-hover-color blur-page light-icons phantom-slide phantom-shadow-decoration phantom-main-logo-on floating-mobile-menu-icon top-header first-switch-logo-left first-switch-menu-right second-switch-logo-left second-switch-menu-right right-mobile-menu layzr-loading-on no-avatars dt-wpml inline-message-style wpb-js-composer js-comp-ver-5.4.5 vc_responsive">
+<!-- The7 6.0.1 -->
+<div id="load" class="spinner-loader">
+	<div class="load-wrap"></div>
+</div>
+<div id="page">
+	<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<div class="masthead inline-header right widgets small-mobile-menu-icon" style="background-color: rgba(255,255,255,0);" role="banner">
+
+	
+	<header class="header-bar">
+
+						<div class="branding">
+					<div id="site-title" class="assistive-text">TunaiKita</div>
+					<div id="site-description" class="assistive-text"></div>
+					<a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /><img class="mobile-desktop-logo preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a>				</div>
+		<ul id="primary-menu" class="main-nav underline-decoration from-centre-line level-arrows-on outside-item-remove-margin" role="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905 first"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-906 has-children"><a href='#' class='not-clickable-item' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-907 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-908"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-897 current_page_item menu-item-909 act"><a href='https://www.tunaikita.com/tk-manfaat/' data-level='1'><span class="menu-item-text"><span class="menu-text">Manfaat TK</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-910"><a href='https://www.tunaikita.com/skor-kredit/' data-level='1'><span class="menu-item-text"><span class="menu-text">Skor Kredit</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-911"><a href='https://www.tunaikita.com/tentang/' data-level='1'><span class="menu-item-text"><span class="menu-text">Tentang TK</span></span></a></li> </ul>
+		<div class="mini-widgets"><div class="mini-wpml show-on-desktop near-logo-first-switch near-logo-second-switch">
+<div class="wpml-ls-statics-shortcode_actions wpml-ls wpml-ls-legacy-dropdown-click js-wpml-ls-legacy-dropdown-click">
+	<ul>
+
+		<li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-id wpml-ls-current-language wpml-ls-last-item wpml-ls-item-legacy-dropdown-click">
+
+			<a href="#" class="js-wpml-ls-item-toggle wpml-ls-item-toggle"><img class="wpml-ls-flag" src="https://www.tunaikita.com/wp-content/uploads/flags/in-flag.svg" alt="id" title="Indonesia"><span class="wpml-ls-native">Indonesia</span></a>
+
+			<ul class="js-wpml-ls-sub-menu wpml-ls-sub-menu">
+				
+					<li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-en wpml-ls-first-item">
+						<a href="https://www.tunaikita.com/en/tk-benefits/"><img class="wpml-ls-flag" src="https://www.tunaikita.com/wp-content/uploads/flags/us-flag.svg" alt="en" title="English"><span class="wpml-ls-native">English</span></a>
+					</li>
+
+				
+					<li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-id wpml-ls-current-language wpml-ls-last-item">
+						<a href="https://www.tunaikita.com/tk-manfaat/"><img class="wpml-ls-flag" src="https://www.tunaikita.com/wp-content/uploads/flags/in-flag.svg" alt="id" title="Indonesia"><span class="wpml-ls-native">Indonesia</span></a>
+					</li>
+
+							</ul>
+
+		</li>
+
+	</ul>
+</div></div></div>
+	</header>
+
+</div><div class='dt-close-mobile-menu-icon'><span></span></div>
+<div class='dt-mobile-header'>
+  <div class="dt-mobile-branding">
+  <a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a>  </div>
+	<ul id="mobile-menu" class="mobile-main-nav" role="menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1268 first"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-1269 has-children"><a href='#' class='not-clickable-item' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1270 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1271"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-897 current_page_item menu-item-1272 act"><a href='https://www.tunaikita.com/tk-manfaat/' data-level='1'><span class="menu-item-text"><span class="menu-text">Manfaat TK</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1273"><a href='https://www.tunaikita.com/skor-kredit/' data-level='1'><span class="menu-item-text"><span class="menu-text">Skor Kredit</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1274"><a href='https://www.tunaikita.com/tentang/' data-level='1'><span class="menu-item-text"><span class="menu-text">Tentang TK</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1275"><a href='https://tunaikita.zendesk.com/hc/id' data-level='1'><span class="menu-item-text"><span class="menu-text">FAQ</span></span></a></li> 	</ul>
+	<div class='mobile-mini-widgets-in-menu'></div>
+</div>
+
+
+
+<div id="main" class="sidebar-none sidebar-divider-vertical" style="padding-bottom:0px;" >
+
+	
+    <div class="main-gradient"></div>
+    <div class="wf-wrap">
+    <div class="wf-container-main">
+
+	
+
+
+    <div id="content" class="content" role="main">
+
+		<div data-vc-full-width="true" data-vc-full-width-init="false" class="vc_row wpb_row vc_row-fluid tunaikita-content"><div class="wpb_column vc_column_container vc_col-sm-12 vc_col-lg-offset-2 vc_col-lg-8 vc_col-md-offset-2 vc_col-md-8"><div class="vc_column-inner "><div class="wpb_wrapper"><h1 style="color: #ffffff;text-align: center" class="vc_custom_heading vc_custom_1512492140377" >Ajukan pinjaman di TunaiKita dan dapatkan potongan biaya untuk pinjaman Anda yang akan datang!</h1><style type="text/css" data-type="the7_shortcodes-inline-css">#default-btn-1:not(:hover) {
+  background: #ffffff !important;
+  color: #00abe2;
+  -webkit-text-fill-color: #00abe2;
+}
+#default-btn-1:not(:hover) * {
+  color: #00abe2;
+  -webkit-text-fill-color: #00abe2;
+}
+.btn-3d #default-btn-1:not(:hover) {
+  border-bottom-color: #e0e0e0;
+}
+#default-btn-1:hover {
+  background: #d4f5ff !important;
+  color: #00abe2;
+  -webkit-text-fill-color: #00abe2;
+}
+#default-btn-1:hover * {
+  color: #00abe2;
+  -webkit-text-fill-color: #00abe2;
+}
+.btn-3d #default-btn-1:hover {
+  border-bottom-color: #a1e1f5;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a {
+  width: 36px;
+  height: 36px;
+  border-width: 0px;
+  border-style: solid;
+  border-radius: 500px;
+}
+.arrows-bg-on.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a {
+  background: #00abe2;
+}
+.arrows-hover-bg-on.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a:hover {
+  background: #00abe2;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a.owl-prev {
+  top: 72px;
+  left: -72px;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a.owl-prev i {
+  padding: 0px 0px 0px 0px;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a.owl-next {
+  top: 72px;
+  right: -72px;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a.owl-next i {
+  padding: 0px 0px 0px 0px;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav i {
+  font-size: 18px;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a:not(:hover) i,
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a:not(:hover) i:before {
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  background: none;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a:hover i,
+.carousel-shortcode.carousel-shortcode-id-1 .owl-nav a:hover i:before {
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  background: none;
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-dots {
+  top: calc(100% + -1100px);
+  left: 50%;
+  transform: translateX(calc(-50% + 0px));
+}
+.carousel-shortcode.carousel-shortcode-id-1 .owl-dot {
+  width: 10px;
+  height: 10px;
+  margin: 0 8px;
+}
+.bullets-scale-up.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):not(:hover) span {
+  background: #00abe2;
+}
+.bullets-scale-up.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span,
+.bullets-scale-up.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active span {
+  background: rgba(0,171,226,0.2);
+}
+.bullets-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):not(:hover) span {
+  background: #00abe2;
+}
+.bullets-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span {
+  background: rgba(0,171,226,0.2);
+}
+.bullets-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active span {
+  -webkit-box-shadow: 0 0 0 2px rgba(0,171,226,0.2);
+  box-shadow: 0 0 0 2px rgba(0,171,226,0.2);
+}
+.bullets-fill-in.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):not(:hover) span {
+  -webkit-box-shadow: inset 0 0 0 2px #00abe2;
+  box-shadow: inset 0 0 0 2px #00abe2;
+}
+.bullets-fill-in.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span {
+  -webkit-box-shadow: inset 0 0 0 2px rgba(0,171,226,0.2);
+  box-shadow: inset 0 0 0 2px rgba(0,171,226,0.2);
+}
+.bullets-fill-in.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active span {
+  -webkit-box-shadow: inset 0 0 0 20px rgba(0,171,226,0.2);
+  box-shadow: inset 0 0 0 20px rgba(0,171,226,0.2);
+}
+.bullets-small-dot-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):not(:hover) span {
+  background: #00abe2;
+}
+.bullets-small-dot-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span,
+.bullets-small-dot-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active span {
+  background: rgba(0,171,226,0.2);
+}
+.bullets-small-dot-stroke.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active {
+  -webkit-box-shadow: 0 0 0 2px rgba(0,171,226,0.2);
+  box-shadow: 0 0 0 2px rgba(0,171,226,0.2);
+}
+.bullets-ubax.carousel-shortcode.carousel-shortcode-id-1 .owl-dot span {
+  background: #00abe2;
+}
+.bullets-ubax.carousel-shortcode.carousel-shortcode-id-1 .owl-dot.active span {
+  border-color: rgba(0,171,226,0.2);
+}
+.bullets-ubax.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span {
+  background: rgba(0,171,226,0.2);
+}
+.bullets-etefu.carousel-shortcode.carousel-shortcode-id-1 .owl-dot span {
+  background: #00abe2;
+}
+.bullets-etefu.carousel-shortcode.carousel-shortcode-id-1 .owl-dot:not(.active):hover span {
+  background: rgba(0,171,226,0.2);
+}
+.bullets-etefu.carousel-shortcode.carousel-shortcode-id-1 .owl-dot span:before {
+  background: rgba(0,171,226,0.2);
+}
+.accent-gradient .bullets-etefu.carousel-shortcode.carousel-shortcode-id-1 .owl-dot span:before {
+  background: rgba(0,171,226,0.2);
+}
+@media screen and (max-width: 778px) {
+  .carousel-shortcode.carousel-shortcode-id-1.hide-arrows .owl-nav a {
+    display: none;
+  }
+}
+@media screen and (max-width: 778px) {
+  .carousel-shortcode.carousel-shortcode-id-1.reposition-arrows .owl-nav .owl-prev {
+    top: 72px;
+    left: 0px;
+  }
+  .carousel-shortcode.carousel-shortcode-id-1.reposition-arrows .owl-nav .owl-next {
+    top: 72px;
+    right: 0px;
+  }
+}
+</style><div class="btn-align-center"><a href="#!/download-app-section" class="default-btn-shortcode dt-btn dt-btn-l anchor-link " id="default-btn-1"><span>Mulai Sekarang</span></a></div></div></div></div></div><div class="vc_row-full-width vc_clearfix"></div><!-- Row Backgrounds --><div class="upb_bg_img" data-ultimate-bg="url(https://www.tunaikita.com/wp-content/uploads/2018/01/post-img-1.jpg)" data-image-id="id^1499|url^https://www.tunaikita.com/wp-content/uploads/2018/01/post-img-1.jpg|caption^null|alt^null|title^post-img-1|description^null" data-ultimate-bg-style="vcpb-default" data-bg-img-repeat="no-repeat" data-bg-img-size="cover" data-bg-img-position="" data-parallx_sense="30" data-bg-override="0" data-bg_img_attach="scroll" data-upb-overlay-color="rgba(7,44,56,0.8)" data-upb-bg-animation="" data-fadeout="" data-bg-animation="left-animation" data-bg-animation-type="h" data-animation-repeat="repeat" data-fadeout-percentage="30" data-parallax-content="" data-parallax-content-sense="30" data-row-effect-mobile-disable="true" data-img-parallax-mobile-disable="true" data-rtl="false"  data-custom-vc-row=""  data-vc="5.4.5"  data-is_old_vc=""  data-theme-support=""   data-overlay="true" data-overlay-color="rgba(7,44,56,0.8)" data-overlay-pattern="" data-overlay-pattern-opacity="0.8" data-overlay-pattern-size="" data-overlay-pattern-attachment="scroll"    ></div><div class="vc_row wpb_row vc_row-fluid tunaikita-calculator-index tunaikita-content vc_custom_1512624226747"><div class="wpb_column vc_column_container vc_col-sm-12 vc_col-lg-offset-2 vc_col-lg-8 vc_col-md-offset-2 vc_col-md-8"><div class="vc_column-inner "><div class="wpb_wrapper"><div class="owl-carousel carousel-shortcode carousel-shortcode-id-1 bullets-fill-in reposition-arrows arrows-bg-on arrows-hover-bg-on  vc_custom_1512625117359 reward-carousel" data-scroll-mode="1" data-col-num="1" data-laptop-col="1" data-h-tablet-columns-num="1" data-v-tablet-columns-num="1" data-phone-columns-num="1" data-auto-height="true" data-col-gap="30" data-speed="600" data-autoplay="false" data-autoplay_speed="6000" data-arrows="true" data-bullet="true" data-next-icon="icon-ar-017-r" data-prev-icon="icon-ar-017-l"><div class="vc_row wpb_row vc_inner vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper"><div id="ultimate-heading-5575b772b0e2fd1b" class="uvc-heading ult-adjust-bottom-margin ultimate-heading-5575b772b0e2fd1b uvc-8567 " data-hspacer="line_only"  data-halign="center" style="text-align:center"><div class="uvc-main-heading ult-responsive"  data-ultimate-target='.uvc-heading.ultimate-heading-5575b772b0e2fd1b h3'  data-responsive-json-new='{"font-size":"desktop:24px;","line-height":"desktop:42px;"}' ><h3 style="font-weight:normal;color:#407080;">Di TunaiKita kami memberikan penghargaan TK$ Rewards kepada peminjam yang bertanggung jawab.</h3></div><div class="uvc-heading-spacer line_only" style="margin-top:16px;margin-bottom:24px;height:2px;"><span class="uvc-headings-line" style="border-style:solid;border-bottom-width:2px;border-color:#00abe2;width:32px;"></span></div><div class="uvc-sub-heading ult-responsive"  data-ultimate-target='.uvc-heading.ultimate-heading-5575b772b0e2fd1b .uvc-sub-heading '  data-responsive-json-new='{"font-size":"desktop:14px;","line-height":"desktop:25px;"}'  style="font-weight:normal;color:#407080;"></p>
+<p style="text-align: center;">Bayar pinjaman <strong><span style="color: #00ccff;">Sakti (Segera Hadir)</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>4%</strong></span> untuk pinjaman Anda selanjutnya<br />
+Bayar pinjaman <span style="color: #00ccff;"><strong>TK Fast+</strong></span> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>4%</strong></span> untuk pinjaman Anda selanjutnya</p>
+<p style="text-align: center;">Bayar pinjaman <strong><span style="color: #00ccff;">Sakti+ (Segera Hadir)</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>3%</strong></span> untuk pinjaman Anda selanjutnya<br />
+Bayar pinjaman <strong><span style="color: #00ccff;">TK Premier+</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>2%</strong></span> untuk pinjaman Anda selanjutnya</p>
+<p></div></div>
+	<div  class="wpb_single_image wpb_content_element vc_align_center  vc_custom_1515074315890">
+		
+		<figure class="wpb_wrapper vc_figure">
+			<div class="vc_single_image-wrapper   vc_box_border_grey"><img width="656" height="1119" src="https://www.tunaikita.com/wp-content/uploads/2018/01/Android-1.png" class="vc_single_image-img attachment-full" alt=""  data-dt-location="https://www.tunaikita.com/tk-manfaat/android-1-2/" /></div>
+		</figure>
+	</div>
+</div></div></div></div><div class="vc_row wpb_row vc_inner vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper"><div id="ultimate-heading-79305b772b0e31b12" class="uvc-heading ult-adjust-bottom-margin ultimate-heading-79305b772b0e31b12 uvc-466 " data-hspacer="line_only"  data-halign="center" style="text-align:center"><div class="uvc-main-heading ult-responsive"  data-ultimate-target='.uvc-heading.ultimate-heading-79305b772b0e31b12 h3'  data-responsive-json-new='{"font-size":"desktop:24px;","line-height":"desktop:42px;"}' ><h3 style="font-weight:normal;color:#407080;">Di TunaiKita kami memberikan penghargaan TK$ Rewards kepada peminjam yang bertanggung jawab.</h3></div><div class="uvc-heading-spacer line_only" style="margin-top:16px;margin-bottom:24px;height:2px;"><span class="uvc-headings-line" style="border-style:solid;border-bottom-width:2px;border-color:#00abe2;width:32px;"></span></div><div class="uvc-sub-heading ult-responsive"  data-ultimate-target='.uvc-heading.ultimate-heading-79305b772b0e31b12 .uvc-sub-heading '  data-responsive-json-new='{"font-size":"desktop:14px;","line-height":"desktop:25px;"}'  style="font-weight:normal;color:#407080;"></p>
+<p style="text-align: center;">Bayar pinjaman <strong><span style="color: #00ccff;">Sakti (Segera Hadir)</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>4%</strong></span> untuk pinjaman Anda selanjutnya<br />
+Bayar pinjaman <span style="color: #00ccff;"><strong>TK Fast+</strong></span> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>4%</strong></span> untuk pinjaman Anda selanjutnya</p>
+<p style="text-align: center;">Bayar pinjaman <strong><span style="color: #00ccff;">Sakti+ (Segera Hadir)</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>3%</strong></span> untuk pinjaman Anda selanjutnya<br />
+Bayar pinjaman <strong><span style="color: #00ccff;">TK Premier+</span></strong> dan dapatkan TK$ Rewards <span style="color: #00ccff;"><strong>2%</strong></span> untuk pinjaman Anda selanjutnya</p>
+<p></div></div>
+	<div  class="wpb_single_image wpb_content_element vc_align_center  vc_custom_1512457085872">
+		
+		<figure class="wpb_wrapper vc_figure">
+			<div class="vc_single_image-wrapper   vc_box_border_grey"><img width="673" height="1135" src="https://www.tunaikita.com/wp-content/uploads/2017/11/home-ios-2.png" class="vc_single_image-img attachment-full" alt="" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/home-ios-2.png 673w, https://www.tunaikita.com/wp-content/uploads/2017/11/home-ios-2-178x300.png 178w, https://www.tunaikita.com/wp-content/uploads/2017/11/home-ios-2-607x1024.png 607w" sizes="(max-width: 673px) 100vw, 673px"  data-dt-location="https://www.tunaikita.com/en/tour/home-ios-2/" /></div>
+		</figure>
+	</div>
+</div></div></div></div></div></div></div></div><div class="wpb_column vc_column_container vc_col-sm-12 vc_hidden-lg vc_hidden-md vc_hidden-sm"><div class="vc_column-inner "><div class="wpb_wrapper"><div class="vc_empty_space"   style="height: 250px" ><span class="vc_empty_space_inner"></span></div>
+</div></div></div></div><div data-vc-full-width="true" data-vc-full-width-init="false" class="vc_row wpb_row vc_row-fluid download-app-overlay-content"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner vc_custom_1510119470336"><div class="wpb_wrapper"><div class="templatera_shortcode"><style type="text/css" data-type="vc_shortcodes-custom-css">.vc_custom_1512547388591{background-image: url(https://www.tunaikita.com/wp-content/uploads/2017/11/download-app-bg.jpg?id=82) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}.vc_custom_1510115830890{padding-top: 0px !important;}</style><div id="download-app-section" data-vc-full-width="true" data-vc-full-width-init="false" class="vc_row wpb_row vc_row-fluid download-app-content vc_custom_1512547388591 vc_row-has-fill vc_row-o-equal-height vc_row-o-content-middle vc_row-flex"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner vc_custom_1510115830890"><div class="wpb_wrapper">
+	<div class="wpb_text_column wpb_content_element " >
+		<div class="wpb_wrapper">
+			<p style="text-align: center;"><span style="color: #ffffff;"><strong><span style="font-size: 42px; line-height: 59px;">Lakukan Hari Ini</span></strong></span></p>
+<p style="text-align: center;"><span style="color: #ffffff;">Download app dan dapatkan skor kredit Anda segera.</span></p>
+
+		</div>
+	</div>
+
+	<div class="wpb_raw_code wpb_content_element wpb_raw_html text-centered btn-download-app" >
+		<div class="wpb_wrapper">
+			<!--<a href="https://www.w3schools.com"><img src="/wp-content/uploads/2017/11/download-app-appstore.svg" width="auto" height="70" alt="Appstore button" /></a>--><a href="https://play.google.com/store/apps/details?id=com.tunaikita.cashloan"><img src="/wp-content/uploads/2018/08/download-sekarang-playstore.svg" width="auto" height="70" alt="Playstore button" /></a>
+		</div>
+	</div>
+</div></div></div></div><div class="vc_row-full-width vc_clearfix"></div></div></div></div></div></div><div class="vc_row-full-width vc_clearfix"></div>
+
+    </div><!-- #content -->
+
+	
+
+
+			</div><!-- .wf-container -->
+		</div><!-- .wf-wrap -->
+	</div><!-- #main -->
+
+	
+	<!-- !Footer -->
+	<footer id="footer" class="footer solid-bg">
+
+		
+<!-- !Bottom-bar -->
+<div id="bottom-bar" class="full-width-line" role="contentinfo">
+	<div class="wf-wrap">
+		<div class="wf-container-bottom">
+			<div class="wf-table wf-mobile-collapsed">
+
+				<div id="branding-bottom" class="wf-td"><a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a></div>
+					<div class="wf-td">
+						<div class="wf-float-left">
+
+							<img src="/wp-content/uploads/2017/11/ojk-footer-logo.svg" width="auto" height="48" alt="Facebook Icon" />
+						</div>
+					</div>
+
+				
+				<div class="wf-td">
+
+					<div class="mini-nav wf-float-right"><ul id="bottom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-912 first"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-913 has-children"><a href='#' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-914 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-915"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1245"><a href='https://www.tunaikita.com/berita/' data-level='1'><span class="menu-item-text"><span class="menu-text">Berita</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-897 current_page_item menu-item-916 act"><a href='https://www.tunaikita.com/tk-manfaat/' data-level='1'><span class="menu-item-text"><span class="menu-text">Manfaat TK</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2420"><a href='https://www.tunaikita.com/skor-kredit/' data-level='1'><span class="menu-item-text"><span class="menu-text">Skor Kredit</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-919"><a href='https://tunaikita.zendesk.com/hc/id' data-level='1'><span class="menu-item-text"><span class="menu-text">FAQ</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-921"><a href='https://www.tunaikita.com/kontak/' data-level='1'><span class="menu-item-text"><span class="menu-text">Kontak</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2419"><a href='https://www.tunaikita.com/legal/' data-level='1'><span class="menu-item-text"><span class="menu-text">Legal</span></span></a></li> </ul><div class="menu-select"><span class="customSelect1"><span class="customSelectInner">Footer Menu - Indonesian</span></span></div></div>
+				</div>
+
+				
+			</div>
+		</div><!-- .wf-container-bottom -->
+	</div><!-- .wf-wrap -->
+</div><!-- #bottom-bar -->
+			<div class="wf-wrap">
+				<div class="wf-container-footer">
+					<div class="wf-container">
+
+						<section id="presscore-custom-menu-1-3" class="widget widget_presscore-custom-menu-1 wf-cell wf-1-2"><div class="widget-title">COMPANY</div><ul class="custom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-922 first"><a href="https://www.tunaikita.com/">Jelajahi</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-923"><a href="https://www.tunaikita.com/tentang/">Tentang TK</a></li><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-924"><a href="https://tunaikita.zendesk.com/hc/id">FAQ</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1245"><a href="https://www.tunaikita.com/berita/">Berita</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-926"><a href="https://www.tunaikita.com/kontak/">Kontak</a></li></ul></section><section id="presscore-custom-menu-1-4" class="widget widget_presscore-custom-menu-1 wf-cell wf-1-2"><div class="widget-title">PRODUCTS</div><ul class="custom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-927 first"><a href="https://www.tunaikita.com/jelajahi/">Jelajahi</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-928"><a href="https://www.tunaikita.com/cepat/">Pinjaman Jangka</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-929"><a href="https://www.tunaikita.com/cicilan/">Cicilan</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-897 current_page_item menu-item-930 act"><a href="https://www.tunaikita.com/tk-manfaat/">Manfaat TK</a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-931"><a href="https://www.tunaikita.com/skor-kredit/">Skor Kredit</a></li></ul></section><section id="text-2" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p>Setiabudi Atrium Building, 8th Floor Suite 810<br />
+Jl. HR. Rasuna Said Kav. 62<br />
+Kuningan, Jakarta Selatan<br />
+DKI Jakarta 12920</p>
+</div>
+		</section><section id="text-3" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"></div>
+		</section><section id="text-16" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p><strong>Senin &#8211; Jumat: 08.00-23.00</strong><br />
+<strong>Sabtu &#8211; Minggu / Public Holiday  08:00-20:00</strong></p>
+</div>
+		</section><section id="custom_html-2" class="widget_text widget widget_custom_html wf-cell wf-1-2"><div class="textwidget custom-html-widget"><div class="footer-social-icons"><a href="https://www.youtube.com/channel/UCHeW6ZEcpdwjd-wtwoYmYGg" title="Tunaikita Youtube"><img src="/wp-content/uploads/2017/11/logo-footer-youtube.svg" alt="Tunaikita Youtube" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/tunaikita/" title="Tunaikita Instagram"><img src="/wp-content/uploads/2017/11/logo-footer-instagram.svg" alt="Tunaikita Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/tunaikitaid" title="Tunaikita Facebook"><img src="/wp-content/uploads/2017/11/logo-footer-facebook.svg" alt="Tunaikita Facebook" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/tunaikitaID" title="Tunaikita Twitter"><img src="/wp-content/uploads/2017/11/logo-footer-twitter.svg" alt="" /></a></div></div></section><section id="text-6" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p><span class="copyright-text">2018 PT TunaiKita Digital. All rights reserved.</span></p>
+</div>
+		</section><section id="text-9" class="widget widget_text wf-cell wf-1-1">			<div class="textwidget"><div class="copyright-attention copyright-text">
+<p>PERHATIAN:</p>
+<div class="copyright-attention-inner">
+<div class="copyright-attention-content">
+<ol>
+<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+<li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (&#8216;Pemanfaatan Data&#8217;) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+</ol></div>
+<div class="copyright-attention-content">
+<ol start="6">
+<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+</ol></div>
+</div>
+</div>
+</div>
+		</section><section id="text-17" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"></div>
+		</section>
+					</div><!-- .wf-container -->
+				</div><!-- .wf-container-footer -->
+			</div><!-- .wf-wrap -->
+
+		
+	</footer><!-- #footer -->
+
+
+
+	<a href="#" class="scroll-top"><span class="screen-reader-text">Go to Top</span></a>
+
+</div><!-- #page -->
+
+<link rel='stylesheet' id='ult-background-style-css'  href='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-css/background-style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='templatera_inline-css'  href='https://www.tunaikita.com/wp-content/plugins/templatera/assets/css/front_style.css' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/main.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/www.tunaikita.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/contact-form-7/includes/js/scripts.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/legacy.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/post-type.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-js/jquery-appear.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-js/ultimate_bg.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/Ultimate_VC_Addons/assets/min-js/custom.min.js'></script>
+<script> jQuery(function($){ $(".widget_meta a[href='https://www.tunaikita.com/comments/feed/']").parent().remove(); }); </script>
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="pswp__bg"></div>
+    <div class="pswp__scroll-wrap">
+ 
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+ 
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

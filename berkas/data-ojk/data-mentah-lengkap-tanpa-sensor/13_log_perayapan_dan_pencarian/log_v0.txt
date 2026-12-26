@@ -1,4 +1,2 @@
-sumber 1099 bagian 550
-90 G025__wb_afpi_profil_20210926.txt cetak 0.73
-280 S040__wb_afpi_profil_20260204.txt cetak 0.86
-SELESAI 0/2 323 asli 45 cetak 277 teks 323
+sumber 1119 bagian 560
+SELESAI 0/2 333 asli 45 cetak 287 teks 333

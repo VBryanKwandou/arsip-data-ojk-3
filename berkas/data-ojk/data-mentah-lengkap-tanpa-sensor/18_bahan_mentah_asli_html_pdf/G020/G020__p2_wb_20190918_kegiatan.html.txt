@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<!--[if lt IE 10 ]>
+<html lang="id-ID" prefix="og: http://ogp.me/ns#" class="old-ie no-js">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="id-ID" prefix="og: http://ogp.me/ns#" class="no-js">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://www.tunaikita.com/xmlrpc.php" />
+<title>Kegiatan - TunaiKita</title>
+<link rel="alternate" hreflang="id-id" href="https://www.tunaikita.com/kegiatan/" />
+<link rel="canonical" href="https://www.tunaikita.com/kegiatan/" />
+<meta property="og:locale" content="id_ID" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Kegiatan - TunaiKita" />
+<meta property="og:url" content="https://www.tunaikita.com/kegiatan/" />
+<meta property="og:site_name" content="TunaiKita" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kegiatan - TunaiKita" />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel='stylesheet' id='contact-form-7-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/mn8ouhie/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cf7cf-style-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/m8gfzaaq/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/7llw7dxn/hxx3o.css' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link rel='stylesheet' id='wpml-cms-nav-css-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/212g2ji9/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cms-navigation-style-base-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/lasep9wh/hxx3o.css' type='text/css' media='screen' />
+<link rel='stylesheet' id='cms-navigation-style-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/lobikz2b/hxx3o.css' type='text/css' media='screen' />
+<link rel='stylesheet' id='Metropolis-Black-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/fpy0t2ix/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-BlackItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/6o5f2yqd/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Bold-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/dsaokqfw/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-BoldItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/7l217gib/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraBold-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/mmjjvyrg/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraBoldItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/qh8wkq8g/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraLight-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/kzsjtdp2/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ExtraLightItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/lclzzcpu/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Light-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/2df3ee0d/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-LightItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/eutxvfd/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Medium-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/k24njaix/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-MediumItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/7z46lsau/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Regular-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/no29efc/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-RegularItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/6we0dl2h/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-SemiBold-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/1dt7ev0/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-SemiBoldItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/7lfjhmel/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-Thin-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/1fehsrnk/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='Metropolis-ThinItalic-fonts-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/fpt0aeew/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/8953nb04/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-web-fonts-css'  href='//fonts.googleapis.com/css?family=Open+Sans%3A400%2C600%2C700%7CRoboto%3A400%2C600%2C700&#038;ver=4.9.10' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-main-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/eusb0pmo/hxx3o.css' type='text/css' media='all' />
+<style id='dt-main-inline-css' type='text/css'>
+body #load {
+display: block;
+height: 100%;
+overflow: hidden;
+position: fixed;
+width: 100%;
+z-index: 9901;
+opacity: 1;
+visibility: visible;
+-webkit-transition: all .35s ease-out;
+transition: all .35s ease-out;
+}
+body #load.loader-removed {
+opacity: 0;
+visibility: hidden;
+}
+.load-wrap {
+width: 100%;
+height: 100%;
+background-position: center center;
+background-repeat: no-repeat;
+text-align: center;
+}
+.load-wrap > svg {
+position: absolute;
+top: 50%;
+left: 50%;
+-ms-transform: translate(-50%,-50%);
+-webkit-transform: translate(-50%,-50%);
+transform: translate(-50%,-50%);
+}
+#load {
+background-color: #ffffff;
+}
+.uil-default rect:not(.bk) {
+fill: #333333;
+}
+.uil-ring > path {
+fill: #333333;
+}
+.ring-loader .circle {
+fill: #333333;
+}
+.ring-loader .moving-circle {
+fill: #333333;
+}
+.uil-hourglass .glass {
+stroke: #333333;
+}
+.uil-hourglass .sand {
+fill: #333333;
+}
+.spinner-loader .load-wrap {
+background-image: url("data:image/svg+xml,%3Csvg width='75px' height='75px' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='xMidYMid' class='uil-default'%3E%3Crect x='0' y='0' width='100' height='100' fill='none' class='bk'%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(0 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(30 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.08333333333333333s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(60 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.16666666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(90 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.25s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(120 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.3333333333333333s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(150 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.4166666666666667s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(180 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.5s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(210 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.5833333333333334s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(240 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.6666666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(270 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.75s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(300 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.8333333333333334s' repeatCount='indefinite'/%3E%3C/rect%3E%3Crect  x='46.5' y='40' width='7' height='20' rx='5' ry='5' fill='%23333333' transform='rotate(330 50 50) translate(0 -30)'%3E  %3Canimate attributeName='opacity' from='1' to='0' dur='1s' begin='0.9166666666666666s' repeatCount='indefinite'/%3E%3C/rect%3E%3C/svg%3E");
+}
+.ring-loader .load-wrap {
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='72' height='72' fill='%23333333'%3E   %3Cpath opacity='.25' d='M16 0 A16 16 0 0 0 16 32 A16 16 0 0 0 16 0 M16 4 A12 12 0 0 1 16 28 A12 12 0 0 1 16 4'/%3E   %3Cpath d='M16 0 A16 16 0 0 1 32 16 L28 16 A12 12 0 0 0 16 4z'%3E     %3CanimateTransform attributeName='transform' type='rotate' from='0 16 16' to='360 16 16' dur='0.8s' repeatCount='indefinite' /%3E   %3C/path%3E %3C/svg%3E");
+}
+.hourglass-loader .load-wrap {
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='72' height='72' fill='%23333333'%3E   %3Cpath transform='translate(2)' d='M0 12 V20 H4 V12z'%3E      %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline'  /%3E   %3C/path%3E   %3Cpath transform='translate(8)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.2' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline'  /%3E   %3C/path%3E   %3Cpath transform='translate(14)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.4' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E   %3Cpath transform='translate(20)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.6' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E   %3Cpath transform='translate(26)' d='M0 12 V20 H4 V12z'%3E     %3Canimate attributeName='d' values='M0 12 V20 H4 V12z; M0 4 V28 H4 V4z; M0 12 V20 H4 V12z; M0 12 V20 H4 V12z' dur='1.2s' repeatCount='indefinite' begin='0.8' keytimes='0;.2;.5;1' keySplines='0.2 0.2 0.4 0.8;0.2 0.6 0.4 0.8;0.2 0.8 0.4 0.8' calcMode='spline' /%3E   %3C/path%3E %3C/svg%3E");
+}
+</style>
+<!--[if lt IE 10]>
+<link rel='stylesheet' id='dt-old-ie-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/799lauim/hxx3o.css' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='dt-fontello-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/6zpr8l0x/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-arrow-icons-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/8k71etf1/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='the7pt-static-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/k16lre7c/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-custom-old-ie-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/jpe439rr/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-custom-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/1bs98q85/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-media-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/l1zqaph0/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-legacy-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/8yu15uew/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='wpml.less-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/d65yhbvx/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='the7pt.less-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/md4u4i09/hxx3o.css' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/qkd3slzq/hxx3o.css' type='text/css' media='all' />
+<style id='style-inline-css' type='text/css'>
+#text-15,#text-9{
+padding-top: 20px;
+border-top:1px solid #96B0B9;
+width:100% !important;
+}
+.copyright-attention div.copyright-attention-inner{
+display: grid; 
+grid-template-columns: 50% 50%;
+text-align: justify;
+}
+.copyright-attention-content{
+padding: 0px 30px;
+}
+.copyright-attention-content>ol{
+list-style-type: decimal; 
+margin-left:12px;
+}
+@media only screen and (max-width: 767px) {
+.copyright-attention div.copyright-attention-inner{
+grid-template-columns: 100%;
+}
+}
+</style>
+<link rel='stylesheet' id='bsf-Defaults-css'  href='//www.tunaikita.com/wp-content/cache/wpfc-minified/g0d5ljpp/hxx3o.css' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.tunaikita.com/wp-includes/js/jquery/jquery.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-includes/js/jquery/jquery-migrate.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-dropdown-click/script.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/duracelltomi-google-tag-manager/js/gtm4wp-form-move-tracker.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/tunaikita/script.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var dtLocal = {"themeUrl":"https:\/\/www.tunaikita.com\/wp-content\/themes\/dt-the7","passText":"To view this protected post, enter the password below:","moreButtonText":{"loading":"Loading...","loadMore":"Load more"},"postID":"28188","ajaxurl":"https:\/\/www.tunaikita.com\/wp-admin\/admin-ajax.php","contactMessages":{"required":"One or more fields have an error. Please check and try again."},"ajaxNonce":"6038d102e3","pageData":{"type":"page","template":"page","layout":null},"themeSettings":{"smoothScroll":"on","lazyLoading":false,"accentColor":{"mode":"solid","color":"#00abe2"},"floatingHeader":{"showAfter":94,"showMenu":true,"height":60,"logo":{"showLogo":true,"html":"<img class=\" preload-me\" src=\"https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black.png\" srcset=\"https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black.png 130w, https:\/\/www.tunaikita.com\/wp-content\/uploads\/2017\/11\/tunaikita-header-logo-black-retina.png 260w\" width=\"130\" height=\"48\"   sizes=\"130px\" alt=\"TunaiKita\" \/>","url":"https:\/\/www.tunaikita.com\/"}},"mobileHeader":{"firstSwitchPoint":1140,"secondSwitchPoint":778},"content":{"textColor":"#407080","headerColor":"#072c38"},"stripes":{"stripe1":{"textColor":"#787d85","headerColor":"#3b3f4a"},"stripe2":{"textColor":"#8b9199","headerColor":"#ffffff"},"stripe3":{"textColor":"#ffffff","headerColor":"#ffffff"}}},"VCMobileScreenWidth":"768"};
+var dtShare = {"shareButtonText":{"facebook":"Share on Facebook","twitter":"Tweet","pinterest":"Pin it","linkedin":"Share on Linkedin","whatsapp":"Share on Whatsapp","google":"Share on Google Plus","download":"Download image"},"overlayOpacity":"85"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/above-the-fold.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WpDisableAsyncLinks = {"wp-disable-font-awesome":"https:\/\/www.tunaikita.com\/wp-content\/themes\/dt-the7\/fonts\/FontAwesome\/css\/font-awesome.min.css"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/wp-disable/js/css-lazy-load.min.js'></script>
+<link rel="alternate" type="application/json+oembed" href="https://www.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tunaikita.com%2Fkegiatan%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.tunaikita.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tunaikita.com%2Fkegiatan%2F&#038;format=xml" />
+<meta name="generator" content="WPML ver:3.8.4 stt:25;" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KP6MMQW');</script>
+<!-- End Google Tag Manager -->
+<meta name="google-site-verification" content="jEefzkQ1jePw-Ut6BHZQjce12pfz15IPQU0SBEealBg" />
+<!-- Start of tunaikita Zendesk Widget script -->
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=f8f0f626-cb46-4a45-8bb6-1a0d1ab7922f"> </script>
+<!-- End of tunaikita Zendesk Widget script -->
+<!-- Google Tag Manager for WordPress by DuracellTomi - http://duracelltomi.com -->
+<script data-cfasync="false" type="text/javascript">
+var gtm4wp_datalayer_name = "dataLayer";
+var dataLayer = dataLayer || [];
+</script>
+<!-- End Google Tag Manager for WordPress by DuracellTomi -->		<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>
+<meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href='//www.tunaikita.com/wp-content/cache/wpfc-minified/jy8tqwct/hxx3o.css' media="screen"><![endif]--><meta name="generator" content="Powered by Slider Revolution 5.4.6.3.1 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<script type="text/javascript">
+document.addEventListener("DOMContentLoaded", function(event) { 
+var $load = document.getElementById("load");
+var removeLoading = setTimeout(function() {
+$load.className += " loader-removed";
+}, 500);
+});
+</script>
+<script type="text/javascript">function setREVStartSize(e){
+try{ var i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;					
+if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})					
+}catch(d){console.log("Failure at Presize of Slider:"+d)}
+};</script>
+<style type="text/css" data-type="vc_custom-css">#main{background: #FFFFFF}
+.active-detail{padding-top:60px;}
+.active-panel-head{padding-bottom:14px;}
+.active-panel-head h3{font-size: 24px;line-height: 30px;color: #072C38;margin: 0;}
+.active-panel-head i{background: #00ABE2;height: 2px;display: inline-block;width:32px;}
+.panel-item h2{font-size: 16px;color: #072C38;line-height:120%;padding-bottom:25px;}
+.panel-item-content{padding-left:24px;line-height:21px;padding-bottom:25px;}
+.panel-item-content h3{font-size:16px;color: #407080;line-height:120%;padding-bottom:11px;}
+.panel-item-content h4{font-size: 16px;color: #407080;font-weight: bold;line-height:120%;}
+@media (max-width: 768px){
+.active-detail{padding-top:6%;padding-left: 3%;padding-right: 3%;}
+}</style><noscript><style type="text/css"> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript><script>
+document.addEventListener( 'wpcf7mailsent', function(toast) {
+var userAgent = window.navigator.userAgent.toLowerCase(),safari = /safari/.test( userAgent ),
+ios = /iphone|ipod|ipad/.test( userAgent );
+if( ios ) { 
+var obj = {
+msgName:'showToast',
+params:{
+message:'mail sent OK',
+}
+}
+window.webkit.messageHandlers.WKWebViewIOSHanderler.postMessage(obj);
+} else {
+android.onEmailSended('mail sent');
+};
+}, false ); 
+</script></head>
+<body class="page-template-default page page-id-28188 transparent light-preset-color fancy-header-on disabled-hover-icons dt-responsive-on overlay-cursor-on srcset-enabled btn-flat custom-btn-color custom-btn-hover-color blur-page light-icons phantom-slide phantom-shadow-decoration phantom-main-logo-on floating-mobile-menu-icon top-header first-switch-logo-left first-switch-menu-right second-switch-logo-left second-switch-menu-right right-mobile-menu layzr-loading-on no-avatars dt-wpml inline-message-style wpb-js-composer js-comp-ver-5.4.5 vc_responsive">
+<!-- The7 6.0.1 -->
+<div id="load" class="spinner-loader">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<div class="masthead inline-header right widgets small-mobile-menu-icon" style="background-color: rgba(7,44,56,0);" role="banner">
+<header class="header-bar">
+<div class="branding">
+<div id="site-title" class="assistive-text">TunaiKita</div>
+<div id="site-description" class="assistive-text"></div>
+<a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /><img class="mobile-desktop-logo preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a>				</div>
+<ul id="primary-menu" class="main-nav underline-decoration from-centre-line level-arrows-on outside-item-remove-margin" role="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-28128 first"><a href='https://www.tunaikita.com/' data-level='1'><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-906 has-children"><a href='#' class='not-clickable-item' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-907 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka Pendek</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-908"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-28188 current_page_item menu-item-28196 act"><a href='https://www.tunaikita.com/kegiatan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Kegiatan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28197"><a href='https://www.tunaikita.com/layananpengaduan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Layanan Pengaduan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-911"><a href='https://www.tunaikita.com/tentang/' data-level='1'><span class="menu-item-text"><span class="menu-text">Tentang Kami</span></span></a></li> </ul>
+<div class="mini-widgets"><div class="mini-wpml show-on-desktop hide-on-first-switch hide-on-second-switch">
+<div class="wpml-ls-statics-shortcode_actions wpml-ls wpml-ls-legacy-dropdown-click js-wpml-ls-legacy-dropdown-click">
+<ul>
+<li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-id wpml-ls-current-language wpml-ls-first-item wpml-ls-last-item wpml-ls-item-legacy-dropdown-click">
+<a href="#" class="js-wpml-ls-item-toggle wpml-ls-item-toggle"><img class="wpml-ls-flag" src="https://www.tunaikita.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/id.png" alt="id" title="Indonesia"><span class="wpml-ls-native">Indonesia</span></a>
+<ul class="js-wpml-ls-sub-menu wpml-ls-sub-menu">
+<li class="wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-id wpml-ls-current-language wpml-ls-first-item wpml-ls-last-item">
+<a href="https://www.tunaikita.com/kegiatan/"><img class="wpml-ls-flag" src="https://www.tunaikita.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/id.png" alt="id" title="Indonesia"><span class="wpml-ls-native">Indonesia</span></a>
+</li>
+</ul>
+</li>
+</ul>
+</div></div></div>
+</header>
+</div><div class='dt-close-mobile-menu-icon'><span></span></div>
+<div class='dt-mobile-header'>
+<div class="dt-mobile-branding">
+<a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a>  </div>
+<ul id="mobile-menu" class="mobile-main-nav" role="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-28128 first"><a href='https://www.tunaikita.com/' data-level='1'><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-905"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-906 has-children"><a href='#' class='not-clickable-item' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-907 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka Pendek</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-908"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-28188 current_page_item menu-item-28196 act"><a href='https://www.tunaikita.com/kegiatan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Kegiatan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28197"><a href='https://www.tunaikita.com/layananpengaduan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Layanan Pengaduan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-911"><a href='https://www.tunaikita.com/tentang/' data-level='1'><span class="menu-item-text"><span class="menu-text">Tentang Kami</span></span></a></li> 	</ul>
+<div class='mobile-mini-widgets-in-menu'></div>
+</div>
+<header id="fancy-header" class="fancy-header breadcrumbs-off title-center" style="background-color: #000000; background-size: cover; background-repeat: no-repeat; background-image: url(https://www.tunaikita.com/wp-content/uploads/2019/07/post-img-1.jpg); background-position: center center; min-height: 80px; padding-top: 100px; padding-bottom: 100px" >
+<div class="wf-wrap">
+<div class="wf-table" style="height: 80px;"><div class="wf-td hgroup"><h1 class="fancy-title entry-title" style="color: #ffffff; font-size: 42px; line-height: 59px; text-transform: none;" ><span>Kegiatan</span></h1></div></div>
+</div>
+<span class="fancy-header-overlay" style="background-color: rgba(7,44,56,0.8);"></span>
+</header>
+<div id="main" class="sidebar-none sidebar-divider-vertical" style="padding-top:0px; padding-bottom:0px;" >
+<div class="main-gradient"></div>
+<div class="wf-wrap">
+<div class="wf-container-main">
+<div id="content" class="content" role="main">
+<div class="vc_row wpb_row vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner "><div class="wpb_wrapper">
+<div class="wpb_raw_code wpb_content_element wpb_raw_html" >
+<div class="wpb_wrapper">
+<div class="vc_row active-detail">
+<div class="active-panel-head"><h3>Kegiatan TunaiKita</h3><i></i></div>
+<div class="panel-item">
+<h2>1. Sosialisasi #MelekFintech</h2>
+<div class="panel-item-content">
+<h3>Kegiatan Edukasi dan Sosialisasi Telah Dilaksanakan</h3>
+<h4>DKI Jakarta</h4>
+<h4>Indonesia Fintech Fair 2018 July 13-15, 2018</h4>
+<p>TunaiKita ikut serta dalam Indonesia Fintech Fair 2018, acara sosialisasi kick-off fintech yang diselenggarakan oleh OJK (Otoritas Jasa Keuangan) dan AFTECH (Asosiasi Fintech Indonesia) di Mal Taman Anggrek, Jakarta Barat Acara berisi kegiatan pameran fintech dan seminar dengan tema fintech oleh beberapa pembicara perwakilan dari pelaku Fintech,OJK,dan Aftech<br>
+berita: <a href="https://www.jpnn.com/news/tunaikita-hadir-di-indonesia-fintech-fair-2018" target="_blank">https://www.jpnn.com/news/tunaikita-hadir-di-indonesia-fintech-fair-2018</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Jawa Barat - Bandung</h4>
+<h4>Dream Action UNJANI 17 November 2018</h4>
+<p>TunaiKita berpartisipasi di acara Dream Action 2018 yang diadakan 17 November 2018 di UNJANI CIMAHI Bandung, di bawah inisiatif "Melek Fintech" Ini mendukung misi OJK untuk memperluas jangkauan dan kesadaran masyarakat terhadap akses keuangan yang didukung fintech, di mana promosi industri teknologi keuangan (fintech) adalah salah satu pilar strategi pemerintah Indonesia untuk mempromosikan inklusi keuangan nasional.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=iBsk8NG-E_Y" target="_blank">https://www.youtube.com/watch?v=iBsk8NG-E_Y</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Jawa Tengah - Semarang</h4>
+<h4>Sosialisasi POJK 13 27-28 November 2018</h4>
+<p>TunaiKita ikut serta dalam acara Otoritas Jasa Keuangan, mengenai sosialisasi POJK 13 Tahun 2018 mengenai peraturan tentang Inovasi Keuangan Digital, dan juga membawa pesan untuk memperkuat karakter ekonomi daerah melalui inovasi. TunaiKita berpartisipasi pada pameran acara, sebagai salah satu perwakilan perusahaan Finansial Teknologi P2P Landing.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=dlBXTWDC7Oo" target="_blank">https://www.youtube.com/watch?v=dlBXTWDC7Oo</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Yogyakarta</h4>
+<h4>SOPREMA UGM 12 - 14 November, 2018</h4>
+<p>TunaiKita dengan senang hati berpartisipasi dalam kegiatan SOPREMA UGM 2018 yang diadakan selama 3 hari dari 12 hingga 14 November 2018 di FISIPOL Yogyakarta , TunaiKita hadir dengan membawa visi "Melek Fintech". Ini mendukung misi OJK untuk memperluas jangkauan dan kesadaran masyarakat terhadap akses keuangan yang didukung fintech, di mana promosi industri teknologi keuangan (fintech) adalah salah satu pilar strategi pemerintah Indonesia untuk mempromosikan inklusi keuangan nasional. Dalam rangkaian Soprema TunaiKita berpartisipasi dengan menjadi juri program inkubasi dan melakukan sosialisasi mengenai manfaat fintech.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=LhSMViS9jgY" target="_blank">https://www.youtube.com/watch?v=LhSMViS9jgY</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Jawa Timur - Surabaya</h4>
+<h4>#MelekFintech Bersama TunaiKita 20 Februari 2019</h4>
+<p>TunaiKita mengadakan acara #MelekFintech 2019 kegiatan pada 20 Februari 2019 di ballroom Grand dafam hotel, acara digelar bertajuk "Melek Fintech" Ini mendukung misi OJK untuk memperluas jangkauan dan kesadaran masyarakat terhadap akses keuangan yang didukung fintech, di mana promosi industri teknologi keuangan (fintech) adalah salah satu pilar strategi pemerintah Indonesia untuk mempromosikan inklusi keuangan nasional . Tunaikita juga mengundang Wakil Walikota Surabaya untuk menjadi pembicara.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=U3jmTWOB5MM" target="_blank">https://www.youtube.com/watch?v=U3jmTWOB5MM</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Sumatera Utara - Medan</h4>
+<h4>OJK Fintech Days Medan 2018 22-23 Maret 2018</h4>
+<p>TunaiKita ikut serta dalam Indonesia Fintech day 2018, acara sosialisasi kick-off fintech yang diselenggarakan oleh OJK (Otoritas Jasa Keuangan) dan AFTECH (Asosiasi Fintech Indonesia) di Medan, Sumatera Utara pada 22-23 Maret 2018. Sebagai sponsor utama untuk acara tersebut, TunaiKita memiliki kesempatan untuk berbicara pada diskusi panel pertama Fair dan juga menampilkan fitur dan manfaat produk TunaiKita di panggung utama selama waktu prime time selama akhir pekan. Dan juga di tempat berbeda TunaiKita mengadakan acara Makan malam bersama dengan mengundang pelanggan sebagai sesi berbagi TunaiKita.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=kfdmGW0LAcw" target="_blank">https://www.youtube.com/watch?v=kfdmGW0LAcw</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Kepulauan Riau - Batam</h4>
+<h4>Fintech Days 2018 Batam 14-15 September , 2018</h4>
+<p>Tunai Kita terus menjalani misi untuk membuat masyarakat Indonesia melek fintech dengan turut berpartisipasi dalam pameran Fintech Days 2018 yang resmi diadakan di Batam, Jumat (14/9/2018).Kegiatan ini dilaksanakan bersama Otoritas Jasa Keuangan (OJK) selaku penyelenggara utama, Asosiasi Fintech Indonesia (AFTECH) dan sejumlah perusahaan teknologi finansial atau fintech.TunaiKita hadir di Batam untuk memberi edukasi bagi masyarakat tentang berbagai manfaat dan kemudahan yang ditawarkan fintech, dan aplikasi TunaiKita secara lebih khusus. Seiring dengan pesatnya pertumbuhan industri fintech di Indonesia, TunaiKita turut mendukung upaya Otoritas Jasa Keuangan membuat masyarakat Indonesia lebih melek fintech melalui berbagai forum sosialisasi seperti Fintech Days 2018.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=RtXpQc-FL_c" target="_blank">https://www.youtube.com/watch?v=RtXpQc-FL_c</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Maluku - Ternate</h4>
+<h4>Ternate Fintech Talkshow 27 Juli, 2018</h4>
+<p>Roadshow di Ternate adalah kesempatan sosialisasi yang unik karena TunaiKita, OJK dan AFTECH diundang oleh akademisi - Institut Agama Islam Negeri (IAIN) Ternate - untuk mengambil bagian dalam seminar berjudul “Era Baru Industri Keuangan, Fintech Peer to Peer Lending, Arah Perkembangan dan Tantangannya ”(Era Baru Industri Keuangan, Fintech for Peer to Peer Lending, Pengembangan dan Tantangannya.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=rJXLsi9Tmak" target="_blank">https://www.youtube.com/watch?v=rJXLsi9Tmak</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Nusa Tenggara Barat - Lombok</h4>
+<h4>Fun Walk Pasar Pancingan 13 Januari, 2019</h4>
+<p>TunaiKita ikut serta dalam acara yang diselenggarakan oleh Generasi Pesona Indonesia (GENPI) Lombok, Nusa Tenggara Barat. Acara ini mengumpulkan wisatawan lokal dan warga Lombok dalam kegiatan ramah keluarga pada akhir pekan. TunaiKita mendirikan stan dan tim kami mempresentasikan manfaat teknologi keuangan bagi masyarakat, serta menjelaskan hak dan tanggung jawab mereka sebagai konsumen fintech. Ada juga beberapa pengunjung ke acara yang mencoba TunaiKita di tempat.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=LoxhJF5g8-4" target="_blank">https://www.youtube.com/watch?v=LoxhJF5g8-4</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Sulawesi Utara - Manado</h4>
+<h4>Fintech Days Manado 2018 8-9 Agustus, 2018</h4>
+<p>TunaiKita mendukung Fintech Days 2018 yang digelar oleh Otoritas Jasa Keuangan (OJK) dengan dukungan Asosiasi Fintech Indonesia (AFTECH) dan sejumlah perusahaan teknologi finansial atau fintech.Hal ini sejalan ini dengan misi TunaiKita untuk membuat masyarakat di berbagai kota lebih melek fintech. Dan juga secara lebih spesifik mendukung sektor UMKM di Sulawesi Utara yang punya potensi besar untuk tumbuh dengan bantuan pinjaman mikro.<br>
+link video YouTube: <a href="https://www.youtube.com/watch?v=vlHjqTFEAG4" target="_blank">https://www.youtube.com/watch?v=vlHjqTFEAG4</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Bali</h4>
+<h4>Fintech Days Bali 2018 24 Oktober 2018</h4>
+<p>TunaiKita hadir dan mensponsori kegiatan “Fintech Days 2018” yang resmi dibuka dari tanggal 24-27 Oktober 2018 di Bali bersama Otoritas Jasa Keuangan (OJK), Asosiasi Fintech Indonesia (AFTECH) dan sejumlah perusahaan fintech, selama 3 hari kedepan akan memberi edukasi kepada masyarakat Bali tentang berbagai manfaat dan kemudahan yang ditawarkan fintech, mengenal lebih dekat perusahaan-perusahaan fintech khususnya TunaiKita yang sudah resmi teregistrasi di OJK, belajar tentang cara mengembangkan usaha start-up, dan juga mencari peluang berkarir di perusahaan fintech.<br>
+Youtube: <a href="https://www.youtube.com/watch?v=zwdGXBbR5Ss" target="_blank">https://www.youtube.com/watch?v=zwdGXBbR5Ss</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Sumatera Selatan - Palembang</h4>
+<h4>Fintech Days Palembang 2018 3 Maret 2019</h4>
+<p>TunaiKita menghadiri Seminar Fintech Days Palembang 2019, serta mengundang sejumlah pelanggan asal Palembang, untuk mendengar masukan mereka agar TunaiKita dapat senantiasa meningkatkan pelayanan. Pelanggan TunaiKita yang berpartisipasi terdiri dari pria dan wanita berusia 25-30 tahun, dengan sebagian pelanggan menggunakan untuk pertama kali, dan sebagian lagi telah menggunakan lebih dari dua kali.<br>
+berita: <a href="https://www.jpnn.com/news/tunaikita-dengar-masukan-pelanggan-demi-tingkatkan-pelayanan" target="_blank">https://www.jpnn.com/news/tunaikita-dengar-masukan-pelanggan-demi-tingkatkan-pelayanan</a></p>
+</div>
+</div>
+<div class="panel-item">
+<h2>2. Rencana Kegiatan Edukasi dan Sosialisasi</h2>
+<div class="panel-item-content">
+<h4>Solo</h4>
+<h4>#MelekFintech tanggal rencana : September</h4>
+<p>TunaiKita goes to Campus UNS, sharing session mengenai manfaat aplikasi fintech, khususnya peer-to-peer lending, oleh TunaiKita dengan mengusung tema “ Fintech sebagai pendukung percepatan ekonomi pulau jawa dan Indonesia<br>
+Universitas sebelas maret</p>
+</div>
+<div class="panel-item-content">
+<h4>Malang</h4>
+<h4>Seminar Sosialisasi Fintech  Agustus 2019</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai Pendukung Percepatan Ekonomi” kepada Mahasiswa/i, komunitas dan umkm di kota malang<br>
+DIA EO.</p>
+</div>
+<div class="panel-item-content">
+<h4>Banyuwangi</h4>
+<h4>#Melek Fintech bersama TunaiKita September</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah mendukung program pemerintah dalam hal pariwisata dan perekonomian daerah, seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai pendukung laju ekonomi di pulau jawa”, komunitas dan umkm di kota Banyuwangi<br>
+Genpi Banyuwangi - Pasar Digital</p>
+</div>
+<div class="panel-item-content">
+<h4>Kalimantan Barat - Pontianak</h4>
+<h4>Seminar Sosialisasi #MelekFintech November</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai Akses Pendaan bagi masyarakat yang tidak terlayani” kepada Mahasiswa/i universitas Tanjung Pura<br>
+BEM Untan - Universitas Tanjung Pura, dan Fintech P2P Lending lain yang berminat bergabung dalam sosialisasi ini</p>
+</div>
+<div class="panel-item-content">
+<h4>Kalimantan Tengah - Palangka Raya</h4>
+<h4>Seminar Sosialisasi #MelekFintech November</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai Akses Pendaan bagi masyarakat yang tidak terlayani” kepada Mahasiswa/i<br>
+BEM universitas Palangkaraya - UPR</p>
+</div>
+<div class="panel-item-content">
+<h4>Kalimantan Selatan - Banjarmasin</h4>
+<h4>Seminar Sosialisasi #MelekFintech  November</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai Akses Pendaan bagi masyarakat yang tidak terlayani” kepada Mahasiswa/i<br>
+BEM Lambung mangkurat university</p>
+</div>
+<div class="panel-item-content">
+<h4>Sulawesi Tenggara - Kendari</h4>
+<h4>Seminar Sosialisasi #MelekFintech Desember</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending sebagai pendorong inklusi keuangan secara merata” kepada Mahasiswa/i<br>
+BEM Halu Oleo University</p>
+</div>
+<div class="panel-item-content">
+<h4>Bangka Belitung - Pangkalpinang</h4>
+<h4>Seminar Sosialisasi #MelekFintech Oktober</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai alternatif pendanaan” kepada Mahasiswa/i<br>
+BEM UBB - Universitas Bangka Belitung</p>
+</div>
+<div class="panel-item-content">
+<h4>Bangka Belitung - Tanjung Pandan</h4>
+<h4>Seminar Sosialisasi #MelekFintech Oktober</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai alternatif pendanaan” kepada masyarakat Tanjung pandan khususnya UMKM<br>
+Komunitas UMKM Tanjung Pandan</p>
+</div>
+<div class="panel-item-content">
+<h4>Lampung - Bandar Lampung</h4>
+<h4>Seminar Sosialisasi #MelekFintech Oktober</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending Sebagai alternatif pendanaan” kepada Mahasiswa/i<br>
+BEM UNILA - Universitas Lampung</p>
+</div>
+<div class="panel-item-content">
+<h4>Nusa Tenggara Barat - Labuan Bajo</h4>
+<h4>Seminar Sosialisasi Fintech Desember</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending sebagai pendorong inklusi keuangan secara merata” kepada Mahasiswa/i ,komunitas dan umkm di Labuan Bajo<br>
+DIA EO</p>
+</div>
+<div class="panel-item-content">
+<h4>Papua - Jayapura</h4>
+<h4>Seminar Sosialisasi #MelekFintech Desember</h4>
+<p>Bentuk kegiatan yang akan dilaksanakan dalam kegiatan ini adalah seminar sosialisasi dengan tema “Fintech P2P Lending sebagai pendorong inklusi keuangan secara merata” kepada Mahasiswa/i<br>
+BEM UNCEN - Universitas Cendrawasih</p>
+</div>
+</div>
+<div class="panel-item">
+<h2>3. Edukasi dan Sosialisasi Melalui Partisipasi Kegiatan Industri Digital</h2>
+<div class="panel-item-content">
+<h4>CX Financial Services Indonesia 2019 24-25 April 2019</h4>
+<p>TunaiKita berpartisipasi dalam acara CX Financial Services Indonesia 2019. Konferensi ini berlangsung pada tanggal 24-25 April 2019 di Jakarta dengan mengusung tema “Akselerasi Transformasi Digital & Inovasi Berorientasi Pelanggan.” Diantara berbagai lembaga jasa keuangan terkemuka Indonesia yang mengikuti acara ini, TunaiKita menjadi satu-satunya wakil dari industri teknologi finansial (fintech). CEO & Co-Founder TunaiKita, James Chan, menyampaikan pandangannya dalam sesi dengan tema Mendorong Inovasi Produk dan Layanan Jasa Keuangan Berorientasi Pelanggan.<br>
+<a href="https://www.tribunnews.com/bisnis/2019/04/28/pengalaman-pelanggan-di-tunaikita-bagian-penting-dalam-arah-perusahaan-kata-james-chan" target="_blank">https://www.tribunnews.com/bisnis/2019/04/28/pengalaman-pelanggan-di-tunaikita-bagian-penting-dalam-arah-perusahaan-kata-james-chan</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Zendesk Customers Meetup 21 Februari 2019</h4>
+<p>TunaiKita hadir di acara "Indonesia Customers Meetup" yang diselenggarakan oleh Zendesk. Sharing session dilakukan oleh Bapak Elbert Siswojo selaku Jr. CX Manager di TunaiKita bersama dengan perwakilan dari Bukalapak dan OVO.
+Zendesk sendiri adalah salah satu platform CRM yang digunakan untuk membantu memudahkan pekerjaan CX team bukan hanya itu Zendesk juga membantu dalam membuat reporting dan melakukan tracking untuk produktivitas dan efisiensi kerja<br>
+<a href="https://www.tribunnews.com/tribunners/2019/02/26/tunaikita-optimalkan-zendesk-untuk-layanan-pelanggan" target="_blank">https://www.tribunnews.com/tribunners/2019/02/26/tunaikita-optimalkan-zendesk-untuk-layanan-pelanggan</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Ruang Temu Startup 6 Desember 2018</h4>
+<p>TunaiKita bekerjasama dengan Kolega Coworking Space pada acara Ruang Temu Startup mengangkat tema “Manajemen Finansial untuk Millenials” pada 6 Desember 2018 di Kolega X Markplus Coworking Space, Kuningan. Sharing session bersama COO TunaiKita, Andry Huzain dan Vice President of Finance, Accounting & Tax dari Cashlez<br>
+link sosial media: <a href="https://www.instagram.com/p/Bre27BJBJOh/" target="_blank">https://www.instagram.com/p/Bre27BJBJOh/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Java Developer Meet Up 28 Maret 2019</h4>
+<p>TunaiKita berkesempatan untuk menjadi tuan rumah dari event JVM 2019. Dua pembicara yakni Co Founder and COO TunaiKita, Andry Huzain, dan Principal Software Engineer Blibli.com, Alex Xandra Albert Sim, memberikan paparan mengenai update dan masa depan pemrograman dalam industri Fintech.TunaiKita menyoroti perkembangan pesat dari teknologi finansial yang banyak menyerap tenaga ahli dibidang IT<br>
+link sosial media: <a href="https://www.instagram.com/p/BvtBHDSB1Kz/" target="_blank">https://www.instagram.com/p/BvtBHDSB1Kz/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Startup Talk “Road to Industry 4.0” (2 Mei 2019</h4>
+<p>TunaiKita hadir di Kota Bandung untuk berbagi pengalaman dalam acara “Startup Talk” bertajuk “Road to Industry 4.0”. Seminar ini digagas oleh Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu (DPMPTSP) Kota Bandung bersama dengan Otoritas Jasa Keuangan Jawa Barat, dan Cubic Coworking Space di Hotel Savoy Homann Bandung, os Kusuma sebagai Head of Corporate Affairs Tunaikita akan membahas mengenai perkembangan industri teknologi finansial di era 4.0 dengan fokus bertransformasi menjadi korporasi dan terus mendukung program pemerintah dalam memperluas inklusi keuangan<br>
+Berita: <a href="https://www.jpnn.com/news/tunaikita-dorong-umkm-dan-startup-segera-ajukan-perizinan-resmi" target="_blank">https://www.jpnn.com/news/tunaikita-dorong-umkm-dan-startup-segera-ajukan-perizinan-resmi</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Seminar Fintech “Pelopor Inovasi Teknologi Keuangan” 1 Maret 2019</h4>
+<p>TunaiKita hadir untuk memberikan sosialisasi pengenalan aplikasi Fintech atau teknologi finansial sebagai pelopor inovasi dunia keuangan, di depan civitas akademika Universitas Sriwijaya. Peserta sosialisasi kali ini, yang didominasi mahasiswa, adalah generasi digital native yang diharapkan mampu meraih manfaat maksimal dari aplikasi Fintech, khususnya P2P Lending. seminar dengan tema "Pelopor Inovasi Teknologi Keuangan" ini di selenggarakan di Aula Gedung Pendidikan, Fasilkom Unsri, Palembang<br>
+Berita: <a href="https://palembang.tribunnews.com/2019/03/01/tunaikita-ajak-generasi-muda-palembang-untuk-melek-fintech" target="_blank">https://palembang.tribunnews.com/2019/03/01/tunaikita-ajak-generasi-muda-palembang-untuk-melek-fintech</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Sosialisasi #MelekFintech dan Penarikan Undian GEMPITA 22 Juli 2019</h4>
+<p>TunaiKita menggelar sosiasialisasi #MelekFintech di Mall Level 21, Denpasar, dengan melakukan edukasi publik agar masyarakat menjadi melek fintech, selain sosialisasi TunaiKita juga melakukan penarikan undian berhadiah  GEMPITA -- Gebyar Meriah Persembahan TunaiKita -- yang diperuntukkan khusus bagi nasabah TunaiKita<br>
+Berita: <a href="https://bali.tribunnews.com/2018/07/22/tunaikita-jumlah-pinjaman-yang-dicairkan-naik-400-persen-begini-cara-sosialisasi-findtech-di-bali" target="_blank">https://bali.tribunnews.com/2018/07/22/tunaikita-jumlah-pinjaman-yang-dicairkan-naik-400-persen-begini-cara-sosialisasi-findtech-di-bali</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Update Digital Banking & Fintech 2019 16-17 Mei 2019</h4>
+<p>TunaiKita hadir di kota Bandung dalam sharing session Update digital Banking & Fintech 2019 di Hotel Aston Tropicana Bandung, Andry Huzain selaku COO & Co-founder TunaiKita menyampaikan materi terkait update dan perkembangan Industri finansial digital khususnya roadmap fintech lending 2017-2022 juga terkait kegiatan fintech lending yang berkembang di Indonesia saat ini, serta trend fintech kedepan dan mengenalkan TunaiKita kepada peserta yang hadir<br>
+link media sosial: <a href="https://www.instagram.com/p/Bxy7ObWg3Mi/" target="_blank">https://www.instagram.com/p/Bxy7ObWg3Mi/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Pesantren Startup 2019 18 Mei 2019</h4>
+<p>TunaiKita menyampaikan materi seputar perkembangan Startup di Indonesia pada Pesantren Startup 2019: A-Z Memulai Bisnis Zaman Now, pada Sabtu 18 Mei 2019 di Gedung Eduplex Bandung. TunaiKita yang diwakilkan Andry Huzain selaku COO & Co-founder melakukan sharing wawasan dunia Startup atau bisnis pemula bagi yang baru mulai atau akan memulai bisnis.<br>
+link media sosial: <a href="https://www.instagram.com/p/BxjIdFNAs2v/" target="_blank">https://www.instagram.com/p/BxjIdFNAs2v/</a></p>
+</div>
+</div>
+<div class="panel-item">
+<h2>4. Edukasi dan Sosialisasi Melalui Media Massa</h2>
+<div class="panel-item-content">
+<h4>Semangat Pagi Indonesia TVRI 3 April 2019</h4>
+<p>TunaiKita yang diwakili oleh Dicky Johan selaku Direktur Technical Program TunaiKita, menjadi narasumber pada program Semangat Pagi Indonesia yang disiarkan oleh stasiun TV kebanggan Indonesia TVRI, dengan tema yang dibahas mengenai "Apa itu Fintech?" dan bagaimana peranan fintech bagi masyarakat Indonesia saat ini, dalam sesi tersebut Dicky membagikan informasi mengenai industri teknologi finansial di era digital ini agar masyarakat lebih #MelekFintech dan dapat bijak memanfaatkan Fintech<br>
+link sosial media: <a href="https://www.instagram.com/p/Bv3DY16BCjA/" target="_blank">https://www.instagram.com/p/Bv3DY16BCjA/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Radio Sonora Group 31 Januari 2019</h4>
+<p>TunaiKita terus mendukung program OJK untuk meningkatkan Inklusi Keuangan di Indonesia, salah satunya dengan memberikan edukasi ke masyarakat luas dengan melakukan talkshow di 14 kota 16 jaringan radio Kompas Group pada 31 Januari 2019<br>
+link sosial media: <a href="https://www.instagram.com/p/BtxX24DBkRu/" target="_blank">https://www.instagram.com/p/BtxX24DBkRu/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Radio MENARA 102.8 FM Bali 22 Juli 2018</h4>
+<p>TunaiKita terus memberikan edukasi kepada masyarakat Bali dengan melakukan talkshow radio di Menara 102.8 FM Bali pada 22 Juli 2018 bersama ketua harian AFPI dan perwakilan pihak OJK sebagai narasumber, dan perwakilan TunaiKita yakni CEO & Founder TunaiKita, James Chan beserta Anggie Ariningsih selaku VP Corporate Affairs<br>
+link sosial media: <a href="https://www.instagram.com/p/BlfOgm-hXDY/" target="_blank">https://www.instagram.com/p/BlfOgm-hXDY/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Radio Goldenheart 92.6 FM Manado 7 Agustus 2018</h4>
+<p>TunaiKita sapa kota Manado lewat Radio Goldenheart 92.6 FM. Di sela-sela acara Fintech Days Manado 2019, tim TunaiKita bersama perwakilan OJK Bapak Alvin Taulu memberikan edukasi kepada masyarakat manado mengenai industri finansial teknologi<br>
+link sosial media: <a href="https://www.instagram.com/p/BmLP8iVgFtV/" target="_blank">https://www.instagram.com/p/BmLP8iVgFtV/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Batam Radio FM 100.7 13 September 2018</h4>
+<p>Dalam rangka sosialisasi Fintech Days Batam 2018 yang diselenggarakan di Nagoya Hill Shopping Mall Batam pada 14-15 September 2018, TunaiKita turun mensosialisasikan mengenai perkembangan industri fintech kepada masyarakat Batam pada siaran talkshow di Batam Radio FM 100.7 tanggal 13 September 2018.<br>
+link sosial media: <a href="https://www.instagram.com/p/Bnqpd12AoU5/" target="_blank">https://www.instagram.com/p/Bnqpd12AoU5/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Radio Phoenix FM Bali 23 Oktober 2018</h4>
+<p>TunaiKita melakukan sosialisasi dan memberikan edukasi kepada masyarakat Bali melalui siaran talkshow radio di Phoenix FM Bali pada 23 Oktober 2018, talkshow tersebut merupakan bagian dari rangkaian kegiatan TunaiKita di acara Fintech Days Bali 2018 yang diselenggarakan oleh OJK.<br>
+link sosial media: <a href="https://www.instagram.com/p/BpsykLUBSRa/" target="_blank">https://www.instagram.com/p/BpsykLUBSRa/</a></p>
+</div>
+<div class="panel-item-content">
+<h4>Talkshow Radio Prambors Yogyakarta 11 November 2018</h4>
+<p>Selain melakukan sosialisasi dan edukasi kepada mahasiswa/i pada event SOPREMA UGM 2018, TunaiKita juga melakukan sosialisasi kepada masyarakat Yogyakarta dengan melakukan siaran langsung di radio Prambors Yogyakarta, dengan mengenalkan fintech ke masyarakat luas<br>
+link sosial media: <a href="https://www.instagram.com/p/BqcEPtJhbJA/" target="_blank">https://www.instagram.com/p/BqcEPtJhbJA/</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></div></div></div>
+</div><!-- #content -->
+
+</div><!-- .wf-container -->
+</div><!-- .wf-wrap -->
+</div><!-- #main -->
+<!-- !Footer -->
+<footer id="footer" class="footer solid-bg">
+<!-- !Bottom-bar -->
+<div id="bottom-bar" class="full-width-line" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-table wf-mobile-collapsed">
+<div id="branding-bottom" class="wf-td"><a href="https://www.tunaikita.com/"><img class=" preload-me" src="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png" srcset="https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black.png 130w, https://www.tunaikita.com/wp-content/uploads/2017/11/tunaikita-header-logo-black-retina.png 260w" width="130" height="48"   sizes="130px" alt="TunaiKita" /></a></div>
+<div class="wf-td">
+<div class="wf-float-left">
+<img class="ojk" src="/wp-content/uploads/2017/11/ojk-footer-logo.svg" width="auto" height="48" alt="Facebook Icon" />
+<img class="afpi-logo" src="/wp-content/uploads/2019/07/logo_afpi_v1.svg" width="190" alt="AFPI" />
+</div>
+</div>
+<div class="wf-td">
+<div class="mini-nav wf-float-right"><ul id="bottom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-28132 first"><a href='https://www.tunaikita.com/' data-level='1'><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28198"><a href='https://www.tunaikita.com/jelajahi/' data-level='1'><span class="menu-item-text"><span class="menu-text">Jelajahi</span></span></a></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-913 has-children"><a href='#' data-level='1'><span class="menu-item-text"><span class="menu-text">Produk</span></span></a><ul class="sub-nav hover-style-bg level-arrows-on"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-914 first"><a href='https://www.tunaikita.com/cepat/' data-level='2'><span class="menu-item-text"><span class="menu-text">Pinjaman Jangka Pendek</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-915"><a href='https://www.tunaikita.com/cicilan/' data-level='2'><span class="menu-item-text"><span class="menu-text">Cicilan</span></span></a></li> </ul></li> <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-919"><a href='https://faq.tunaikita.com/hc/id/' data-level='1'><span class="menu-item-text"><span class="menu-text">FAQ</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-28188 current_page_item menu-item-28200 act"><a href='https://www.tunaikita.com/kegiatan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Kegiatan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28201"><a href='https://www.tunaikita.com/layananpengaduan/' data-level='1'><span class="menu-item-text"><span class="menu-text">Layanan Pengaduan</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28205"><a href='https://www.tunaikita.com/tentang/' data-level='1'><span class="menu-item-text"><span class="menu-text">Tentang Kami</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28209"><a href='https://www.tunaikita.com/kontak-backup/' data-level='1'><span class="menu-item-text"><span class="menu-text">Hubungi Kami</span></span></a></li> </ul><div class="menu-select"><span class="customSelect1"><span class="customSelectInner">Footer Menu - Indonesian</span></span></div></div>
+</div>
+</div>
+</div><!-- .wf-container-bottom -->
+</div><!-- .wf-wrap -->
+</div><!-- #bottom-bar -->
+<div class="wf-wrap">
+<div class="wf-container-footer">
+<div class="wf-container">
+<section id="presscore-custom-menu-2-2" class="widget widget_presscore-custom-menu-2 widget-custom-nav wf-cell wf-1-2"><div class="widget-title">COMPANY</div><ul class="custom-nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-28214 first"><a href="https://www.tunaikita.com/"><span>Home</span></a></li><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-28222 has-children"><a href="#"><span>Produk</span></a><ul class="custom-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28223 first"><a href="https://www.tunaikita.com/cepat/"><span>Pinjaman Jangka Pendek</span></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28224"><a href="https://www.tunaikita.com/cicilan/"><span>Cicilan</span></a></li></ul></li><li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-28188 current_page_item menu-item-28225 act"><a href="https://www.tunaikita.com/kegiatan/"><span>Kegiatan</span></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28227"><a href="https://www.tunaikita.com/tentang/"><span>Tentang</span></a></li></ul></section><section id="presscore-custom-menu-2-3" class="widget widget_presscore-custom-menu-2 widget-custom-nav wf-cell wf-1-2"><div class="widget-title">PRODUCTS</div><ul class="custom-nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-927 first"><a href="https://www.tunaikita.com/jelajahi/"><span>Jelajahi</span></a></li><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-28216"><a href="https://faq.tunaikita.com/hc/id/"><span>FAQ</span></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28220"><a href="https://www.tunaikita.com/layananpengaduan/"><span>Layanan Pengaduan</span></a></li><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28221"><a href="https://www.tunaikita.com/kontak-backup/"><span>Hubungi Kami</span></a></li></ul></section><section id="text-2" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p>Setiabudi Atrium Building, 8th Floor Suite 810<br />
+Jl. HR. Rasuna Said Kav. 62<br />
+Kuningan, Jakarta Selatan<br />
+DKI Jakarta 12920</p>
+</div>
+</section><section id="text-3" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"></div>
+</section><section id="text-16" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p><strong>Senin &#8211; Jumat: 08.00-20.00 WIB</strong><br />
+<strong>Sabtu &#8211; Minggu: 08.00-16.00 WIB</strong></p>
+</div>
+</section><section id="custom_html-2" class="widget_text widget widget_custom_html wf-cell wf-1-2"><div class="textwidget custom-html-widget"><div class="footer-social-icons"><a href="https://www.youtube.com/channel/UCHeW6ZEcpdwjd-wtwoYmYGg" title="Tunaikita Youtube"><img src="/wp-content/uploads/2017/11/logo-footer-youtube.svg" alt="Tunaikita Youtube" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/tunaikita/" title="Tunaikita Instagram"><img src="/wp-content/uploads/2017/11/logo-footer-instagram.svg" alt="Tunaikita Instagram" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/tunaikitaid" title="Tunaikita Facebook"><img src="/wp-content/uploads/2017/11/logo-footer-facebook.svg" alt="Tunaikita Facebook" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/tunaikitaID" title="Tunaikita Twitter"><img src="/wp-content/uploads/2017/11/logo-footer-twitter.svg" alt="" /></a></div></div></section><section id="text-6" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"><p><span class="copyright-text">2018 PT Digital Tunai Kita. All rights reserved.</span></p>
+</div>
+</section><section id="text-9" class="widget widget_text wf-cell wf-1-1">			<div class="textwidget"><div class="copyright-attention copyright-text" 
+style="display:none;"></p>
+<p>PERHATIAN:</p>
+<div class="copyright-attention-inner">
+<div class="copyright-attention-content">
+<ol>
+<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+<li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (&#8216;Pemanfaatan Data&#8217;) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+</ol>
+</div>
+<div class="copyright-attention-content">
+<ol start="6">
+<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section><section id="text-17" class="widget widget_text wf-cell wf-1-2">			<div class="textwidget"></div>
+</section>
+</div><!-- .wf-container -->
+</div><!-- .wf-container-footer -->
+</div><!-- .wf-wrap -->
+</footer><!-- #footer -->
+<a href="#" class="scroll-top"><span class="screen-reader-text">Go to Top</span></a>
+</div><!-- #page -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KP6MMQW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Google Tag Manager (noscript) --><script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/main.min.js'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/www.tunaikita.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/contact-form-7/includes/js/scripts.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/legacy.min.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/themes/dt-the7/js/post-type.js'></script>
+<script type='text/javascript' src='https://www.tunaikita.com/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js'></script>
+<script> jQuery(function($){ $(".widget_meta a[href='https://www.tunaikita.com/comments/feed/']").parent().remove(); }); </script>
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="pswp__bg"></div>
+<div class="pswp__scroll-wrap">
+<div class="pswp__container">
+<div class="pswp__item"></div>
+<div class="pswp__item"></div>
+<div class="pswp__item"></div>
+</div>
+<div class="pswp__ui pswp__ui--hidden">
+<div class="pswp__top-bar">
+<div class="pswp__counter"></div>
+<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+<button class="pswp__button pswp__button--share" title="Share"></button>
+<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+<div class="pswp__preloader">
+<div class="pswp__preloader__icn">
+<div class="pswp__preloader__cut">
+<div class="pswp__preloader__donut"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+<div class="pswp__share-tooltip"></div> 
+</div>
+<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+</button>
+<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+</button>
+<div class="pswp__caption">
+<div class="pswp__caption__center"></div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html><!-- WP Fastest Cache file was created in 0.97016596794128 seconds, on 04-09-19 20:40:46 --><!-- via php -->
