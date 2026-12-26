@@ -66,3 +66,41 @@ ringkasan 120 kebocoran tersisa 0
 == buta 50
 ringkasan 50 kebocoran tersisa 0
 == paket
+mentah {'01_dataset_90_sukses_30_gagal': 172, '02_populasi_170': 4, '03_profil_hasil_gabung': 8, '04_sumber_halaman_teks': 2167, '05_bukti_pdf': 3604, '06_dokumen_resmi_pdf': 223, '07_ojk_go_id': 405, '08_pse_komdigi': 511, '09_tangkapan_situs_resmi': 520, '10_arsip_situs_wayback': 323, '11_isian_agen_mentah_per_batch': 85, '12_tugas_dan_instruksi_agen': 87, '13_log_perayapan_dan_pencarian': 69, '14_skrip': 75, '15_aturan': 7, '16_data_uji_18_entitas': 1375, '17_kunci_uji_buta': 2, '18_bahan_mentah_asli_html_pdf': 785, '19_unduhan_manual_browser_fisik': 220} 8 detik
+tersensor {'buta_120': 122, 'data_uji_18': 18, 'buta_50': 52}
+berkas lama dihapus 0
+data-mentah-lengkap-tanpa-sensor 10638 berkas 3411.3 MB
+uji-buta-tersensor 192 berkas 0.5 MB
+SELESAI 19 detik
+JALANKAN_FINAL_SELESAI 15:44:30
+== peta penguji 15:44:30
+ditulis C:\Users\arche\Documents\Referensi Usulan TA 2361021\data-ojk\00_BACA_DULU_PENGUJI.md txt 2167 pdf 3598 dok 223 aturan_pdf 234 pasal 237
+== unggah GitHub 15:44:30
+15:44:31  mulai; repo C:\Users\arche\Documents\Referensi Usulan TA 2361021
+15:44:32  login GitHub: VBryanKwandou
+15:44:35  main GitHub 56ed633ae3253844bde8d35bd466e60867a6b2c7 ; main lokal 56ed633ae3253844bde8d35bd466e60867a6b2c7
+15:44:36  identitas di GitHub sebelum ditimpa (36 commit): V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+15:44:37  identitas semua commit lokal sudah satu; tulis ulang dilewati
+15:44:37  identitas setelah tulis ulang: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com>
+15:44:37  main lokal 56ed633ae3253844bde8d35bd466e60867a6b2c7 -> 56ed633ae3253844bde8d35bd466e60867a6b2c7 (pohon sama)
+15:44:37  PUSH_RIWAYAT_SATU_AUTHOR_SELESAI 56ed633ae3253844bde8d35bd466e60867a6b2c7
+15:44:38  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/07_ojk_go_id
+15:44:38  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback
+15:44:38  commit 4ead3b1  Data mentah tanpa sensor: PDF bukti per berkas sumber (lanjutan)  (35 berkas, 4.0 MB)
+15:44:42  PUSH_SELESAI 4ead3b1 (4 detik)
+15:44:43  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi
+15:44:43  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf
+15:44:43  kosong, dilewati: data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi
+15:44:48  commit 485db51  Data mentah tanpa sensor: berkas lain  (176 berkas, 161.4 MB)
+15:45:07  PUSH_SELESAI 485db51 (19 detik)
+15:45:07  commit f57ceff  Putaran 10: kutipan dokumen resmi yang belum pernah dikutip (agen P9 situs resmi, P10 laporan keuangan audit dan hasil OCR, P11 situs resmi ulang); laporan audit Modal Nasional 2020-2022 dan laporan posisi keuangan 2023-2025 (unduhan Google Drive dari situs resmi, OCR), laporan tahunan pendanaan.com 2023-2025, LK KlikCair 2023, LK audit SamaKita 2025; akta pendirian dan pemegang saham Indosaku dari LK atas nama lama PT Sens Teknologi Indonesia; antrean unduhan manual 56 permintaan, 55 tuntas  (39 berkas berubah atau terhapus)
+15:45:11  PUSH_SELESAI f57ceff (3 detik)
+15:45:11  identitas semua commit main: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com> ; jumlah commit 39
+15:45:11  berkas data-ojk yang belum masuk git: 0
+15:45:11  berkas terlacak di repo: 12143
+15:45:12  main lokal f57cefff803a4b500b3a5daae1c8ef9b5f778d0f ; GitHub f57cefff803a4b500b3a5daae1c8ef9b5f778d0f	refs/heads/main
+15:45:12  repo: private=True ukuran_KB=1578421 default=main
+15:45:13  cabang di GitHub: main
+15:45:14  commit di GitHub: 39 ; identitas: V Bryan K <nayrbryangaming02@gmail.com> | V Bryan K <nayrbryangaming02@gmail.com> | akun=VBryanKwandou
+15:45:14  SELESAI_SEMUA
+PROSES_P4_SELESAI 15:45:14

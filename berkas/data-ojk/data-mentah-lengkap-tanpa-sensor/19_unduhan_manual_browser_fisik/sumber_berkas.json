@@ -258,5 +258,10 @@
   "url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Perlu+Fintech+Indonesia%22",
   "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 18:01 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py",
   "waktu": "2026-12-23 18:01:35"
+ },
+ "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.pdf": {
+  "url": "https://alamisharia.co.id/financial-statement/financial-statement-2022/",
+  "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 26-12-2026 16:08 WITA; captcha dicentang manual oleh pengguna, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py",
+  "waktu": "2026-12-26 16:08:04"
  }
 }

@@ -830,7 +830,9 @@
   "alasan": "diblokir pemeriksaan Cloudflare (Saya bukan robot), tidak diklik",
   "dicari": "laporan keuangan tahunan PT Alami Fintek Sharia (catatan Umum: akta pendirian; Modal saham: pemegang saham dan modal disetor), direksi dan komisaris",
   "nama_saran": "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57",
-  "status": "menunggu",
-  "berkas": []
+  "status": "selesai",
+  "berkas": [
+   "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.txt"
+  ]
  }
 ]

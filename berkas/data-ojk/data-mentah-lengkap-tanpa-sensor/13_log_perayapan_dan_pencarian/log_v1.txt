@@ -1,4 +1,2 @@
-sumber 1026 bagian 513
-0 A001__p2_r3_faq_koinp2p.txt cetak 0.83
-30 G004__p2_wb_20220624_lk_2021.txt asli
-SELESAI 1/2 297 asli 41 cetak 256 teks 297
+sumber 1032 bagian 516
+SELESAI 1/2 300 asli 42 cetak 258 teks 300
