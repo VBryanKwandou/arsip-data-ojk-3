@@ -1,3 +1,4 @@
-sumber 1032 bagian 516
-220 S029__p2_wb_20230606_lk_2022.txt asli
-SELESAI 0/2 289 asli 45 cetak 243 teks 289
+sumber 1088 bagian 544
+210 S024__wb_afpi_anggota_20211016.txt cetak 0.88
+470 S090__wb_afpi_anggota_json_20261011.txt cetak 0.78
+SELESAI 0/2 319 asli 45 cetak 273 teks 319

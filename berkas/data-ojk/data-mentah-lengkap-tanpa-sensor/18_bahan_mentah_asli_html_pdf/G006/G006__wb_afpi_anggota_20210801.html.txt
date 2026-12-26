@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# article: http://ogp.me/ns/article#">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="shortcut icon" href="https://www.afpi.or.id/assets/favicon.ico">
+	  <link rel="canonical" href="https://www.afpi.or.id/en/" />
+    <meta property="fb:app_id" content="2872768996328261" />
+    <meta name="keywords" content="financial technology, peer to peer lending, pinjaman online, p2p lending, pinjaman dana, pinjam uang, pinjaman tanpa jaminan, fintech pendanaan, pinjol, pinjaman online, pendanaan untuk kebaikan, fintech pendanaan bersama, peminjaman dana, fintech indonesia" />
+
+    <title>AFPI | Asosiasi Fintech Pendanaan Bersama Indonesia</title><meta name="description" content="Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) merupakan organisasi yang mewadahi pelaku usaha Fintech Peer to Peer (P2P) Lending atau Fintech Pendanaan Online di Indonesia. AFPI ditunjuk Otoritas Jasa Keuangan (OJK) sebagai asosiasi resmi penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi di Indonesia, berdasarkan surat No. S-5/D.05/2019." />
+        <link rel='dns-prefetch' href='//fonts.googleapis.com' />
+    <link rel='dns-prefetch' href='//s.w.org' />
+
+    <link href="//fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Rubik&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/font-awesome/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/animate.css/animate.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/hs-megamenu/src/hs.megamenu.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/fancybox/jquery.fancybox.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/bootstrap-select/dist/css/bootstrap-select.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/bootstrap-tagsinput/css/bootstrap-tagsinput.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/slick-carousel/slick/slick.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/cubeportfolio/css/cubeportfolio.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/dzsparallaxer/dzsparallaxer.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/custombox/dist/custombox.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/vendor/animate.css/animate.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/cms/libs/jquery-ui-full/jquery-ui.min.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/cms/libs/tui/tui-time-picker.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/cms/libs/tui/tui-date-picker.css">
+    <link rel="stylesheet" href="https://www.afpi.or.id/assets/cms/libs/tui/tui-calendar.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker3.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icon-css@3.4.6/css/flag-icon.min.css">
+
+
+    <!-- <link href="https://www.afpi.or.id/assets/css/theme.css" rel="stylesheet"> -->
+    <link href="https://www.afpi.or.id/assets/css/theme_v2_9.css" rel="stylesheet">
+    <link href="https://www.afpi.or.id/assets/css/custom.css?aa" rel="stylesheet">
+
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NSSSSJJ');</script>
+
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NSSSSJJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <header id="header" class="u-header u-header--sticky-top-sm u-header--abs-top-md u-header--bg-transparent u-header--show-hide-md" data-header-fix-moment="500" data-header-fix-effect="slide" style="background-color: #fff;">
+        <div class="u-header__section shadow ">
+
+
+            <div class="container u-header__hide-content pt-2">
+                <div class="d-flex align-items-center">
+
+
+                    <div class="position-relative">
+                        <a id="languageDropdownInvoker" class="dropdown-nav-link dropdown-toggle d-flex align-items-center text-sm" href="javascript:;" role="button"
+                           aria-controls="languageDropdown"
+                           aria-haspopup="true"
+                           aria-expanded="false"
+                           data-unfold-event="hover"
+                           data-unfold-target="#languageDropdown"
+                           data-unfold-type="css-animation"
+                           data-unfold-duration="300"
+                           data-unfold-delay="300"
+                           data-unfold-hide-on-scroll="true"
+                           data-unfold-animation-in="slideInUp"
+                           data-unfold-animation-out="fadeOut">
+                            <!-- <img class="dropdown-item-icon" src="https://www.afpi.or.id/en/assets/vendor/flag-icon-css/flags/4x3/id.svg" alt="SVG"> -->
+                            <span class="flag-icon flag-icon-gb mr-2"></span>
+                            <span class="d-inline-block text-sm">English</span>
+                        </a>
+
+                                                <div id="languageDropdown" class="dropdown-menu dropdown-unfold" aria-labelledby="languageDropdownInvoker">
+                            <a class="dropdown-item " href="https://www.afpi.or.id/members/page/3">Bahasa Indonesia</a>
+                            <a class="dropdown-item active" href="javascript:void(0);">English</a>
+                        </div>
+                    </div>
+
+
+                    <div class="ml-auto">
+
+                        <div class="d-inline-block d-sm-none position-relative mr-2">
+                            <a id="jumpToDropdownInvoker" class=" d-flex align-items-center" href="javascript:;" role="button" aria-controls="jumpToDropdown" aria-haspopup="true" aria-expanded="false" data-unfold-event="hover" data-unfold-target="#jumpToDropdown" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                			<img src="https://www.afpi.or.id/assets/img/imgnews/logo_ojk.png" style="width: 50px;" />
+             				 </a>
+                            <!-- <div id="jumpToDropdown" class="dropdown-menu dropdown-unfold" aria-labelledby="jumpToDropdownInvoker">
+                                <a class="dropdown-item" href="https://www.afpi.or.id/en/ojk">OJK</a>
+
+                            </div> -->
+                        </div>
+
+                        <div class="d-none d-sm-inline-block ml-sm-auto">
+                            <ul class="list-inline mb-0 mt-0">
+                                <li class="list-inline-item mr-0">
+                                	<a class="u-header__navbar-link" href="#"><img src="https://www.afpi.or.id/assets/img/imgnews/logo_ojk.png" style="width: 50px;margin-top: -10px;" /></a>
+                                </li>
+                             </ul>
+                        </div>
+
+                    </div>
+                    <ul class="list-inline ml-2 mb-0 ">
+                        <!-- Social Media -->
+<!--                        <li class="list-inline-item ">-->
+<!--                            <a class="btn btn-xs btn-icon btn-text-secondary " href="#" role="button">-->
+<!--                			<span class="fab fa-facebook-f btn-icon__inner"  style="color: #4268B2;"></span>-->
+<!--              				</a>-->
+<!--                        </li>-->
+                        <li class="list-inline-item ">
+                            <a class="btn btn-xs btn-icon btn-text-secondary " href="#" role="button">
+                			<span class="fab fa-linkedin btn-icon__inner" style="color: #0277B5;"></span>
+              				</a>
+                        </li>
+                        <li class="list-inline-item ">
+                            <a class="btn btn-xs btn-icon btn-text-secondary " href="#" role="button">
+                			<span class="fab fa-instagram btn-icon__inner" style="color: #c82894;"></span>
+              				</a>
+                        </li>
+                        <!-- End Social Media -->
+                        <li class="list-inline-item">
+			              <!-- Account Sidebar Toggle Button -->
+			              <!-- <a id="sidebarNavToggler" class="btn btn-xs btn-text-secondary u-sidebar--account__toggle-bg ml-1 target-of-invoker-has-unfolds" href="javascript:;" role="button" aria-controls="sidebarContent" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-hide-on-scroll="false" data-unfold-target="#sidebarContent" data-unfold-type="css-animation" data-unfold-animation-in="fadeInRight" data-unfold-animation-out="fadeOutRight" data-unfold-duration="500">
+			                <span class="position-relative">
+			                  <span class="u-sidebar--account__toggle-text">Login Member</span>
+			                  <span class="badge badge-sm badge-success badge-pos rounded-circle"><i class="fas fa-bell"></i></span>
+			                </span>
+			              </a> -->
+<!--			               <a  class="btn btn-success btn-xs btn-pill " href="#" role="button" >-->
+<!--			                <span class="position-relative">-->
+<!--			                  <span class="u-sidebar--account__toggle-text text-white">--><!--</span>-->
+<!--			                  <span class=" badge-sm badge-success badge-pos rounded-circle --><!--" style="padding: 6px 9px;margin-right: -3px;margin-left: -3px;"><i class="fas fa-user"></i></span>-->
+<!--			                </span>-->
+<!--			              </a>-->
+			              <!-- End Account Sidebar Toggle Button -->
+			            </li>
+
+                        <li class="list-inline-item">
+                            <a  class="btn btn-success btn-xs btn-pill mr-lg-2 mr-md-2 mr-0" href="https://www.afpi.or.id/en/portal/login" role="button" >
+                                Login
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+            <!-- End Topbar -->
+            <!-- Navbar -->
+            <div id="logoAndNav" class="container">
+                <nav class="js-mega-menu navbar navbar-expand-md u-header__navbar u-header__navbar--no-space">
+                    <!-- Logo -->
+                    <a class="navbar-brand u-header__navbar-brand u-header__navbar-brand-center u-header__navbar-brand-default u-header__navbar-brand-text-white" href="https://www.afpi.or.id/en/" aria-label="Beruang Studio">
+                    <img class=" " src="https://www.afpi.or.id/assets/img/logos/logo_afpi_v1.png" >
+                    </a>
+                    <!-- End Basic Logo -->
+                    <!-- Default Logo -->
+                    <a class="navbar-brand u-header__navbar-brand u-header__navbar-brand-center u-header__navbar-brand-collapsed" href="https://www.afpi.or.id/en/" aria-label="Beruang Studio">
+                    <img class="" src="https://www.afpi.or.id/assets/img/logos/logo_afpi_v1.png" >
+                    </a>
+                    <!-- End Default Logo -->
+                    <!-- On Scroll Logo -->
+                    <a class="navbar-brand u-header__navbar-brand u-header__navbar-brand-center u-header__navbar-brand-on-scroll" href="https://www.afpi.or.id/en/" aria-label="Beruang Studio">
+                    <img class="" src="https://www.afpi.or.id/assets/img/logos/logo_afpi_v1.png" >
+                    </a>
+                    <!-- End On Scroll Logo -->
+           			<!-- End Logo -->
+                    <!-- Responsive Toggle Button -->
+                    <button type="button" class="navbar-toggler btn u-hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navBar" data-toggle="collapse" data-target="#navBar">
+            		<span id="hamburgerTrigger" class="u-hamburger__box">
+             		<span class="u-hamburger__inner"></span>
+           			 </span>
+          			</button>
+                    <!-- End Responsive Toggle Button -->
+                    <!-- Navigation -->
+                    <div id="navBar" class="collapse navbar-collapse u-header__navbar-collapse">
+                        <ul class="navbar-nav u-header__navbar-nav">
+                            <!-- Home -->
+                            <li class="nav-item u-header__nav-item">
+                                <a class="nav-link u-header__nav-link" href="https://www.afpi.or.id/en/">Home</a>
+                            </li>
+                            <!-- End Home -->
+                            <!-- About Us -->
+                            <li class="nav-item u-header__nav-item">
+                                <a class="nav-link u-header__nav-link" href="https://www.afpi.or.id/en/about">About Us</a>
+                            </li>
+                            <!-- End About Us -->
+                            <!-- FDC ] -->
+                            <li class="nav-item u-header__nav-item">
+                                <a class="nav-link u-header__nav-link" href="https://www.afpi.or.id/en/fdc">FDC</a>
+                            </li>
+                            <!-- Members -->
+                            <li class="nav-item hs-has-sub-menu u-header__nav-item" data-event="hover" data-animation-in="slideInUp" data-animation-out="fadeOut">
+                               <a id="MegaMenuMember" class="nav-link u-header__nav-link u-header__nav-link-toggle" href="javascript:;" aria-haspopup="true" aria-expanded="false" aria-labelledby="MegaMenuMember">Members AFPI</a>
+                               <!-- Members - Submenu -->
+                               <ul id="memberSubMenu" class="u-header__sub-menu-nav-group hs-sub-menu u-header__sub-menu" aria-labelledby="memberMegaMenu" style="min-width: 230px;">
+                                   <li style="padding: 5px; margin-left: 10px;">
+                                       <a class="nav-link u-header__sub-menu-nav-link " href="https://www.afpi.or.id/en/members">Organizer Members</a>
+                                   </li>
+                                   <li style="padding: 5px; margin-left: 10px;">
+                                       <a class="nav-link u-header__sub-menu-nav-link " href="https://www.afpi.or.id/en/members-support">Support Members</a>
+                                   </li>
+                               </ul>
+                               <!-- End Submenu -->
+                            </li>
+                            <!-- End Member -->
+                            <!-- Community -->
+                            <li class="nav-item hs-has-sub-menu u-header__nav-item" data-event="hover" data-animation-in="slideInUp" data-animation-out="fadeOut">
+                                <a id="blogMegaMenu" class="nav-link u-header__nav-link u-header__nav-link-toggle" href="javascript:;" aria-haspopup="true" aria-expanded="false" aria-labelledby="blogSubMenu">Community</a>
+                                <!-- Community - Submenu -->
+                                <ul id="blogSubMenu" class="u-header__sub-menu-nav-group hs-sub-menu u-header__sub-menu" aria-labelledby="blogMegaMenu" style="min-width: 230px;">
+                                    <li style="padding: 5px; margin-left: 10px;">
+                                        <a class="nav-link u-header__sub-menu-nav-link " target="_blank" href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Default.aspx">List Fintech Lending</a>
+                                    </li>
+                                    <li style="padding: 5px; margin-left: 10px;">
+                                        <a class="nav-link u-header__sub-menu-nav-link " href="https://www.afpi.or.id/en/articles">News &amp; Information</a>
+                                    </li>
+<!--                                    <li style="padding: 5px; margin-left: 10px;">-->
+<!--                                        <a class="nav-link u-header__sub-menu-nav-link" href="--><?//=base_url('news?filterby=K&keyword=')?><!--">Knowlegde</a>-->
+<!--                                    </li>-->
+                                    <li style="padding: 5px; margin-left: 10px;">
+                                        <a class="nav-link u-header__sub-menu-nav-link " href="https://www.afpi.or.id/en/events">Events</a>
+                                    </li>
+<!--                                    <li style="padding: 5px; margin-left: 10px;" >-->
+<!--                                        <a class="nav-link u-header__sub-menu-nav-link " href="--><?//=base_url();?><!--news?filterby=P&keyword=">Press Release</a>-->
+<!--                                    </li>-->
+                                    <!-- <li style="padding: 5px; margin-left: 10px;" >
+                                        <a class="nav-link u-header__sub-menu-nav-link " href="#">Career</a>
+                                    </li> -->
+                                </ul>
+                                <!-- End Submenu -->
+                            </li>
+                           	<!-- End Community -->
+                            <!-- Gallery -->
+                            <li class="nav-item u-header__nav-item">
+                                <a class="nav-link u-header__nav-link" href="https://www.afpi.or.id/en/gallery">Gallery</a>
+                            </li>
+                            <!-- End Gallery -->
+                            <!-- Contact Us -->
+                            <li class="nav-item u-header__nav-item">
+                                <a class="nav-link u-header__nav-link" href="https://www.afpi.or.id/en/contact">Contact Us</a>
+                            </li>
+                            <!-- End Contact Us -->
+                        </ul>
+                    </div>
+                </nav>
+                <!-- End Navigation -->
+            </div>
+            <!-- End Navbar -->
+        </div>
+    </header>
+    <!-- ========== END HEADER ========== -->
+<style>
+	.u-lg-avatar{
+		text-align:center;
+		width: 100%;
+    	height: 100%;
+	}
+
+	.u-lg-avatar img{
+		max-width:none;
+		height:55px;
+		margin:0 auto;
+	}
+	@media (max-width: 991.98px){
+        .font-size-md-down-5 {
+            font-size: 2.8rem;
+        }
+    }
+</style>
+<!-- ========== MAIN CONTENT ========== -->
+<main id="content" role="main">
+    <!-- Hero Section -->
+    <div id="SVGhireUsBg" class="svg-preloader space-2 space-top-md-3 position-relative gradient-half-primary-v1 ">
+        <div class="container ">
+            <div class="row align-items-center">
+                <div class="col-md-6 col-lg-6">
+                    <!-- Info -->
+        			<h2 class="display-5 font-size-md-down-5 text-white font-weight-semi-bold"><span class="text-warning">Organizer</span> Members</h2>
+        			<p class="text-white-70" style="text-align: justify;">Actively participate in organizing various financial activities according to AFPI guidelines.</p>
+        			<!-- End Info -->
+                </div>
+                <div class="col-md-6">
+                    <img class="img-fluid mt-5 mb-5" src="https://www.afpi.or.id/assets/img/members-img-01.png" width="550px">
+                </div>
+            </div>
+        </div>
+        <!-- SVG Background -->
+        <figure class="position-absolute right-0 bottom-0 left-0">
+            <img class="js-svg-injector" src="https://www.afpi.or.id/assets/svg/components/wave-1-bottom-sm.svg" alt="Image Description" data-parent="#SVGhireUsBg">
+        </figure>
+        <!-- End SVG Background Section -->
+    </div>
+    <!-- End Hero Section -->
+    <!-- Members Section -->
+    <!-- Content Section -->
+    <div class="gradient-half-primary-v2">
+        <div class="container space-1">
+            <div class="row justify-content-between align-items-center mb-4">
+                <!-- Title -->
+                <div class="col-sm-2 col-md-3 mb-3 mb-sm-0">
+                    <h2 class="h6 mb-0">124 Members Found</h2>
+                </div>
+                <!-- End Title -->
+                <!-- Filter -->
+                <div class="col-sm-10 col-md-9 text-sm-right ">
+                        <ul class="list-inline mb-0">
+                            <li class="list-inline-item mt-sm-2 mb-2">
+                                <!-- Select -->
+                                                                <select class="js-select selectpicker dropdown-select" name="cat" id="cat" data-width="fit" data-style="btn-soft-primary btn-sm">
+                                    <option value="" selected>All Categories</option>
+                                    <option value="P2P Lending" >P2P Lending</option>
+                                    <option value="Bagi Hasil">Profit Sharing</option>
+                                    <option value="P2P Multiguna" >P2P Multipurpose</option>
+                                    <option value="P2P General" >P2P General</option>
+                                </select>
+                                <!-- End Select -->
+                            </li>
+                            <li class="list-inline-item mt-sm-2 mb-2">
+                                <!-- Select -->
+                                <select class="js-select selectpicker dropdown-select" data-width="fit" name="srt" id="srt" data-style="btn-soft-primary btn-sm">
+                                <option value="a" >A to Z</option>
+                                <option value="z" >Z to A</option>
+                                </select>
+                                <!-- End Select -->
+                            </li>
+                            <li class="list-inline-item mt-sm-2 mb-2">
+                                <input type="text" name="keyword" id="keyword" placeholder="Platform Name" value="" class="form-control form-control-sm">
+                            </li>
+                            <li class="list-inline-item mt-sm-2 mb-2">
+                                <button type="submit" id="smbtBTnS" class="btn btn-sm btn-soft-primary">
+                                    <span class="fas fa-search"></span>
+                                </button>
+                            </li>
+                        </ul>
+                </div>
+                <!-- End Filter -->
+            </div>
+            <!-- List Member -->
+            <div class="mb-7">
+                                                            <!-- List Card Member -->
+                        <div class="card-deck  d-block d-md-flex">
+                            <!-- List Member -->
+                            <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/download-14.jpg" alt="Image Description" >
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">Cashcepat</h3>
+                                            <p class="font-size-1">PT Artha Permata Makmur</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/Cashcepat">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Multiguna</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;">08 June 2019</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                <!-- List Member -->
+                        <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members/7888_4fdf5eae5af.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">cashwagon.id</h3>
+                                            <p class="font-size-1">PT Kas Wagon Indonesia</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/cashwagon.id">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Multiguna</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;" style="font-size: 12px;">08 November 2018</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                    <!-- List Member -->
+                            <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid " style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members/7953_403e2737b41.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">cicil.co.id</h3>
+                                            <p class="font-size-1">PT CICIL SOLUSI MITRA TEKNOLOGI</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/cicil.co.id">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Multiguna</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;">18 October 2017</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                            <!-- End Projects -->
+                        </div>
+                        <!-- List Card Member -->
+                        <div class="card-deck d-block d-md-flex">
+                                                <!-- List Member -->
+                        <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members/3100_7aabcdd66ac.jpg" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">Crowde</h3>
+                                            <p class="font-size-1">Crowde Membangun Bangsa</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/Crowde">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Lending</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;" style="font-size: 12px;">12 April 2019</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                <!-- List Member -->
+                        <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/download-6.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">CROWDO</h3>
+                                            <p class="font-size-1">PT Mediator Komunitas Indonesia</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/CROWDO">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Lending</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;" style="font-size: 12px;">18 July 2017</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                    <!-- List Member -->
+                            <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid " style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members-04/DanaBagusLogoBesar2x.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">DanaBagus</h3>
+                                            <p class="font-size-1">PT Dana Bagus Indonesia</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/DanaBagus">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Lending</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;">21 December 2018</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                            <!-- End Projects -->
+                        </div>
+                        <!-- List Card Member -->
+                        <div class="card-deck d-block d-md-flex">
+                                                <!-- List Member -->
+                        <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members/Danabijak_Logo.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">Danabijak</h3>
+                                            <p class="font-size-1">PT Digital Micro Indonesia</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/Danabijak">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Lending</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;" style="font-size: 12px;">06 August 2018</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                <!-- List Member -->
+                        <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/Members/7168_5834c22be17.png" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">Danacita</h3>
+                                            <p class="font-size-1">PT Inclusive Finance Group</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/Danacita">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Lending</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;" style="font-size: 12px;">21 September 2018</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                                                    <!-- List Member -->
+                            <div class="card card-frame mb-5">
+                                <div class="card-body p-4">
+                                    <!-- Bagde Verified -->
+                                    <div class="row justify-content-between align-items-center mb-4">
+                                        <div class="col-6">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">FDC Integrated</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 d-flex justify-content-end">
+                                            <a class="small text-secondary" href="#">
+                                                <span class="badge badge-md badge-outline-success rounded-circle" >
+                                                <span class="fas fa-check" style="margin-top: 2px;"></span>
+                                                </span><strong class="ml-1">Verified</strong>
+                                            </a>
+                                        </div>
+                                        <div class="col-6 text-right">
+                                            <!-- Report -->
+                                            <!-- <div class="position-relative">
+                                                <a id="settingsDropdown1Invoker" class="btn btn-sm btn-icon btn-soft-secondary btn-bg-transparent rounded" href="javascript:;" role="button" aria-controls="settingsDropdown1" aria-haspopup="true" aria-expanded="false" data-unfold-event="click" data-unfold-target="#settingsDropdown1" data-unfold-type="css-animation" data-unfold-duration="300" data-unfold-delay="300" data-unfold-hide-on-scroll="true" data-unfold-animation-in="slideInUp" data-unfold-animation-out="fadeOut">
+                                                <span class="fas fa-ellipsis-h btn-icon__inner"></span>
+                                                </a>
+                                                <div id="settingsDropdown1" class="dropdown-menu dropdown-unfold" aria-labelledby="settingsDropdown1Invoker" style="min-width: 160px;">
+                                                    <a class="dropdown-item" href="#">
+                                                        <small class="fas fa-flag dropdown-item-icon"></small>
+                                                            Report
+                                                    </a>
+                                                </div>
+                                            </div> -->
+                                            <!-- End Report -->
+                                        </div>
+                                    </div>
+                                    <!-- End Bagde Verified -->
+                                    <!-- Company Data -->
+                                    <div class="text-center">
+                                        <div class="u-lg-avatar mx-auto mb-3">
+                                            <img class="img-fluid" style="width: 170px;object-fit:contain;height: 130px;" src="https://afpi.or.id/fm/download-12.jpg" alt="Image Description">
+                                        </div>
+                                        <!-- Title -->
+                                        <div class="mb-4">
+                                            <h3 class="h5 mb-1">Danafix</h3>
+                                            <p class="font-size-1">PT Danafix Online Indonesia</p>
+                                        </div>
+                                        <!-- End Title -->
+                                        <a class="btn btn-sm btn-soft-primary transition-3d-hover" href="https://www.afpi.or.id/en/profilemember/Danafix">
+                                        <span class="fa fa-building mr-2"></span>
+                                            View Company Profile                                        </a>
+                                    </div>
+                                    <!-- End Company Data -->
+                                </div>
+                                <!-- Data - data -->
+                                <div class="card-footer text-center">
+                                    <div class="row align-items-center">
+                                        <div class="col-6 u-ver-divider">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">Business Type</h5>
+                                            <span class="text-dark" style="font-size: 12px;">P2P Multiguna</span>
+                                        </div>
+                                        <div class="col-6">
+                                            <h5 class="small font-weight-normal text-secondary mb-0">OJK Register Date</h5>
+                                            <span class="text-dark" style="font-size: 12px;">21 December 2018</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Data - data -->
+                            </div>
+                            <!-- End Member -->
+                            <!-- End Projects -->
+                                                    </div>
+                                                    <!-- Pagination -->
+            <div class="d-flex justify-content-between align-items-center">
+                <nav aria-label="Page navigation">
+                    <ul class="pagination pagination-circle m-0"><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/2" data-ci-pagination-page="2" rel="prev"><i class="fa fa-angle-left"></i></a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members?" data-ci-pagination-page="1" rel="start">1</a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/2" data-ci-pagination-page="2">2</a></li><li class="page-item active"><a class="page-link" href="javascript:;">3</a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/4" data-ci-pagination-page="4">4</a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/5" data-ci-pagination-page="5">5</a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/4" data-ci-pagination-page="4" rel="next"><i class="fa fa-angle-right"></i></a></li><li class="page-item"><a class="page-link" href="https://www.afpi.or.id/en/members/page/14" data-ci-pagination-page="14"><i class="fa fa-angle-double-right"></i></a></li>                </nav>
+                <small class="d-none d-sm-inline-block text-secondary">Showing 27 out of 124</small>
+            </div>
+            <!-- End Pagination -->
+        </div>
+    </div>
+    <!-- End Content Section -->
+    <!-- End Members Section -->
+	<!-- Join Members -->
+
+</main>
+<!-- ========== END MAIN CONTENT ========== -->
+
+ <!-- Pengaduan Alert -->
+    <!-- <div class="container position-fixed bottom-0 right-0 left-0 z-index-4">
+        <div class="alert alert-light w-lg-80 border shadow-sm mx-auto" role="alert">
+            <div class="row">
+                <div class="col-3 col-lg-2 ">
+                    <figure class="ie-height-56 mx-auto" style="margin: 20px;width: 70px;">
+                        <img class="js-svg-injector" src="https://www.afpi.or.id/assets/svg/icons/icon-15.svg" alt="SVG" data-parent="#icon15">
+                    </figure>
+                </div>
+                <div class="col-9 col-lg-10">
+					<h5 class="h6 text-dark font-weight-semi-bold">Kolom Pengaduan </h5>
+                    <p class="small"><strong>Note!</strong> Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+                    <a href="https://www.afpi.or.id/en/pengaduan"><button type="button" class="btn btn-danger" style="font-size: 11px;padding: 10px;">Laporkan Pengaduan</button></a>
+                    <button type="button" class="btn btn-outline-secondary" style="font-size: 11px; padding: 10px;" data-dismiss="alert" aria-label="Close">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>   -->
+    <!-- End Pengaduan Alert -->
+
+
+
+
+<!-- ========== FOOTER ========== -->
+<footer class="">
+    <!-- CTA Member Section -->
+    <!-- <div id="" class=" position-relative gradient-half-primary-v1 text-center z-index-2 overflow-hidden">
+        <div class="container space-2">
+            <h3 class="h2 text-info font-weight-semi-bold mb-3">Belum Jadi Member ?</h3>
+            <p class="lead text-white mb-5">
+                <span class="font-weight-semi-bold">Asosiasi</span> membuka kesempatan bagi seluruh perusahaan/institusi sektor jasa keuangan yang menggunakan kemajuan teknologi dalam menjalankan usahanya untuk bergabung menjadi anggota
+            </p>
+            <a class="btn btn-white btn-wide transition-3d-hover" href="#">Coming Soon</a>
+        </div>
+    </div> -->
+    <!-- End CTA Member Section -->
+    <!-- Lists -->
+    <div class="border-bottom ">
+    	<div style="background-color: #e7eaf3;">
+        <div class="container space-2">
+            <div class="row ">
+                <!-- List Group -->
+                <div class="col-4 col-md-4 col-lg-3 mb-4 mb-lg-0">
+                    <h4 class="h6 font-weight-semi-bold">AFPI</h4>
+                    <ul class="list-group list-group-transparent list-group-flush list-group-borderless mb-0">
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/about">About Us</a></li>
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/articles/detail/pedoman-perilaku-afpi">Code of Conduct</a></li>
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/news">News &amp; Information</a></li>
+
+                        <!-- <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/members">Members</a></li>
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/news">News & Information</a></li> -->
+                    </ul>
+                </div>
+                <!-- End List Group -->
+                <!-- List Group -->
+                <div class="col-4 col-md-4 col-lg-3 mb-4 mb-lg-0">
+                    <h4 class="h6 font-weight-semi-bold">Member</h4>
+                    <ul class="list-group list-group-transparent list-group-flush list-group-borderless mb-0">
+                        <li><a class="list-group-item list-group-item-action " href="https://www.afpi.or.id/en/members">List of Organizer Members</a></li>
+                          <li><a class="list-group-item list-group-item-action " href="https://www.afpi.or.id/en/members-support">List of Support Member</a></li>
+
+
+                        <!-- <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/members">List Member</a></li>
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/joinmember">Join Member</a></li> -->
+
+                    </ul>
+                </div>
+                <!-- End List Group -->
+                <!-- List Group -->
+                <div class="col-4 col-md-4 col-lg-3 mb-4 mb-lg-0">
+                    <h4 class="h6 font-weight-semi-bold">Term &amp; Privacy</h4>
+                    <ul class="list-group list-group-transparent list-group-flush list-group-borderless mb-0">
+                    	 <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/faq">FAQ</a></li>
+
+                        <!-- <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/faq">FAQ</a></li>
+                        <li><a class="list-group-item list-group-item-action" href="https://www.afpi.or.id/en/privacypolicy">Privacy & Policy</a></li> -->
+                    </ul>
+                </div>
+                <!-- End List Group -->
+                <!-- List Group -->
+                <div class="col-sm-6 col-md-4 col-lg-3 " style="padding: 20px;margin-top: -35px;">
+                    <span class="h1 font-weight-semi-bold">FAQ</span>
+                    <small class="d-block font-weight-medium">Email : <a class="  font-weight-normal" href="mailto:info@afpi.or.id ">info@afpi.or.id </a></small>
+                	<small class="d-block font-weight-medium">Address : <span class=" font-weight-normal">Centennial Tower lvl 29, Jl Gatot Subroto Kav 24-25, Setiabudi , Jakarta Selatan 12950</span></small>
+                </div>
+                <!-- End List Group -->
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- End Lists -->
+    <!-- Copyright -->
+    <div style="background-color: #c5cada;">
+    <div class="container text-center space-1">
+        <!-- Logo -->
+        <a class="d-inline-flex align-items-center mb-2" href="https://www.afpi.or.id/en/" aria-label="Beruang Studio">
+        <img src="https://www.afpi.or.id/assets/img/logos/logo_afpi_v1.png" style="width: 200px;"/>
+        </a>
+        <!-- End Logo -->
+        <p class="small">Copyright 2019 © AFPI. All rights reserved.</p>
+    </div>
+    </div>
+    <!-- End Copyright -->
+</footer>
+<!-- ========== END FOOTER ========== -->
+<!-- Go to Top -->
+    <a class="js-go-to u-go-to" href="#" data-position='{"bottom": 15, "right": 15 }' data-type="fixed" data-offset-top="400" data-compensation="#header" data-show-effect="slideInUp" data-hide-effect="slideOutDown">
+    <span class="fas fa-arrow-up u-go-to__inner"></span>
+    </a>
+<!-- End Go to Top -->
+<!-- JS Global Compulsory -->
+<script src="https://www.afpi.or.id/assets/vendor/jquery/dist/jquery.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/jquery-migrate/dist/jquery-migrate.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/popper.js/dist/umd/popper.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/bootstrap/bootstrap.min.js"></script>
+<!-- JS Implementing Plugins -->
+<script src="https://www.afpi.or.id/assets/vendor/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/hs-megamenu/src/hs.megamenu.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/svg-injector/dist/svg-injector.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/malihu-custom-scrollbar-plugin/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/fancybox/jquery.fancybox.min.js"></script>
+
+
+<script src="https://www.afpi.or.id/assets/vendor/slick-carousel/slick/slick.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/flatpickr/dist/flatpickr.min.js"></script>
+<!-- <script src="https://www.afpi.or.id/assets/vendor/bootstrap-tagsinput/js/bootstrap-tagsinput.min.js"></script> -->
+<script src="https://www.afpi.or.id/assets/vendor/dzsparallaxer/dzsparallaxer.js"></script>
+<!-- JS Beruang Studio -->
+<script src="https://www.afpi.or.id/assets/js/hs.core.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.selectpicker.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.range-datepicker.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.header.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.unfold.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.focus-state.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.malihu-scrollbar.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.validation.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.fancybox.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.slick-carousel.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.show-animation.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.sticky-block.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.scroll-nav.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.svg-injector.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.go-to.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.modal-window.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/js/MessageBox.js"></script>
+<script src="https://www.afpi.or.id/assets/js/theme-custom.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/libs/tui/tui-code-snippet.min.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/libs/tui/tui-time-picker.min.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/libs/tui/tui-date-picker.min.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/libs/tui/moment.min.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/libs/tui/tui-calendar.min.js"></script>
+<script src="https://www.afpi.or.id/assets/cms/lib/chart.js/js/Chart.js"></script>
+<script src="https://www.afpi.or.id/assets/vendor/cubeportfolio/js/jquery.cubeportfolio.min.js"></script>
+<script src="/assets/cms/libs/jquery-ui-full/jquery-ui.min.js"></script>
+<script src="https://www.afpi.or.id/assets/js/components/hs.cubeportfolio.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/moment.min.js"></script>
+<script type="text/javascript" src="//unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+
+
+
+<!-- JS Plugins Init. -->
+<script>
+  $(document).on('ready', function () {
+    // initialization of popups
+    $.HSCore.components.HSFancyBox.init('.js-fancybox');
+  });
+</script>
+<script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 767.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of svg injector module
+      $.HSCore.components.HSSVGIngector.init('.js-svg-injector');
+
+      // initialization of HSScrollNav component
+      $.HSCore.components.HSScrollNav.init($('.js-scroll-nav'), {
+        duration: 700
+      });
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          $(this).find('input[type="search"]').focus();
+        }
+      });
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of show animations
+      $.HSCore.components.HSShowAnimation.init('.js-animation-link');
+
+      // initialization of form validation
+      $.HSCore.components.HSValidation.init('.js-validate', {
+        rules: {
+          confirmPassword: {
+            equalTo: '#signupPassword'
+          }
+        }
+      });
+
+      // initialization of forms
+      $.HSCore.components.HSFocusState.init();
+
+      // initialization of sticky blocks
+      $.HSCore.components.HSStickyBlock.init('.js-sticky-block');
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+</script>
+<script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 767.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of svg injector module
+      $.HSCore.components.HSSVGIngector.init('.js-svg-injector');
+
+      // initialization of HSScrollNav component
+      $.HSCore.components.HSScrollNav.init($('.js-scroll-nav'), {
+        duration: 700
+      });
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          $(this).find('input[type="search"]').focus();
+        }
+      });
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of show animations
+      $.HSCore.components.HSShowAnimation.init('.js-animation-link');
+
+      // initialization of form validation
+      $.HSCore.components.HSValidation.init('.js-validate', {
+        rules: {
+          confirmPassword: {
+            equalTo: '#signupPassword'
+          }
+        }
+      });
+
+      // initialization of forms
+      $.HSCore.components.HSFocusState.init();
+
+      // initialization of sticky blocks
+      $.HSCore.components.HSStickyBlock.init('.js-sticky-block');
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+</script>
+<script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 767.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of svg injector module
+      $.HSCore.components.HSSVGIngector.init('.js-svg-injector');
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          $(this).find('input[type="search"]').focus();
+        }
+      });
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of show animations
+      $.HSCore.components.HSShowAnimation.init('.js-animation-link');
+
+      // initialization of form validation
+      $.HSCore.components.HSValidation.init('.js-validate', {
+        rules: {
+          confirmPassword: {
+            equalTo: '#signupPassword'
+          }
+        }
+      });
+
+      // initialization of forms
+      $.HSCore.components.HSFocusState.init();
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+</script>
+<script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 767.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of HSMegaMenu component
+      $('.js-breadcrumb-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 991.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of svg injector module
+      $.HSCore.components.HSSVGIngector.init('.js-svg-injector');
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          $(this).find('input[type="search"]').focus();
+        }
+      });
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of forms
+      $.HSCore.components.HSFocusState.init();
+
+      // initialization of autonomous popups
+      $.HSCore.components.HSModalWindow.init('[data-modal-target]', '.js-modal-window', {
+        autonomous: true
+      });
+
+      // initialization of select picker
+      $.HSCore.components.HSSelectPicker.init('.js-select');
+
+      // initialization of range datepicker
+      $.HSCore.components.HSRangeDatepicker.init('.js-range-datepicker');
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+</script>
+<script>
+    $(window).on('load', function () {
+      // initialization of HSMegaMenu component
+      $('.js-mega-menu').HSMegaMenu({
+        event: 'hover',
+        pageContainer: $('.container'),
+        breakpoint: 767.98,
+        hideTimeOut: 0
+      });
+
+      // initialization of svg injector module
+      $.HSCore.components.HSSVGIngector.init('.js-svg-injector');
+    });
+
+    $(document).on('ready', function () {
+      // initialization of header
+      $.HSCore.components.HSHeader.init($('#header'));
+
+      // initialization of unfold component
+      $.HSCore.components.HSUnfold.init($('[data-unfold-target]'), {
+        afterOpen: function () {
+          $(this).find('input[type="search"]').focus();
+        }
+      });
+
+      // initialization of malihu scrollbar
+      $.HSCore.components.HSMalihuScrollBar.init($('.js-scrollbar'));
+
+      // initialization of forms
+      $.HSCore.components.HSFocusState.init();
+
+      // initialization of form validation
+      $.HSCore.components.HSValidation.init('.js-validate', {
+        rules: {
+          confirmPassword: {
+            equalTo: '#signupPassword'
+          }
+        }
+      });
+
+      // initialization of show animations
+      $.HSCore.components.HSShowAnimation.init('.js-animation-link');
+
+      // initialization of fancybox
+      $.HSCore.components.HSFancyBox.init('.js-fancybox');
+
+      if(window.screen.availWidth<496 && $('.imageb').length>0){
+        $('.imageb').each(function(i, obj) {
+            $(obj).css('background-image','url('+$(obj).data('imagem')+')')
+        });
+      }
+      // initialization of slick carousel
+      $.HSCore.components.HSSlickCarousel.init('.js-slick-carousel');
+
+      // initialization of go to
+      $.HSCore.components.HSGoTo.init('.js-go-to');
+    });
+  </script>
+  <script>
+  $(document).ready(function(){
+        $('.loginClick').on('click', function(){
+            window.location.assign('/portal/login');
+        });
+        $('.emlBtn').on('click', function(){
+          window.location.assign('/portal');
+        })
+        // datepicker
+        $('.datepicker').datepicker({
+            changeMonth: true,
+            changeYear: true,
+            showOtherMonths: true,
+            selectOtherMonths: true,
+            dateFormat: 'yy-mm-dd'
+        });
+    });
+  </script>
+ <!-- JS Plugins Init. -->
+ <script>
+     $(document).on('ready', function () {
+         // initialization of header
+         $.HSCore.components.HSHeaderFullscreen.init($('#fullscreen'));
+         $.HSCore.components.HSHamburgers.init('#hamburgerTrigger');
+
+         // Navbar collapse closing on 'ESC' keyboard and 'close' hamburger button
+         $('#headerToggler').on('click', function(e) {
+             $('#fullscreenNav .collapse').collapse('hide');
+         });
+
+         $(document).on('keydown', function (e) {
+             if (e.keyCode && e.keyCode === 27) {
+                 $('#fullscreenNav .collapse').collapse('hide');
+             }
+         });
+
+         // initialization of slick carousel
+        //  $.HSCore.components.HSSlickCarousel.init('.js-slick-carousel');
+
+
+         // initialization of go to
+         $.HSCore.components.HSGoTo.init('.js-go-to');
+     });
+     $(document).ready(function(){
+        // initialization of cubeportfolio
+        $.HSCore.components.HSCubeportfolio.init('.cbp');
+     })
+ </script>
+</body>
+</html>
+<script>
+$(document).ready(function(){
+    $('#cat').on('change', function(){
+        window.location='/members?cat='+$('#cat').val()+'&srt='+$('#srt').val()+'&keyword='
+    });
+    $('#srt').on('change', function(){
+        window.location='/members?cat='+$('#cat').val()+'&srt='+$('#srt').val()+'&keyword='
+    });
+    $('#smbtBTnS').on('click', function(){
+        window.location='/members?cat=&srt=&keyword='+$('#keyword').val()
+    })
+});
+</script>

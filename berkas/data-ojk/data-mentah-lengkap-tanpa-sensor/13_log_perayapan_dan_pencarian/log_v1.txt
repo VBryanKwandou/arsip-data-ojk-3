@@ -1,2 +1,5 @@
-sumber 1032 bagian 516
-SELESAI 1/2 300 asli 42 cetak 258 teks 300
+sumber 1088 bagian 544
+220 S027__wb_afpi_anggota_20210926.txt cetak 0.89
+380 S066__wb_afpi_anggota_json_20231107.txt cetak 0.77
+450 S085__wb_afpi_anggota_20210926.txt cetak 0.88
+SELESAI 1/2 327 asli 43 cetak 284 teks 327
