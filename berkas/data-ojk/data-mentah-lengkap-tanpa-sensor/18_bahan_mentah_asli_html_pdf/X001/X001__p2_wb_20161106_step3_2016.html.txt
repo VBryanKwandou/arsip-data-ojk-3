@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<base href="/" >
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta name="viewport" content="width=device-width">
+		<title>KREDITCEPAT.ID</title>
+		<link rel="shortcut icon" href="/css/images/favicon.ico">
+		<link rel="stylesheet" href="/css/main.css?v2.1" media="all">
+		<!--Not merging following cause of easier management-->
+		<link rel="stylesheet" href="/css/vendor/jquery-ui.css" media="all">
+		<link rel="stylesheet" href="/js/vendor/video-js/video-js.css" media="all">
+		<!--Modernizr and Selectivizr must stay in head-->
+		<script type="text/javascript" src="/js/vendor/modernizr-min.js"></script>
+		<script type="text/javascript" src="/js/vendor/selectivizr-min.js"></script>
+		<!--[if lt IE 9]>
+		<script src="/js/vendor/jquery-1.11.2.min.js"></script>
+		<![endif]-->
+		<!--[if gte IE 9]><!-->
+		<script src="/js/vendor/jquery-2.1.4.min.js"></script>
+		<!--<![endif]-->	
+
+		<script>
+		  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+		  ga('create', 'UA-74104233-1', 'auto');
+		  ga('send', 'pageview');
+
+		</script>
+
+	</head>
+	<body>
+
+		<header id="page-header" class="cf">
+
+			<div class="main-width main-padding main-centering cf">
+
+				<div class="left">
+
+					<div class="inner cf">
+						<a href="/" class="logo"><img src="/css/images/logo-simple.png" alt="logo"></a>
+					</div>
+
+				</div>	
+
+				<div class="right">
+					<div class="mobile-menu">
+						<div class="menu-button"></div>
+						<div class="menu-wrapper">
+							<div class="inner">
+								<div class="back-button"></div>
+								<div class="link-holder cf">
+									<a href="/questions"  ><span>TANYA JAWAB</span></a>
+									<a href="/about-us"  ><span>TENTANG KAMI</span></a>
+									<a href="/contact-us" ><span>HUBUNGI KAMI</span></a>
+									<a href="/koperasi" ><span>KOPERASI</span></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+		</header>
+						<div class="main-width main-padding main-centering cf">
+
+			<div class="registration-menu cf">
+				<a href="/" class="home"></a>
+				<div class="page-heading mobile">
+					Alamat yang tertera dikartu identitas				</div>
+				<div class="item-holder cf">
+					<div class="item active">
+						<div class="bar"></div>
+					</div>
+					<div class="item active">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>		
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<!--
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					<div class="item ">
+						<div class="bar"></div>
+					</div>
+					-->
+				</div>
+			</div>
+
+		</div>
+				<div class="page-row page-row-expanded">
+
+			<div class="main-width main-padding main-centering cf"><style>
+	.temp-class {
+		color: #000000;
+		font-size: 30px;
+		font-weight: 300;
+		line-height: 32px;
+		margin-bottom:10px;
+	}
+</style>
+<div class="main-block text-style cf">
+
+	<div class="step-wrapper cf">
+
+		<div class="left">
+			<div class="inner cf">
+				<form id="post_form" method="POST" action="">
+				<div class="block-heading">Alamat yang tertera dikartu identitas</div>
+								
+								<div class="cf">
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Alamat</div>
+							<input value="" name="address" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis jalan & nomor rumah Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Rukun tetangga / Rukun warga</div>
+							<input  value="" name="rt_rw" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis RT/RW rumah Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div  class="label-style">Kelurahan</div>
+							<input value="" name="district" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kelurahan rumah Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kecamatan</div>
+							<input value="" name="sub_district" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kecamatan rumah Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kota</div>
+							<input value="" name="city" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kota tempat tinggal Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>								
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kode pos</div>
+							<input value="" name="post_code" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kode pos tempat tinggal Anda sesuai kartu identitas di kolom ini</div>
+								</div>
+							</div>
+						</div>							
+
+					</div>
+
+				</div>
+								
+								<div class="block-heading sub">Alamat tinggal</div>
+				<div class="cf">
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Alamat</div>
+							<input value="" name="address_step5" type="text" class="default-input-style row" />
+							<div class="checkbox-wrapper no-push cf">
+								<input id="same" type="checkbox">
+								<label for="same">Sama dengan di Kartu Identitas</label>
+							</div>
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis alamat tempat tingal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Rukun tetangga / Rukun warga</div>
+							<input  value="" name="rt_rw_step5" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis RT/RW tempat tinggal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div  class="label-style">Kelurahan</div>
+							<input value="" name="district_step5" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kelurahan tempat tinggal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kecamatan</div>
+							<input value="" name="sub_district_step5" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kecamatan tempat tinggal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kota</div>
+							<input value="" name="city_step5" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kota tempat tinggal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>								
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kode pos</div>
+							<input value="" name="post_code_step5" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kode pos tempat tinggal Anda saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>							
+
+					</div>
+
+					
+				</div>
+								
+								
+								<div class="block-heading sub">Hutang lain yang harus dibayar (jika ada/tulis "0" jika tidak ada)</div>
+				<div class="cf">
+					<div class="item">
+
+						<div class="input-wrapper no-push cf">
+							<div class="label-style">Jumlah / bulan</div>
+							<div class="row cf">
+								<select name="amount1" class="selectric">
+									<option value="0"  >0</option>
+									<option value="1-500,000"  >1-500,000</option>
+									<option value="500,001-1,000,000"  >500,001-1,000,000</option>
+									<option value="1,000,001-2,000,000"  >1,000,001-2,000,000</option>
+									<option value="2,000,001-4,000,000"  >2,000,001-4,000,000</option>
+									<option value="4,000,001-10,000,000"  >4,000,001-10,000,000</option>
+									<option value="10,000,001 and more"  >10,000,001 and more</option>
+								</select>
+							</div>
+							<div class="row cf">
+								<select name="amount2" class="selectric">
+									<option value="0"  >0</option>
+									<option value="1-500,000"  >1-500,000</option>
+									<option value="500,001-1,000,000"  >500,001-1,000,000</option>
+									<option value="1,000,001-2,000,000"  >1,000,001-2,000,000</option>
+									<option value="2,000,001-4,000,000"  >2,000,001-4,000,000</option>
+									<option value="4,000,001-10,000,000"  >4,000,001-10,000,000</option>
+									<option value="10,000,001 and more"  >10,000,001 and more</option>
+								</select>
+							</div>
+							<div class="row cf">
+								<select name="amount3" class="selectric">
+									<option value="0"  >0</option>
+									<option value="1-500,000"  >1-500,000</option>
+									<option value="500,001-1,000,000"  >500,001-1,000,000</option>
+									<option value="1,000,001-2,000,000"  >1,000,001-2,000,000</option>
+									<option value="2,000,001-4,000,000"  >2,000,001-4,000,000</option>
+									<option value="4,000,001-10,000,000"  >4,000,001-10,000,000</option>
+									<option value="10,000,001 and more"  >10,000,001 and more</option>
+								</select>
+							</div>
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis satu atau lebih sisa hutang lain yang harus dibayar</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper no-push cf">
+							<div class="label-style nowrap">Nama bank/ lembaga lain pemberi hutang</div>
+							<div class="row cf">
+								<input value="0" name="insitution1" type="text" class="default-input-style" />
+							</div>
+							<div class="row cf">
+								<input value="0" name="insitution2" type="text" class="default-input-style" />
+							</div>
+							<div class="row cf">
+								<input value="0" name="insitution3" type="text" class="default-input-style" />
+							</div>
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nama institusi/lembaga yang memberikan hutang</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+				</div>
+								
+								<div class="block-heading sub">Keterangan kerja</div>
+				<div class="cf">
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nama perusahaan</div>
+							<input value="" name="company_name" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nama tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Alamat perusahaan</div>
+							<input value="" name="company_address" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis alamat tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">RT / RW</div>
+							<input value="" name="rt_rw_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis RT/RW tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kecamatan</div>
+							<input value="" name="district_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kecamatan tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kelurahan</div>
+							<input value="" name="sub_district_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kelurahan tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kota</div>
+							<input value="" name="city_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kota tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Kode pos</div>
+							<input value="" name="post_code_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis kode pos tempat Anda bekerja di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+						<div class="input-wrapper cf">
+							<div class="label-style">Telepon kantor</div>
+							<input value="" name="office_phone" type="text" class="default-input-style" />
+						</div>
+					</div>
+					
+					
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Jenis pekerjaan</div>
+							<div class="small-content-pusher">
+								<div class="radio-wrapper cf">
+									<input id="some_check_1" type="radio" name="type_of_job"   value="employee" >
+									<label for="some_check_1">Karyawan</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input id="some_check_2" type="radio" name="type_of_job"  value="government">
+									<label for="some_check_2">Pegawai negeri</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input id="some_check_3" type="radio" name="type_of_job"  value="gov.owned_company" >
+									<label for="some_check_3">BUMN</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input id="some_check_4" type="radio" name="type_of_job"   value="enterpreuner">
+									<label for="some_check_4">Pengusaha</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input id="some_check_5" type="radio" name="type_of_job"  value="professional">
+									<label for="some_check_5">Profesional</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input id="some_check_6" type="radio" name="type_of_job"  value="other">
+									<label for="some_check_6">Lainnya</label>
+								</div>	
+							</div>
+						</div>
+						<div class="helper no-push">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Pilih satu jenis pekerjaan Anda saat ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Tipe bisnis</div>
+							<input value=""  name="business_type" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis bidang usaha tempat Anda bekerja saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Departemen</div>
+							<input value="" name="department" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis bagian/divisi tempat Anda bekerja saat ini di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Lama kerja</div>
+							<div class="date-holder">
+								<select name="employee_duration_year" class="selectric">
+																			<option  value="2016" >2016</option>
+																			<option  value="2015" >2015</option>
+																			<option  value="2014" >2014</option>
+																			<option  value="2013" >2013</option>
+																			<option  value="2012" >2012</option>
+																			<option  value="2011" >2011</option>
+																			<option  value="2010" >2010</option>
+																			<option  value="2009" >2009</option>
+																			<option  value="2008" >2008</option>
+																			<option  value="2007" >2007</option>
+																			<option  value="2006" >2006</option>
+																			<option  value="2005" >2005</option>
+																			<option  value="2004" >2004</option>
+																			<option  value="2003" >2003</option>
+																			<option  value="2002" >2002</option>
+																			<option  value="2001" >2001</option>
+																			<option  value="2000" >2000</option>
+																			<option  value="1999" >1999</option>
+																			<option  value="1998" >1998</option>
+																			<option  value="1997" >1997</option>
+																			<option  value="1996" >1996</option>
+																			<option  value="1995" >1995</option>
+																			<option  value="1994" >1994</option>
+																			<option  value="1993" >1993</option>
+																			<option  value="1992" >1992</option>
+																			<option  value="1991" >1991</option>
+																			<option  value="1990" >1990</option>
+																			<option  value="1989" >1989</option>
+																			<option  value="1988" >1988</option>
+																			<option  value="1987" >1987</option>
+																			<option  value="1986" >1986</option>
+																			<option  value="1985" >1985</option>
+																			<option  value="1984" >1984</option>
+																			<option  value="1983" >1983</option>
+																			<option  value="1982" >1982</option>
+																			<option  value="1981" >1981</option>
+																			<option  value="1980" >1980</option>
+																			<option  value="1979" >1979</option>
+																			<option  value="1978" >1978</option>
+																			<option  value="1977" >1977</option>
+																			<option  value="1976" >1976</option>
+																			<option  value="1975" >1975</option>
+																			<option  value="1974" >1974</option>
+																			<option  value="1973" >1973</option>
+																			<option  value="1972" >1972</option>
+																			<option  value="1971" >1971</option>
+																			<option  value="1970" >1970</option>
+																			<option  value="1969" >1969</option>
+																			<option  value="1968" >1968</option>
+																			<option  value="1967" >1967</option>
+																			<option  value="1966" >1966</option>
+																			<option  value="1965" >1965</option>
+																			<option  value="1964" >1964</option>
+																			<option  value="1963" >1963</option>
+																			<option  value="1962" >1962</option>
+																			<option  value="1961" >1961</option>
+																			<option  value="1960" >1960</option>
+																	</select>
+								<select name="employee_duration_month" class="selectric">
+																			<option  value="1" >1</option>
+																			<option  value="2" >2</option>
+																			<option  value="3" >3</option>
+																			<option  value="4" >4</option>
+																			<option  value="5" >5</option>
+																			<option  value="6" >6</option>
+																			<option  value="7" >7</option>
+																			<option  value="8" >8</option>
+																			<option  value="9" >9</option>
+																			<option  value="10" >10</option>
+																			<option  value="11" >11</option>
+																			<option  value="12" >12</option>
+																	</select>
+							</div>
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Pilih tahun & bulan Anda mulai bekerja di tempat Anda saat ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Status ketenagakerjaan</div>
+							<div class="small-content-pusher">
+								<div class="radio-wrapper cf">
+									<input  name="empoyment_status" value="under_contract" id="some_check_7" type="radio" >
+									<label for="some_check_7">Kontrak</label>
+								</div>	
+								<div class="radio-wrapper cf">
+									<input  name="empoyment_status" value="permanent" id="some_check_8" type="radio" >
+									<label for="some_check_8">Permanen</label>
+								</div>		
+							</div>
+						</div>
+						<div class="helper no-push">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Pilih salah satu status Anda di tempat kerja saat ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					
+					
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Pendapatan bulanan</div>
+							<input value="" name="monthly_income" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis jumlah pendapatan/gaji Anda per bulan di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="cf clearme">
+						<div class="item">
+							<div class="label-style">Pendapatan lainnya</div>
+						</div>
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Jumlah</div>
+							<input value="" name="other_income_amount" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis jumlah pendapatan Anda dari sumber lain di kolom ini (jika ada/tulis ''0'' jika tidak ada)</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Sumber</div>
+							<input value="" name="other_income_source" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis dari  mana sumber pendapatan lain Anda di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+				</div>
+								
+								<div class="block-heading sub">Otorisasi</div>
+				<div class="cf">
+
+				
+					<div class="cf" style="margin-top: -20px;">
+
+						<div class="item">
+
+							<div class="input-wrapper cf">
+								<div class="label-style">&nbsp;</div>
+								<div class="small-content-pusher">
+									<div class="checkbox-wrapper no-push cf">
+										<input id="koperasi_agree" type="checkbox" name="agree" value="1">
+										<label for="koperasi_agree">Bersedia menjadi anggota koperasi</label>
+									</div>
+								</div>
+							</div>
+							<div class="helper">
+								<div class="icon">?</div>
+								<div class="info">
+									<div class="content-holder">
+										<div class="helper-content">Klik kolom ini</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+
+				</div>
+												<div class="block-heading sub">Kontak lain</div>
+				<div class="cf">
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nama depan</div>
+							<input value="" name="first_name_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nama depan kontak lain Anda di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nama belakang</div>
+							<input value="" name="last_name_step8" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nama belakang kontak lain Anda di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Status hubungan</div>
+							<select name="relationship_status" class="selectric">
+								<option value="Husband/Wife"  >Orangtua</option>
+								<option value="Parents"  >Kakak/adik</option>
+								<option value="Brother/Sister"  >Anak</option>
+								<option value="Son/Daughter"  >Teman</option>
+								<option value="Friend"  >Dll.</option>
+							</select>
+						</div>
+						<div class="helper empty">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content"></div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nomor ponsel</div>
+							<input value="" name="contact_phone" type="text" class="default-input-style" />
+						</div>
+					</div>
+				</div>
+
+				<div class="block-heading sub">Informasi bank</div>
+				<div class="cf">
+
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nama bank</div>
+							<input value="" name="name_of_bank" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nama bank Anda di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+					
+					<div class="item">
+
+						<div class="input-wrapper cf">
+							<div class="label-style">Nomor rekening</div>
+							<input value="" name="account_number" type="text" class="default-input-style" />
+						</div>
+						<div class="helper">
+							<div class="icon">?</div>
+							<div class="info">
+								<div class="content-holder">
+									<div class="helper-content">Tulis nomor rekening Anda di kolom ini</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+								
+				
+
+				<button type="submit" class="default-button-style">SELANJUTNYA</button>
+				<input type="hidden" name="form" value="1">
+				</form>
+			</div>
+		</div>
+
+		<div class="right">
+			<div class="block-heading row cf">Hubungi kami</div>
+<div class="contact-block small">
+	<div><span>INFORMASI</span> 021-22715065</div>
+	<div><span>JAM KERJA</span> 09:00 - 18:00 WIB</div>
+	<div class="email"><a href="#">INFO@KREDITCEPAT.ID</a></div>
+</div>			</div>
+
+	</div>					
+
+</div>
+
+<div class="triple-block only-on-responsive cf">
+	<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-1-orange.png">
+			</div>
+			<div class="text-holder">
+				Isi aplikasi
+			</div>
+		</div>
+		<div class="contact-item contact-phone">
+			<div class="button" style="background-image: url('css/images/icon-phone-white.svg');">
+				Hubungi kami
+			</div>
+			<div class="content-wrapper" style="background-image: url('css/images/icon-phone-white.svg');">
+				021-22715065
+			</div>
+		</div>
+	</div>
+</div>
+<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-2-orange.png">
+			</div>
+			<div class="text-holder">
+				Menjadi anggota koperasi dengan membayar keanggotaan sebesar Rp.100.000
+			</div>
+		</div>
+		<div class="contact-item contact-mail">
+			<div class="button" style="background-image: url('css/images/icon-mail-white.svg');">
+				Surel kami
+			</div>
+			<div class="content-wrapper" style="background-image: url('css/images/icon-mail-white.svg');">
+				<a href="mailto:info@kreditcepat.id">info@kreditcepat.id</a>
+			</div>
+		</div>
+	</div>
+</div>				
+<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-3-orange.png">
+			</div>
+			<div class="text-holder">
+				Mendapatkan uang dalam 1 hari sejak pengisian aplikasi!
+			</div>
+		</div>
+	</div>
+</div>	</div>
+
+<script>
+
+	$(document).ready(function(){
+		//step-4
+		Inputmask.extendAliases({
+			'alias_rt_rw': {
+				alias: "9 9 9 / 9 9 9",
+				placeholder: '_',
+				clearMaskOnLostFocus: false
+			}
+		});
+		$("input[name='rt_rw']").inputmask("alias_rt_rw");
+		//step-5
+		Inputmask.extendAliases({
+			'alias_rt_rw_step5': {
+				alias: "9 9 9 / 9 9 9",
+				placeholder: '_',
+				clearMaskOnLostFocus: false
+			}
+		});
+		$("input[name='rt_rw_step5']").inputmask("alias_rt_rw_step5");
+		$('input').on('ifToggled', function(event){
+			if($(this).is(':checked')) { 
+				$('input[name="address_step5"]').attr('value', $('input[name="address"]').val());
+				$('input[name="district_step5"]').attr('value', $('input[name="district"]').val());
+				$('input[name="sub_district_step5"]').attr('value', $('input[name="sub_district"]').val());
+				$('input[name="city_step5"]').attr('value', $('input[name="city"]').val());
+				$('input[name="post_code_step5"]').attr('value', $('input[name="post_code"]').val());
+				
+				$('input[name="rt_rw_step5"]').inputmask('remove');
+				$('input[name="rt_rw_step5"]').val($('input[name="rt_rw"]').val());
+			} else {
+				$('input[name="address_step5"]').attr('value','');
+				$('input[name="district_step5"]').attr('value','');
+				$('input[name="sub_district_step5"]').attr('value','');
+				$('input[name="city_step5"]').attr('value','');
+				$('input[name="post_code_step5"]').attr('value','');
+				
+				$('input[name="rt_rw_step5"]').val('');
+				$("input[name='rt_rw_step5']").inputmask("alias_rt_rw_step5");
+				
+			}
+		});
+		//step-8
+		Inputmask.extendAliases({
+			'alias_office_phone': {
+				alias: "+62 2 1 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 ",
+				placeholder: '',
+				clearMaskOnLostFocus: false
+			},
+ 			'alias_rt_rw_step8': {
+ 				alias: "9 9 9 / 9 9 9",
+ 				clearMaskOnLostFocus: false
+ 			},
+			'alias_phone_step8': {
+				alias: "+62 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9",
+				placeholder: '',
+				clearMaskOnLostFocus: false
+			},
+			'alias_contact_phone': {
+				alias: "+62 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 ",
+				placeholder: '',
+				clearMaskOnLostFocus: false
+			}
+		});
+		
+		$("input[name='rt_rw_step8']").inputmask("alias_rt_rw_step8");
+		$("input[name='phone_step8']").inputmask("alias_phone_step8");
+		$("input[name='contact_phone']").inputmask("alias_contact_phone");
+		$("input[name='office_phone']").inputmask("alias_office_phone");
+		
+		$("input[name='monthly_income']").inputmask("Regex", {
+			regex: "[0-9]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		$("input[name='other_income_amount']").inputmask("Regex", {
+			regex: "[0-9]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		$("input[name='account_number']").inputmask("Regex", {
+			regex: "[0-9]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		$("input[name='first_name_step8']").inputmask("Regex", {
+			regex: "[A-Za-z]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		$("input[name='last_name_step8']").inputmask("Regex", {
+			regex: "[A-Za-z]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		$("input[name='name_of_bank']").inputmask("Regex", {
+			regex: "[A-Za-z]*",
+			isComplete: function(buffer, opts) {
+			  return new RegExp(opts.regex).test(buffer.join(''));
+			}
+		});
+		
+		$( "select[name='relationship_status'" ).change(function() {
+			var el = $(this).val();
+			if(el === 'Other') {
+				$('input[name="relationship_other"]').show();
+			} else {
+				$('input[name="relationship_other"]').hide();
+			}
+		});
+	});
+
+</script>
+</div>
+
+</div>	
+
+<div class="action-panel">
+	<div class="item contact-phone">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="javascript:void(0);">
+				<div class="inner"></div>
+				<div class="text-holder">021-22715065</div>
+			</a>
+		</div>
+	</div>
+	<div class="item contact-mail">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="mailto:info@kreditcepat.id">
+				<div class="inner"></div>
+				<div class="text-holder">info@kreditcepat.id</div>
+			</a>
+		</div>
+	</div>
+</div>
+
+<footer id="page-footer" class="page-row">	
+	<div class="inner">
+
+		<div class="main-width main-padding main-centering cf">
+
+			<div class="top cf">
+
+				<div class="socials">
+					<a href="https://www.facebook.com/kreditcepat.id/" target="_blank">
+						<img src="/css/images/socials/icon-social-facebook.svg" alt="facebook">
+						<img src="/css/images/socials/icon-social-facebook-orange.svg" alt="facebook" class="hover">
+					</a>
+					<a href="#">
+						<img src="/css/images/socials/icon-social-twitter.svg" alt="twitter">
+						<img src="/css/images/socials/icon-social-twitter-orange.svg" alt="twitter" class="hover">
+					</a>
+				</div>
+
+			</div>
+
+			<div class="bottom">
+				
+			</div>
+
+		</div>
+
+	</div>
+</footer>	
+
+<!--Scripts-->
+
+<script src="/js/vendor/jquery-ui.min.js"></script>	
+<script src="/js/vendor/video-js/video.js"></script>	
+<script src="/js/vendor/slick.min.js"></script>
+<script src="/js/vendor/jquery.colorbox-min.js"></script>
+<script src="/js/vendor/jquery.selectric.js"></script>
+<script src="/js/vendor/jquery.mCustomScrollbar.min.js"></script>
+<script src="/js/vendor/jquery.icheck.min.js"></script>
+<script src="/js/vendor/jquery.placeholder.min.js"></script>
+<script src="/js/vendor/jquery.ui.touch-punch.min.js"></script>
+<script src="/js/vendor/jquery.inputmask.bundle.min.js"></script>
+<script src="/js/vendor/stacktable.js"></script>
+<script src="/js/design.js?v1.3"></script>
+<script src="/js/main.js?v1.3"></script>
+
+</body>
+</html>

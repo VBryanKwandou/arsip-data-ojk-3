@@ -1,0 +1,426 @@
+<!DOCTYPE HTML>
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<title>.:: Kotakkoin ::.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="shortcut icon" href="include/images/favicon.png">
+<!-- Stylesheets -->
+<link rel="stylesheet" href="include/css/animate.css">
+<link rel="stylesheet" href="include/css/bootstrap.css">
+<link rel="stylesheet" href="include/css/font-awesome.min.css">
+<link rel="stylesheet" href="include/css/owl.carousel.css">
+<link rel="stylesheet" href="include/css/owl.theme.css">
+<link rel="stylesheet" href="include/css/prettyPhoto.css">
+<link rel="stylesheet" href="include/css/smoothness/jquery-ui-1.10.4.custom.min.css">
+<link rel="stylesheet" href="include/rs-plugin/css/settings.css">
+<link rel="stylesheet" href="include/css/theme.css">
+<!--<link rel="stylesheet" href="include/css/colors/turquoise.css" id="switch_style">-->
+<link rel="stylesheet" href="include/css/responsive.css">
+<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Open+Sans:400italic,600italic,400,600,700">
+<style>
+@charset "utf-8";
+/* Starhotel template color: Turqoise 
+				HEX = #435cea				RGB = 90, 186, 198 
+====================================================  				
+*/
+
+/* Basic Styles 
+-------------------------------------------------- */
+/* Links color */
+a {
+	color: #435cea;
+}
+/* Secondary text color */
+#reservation-form .price, label span, .room-thumb .main .price, .room-thumb .content p span, .blog-author span, #owl-reviews .text-balloon span, .ui-state-highlight, .ui-widget-content .ui-state-highlight, .ui-widget-header .ui-state-highlight, .ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state-hover, .ui-state-focus, .ui-widget-content .ui-state-focus, .ui-widget-header .ui-state-focus, .ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active, aside .widget ul a:hover, .yamm a:hover, .pagination > li > a {
+	color: #435cea !important;
+}
+/* Icon color */
+#reservation-form .fa.infield, #reservation-form .form-inline .fa.infield, .room-thumb .content i, .box-icon i, table i, #go-top i, .testimonials .owl-theme .owl-controls .owl-buttons div i, .standard-slider .owl-theme .owl-controls .owl-buttons div i, .testimonials .owl-theme .owl-controls .owl-buttons div, .standard-slider .owl-theme .owl-controls .owl-buttons div, #go-top {
+	color: #435cea;
+}
+/* UI border color */ 
+header, .navbar-nav .dropdown-menu, .blog-author img, .comment .avatar img, aside h3, blockquote, .ui-widget-header, .ui-state-highlight, .ui-widget-content .ui-state-highlight, .ui-widget-header .ui-state-highlight, .ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state-hover, .ui-state-focus, .ui-widget-content .ui-state-focus, .ui-widget-header .ui-state-focus, .ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active, #owl-gallery, #owl-reviews img, .parallax-effect, .revolution-slider, .testimonials .owl-theme .owl-controls .owl-buttons div, .standard-slider .owl-theme .owl-controls .owl-buttons div, #go-top, .box-icon .circle, .testimonials .owl-theme .owl-controls .owl-buttons div, .standard-slider .owl-theme .owl-controls .owl-buttons div, #map {
+	border-color: #435cea !important;
+}
+/* UI background color */
+#top-header .th-text .th-item .btn-group ul.dropdown-menu > li > a:hover, article .meta-date, .comment .reply-button, aside .widget .tags a, aside .widget ul a:hover .badge, #call-to-action, .nav-pills > li.active > a, .nav-pills > li.active > a:hover, .nav-pills > li.active > a:focus, .pagination > .active > a, .pagination > .active > span, .pagination > .active > a:hover, .pagination > .active > span:hover, .pagination > .active > a:focus, .pagination > .active > span:focus, #go-top:hover, .testimonials .owl-theme .owl-controls .owl-buttons div:hover, .standard-slider .owl-theme .owl-controls .owl-buttons div:hover, .box-icon .circle:hover, .gallery a i, .gallery-slider a i {
+	background: #435cea;
+}
+/* RGB background color */
+.room-thumb .main .price, .comment, .table-striped > tbody > tr:nth-child(odd) > td, .table-striped > tbody > tr:nth-child(odd) > th, .panel-default > .panel-heading {
+	background-color: rgba(90, 186, 198, 0.05);
+}
+.parallax-effect .color-overlay {
+	background-color: rgba(90, 186, 198, 0.8);
+}
+/* Header
+-------------------------------------------------- */
+/* Navigation text colors */
+.navbar-default .navbar-brand, .navbar-default .navbar-nav > li > a:hover, .navbar-default .navbar-nav > li > a:focus, .navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:hover, .navbar-default .navbar-nav > .active > a:focus, .navbar-default .navbar-nav > .open > a, .navbar-default .navbar-nav > .open > a:hover, .navbar-default .navbar-nav > .open > a:focus, .navbar-default .navbar-nav .dropdown-menu > li > a:hover, .navbar-default .navbar-nav .dropdown-menu > li > a:focus {
+	color: #435cea;
+}
+/* Navigation Mobile colors */
+ @media (max-width: 767px) {
+.navbar-default .navbar-nav .open .dropdown-menu > li > a:hover, .navbar-default .navbar-nav .open .dropdown-menu > li > a:focus, .navbar-default .navbar-nav .open .dropdown-menu > .active > a, .navbar-default .navbar-nav .open .dropdown-menu > .active > a:hover, .navbar-default .navbar-nav .open .dropdown-menu > .active > a:focus {
+	color: #435cea;
+	background-color: transparent;
+}
+}
+/*Primary Button Color
+-------------------------------------------------- */
+.btn-default {
+	color: #435cea;
+}
+.btn-default:hover, .btn-default:focus, .btn-default:active, .btn-default.active, .open .dropdown-toggle.btn-default {
+	color: #435cea;
+}
+.btn-primary {
+	background-color: #435cea;
+	border-color: #35929e;
+	text-shadow: 0 -1px 0 #50878e;
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .open .dropdown-toggle.btn-primary {
+	background-color: #64cedb;
+	border-color: #35929e;
+}
+?>.form-control{
+    color:black;
+}
+.btn_modal{
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  width:200px;
+  border-radius:5px;
+}
+.btn_modal:hover{
+   filter: contrast(0.5)
+}    
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}    
+#top-header .th-text .th-item .btn-group ul.dropdown-menu > li > a:hover, article .meta-date, .comment .reply-button, aside .widget .tags a, aside .widget ul a:hover .badge, #call-to-action, .nav-pills > li.active > a, .nav-pills > li.active > a:hover, .nav-pills > li.active > a:focus, .pagination > .active > a, .pagination > .active > span, .pagination > .active > a:hover, .pagination > .active > span:hover, .pagination > .active > a:focus, .pagination > .active > span:focus, #go-top:hover, .testimonials .owl-theme .owl-controls .owl-buttons div:hover, .standard-slider .owl-theme .owl-controls .owl-buttons div:hover, .box-icon .circle:hover, .gallery a i, .gallery-slider a i {
+    background: #435cea;
+}
+.btn-default {
+    color:#435cea;
+}
+</style>
+<!-- Javascripts --> 
+<script type="text/javascript" src="include/js/jquery-1.11.0.min.js"></script> 
+<script type="text/javascript" src="include/js/bootstrap.min.js"></script> 
+<script type="text/javascript" src="include/js/bootstrap-hover-dropdown.min.js"></script> 
+<script type="text/javascript" src="include/js/owl.carousel.min.js"></script> 
+<script type="text/javascript" src="include/js/jquery.parallax-1.1.3.js"></script>
+<script type="text/javascript" src="include/js/jquery.nicescroll.js"></script>  
+<script type="text/javascript" src="include/js/jquery.prettyPhoto.js"></script> 
+<script type="text/javascript" src="include/js/jquery-ui-1.10.4.custom.min.js"></script> 
+<script type="text/javascript" src="include/js/jquery.forms.js"></script> 
+<script type="text/javascript" src="include/js/jquery.sticky.js"></script> 
+<script type="text/javascript" src="include/js/waypoints.min.js"></script> 
+<script type="text/javascript" src="include/js/jquery.isotope.min.js"></script> 
+<script type="text/javascript" src="include/js/jquery.gmap.min.js"></script> 
+<script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false"></script>
+<script type="text/javascript" src="include/rs-plugin/js/jquery.themepunch.tools.min.js"></script> 
+<script type="text/javascript" src="include/rs-plugin/js/jquery.themepunch.revolution.min.js"></script> 
+<script type="text/javascript" src="include/js/switch.js"></script> 
+<script type="text/javascript" src="include/js/custom.js"></script> <style>
+.social-links2 a{
+    text-align: center;
+	float: left;
+	width: 55px;
+	height: 55px;
+	border: 1px solid ;
+	border-radius: 5px;
+    position: relative;
+    left:40%;
+} 
+.social-links2 a i{
+    font-size: 20px;
+    line-height: 55px;
+    color: ;
+}
+</style>
+</head>
+<body>
+<!-- Top header -->
+<div id="top-header">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-6">
+        <div class="th-text pull-left">
+          <div class="th-item"> <a href="#"><i class="fa fa-phone"></i> +62145617890</a> </div>
+          <div class="th-item"> <a href="#"><i class="fa fa-envelope"></i> contactus@kotakkoin.id </a></div>
+        </div>
+      </div>
+      <div class="col-xs-6">
+        <div class="th-text pull-right">
+          <div class="th-item">
+            <div class="btn-group">
+              <button class="btn btn-default btn-xs dropdown-toggle js-activated" type="button" data-toggle="dropdown"> INDONESIA <span class="caret"></span> </button>
+              <ul class="dropdown-menu">
+                <li> <a href="#">INDONESIA</a> </li>
+                <li> <a href="#" onclick="alert('Akan Datang !');">ENGLISH</a> </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- Header -->
+<header>
+  <!-- Navigation -->
+  <div class="navbar yamm navbar-default" id="sticky">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" data-toggle="collapse" data-target="#navbar-collapse-grid" class="navbar-toggle"> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+        <a href="index" class="navbar-brand">         
+        <!-- Logo -->
+        <div id="logo"> <img id="default-logo" src="include/images/logo.png" alt="Kotakkoin" style="height:44px;"> 
+        <img id="retina-logo" src="include/images/logo.png" alt="Kotakkoin" style="height:44px;"> </div>
+        </a> </div>
+      <div id="navbar-collapse-grid" class="navbar-collapse collapse">
+        <ul class="nav navbar-nav">
+		  <li class="active"> <a href="#" style="color:red;"><b>TKB90 = 100.00%</b></a></li>
+          <li > <a href="index" alt="Beranda">Beranda</a></li>
+          <li class="dropdown active" > <a href="#" data-toggle="dropdown" class="dropdown-toggle js-activated">Tentang<b class="caret"></b></a>
+            <ul class="dropdown-menu">
+              <li><a href="about-us">Tentang Kami</a></li>
+              <li><a href="our-team">Tim Kami</a></li>
+            </ul>
+          </li>
+          <li > <a href="why-us" alt="Kenapa Kami">Kenapa</a></li>
+          <li > <a href="contact" alt="Hubungi Kami">Hubungi</a></li>
+          <li class="dropdown " > <a href="#" data-toggle="dropdown" class="dropdown-toggle js-activated">FAQ<b class="caret"></b></a>
+            <ul class="dropdown-menu">
+              <li><a href="faq-general">FAQ General</a></li>
+              <li><a href="faq-lender">FAQ Lender</a></li>
+              <li><a href="faq-borrower">FAQ Borrower</a></li>
+            </ul>
+          </li>
+							<li > <a href="lender_register">Pemberi Pinjaman</a></li>
+				<li > <a href="borrower_register">Peminjam</a></li>
+					</ul>
+      </div>
+    </div>
+  </div></header>
+<div class="container">
+  <div class="row"> 
+    <!-- Contact form -->
+    <section id="contact-form" class="mt50">
+        <div class="col-md-12">
+            <h2 class="lined-heading"><span>Tentang Kami</span></h2>
+			<p style="font-size:24px;"><b>Apa itu Kotakkoin</b></p>
+			<p style="font-size:18px;">Kotakkoin adalah perusahaan teknologi finansial di Indonesia dengan sebuah misi sederhana: sebagai <em>online marketplace</em> yang mempertemukan orang yang memiliki kebutuhan pendanaan dengan orang yang bersedia meminjamkan dananya. Tak hanya meningkatkan perolehan <em>Lender</em>, kami juga membuat pinjaman menjadi lebih terjangkau dan mudah diakses bagi <em>Borrower</em>.</p>
+			<hr>
+			<p style="font-size:24px;"><b>Raih Tujuan Finansial Secara Lebih Cerdas</b></p>
+			<p style="font-size:18px;">Indonesia adalah bangsa yang besar; sebuah negara dengan potensi ekonomi yang menjanjikan, didukung dengan banyaknya jumlah penduduk usia produktif. Sayangnya, inklusi finansial di Tanah Air belum berjalan secara efektif akibat disintermediasi keuangan. Masih banyak individu dan pelaku usaha yang mengalami kesulitan dalam memperoleh akses keuangan, utamanya dari segi informasi dan regulasi.</p>
+			<p align="justify" style="font-size:18px;">Menjawab permasalahan tersebut, Kotakkoin mengembangkan layanan finansial di Indonesia secara lebih cerdas. Dengan menghubungkan <em>Lender</em> yang ingin membantu memberikan pinjaman dan <em>Borrower</em> yang ingin memperoleh pinjaman secara <em>online</em>, kami menjadikan aktivitas pinjam meminjam lebih mudah diakses bagi keduanya. Tak berhenti sampai di situ, kami pun menawarkan <em>return</em> yang menarik bagi <em>Lender</em> dan pinjaman berbunga kompetitif bagi <em>Borrower</em>.</p>
+			<p align="justify" style="font-size:16px;">Sebagai perusahaan pionir, kami menanamkan dan menguatkan prinsip kerja berdasarkan nilai-nilai integritas, inovasi, dan profesionalisme agar dapat memberikan manfaat kepada para <em>stakeholder</em> di bawah bendera <em>sharing economy</em>—sebuah sistem sosial-ekonomi yang menjadikan sumber daya pribadi sebagai peluang untuk berbagi. Dengan memberikan dan mengajukan pinjaman melalui Kotakkoin, Anda dapat saling membantu meraih tujuan finansial sekaligus bersama-sama memberdayakan perekonomian masyarakat Indonesia.</p>	
+	         <hr>
+				<table style="width:100%; text-align:center; border:1px black solid;">
+					<tr>
+						<th style="border:1px black solid; padding:5px; text-align:center;">Tenor Pinjaman (Bulan)</th>
+						<th style="border:1px black solid; padding:5px; text-align:center;">Bunga Flat per Bulan</th>
+						<th style="border:1px black solid; padding:5px; text-align:center;">Biaya Dipotong Di muka</th>
+						<th style="border:1px black solid; padding:5px; text-align:center;">Total Biaya (Selama Tenor)</th>
+						<th style="border:1px black solid; padding:5px; text-align:center;">Ekvivalen Biaya per hari</th>
+					</tr>
+					<tr>
+						<td style="border:1px black solid; padding:5px">3</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">20%</td>
+						<td style="border:1px black solid; padding:5px">0.22%</td>
+					</tr>
+					<tr>
+						<td style="border:1px black solid; padding:5px">6</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">35%</td>
+						<td style="border:1px black solid; padding:5px">0.19%</td>
+					</tr>
+					<tr>
+						<td style="border:1px black solid; padding:5px">9</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">50%</td>
+						<td style="border:1px black solid; padding:5px">0.19%</td>
+					</tr>
+					<tr>
+						<td style="border:1px black solid; padding:5px">12</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">5%</td>
+						<td style="border:1px black solid; padding:5px">65%</td>
+						<td style="border:1px black solid; padding:5px">0.18%</td>
+					</tr>
+				</table>
+	         <hr>
+	        <h3 style="font-size:24px;" class="title m-bottom-40 text-center">Darimana Kami Memperoleh Keuntungan?</h3>
+	        <div class="text-center m-bottom-40">
+                <p><img src="./include/images/howearn.png" style="max-width: 737px; width: 100%; height: auto;"></p>
+            </div>
+            <p align="justify" style="font-size:16px;">Sejalan dengan misi Kotakkoin yang terbuka, aman, dan mudah, kami merasa tidak ada yang perlu disembunyikan termasuk tentang keuntungan perusahaan. Dalam prosesnya, kami membebankan <em>Borrower</em> dengan biaya pinjaman yang rendah dan transparan sehingga dapat diperoleh bunga yang kompetitif. Selain itu, kami juga tidak membebankan biaya apapun kepada <em>Lender</em> yang meminjamkan dananya.</p>
+            <p align="justify" style="font-size:16px;">Biaya untuk <em>Borrower</em> berasal dari tingkat perbedaan yang rendah antara jumlah yang dibayarkan oleh <em>Borrower</em> dan jumlah keuntungan <em>Lender</em>, disebut dengan&nbsp;<strong><em>origination fee</em></strong>. Biaya tersebut sudah termasuk dalam tingkat bunga yang didapat oleh <em>Borrower</em> sehingga bebas pungutan tersembunyi.</p>
+	    </div>
+	    <div class="col-md-12" style="margin-top:40px;">
+	        <h2 class="lined-heading"><span>Data Pinjaman Kotakkoin</span></h2>
+            <br />
+	        <div class="row" style="margin-bottom:20px;">
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-money"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Juta</h4></div>
+                    <div class="col-md-12"><p>Total Akumulasi Pinjaman<br /> sejak berdiri.</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-money"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Juta</h4></div>
+                    <div class="col-md-12"><p>Total Akumulasi Pinjaman<br /> Sepanjang Tahun Berjalan.</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-money"></i></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Juta</h4></div>
+                    <div class="col-md-12"><p>Total Outstanding Pinjaman.</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-money"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Juta</h4></div>
+                    <div class="col-md-12"><p>Total Biaya (Termasuk Tingkat<br /> Bunga dan Biaya)</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="row" style="margin-bottom:20px;">
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-building"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Institusi</h4></div>
+                    <div class="col-md-12"><p>Jumlah Akumulasi Borrower <br />(Institusi)</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-user"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Orang</h4></div>
+                    <div class="col-md-12"><p>Jumlah Akumulasi Borrower <br />(Individu)</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-building"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Institusi</h4></div>
+                    <div class="col-md-12"><p>Jumlah Borrower Aktif <br />(Institusi)</p></div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="row" style="text-align:center;">
+                    <div class="col-md-12"><span class="social-links2"><a><i class="fa fa-user"></i></a></span></div>
+                    <div class="col-md-12"><h4>0 Orang</h4></div>
+                    <div class="col-md-12"><p>Jumlah Borrower Aktif <br />(Individu)</p></div>
+                </div>
+            </div>
+        </div>
+	  </div>
+    </section>
+  </div>
+</div>
+
+<!-- register now -->
+<section id="call-to-action" class="mt100">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 col-sm-8 col-xs-12">
+        <h2>Ingin menjadi Pemberi Pinjaman atau Peminjam?</h2>
+      </div>
+      <div class="col-md-4 col-sm-4 col-xs-12">
+        <a href="#" target="_blank" class="btn btn-default btn-lg pull-right">Daftar sekarang!</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+		<div class="row">
+			<div class="col-xl-12">
+				<h2 class="title" style="color:white;">Disclaimers</h2>
+				<h6 style="text-align:left; font-size: 14px;color: white;">DISCLAIMER RISIKO:</h6><br />
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xl-9" style="color:white; margin: 0 auto; text-align:left;">
+				<ol type="1">
+					<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, 
+					sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+					<li>Risiko Pinjaman atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+					<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, 
+					dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik 
+					(termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, 
+					aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, 
+					dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+					<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+					<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+					<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+					<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+					<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, 
+					baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) 
+					terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+					<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, 
+					Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan 
+					Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau 
+					ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib 
+					menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi 
+					hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+				</ol>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xl-9" style="color:white;margin: 0 auto; text-align:left;">        
+				<p>PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas 
+				Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman 
+				meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau 
+				rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p><br />
+				<p>Isi dan materi yang tersedia pada situs Kotakkoin/WEBSITE dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk membeli sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p><br />
+				<p>Pendanaan dan pinjaman yang ditempatkan di rekening Kotakkoin adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh 
+				Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, 
+				Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang 
+				disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+			</div>
+		</div>
+	</div>
+<div class="footer-bottom">
+<div class="container">
+<div class="row">
+<div class="col-xs-6"> &copy; 2020 PT.  Coco Digital Technology All Rights Reserved </div>
+<div class="col-xs-6 text-right">
+<ul>
+<li><a href="syarat">Syarat & Ketentuan</a></li>
+<li>|</li>
+<li><a href="contact">Hubungi Kami</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div></footer>
+
+<!-- Go-top Button -->
+<div id="go-top"><i class="fa fa-angle-up fa-2x"></i></div>
+
+</body>
+</html>

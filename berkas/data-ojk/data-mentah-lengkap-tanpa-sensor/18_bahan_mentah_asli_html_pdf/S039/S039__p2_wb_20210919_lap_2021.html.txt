@@ -1,0 +1,254 @@
+	<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:url" content="https://avantee.co.id/laporan" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Avantee" />
+	<meta property="og:title" content="Laporan Keuangan | Avantee" />
+	<meta property="og:description" content="" />
+	<meta property="og:image" content="https://avantee.co.id/assets/images/logo.png" />
+	<meta name="Description" CONTENT="">
+	<meta name="Keywords " CONTENT="avantee, avantee.co.id, p2p, lending, pinjaman, bunga, menguntungkan, proses, cepat, investasi, peminjam, investor, borrower, jakarta, indonesia, ukm, bisnis, terpercaya, diandalkan, pendanaan">
+	<meta name="google-site-verification" content="m0Cnu3h6cOym-69vHBXYiDgAPM_KZQT-EsZX2trW5a8" />
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#2E9947">
+	<!-- Windows Phone -->
+	<meta name="msapplication-navbutton-color" content="#2E9947">
+	<!-- iOS Safari -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="#2E9947">
+	<title>Laporan Keuangan | Avantee</title>
+	<link rel="shortcut icon" type="image/x-icon" href="https://avantee.co.id/assets/images/icon.png?v=1" />
+	<link rel='stylesheet' id='avantee-fonts-css'  href='https://fonts.googleapis.com/css?family=Nunito+Sans:400,400i,700' type='text/css' media='all' />
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/newfonts/avantee/css/avantee-icons.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/newfonts/iconsfont/css/iconsfont.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/plugins/sweetalert2/css/sweetalert2.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/plugins/icheck/css/green.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/style/avtstyle.css">
+	<link rel="stylesheet" href="https://avantee.co.id/assets/style/avtavantee.css">
+	<script type="text/javascript">var baseurl = 'https://avantee.co.id/';</script>
+	<script type='application/ld+json'>
+	{
+		"@context" : "http://schema.org",
+		"@type" : "Organization",
+		"name" : "Avantee",
+		"url" : "https://avantee.co.id",
+		"logo": "https://avantee.co.id/assets/images/logo.png",
+		"contactPoint": [{
+			"@type": "ContactPoint",
+			"telephone": "+6221 5738288",
+			"contactType": "customer service"
+		}]
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+		"@context": "http://schema.org",
+		"@type": "Person",
+		"name": "Avantee",
+		"url": "https://avantee.co.id/",
+		"sameAs": [
+			"https://www.facebook.com/avantee.id",
+			"https://www.linkedin.com/company/avantee-p2p-indonesia",
+			"https://www.instagram.com/avantee.id"
+		]
+	}
+	</script>
+	<noscript>
+		<style>
+			body * {
+				display: none;
+			}
+			h1 {
+				display: block;
+				text-align: center;
+			}
+			</style>
+			<h1>JavaScript is not enabled, please check your browser settings.</h1>
+	</noscript>
+</head>
+<body class="page-site-index homepage">
+	<div id="preloader">
+		<div class="load-img">
+			<img src="https://avantee.co.id/assets/images/logo-loading.png">
+		</div>
+		<div class="preloader--bounce">
+			<span class="line line-1"></span>
+			<span class="line line-2"></span>
+			<span class="line line-3"></span>
+			<span class="line line-4"></span>
+			<span class="line line-5"></span>
+			<span class="line line-6"></span>
+			<span class="line line-7"></span>
+			<span class="line line-8"></span>
+			<div class="load">Loading</div>
+		</div>
+	</div>
+
+	<div id="page-site-index" class="header-wrapper hfeed site clearfix">
+		<header id="masthead header" role="banner" class="header-section">
+			<a href="#main-menu-slide" class="btn-navbar-wrapper">
+				<div class="btn-navbar">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</div>
+			</a>
+			<div class="container">
+				<div class="row">
+					<section class="logo col-lg-3 col-md-12 col-xs-12">
+						<a href="https://avantee.co.id/" rel="Avantee">
+							<img src="https://avantee.co.id/assets/images/logo.png" title="Avantee"/>
+						</a>
+					</section>
+					<section id="nav-container" class="navbar col-lg-6"><nav id="nav" class="top-menu"><ul class="menu"><li><a href="https://avantee.co.id/investasi">Pendanaan</a></li><li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li><li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li><li><a href="https://avantee.co.id/informasi">Informasi</a></li></ul></nav></section><section class="quick-links col-lg-3 col-md-12 col-xs-12"><a class="btn btn-medium btn-green empty white avt-mr10" href="https://avantee.co.id/login">Masuk</a><a class="btn btn-medium btn-blue empty white" href="https://avantee.co.id/register">Daftar</a></section>				</div>
+			</div>
+		</header>
+	</div>
+	
+	<div class="wrapper avt-mb0">
+<style type="text/css">
+.about-content p {
+	text-align: justify;
+}
+
+.about-content ol {
+	padding: 0 0 0 20px	;
+	margin-left: 0px;
+}
+
+.about-content li {
+	padding-left: 10px;
+	font-weight: bold;
+	padding-bottom: 10px;
+}
+
+.about-content li p,
+.about-content li > ol li {
+	font-weight: normal;
+	text-align: justify;
+	padding-bottom: 5px;
+}
+p {
+	margin-bottom: 0;
+}
+</style>
+<section class="page-content avt-ptb70" ui-jp="dashboard">
+	<div class="container">
+		<div class="row">
+			<article class="col-md-12 col-xs-12">
+				<img src="https://avantee.co.id/assets/images/232990989_10226999984571704_1562233441283512610_l.jpg">
+			</article>
+		</div>
+	</div>
+</section>
+		<footer class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-12">
+						<div class="footer-section">
+							<div class="row row-footer">
+								<div class="col-md-9 col-xs-12">
+									<ul class="footer-menu" style="font-size: 14px;">
+										<li><a href="https://avantee.co.id/hubungi-kami">Hubungi Kami</a></li>
+										<li><a href="https://avantee.co.id/faq">FAQ</a></li>
+										<li><a href="https://avantee.co.id/syarat-ketentuan">Syarat & Ketentuan</a></li>
+																					<li><a href="https://avantee.co.id/blog">Blog</a></li>
+																				<li><a href="https://avantee.co.id/karir">Karir</a></li>
+										<li><a href="https://avantee.co.id/laporan">Laporan Keuangan</a></li>
+									</ul>
+									<p style="font-size: 14px;">&copy; 2018 Avantee All rights reserved</p>
+									<div class="row">
+										<div class="col-md-10">
+											<ul class="footer-social">
+												<li>
+													<a href="https://www.facebook.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.linkedin.com/company/avantee-p2p-indonesia" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.instagram.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+											</ul>
+
+										</div>
+									</div>
+								</div>
+								<div class="col-md-3 col-xs-12">
+									<p>PT Grha Dana Bersama <br>ATRIA @ SUDIRMAN Lt 16 <br>Jl Jend. Sudirman Kav 33A <br>Jakarta 10220</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		 <a href="#" class="scroll-up">Scroll</a>
+	</div>
+	<div class="modal fade fades" id="skModal" tabindex="-1" role="dialog"></div>
+	<div class="modal fade" id="myModal" tabindex="-1" role="dialog"></div>
+	<div class="modal fade lockscreen" id="modalKey" role="dialog">
+	<div id="main-menu-slide" class="side-mobilemenu">
+		<div class="mm-inner">
+			<ul class="menu">
+				<li><a href="https://avantee.co.id/investasi">Pendanaan</a></li>
+				<li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li>
+				<li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li>
+				<li><a href="https://avantee.co.id/informasi">Informasi</a></li>
+			</ul>
+		</div>
+	</div>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js"></script>
+	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/nicescroll.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/stellar.js/0.6.2/jquery.stellar.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/df-number-format/2.1.6/jquery.number.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.4/moment-with-locales.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.14/moment-timezone-with-data-2012-2022.min.js"></script>
+	<script src="https://avantee.co.id/assets/plugins/sweetalert2/js/sweetalert2.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-throttle-debounce/1.1/jquery.ba-throttle-debounce.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/hideShowPassword.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/plugins.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/config.lazyload.js?v=1"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/ui-load.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/avantee.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/scripts.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/include.js"></script>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-117413906-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-117413906-1');
+	</script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<base href="/" >
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta name="viewport" content="width=device-width">
+		<title>KREDITCEPAT.ID</title>
+		<link rel="shortcut icon" href="/css/images/favicon.ico">
+		<link rel="stylesheet" href="/css/main.css?v2.1" media="all">
+		<!--Not merging following cause of easier management-->
+		<link rel="stylesheet" href="/css/vendor/jquery-ui.css" media="all">
+		<link rel="stylesheet" href="/js/vendor/video-js/video-js.css" media="all">
+		<!--Modernizr and Selectivizr must stay in head-->
+		<script type="text/javascript" src="/js/vendor/modernizr-min.js"></script>
+		<script type="text/javascript" src="/js/vendor/selectivizr-min.js"></script>
+		<!--[if lt IE 9]>
+		<script src="/js/vendor/jquery-1.11.2.min.js"></script>
+		<![endif]-->
+		<!--[if gte IE 9]><!-->
+		<script src="/js/vendor/jquery-2.1.4.min.js"></script>
+		<!--<![endif]-->	
+
+		<script>
+		  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+		  ga('create', 'UA-74104233-1', 'auto');
+		  ga('send', 'pageview');
+
+		</script>
+
+	</head>
+	<body>
+
+		<header id="page-header" class="cf">
+
+			<div class="main-width main-padding main-centering cf">
+
+				<div class="left">
+
+					<div class="inner cf">
+						<a href="/" class="logo"><img src="/css/images/logo-simple.png" alt="logo"></a>
+					</div>
+
+				</div>	
+
+				<div class="right">
+					<div class="mobile-menu">
+						<div class="menu-button"></div>
+						<div class="menu-wrapper">
+							<div class="inner">
+								<div class="back-button"></div>
+								<div class="link-holder cf">
+									<a href="/questions" class="active" ><span>TANYA JAWAB</span></a>
+									<a href="/about-us"  ><span>TENTANG KAMI</span></a>
+									<a href="/contact-us" ><span>HUBUNGI KAMI</span></a>
+									<a href="/koperasi" ><span>KOPERASI</span></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+		</header>
+				<div class="main-width main-padding main-centering cf">
+
+			<div class="page-menu cf">
+				<a href="/" class="home" ></a>
+				<a href="/questions" class="active" ><span>TANYA JAWAB</span></a>
+				<a href="/about-us"  ><span>TENTANG KAMI</span></a>
+				<a href="/contact-us" ><span>HUBUNGI KAMI</span></a>
+				<a href="/koperasi" ><span>KOPERASI</span></a>
+			</div>
+
+		</div>
+						<div class="page-row page-row-expanded">
+
+			<div class="main-width main-padding main-centering cf"><div class="main-block with-right-sidebar text-style cf">
+
+	<div class="page-heading">TANYA JAWAB</div>
+
+	<div class="faq-wrapper">
+
+		<div class="item">
+			<div class="title">Apakah produk kami?</div>
+			<div class="content">
+				Kreditcepat.id menawarkan pinjaman jangka pendek bagi konsumen dengan jumlah pinjaman mulai dari Rp.500.000,- hingga Rp.2.000.000,-. Jangka waktu peminjaman 1 - 30 hari. 
+				Pembayaran pinjaman akan ditentukan berdasarkan tanggal jatuh tempo yang Anda pilih di halaman depan situs <b>Kreditcepat.id</b> dan akan dicantumkan di surat perjanjian peminjaman.
+			</div>
+		</div>
+
+		<div class="item">
+			<div class="title">Siapa yang bisa mendapatkan pinjaman dari Kreditcepat.id?</div>
+			<div class="content">
+				<ul>
+					<li>Konsumen usia 22-64 tahun</li>
+					<li>Penghasilan bulanan minimal Rp.3.000.000,-</li>
+					<li>Bertempat tinggal dan bekerja di wilayah DKI Jakarta</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="item">
+			<div class="title">Dokumen apa saja yang harus saya persiapkan?</div>
+			<div class="content">
+				Anda hanya perlu menyiapkan dokumen seperti:
+				<ul>
+					<li>E-KTP</li>
+					<li>NPWP</li>
+					<li>Nomor rekening bank pribadi</li>
+					<li>Kartu Keluarga*</li>
+					<li>Rekening koran*</li>
+				</ul>
+				<br/>
+				Keterangan (*): Jika dibutuhkan
+			</div>
+		</div>	
+
+		<div class="item">
+			<div class="title">Bagaimana cara mengetahui bahwa pinjaman saya disetujui?</div>
+			<div class="content">
+				Pinjaman yang disetujui akan dikonfirmasi oleh staf operasional kami melalui telepon/email/SMS.
+			</div>
+		</div>	
+
+		<div class="item">
+			<div class="title">Di kota mana sajakah saya bisa mengajukan pinjaman?</div>
+			<div class="content">
+				Saat ini kami hanya beroperasi di Jakarta, tetapi <b>Kreditcepat.id</b> akan segera memperluas area pelayanan hingga luar wilayah DKI Jakarta dalam waktu dekat.
+			</div>
+		</div>	
+
+		<div class="item">
+			<div class="title">Apa yang saya lakukan jika saya tidak mendapatkan konfirmasi SMS dari Kreditcepat.id?</div>
+			<div class="content">
+				Silahkan hubungi kami:
+				<ol>
+					<li>Telepon: 085717677286</li>
+					<li>Email: <a href="mailto:info@kreditcepat.id">info@kreditcepat.id</a></li>
+				</ol>
+			</div>
+		</div>
+
+		<div class="item">
+			<div class="title">Mengapa saya harus membayar pendaftaran sebesar Rp.100.000?</div>
+			<div class="content">
+				Biaya pendaftaran dibayarkan hanya sekali pada saat Anda pertama kali meminjam. Untuk peminjaman selanjutnya, Anda tidak akan dikenakan biaya pendaftaran lagi. 
+				Anda harus mentransfer biaya pendaftaran dari rekening pribadi Anda sendiri.
+				<br/><br/>
+				Dengan biaya pendaftaran ini, kami bisa:
+				<ul>
+					<li>Memvalidasi identitas Anda sehingga kami dapat mengetahui bahwa Anda benar orang yang mengajukan permohonan</li>
+					<li>Mendaftarkan Anda sebagai anggota koperasi LIMA ROTI DUA IKAN. 50 % dari biaya pendaftaran akan menjadi deposit dan Anda dapat menerima penghasilan tambahan. Informasi selengkapnya tentang deposit koperasi ini bisa dibaca di tautan berikut: <a href="http://www.koperasi52.com/halaman-pendaftaran.html" target="_blank">http://www.koperasi52.com/halaman-pendaftaran.html</a></li>
+				</ul>
+				<br/>
+				<b>Perhatian: Transfer biaya keanggotaan koperasi sebesar Rp.100.000 (Seratus Ribu Rupiah) ke rekening Bank Mandiri a/n Koperasi Lima Roti Dua Ikan No.: 12000.1689.8988.</b>
+			</div>
+		</div>
+
+	</div>					
+
+</div>
+
+<div class="right-sidebar">
+	<div class="block-heading row cf">Hubungi kami</div>
+<div class="contact-block small">
+	<div><span>INFORMASI</span> 021-22715065</div>
+	<div><span>JAM KERJA</span> 09:00 - 18:00 WIB</div>
+	<div class="email"><a href="#">INFO@KREDITCEPAT.ID</a></div>
+</div>	</div>
+<div class="triple-block only-on-responsive cf">
+	<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-1-orange.png">
+			</div>
+			<div class="text-holder">
+				Isi aplikasi
+			</div>
+		</div>
+		<div class="contact-item contact-phone">
+			<div class="button" style="background-image: url('css/images/icon-phone-white.svg');">
+				Hubungi kami
+			</div>
+			<div class="content-wrapper" style="background-image: url('css/images/icon-phone-white.svg');">
+				021-22715065
+			</div>
+		</div>
+	</div>
+</div>
+<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-2-orange.png">
+			</div>
+			<div class="text-holder">
+				Menjadi anggota koperasi dengan membayar keanggotaan sebesar Rp.100.000
+			</div>
+		</div>
+		<div class="contact-item contact-mail">
+			<div class="button" style="background-image: url('css/images/icon-mail-white.svg');">
+				Surel kami
+			</div>
+			<div class="content-wrapper" style="background-image: url('css/images/icon-mail-white.svg');">
+				<a href="mailto:info@kreditcepat.id">info@kreditcepat.id</a>
+			</div>
+		</div>
+	</div>
+</div>				
+<div class="item">
+	<div class="inner cf">
+		<div class="item-table">
+			<div class="img-holder">
+				<img src="css/images/icon-3-orange.png">
+			</div>
+			<div class="text-holder">
+				Mendapatkan uang dalam 1 hari sejak pengisian aplikasi!
+			</div>
+		</div>
+	</div>
+</div>	</div>
+</div>
+
+</div>	
+
+<div class="action-panel">
+	<div class="item contact-phone">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="javascript:void(0);">
+				<div class="inner"></div>
+				<div class="text-holder">021-22715065</div>
+			</a>
+		</div>
+	</div>
+	<div class="item contact-mail">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="mailto:info@kreditcepat.id">
+				<div class="inner"></div>
+				<div class="text-holder">info@kreditcepat.id</div>
+			</a>
+		</div>
+	</div>
+</div>
+
+<footer id="page-footer" class="page-row">	
+	<div class="inner">
+
+		<div class="main-width main-padding main-centering cf">
+
+			<div class="top cf">
+
+				<div class="socials">
+					<a href="https://www.facebook.com/kreditcepat.id/" target="_blank">
+						<img src="/css/images/socials/icon-social-facebook.svg" alt="facebook">
+						<img src="/css/images/socials/icon-social-facebook-orange.svg" alt="facebook" class="hover">
+					</a>
+					<a href="#">
+						<img src="/css/images/socials/icon-social-twitter.svg" alt="twitter">
+						<img src="/css/images/socials/icon-social-twitter-orange.svg" alt="twitter" class="hover">
+					</a>
+				</div>
+
+			</div>
+
+			<div class="bottom">
+				
+			</div>
+
+		</div>
+
+	</div>
+</footer>	
+
+<!--Scripts-->
+
+<script src="/js/vendor/jquery-ui.min.js"></script>	
+<script src="/js/vendor/video-js/video.js"></script>	
+<script src="/js/vendor/slick.min.js"></script>
+<script src="/js/vendor/jquery.colorbox-min.js"></script>
+<script src="/js/vendor/jquery.selectric.js"></script>
+<script src="/js/vendor/jquery.mCustomScrollbar.min.js"></script>
+<script src="/js/vendor/jquery.icheck.min.js"></script>
+<script src="/js/vendor/jquery.placeholder.min.js"></script>
+<script src="/js/vendor/jquery.ui.touch-punch.min.js"></script>
+<script src="/js/vendor/jquery.inputmask.bundle.min.js"></script>
+<script src="/js/vendor/stacktable.js"></script>
+<script src="/js/design.js?v1.3"></script>
+<script src="/js/main.js?v1.3"></script>
+
+</body>
+</html>

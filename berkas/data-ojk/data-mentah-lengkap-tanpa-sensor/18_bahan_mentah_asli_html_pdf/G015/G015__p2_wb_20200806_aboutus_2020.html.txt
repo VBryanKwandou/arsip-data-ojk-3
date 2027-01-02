@@ -1,0 +1,723 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Kontanku</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Kontanku project">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="include/styles/bootstrap4/bootstrap.min.css">
+<link href="include/plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link href="include/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/animate.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about_responsive.css">
+<link rel="icon" href="include/images/favicon.png" type="image/png" sizes="16x16">
+<style>
+/* top nav(header) */
+.lang_bar{
+    height: 100%;
+    margin-left:auto;
+    width:250px;
+}
+.langbtn {
+    width: 70px; 
+    height: 100%;
+    text-align: center;
+    padding-top:10px;
+}
+.langbtn a{
+    font-weight:800;
+    font-size:14px;
+    color:#f3f3f3;
+}
+.lang_pick{
+    background:#8dc641;
+}
+.lang_pick a{
+    color:black;
+}
+.mobile_lang{
+    margin-left:20px;
+}
+.lang_selected{
+    border-bottom:2px solid #039757;
+    
+}
+.lang_selected a{
+    color:#039757!important;
+}
+.top_bar{
+    background:#039757;
+}
+.main_nav li a:hover, .main_nav li.active a {
+    color: #039757;
+}
+.main_nav li.active::after {
+    background: #039757;
+}
+.menu_nav ul li a:hover{
+    color: #039757;
+}
+.hamburger:hover i {
+    color: #039757;
+}
+.header.scrolled .header_content {
+    margin-top: 40px;
+}
+/* slider */
+.home_slider_title{
+    color:#8dc641;
+}
+.home_slider_subtitle{
+    color:white;
+}
+.home_search_button{
+    background:#039757;
+}
+/* 4 step to apply */
+.course{
+    min-height:250px;
+}
+.course_title a:hover{
+    color:#039757;
+}
+/* fast easy simple */
+.milestone_counter{
+    color: #8dc641;
+}
+.counter_form_button{
+    background:#039757;
+}
+/*--- new ---*/
+.login_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white!important;
+}
+.login_topbtn:hover{
+    background:#039757;
+}
+.login_topbtn2{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #00bcd4;
+    color: white!important;
+}
+.login_topbtn2:hover{
+    background:#009688;
+}
+.account_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #2196f3;
+    color: white!important;
+}
+.account_topbtn:hover{
+    background:#00bcd4;
+}
+.logout_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #9e9e9e;
+    color: white!important;
+}
+.logout_topbtn:hover{
+    background:#666666;
+}
+.footer_contact_info a{
+    color:#CDDC39;
+}
+.footer_contact_info a:hover{
+    color:#4CAF50;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.widget .styled-icons li a {
+    margin-bottom: 0;
+}
+/*footer*/
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+</style>
+<style>
+.blacksection{
+    background-repeat: repeat;
+    background-position: center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    background-color: ;
+}
+.btn-secondary {
+    color: #1c3541;
+    background-color: #e7eaec;
+    border-color: #e7eaec;
+}
+label{ color:#384158; }
+.btn-block { padding: 7px; }
+.nav-pills a { color: #384158; }
+.form-control { color: #191818; }
+.teambox{
+    padding:20px;
+    background:;
+    margin:5px;
+    border-radius:5px;
+    height:auto;
+}
+.feature_title{
+    min-height:50px;
+}
+.feature_text{
+    padding: 15px;
+}
+.feature_text p{
+    text-align:justify;
+}
+hr {
+    border-top: 1px solid #384158;
+}
+.theme_color{
+    color:#8bc34a;
+}
+.box_content{
+    height:220px;
+    padding:10px;
+    background:#fff;
+    overflow-y: scroll;
+    border-radius: 5px;
+}
+.team_img{
+    width:75%;
+    border:4px;
+    border-radius: 50%;
+}
+
+/* width */
+.teambox ::-webkit-scrollbar {
+  width: 10px;
+}
+/* Track */
+.teambox ::-webkit-scrollbar-track {
+  /*box-shadow: inset 0 0 5px black; */
+  border-radius: 5px;
+}
+/* Handle */
+.teambox ::-webkit-scrollbar-thumb {
+  background: #4caf50;
+  border-radius: 3px;
+}
+/* Handle on hover */
+.teambox ::-webkit-scrollbar-thumb:hover {
+  background: green;
+}
+</style>
+</head>
+<body>
+<div class="super_container">
+	<!-- Header -->
+    <header class="header">    
+    <div class="top_bar">
+    	<div class="top_bar_container">
+    		<div class="container">
+    			<div class="row">
+    				<div class="col">
+    					<div class="top_bar_content d-flex flex-row align-items-center justify-content-start">
+    						<ul class="top_bar_contact_list">
+    							<li>
+    								<i class="fa fa-phone" aria-hidden="true"></i>
+    								<div>021-34830607</div>
+    							</li>
+    							<li> &nbsp; </li>
+    							<!--<li><span style="color:#fff;"> &nbsp; Aplikasi kontanku belum beroperasi dan masih dalam proses pendaftaran di Otoritas Jasa Keuangan.</span></li>-->
+    							<li> &nbsp; </li>
+    							<li style="position: absolute; right: 0px;"><a style="color: #fff;font-weight:bold;"><u>TKB90 = 100.00%</u></a></li>
+    						</ul>
+    					</div>
+    				</div>
+    			</div>
+    		</div>
+    	</div>				
+    </div>
+    <div class="header_container">
+    	<div class="container">
+    		<div class="row">
+    			<div class="col">
+    				<div class="header_content d-flex flex-row align-items-center justify-content-start">
+    					<div class="logo_container">
+    						<a href="index">
+    							<img src="include/images/logo_white.png" style="width:65px;height:65px;" alt="" />
+    							<img src="include/images/ojk.png" style="width:150px;height:95px;" alt="" />
+    						</a>
+    					</div>
+    					<nav class="main_nav_contaner ml-auto" id="menu-center">
+    						<ul class="main_nav">
+    							<li class=""><a href="index">Beranda</a></li>
+    							<li class="active"><a href="aboutus">Tentang Kami</a></li>
+    							<li class=""><a href="faq">FAQ</a></li>
+    							<li class=""><a href="contactus">Hubungi Kami</a></li>
+    							
+    																	<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+										<li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+									    
+                    			
+    						</ul>
+    						<!-- Hamburger -->
+    						<div class="hamburger menu_mm">
+    							<i class="fa fa-bars menu_mm" aria-hidden="true"></i>
+    						</div>
+    					</nav>
+    				</div>
+    			</div>
+    		</div>
+    	</div>
+    </div>
+</header>
+
+<!-- Menu -->
+<div class="menu d-flex flex-column align-items-end justify-content-start text-right menu_mm trans_400">
+	<div class="menu_close_container"><div class="menu_close"><div></div><div></div></div></div>
+	<nav class="menu_nav">
+		<ul class="menu_mm">
+			<li class="menu_mm"><a href="index">Beranda</a></li>
+			<li class="menu_mm"><a href="aboutus">Tentang Kami</a></li>
+			<li class="menu_mm"><a href="faq">FAQ</a></li>
+			<li class="menu_mm"><a href="contactus">Hubungi Kami</a></li>
+			<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+            <li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+			<li class="menu_mm"><hr></hr></li>
+			<li class="menu_mm"><a style="color: #252525;">TKB90 = 100.00%</a></li>
+		</ul>
+	</nav>
+</div>	<!-- Home -->
+	<div class="home" style="background:#32312f;height:250px;margin-top:100px;">
+		<div class="breadcrumbs_container">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<div class="section_title_container text-center" style="padding-bottom:50px;font-family: 'Roboto', sans-serif;">
+    						<p class="section_title" style="color:#4caf50;font-weight:700;font-size:36px;">Tentang Kami</p>
+    						<p style="color:#fff;font-weight:700;font-size:20px;">Kontanku</p>
+    					</div>
+					</div>
+				</div>
+			</div>
+		</div>			
+	</div>
+    
+    <!-- about us -->
+	<div class="features" id="aboutus" style="padding-top:10%;padding-bottom:50px;">
+		<div class="container">
+		    <!--
+		    <div class="row">
+		        <div class="col-md-6"><iframe style="width:100%;height:315px;" src="https://www.youtube.com/embed/T6bcS75SvNE"></iframe></div>
+				<div class="col-md-6">
+				    <h2>APA ITU <span class="theme_color">P2P</span> ?</h2><br />
+				    <h3>Teknologi Finansial di Indonesia</h3><br />
+		            <p>Kontanku mendukung pertumbuhan bisnis lokal dan membentuk dunia keuangan yang lebih inklusif 
+		            dan inovatif dengan menghubungkan UKM berpotensi dan pemberi pinjaman. 
+		            Pendekatan Kontanku telah menciptakan suku bunga kompetitif bagi UKM peminjam dan alternatif investasi yang aman dan menarik bagi pemberi pinjaman.</p>
+				</div>
+			</div>
+			<hr> -->
+			<div class="row" style="margin-top:30px;">
+				<div class="col-md-12" style="padding-top:25px;">
+				    <div class="row">
+				        <div class="col-md-12" style="color:black;text-align: justify;">
+				            <h2>APA ITU <span class="theme_color">KONTANKU</span> ?</h2><br />
+				            <p style="color:black;">Kontanku adalah perusahaan Fintech Lending Indonesia yang melayani pendanaan online P2P Lending dengan machine learning yang inovatif, 
+				            menghubungkan Pendana dengan Peminjam dalam sebuah platform teknologi mutakhir. Pendana dapat mendanai mulai dari Rp 3.000.000 dan Peminjam 
+				            dapat mengajukan pinjaman sesuai dengan kebutuhan usaha. </p>
+				            <p style="color:black;">Kontanku mendukung pertumbuhan bisnis lokal dan membentuk dunia keuangan yang lebih inklusif dan inovatif dengan menghubungkan UKM berpotensi dan pemberi pinjaman. Pendekatan Kontanku telah menciptakan suku bunga kompetitif bagi UKM peminjam dan alternatif investasi yang aman dan menarik bagi pemberi pinjaman.</p>
+				        </div>
+				        <!--
+				        <div class="col-md-6" style="margin-top:-50px;padding-left:10%;"><img src="include/Kontanku cycle.jpeg" style="width:90%;"/></div> -->
+				        <div class="col-md-3" style="padding-top:25px"></div><div class="col-md-6" style="padding-top:25px"><img src="include/Enrollment Process.png" style="width:90%;"/></div><div class="col-md-3" style="padding-top:25px"></div>
+			            <div class="col-md-12" style="padding-top:25px;color:black;"><p style="color:black">Menjadi penghubung atau perantara antara pemilik dana dengan orang yang membutuhkan dana terutama dalam lingkup usaha bisnis adalah poin penting dari terciptanya Kontanku. Dalam misinya, Kontanku akan membantu menjadi penghubung antara Pemberi Pinjaman dan Peminjam sehingga kedua belah pihak dapat menikmati keuntungan atas pinjaman berbunga yang kompetitif bagi Peminjam dan return terbaik untuk Pemberi Pinjaman.</p></div>
+			        </div>
+				</div>
+			</div>
+			<hr>
+			<div class="row" style="padding-top:2.5%;margin-top:30px;">
+			    <div class="col-md-6" style="color:black;text-align: justify;padding:25px;">
+			        <p style="color:black;"><span style="color:#3F51B5!important;font-size:18px;font-weight:600;">VISI</span><br />
+                    PT. PAM Finansial Teknologi bertujuan menjadi perusahaan P2P Fintech Lending terkemuka di Indonesia 
+                    dengan menerapkan Good Governance dalam menjalankan usaha dan melayani mitra bisnis baik pendana maupun peminjam.</p>
+                    <br>
+                </div>
+                <div class="col-md-6" style="color:black;text-align: justify;padding:25px;">
+                    <p style="color:black;"><span style="color:#3F51B5!important;font-size:18px;font-weight:600;">MISI</span><br />
+                    Membantu meningkatkan literasi dan inklusi keuangan masyarakat dengan menyediakan platform dimana individu atau 
+                    badan usaha yang membutuhkan ketersediaan dana lainnya dapat dibantu oleh pihak pendana melalui proses yang efektif dan efisien.</p>
+			    </div>
+			</div>
+		</div>	
+	</div>	
+	<!-- our team -->
+	<div class="features" style="padding-top:0px;background:#ededed;padding-bottom:50px;min-height:737.900px;">
+		<div class="container">		
+			<div class="row" style="padding-top:5%;">
+				<div class="col">
+					<div class="section_title_container text-center">
+						<h2 class="section_title">Tim Kami</h2>
+					</div>
+				</div>
+			</div>
+			<hr>
+			<div class="row" style="padding-top:1.5%;">
+				<div class="col-md-8 offset-md-2" style="color:black;text-align:justify;">
+				    <p>Inilah tim professional kami yang berada dibalik layar kontanku dan siap membantu mempertemukan Peminjam dan Pemberi Pinjaman dalam kerjasama marketplace lending yang menguntungkan.</p>
+				</div>
+			</div>
+			<div class="row" style="padding-top:2.5%;">
+			    <div class="col-md-12" style="color:black;text-align: left;">
+			        <div class="row">
+			            <div class="col-md-6">
+			                <div class="teambox">
+			                    <div class="row" id="trigger3">
+			                        <div class="col-md-12" style="text-align:center;padding-bottom:15px;">
+			                            <img src="include/02.png" class="team_img"/>
+			                        </div>
+			                        <div class="col-md-12" style="text-align:center;padding-bottom:15px;">
+			                            <h4 style="color:black;">Leonardus Sutarman</h4>
+			                            <p style="color:black;font-size:18px;">Komisaris</p>
+			                        </div>
+			                    </div>
+			                    <div class="row box_content" id="secret3">     
+			                        <div class="col-md-12">
+			                            <p style="color:black;">
+                                        Mengawali karir sebagai dosen di Universitas Trisakti Jakarta, Leonardus Sutarman yang menjabat sebagai Komisaris di Kontanku 
+                                        juga mengantongi gelar Master Akuntansi dari Universitas Esa Unggul Jakarta. Beliau juga memiliki keahlian profesi di bidang 
+                                        Manajemen Resiko dari Bank Indonesia dan mempunyai pengalaman pekerjaan sebagai komisaris utama di QNB Kesawan. 
+                                        <br /><br />Selaras dengan tujuan dari Kontanku yakni memajukan ekonomi Indonesia, Leonardus memutuskan untuk bergabung dengan Kontanku untuk mewujudkan hal tersebut.
+                                        </p>
+			                        </div>
+			                    </div>
+			                </div>
+			            </div>
+			            <!--<div class="col-md-4">-->
+			            <!--    <div class="teambox">-->
+			            <!--        <div class="row" id="trigger1">-->
+			            <!--            <div class="col-md-12" style="text-align:center;padding-bottom:15px;">-->
+			            <!--                <img src="include/01.png" class="team_img"/>-->
+			            <!--            </div>-->
+			            <!--            <div class="col-md-12" style="text-align:center;padding-bottom:15px;">-->
+			            <!--                <h4 style="color:black;">Jacob Suryanata</h4>-->
+    			        <!--                <p style="color:black;font-size:18px;">Direksi Utama</p>-->
+			            <!--            </div>-->
+			            <!--        </div>-->
+			            <!--        <div class="row box_content" id="secret1">    -->
+			            <!--            <div class="col-md-12">-->
+			            <!--                <p style="color:black;">Jacob Suryanata yang menjabat sebagai Direktur Utama Kontanku meraih gelar di bidang Business Administration dari Universitas Teknologi Sydney dan memulai karir sebagai Direktur di PT. Paramita Agro Persada pada tahun 2015.-->
+               <!--                         Saat ini, beliau juga seorang direktur di Doomo yang berfokus pada payment system dengan tujuan memberikan dukungan transaksi secara cashless untuk UMKM di Indonesia.-->
+               <!--                         <br /><br />Sebagai sosok yang optimis dan konsisten terhadap kemajuan ekonomi, Jacob cukup yakin fintech-marketplace lending memiliki keuntungan yang signifikan di Indonesia. Terlebih, dalam memberikan solusi serta kemudahan pembiayaan bagi UMKM dan masyarakat luas.-->
+               <!--                         </p>-->
+			            <!--            </div>-->
+			            <!--        </div>-->
+			            <!--    </div>-->
+			            <!--</div>-->
+			            <div class="col-md-6">
+			                <div class="teambox">
+			                    <div class="row" id="trigger2">
+			                        <div class="col-md-12" style="text-align:center;padding-bottom:15px;">
+			                            <img src="include/03.png" class="team_img"/>
+			                        </div>
+			                        <div class="col-md-12" style="text-align:center;padding-bottom:15px;">
+			                            <h4 style="color:black;">Trisno Susanto</h4>
+    			                        <p style="color:black;font-size:18px;">Direksi</p>
+			                        </div>
+			                    </div>
+			                    <div class="row box_content" id="secret2">    
+			                        <div class="col-md-12">
+			                            <p style="color:black;">Mengawali kariernya di bidang perbankan sekitar 18 tahun yang lalu, Trisno Susanto menjabat sebagai pimpinan cabang semarang di Bank Prima Ekspress serta menjabat sebagai Manager Keuangan di Bank Kesawan.
+                                        <br /><br />Tidak hanya itu, beliau juga pernah bekerja di Perusahaan Kelapa Sawit dan perusahaan Pelayaran sebagai Manager Keuangan yang kemudian menghabiskan karir perbankan-nya di QNB Kesawan dengan menjabat sebagai Kepala Divisi.
+                                        <br /><br />Lulusan dari S1 Ekonomi, Bisnis & Manajemen Universitas Atma Jaya Jakarta, Trisno Susanto mengandalkan pengalaman dan relasi  yang dimilikinya dengan bergabung bersama Kontanku untuk
+                                        memajukan literasi dan inklusif keuangan masyakarat Indonesia khususnya di bidang usaha UMKM.
+                                        </p>
+			                        </div>
+			                    </div>
+			                </div>
+			            </div>
+			        </div>
+			    </div>
+			</div>
+		</div>
+	</div>
+
+
+	<!-- Footer -->
+	<footer class="footer">
+		<!-- <div class="footer_background" style="background-image:url(images/footer_background.png)"></div> -->
+<div class="container">
+	<div class="row footer_row">
+		<div class="col">
+			<div class="footer_content">
+				<div class="row">
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_about">
+							<div class="footer_logo_container">
+								<a href="index">
+									<img src="include/images/logoword.png" style="width:250px;height:55px;" alt="" />
+								</a>
+							</div>
+							<div style="padding:15px;color:#fff;">
+							    <h5 style="color:#8bc34a;margin-bottom:2px;">PT. PAM Finansial Teknologi</h5>
+                                Jl. Batu Jajar No. 37 RT. 03 / RW. 01<br />
+                                Kebon Kelapa, Kecamatan Gambir<br />
+                                Kota Jakarta Pusat<br />
+                                Daerah Khusus Ibukota Jakarta<br />
+                                10120
+							</div>
+						
+						</div>
+					</div>
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_contact">
+							<div class="footer_title">Website Kami</div>
+							<hr style="border-color:#fff;">
+							<div class="footer_contact_info" style="margin-top:0px;">
+							    <div class="row" style="padding-left:20px;">
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="index">Beranda</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="aboutus">Tentang Kami</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="faq">FAQ</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="contactus">Hubungi Kami</a></div>
+							        <!-- <div class="col-md-12" style="padding-bottom:10px;"><a href="privacy">Perseorangan</a></div> -->
+							        <!--<div class="col-md-12" style="padding-bottom:10px;"><a href="complaint_service">Layanan Pengaduan</a></div>-->
+							    </div>
+							    <!--<div class="row">    -->
+							    <!--    <div class="col-md-12">-->
+							    <!--        <table class="table">-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Utama:</b></td>-->
+           <!-- 						            <td><a href="index">https://kontanku.id/</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Nomor Kontak:</b></td>-->
+           <!-- 						            <td><a href="">082105925487</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						    </table>-->
+							    <!--    </div>-->
+							    <!--</div>-->
+    							
+						    </div>
+						    <hr style="border-color:#fff;">
+						</div>
+					</div>
+					<div class="col-lg-4 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div style="width: 100%">
+        						        <iframe width="100%" height="200" 
+        						        src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=Jl.%20Batu%20Jajar%2C%20RT.%2003%20%2F%20RW.%2001%2CKebon%20Kelapa%2C%20Kecamatan%20Gambir%2CKota%20Jakarta%20Pusat%2CDaerah%20Khusus%20Ibukota%20Jakarta%2C10120+(My%20Business%20Name)&amp;ie=UTF8&amp;t=&amp;z=13&amp;iwloc=B&amp;output=embed" 
+        						        frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+        						    </div>
+			                    </div>
+			                    <div class="col-md-12">
+			                        <hr style="border-color:#fff;">
+			                        <div class="row">
+			                            <div class="col-md-12">
+			                                <ul class="styled-icons icon-sm icon-bordered icon-circled clearfix mt-20" style="display: block;">
+                                              <li><a href="#" style="border-color:#4267b2;"><i class="fa fa-facebook" style="color:#4267b2;"></i></a></li>
+                                              <li><a href="#" style="border-color:#03a9f4;"><i class="fa fa-twitter" style="color:#03a9f4;"></i></a></li>
+                                              <li><a href="#" style="border-color:#9c27b0;"><i class="fa fa-instagram" style="color:#9c27b0;"></i></a></li>
+                                              <li><a href="#" style="border-color:#78c7ff;"><i class="fa fa-fa fa-linkedin" style="color:#78c7ff;"></i></a></li>
+                                            </ul>
+			                            </div>
+			                        </div>
+			                        <div class="row">
+			                            <div class="col-md-6">
+			                                Facebook: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                Linkedin: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                IG: <a href="#"><u>Link</u></a>
+		                                </div>
+			                        </div>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+					<div class="col-lg-2 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div class="footer_title">kode QR</div><br />
+		                            <img src="qr.png" style="width:auto;height:155px;" alt="" />
+			                    </div>
+			                </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="row copyright_row">
+		<div class="col">
+			<div class="copyright d-flex flex-lg-row flex-column align-items-center justify-content-start">
+				<div class="cr_text">Copyright &copy; 2020 Kontanku, Trading All rights reserved</div>
+				<div class="ml-lg-auto cr_links">
+					<ul class="cr_list">
+												<!--<li>Total Pengunjung : 695,071</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>	</footer>
+</div>
+<script src="include/js/jquery-3.2.1.min.js"></script>
+<script src="include/styles/bootstrap4/popper.js"></script>
+<script src="include/styles/bootstrap4/bootstrap.min.js"></script>
+<script src="include/plugins/greensock/TweenMax.min.js"></script>
+<script src="include/plugins/greensock/TimelineMax.min.js"></script>
+<script src="include/plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="include/plugins/greensock/animation.gsap.min.js"></script>
+<script src="include/plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="include/plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="include/plugins/easing/easing.js"></script>
+<script src="include/plugins/parallax-js-master/parallax.min.js"></script>
+<script src="include/js/custom.js"></script>
+<script>
+$( document ).ready(function() {
+     $("#secret1").hide()
+     $("#secret2").hide()
+     $("#secret3").hide()
+});
+</script>
+<script>
+$("#trigger1").hover(function(){
+  $("#secret1").show()
+},function(e){
+  $("#secret1").hide()
+})
+
+$("#trigger2").hover(function(){
+  $("#secret2").show()
+},function(e){
+  $("#secret2").hide()
+})
+
+$("#trigger3").hover(function(){
+  $("#secret3").show()
+},function(e){
+  $("#secret3").hide()
+})
+</script>
+<script>
+$("#secret1").hover(function(){
+  $("#secret1").show()
+},function(e){
+  $("#secret1").hide()
+})
+
+$("#secret2").hover(function(){
+  $("#secret2").show()
+},function(e){
+  $("#secret2").hide()
+})
+
+$("#secret3").hover(function(){
+  $("#secret3").show()
+},function(e){
+  $("#secret3").hide()
+})
+</script>
+</body>
+</html>

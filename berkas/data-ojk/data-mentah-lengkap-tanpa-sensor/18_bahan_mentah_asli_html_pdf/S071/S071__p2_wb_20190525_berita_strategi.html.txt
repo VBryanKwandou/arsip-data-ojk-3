@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="7sztBKC6eQfehtf0x1pfjTgngHTzLlrWqAHBFbjc42I" />
+<meta name="description" content="PT. Oriente Mas Sejahtera (FINMAS) adalah perusahaan pemberi pinjaman peer-to-peer yang terdaftar pada Otoritas Jasa Keuangan. Finmas bertujuan menjadi perusahaan platform lending online terkemuka di Indonesia dan berkomitmen untuk membangun masa depan yang lebih inklusif secara keuangan bagi semua orang Indonesia"/>
+
+<!-- OPENGRAPH -->
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="STRATEGI DIGITAL LENDING : Finmas Jajaki Multiple Produk | Finmas - Sahabat Finansial Indonesia" />
+<meta property="og:description" content="Bisnis, JAKARTA -- PT Oriente Mas Sejahtera (Finmas), platform teknologi finansial di segmen pinjaman langsung tunai atau digital&nbsp;lendi" />
+<meta property="og:url" content="https://www.finmas.co.id/page/berita/strategi-digital-lending-finmas-jajaki-multiple-produk" />
+<meta property="og:site_name" content="Finmas" />
+<meta property="og:image" content="https://www.finmas.co.id/media/images/original/2019/04/23/de309d9db837d2799d7ba58b81cd90a4.jpg" />
+<meta property="og:image:width" content="600" />
+<meta property="og:image:height" content="400" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Sahabat Finansial Indonesia" />
+<meta name="twitter:title" content="Finmas - Sahabat Finansial Indonesia" />
+<script type='application/ld+json'>{"@context":"https:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/www.finmas.co.id\/","name":"Finmas","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.finmas.co.id\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script>
+
+<title>STRATEGI DIGITAL LENDING : Finmas Jajaki Multiple Produk | Finmas - Sahabat Finansial Indonesia</title>
+
+<!-- FAVICON -->
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-32x32.png" sizes="32x32" />
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-180x180.png" />
+<meta name="msapplication-TileImage" content="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-270x270.png" />
+
+<!-- GENERAL CSS -->
+<link href="/assets/themes/default/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick-theme.css"/>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link href="/assets/themes/default/assets/css/style.css?v=6.3" rel="stylesheet">
+    <link href="https://www.finmas.co.id/assets/themes/default/assets/css/category.css?v=3.6" rel="stylesheet">
+
+</head>
+<body>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-129172100-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-129172100-1');
+</script>
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="/">
+        <img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo.png" alt="" class="img-responsive">
+      </a>
+      <div class="tkb90 visible-xs-inline-block">TKB90=88.96%</div>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+                        <li class="">
+          <a href="https://www.finmas.co.id/">
+            Beranda          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/mengapa-finmas">
+            Mengapa Finmas          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/lender">
+            PENDANAAN          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/tentang-kami">
+            Bangga Finmas          </a>
+        </li>
+                                  <li class=" dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+              Berita &amp; Kegiatan <span class="caret"></span>
+            </a>
+            <ul class="dropdown-menu">
+            <li><a href="/category/berita">Berita</a></li>
+            <li><a href="/category/seputar-finmas">Kegiatan</a></li>
+          </ul>
+          </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/category/blog">
+            Blog          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/faq">
+            FAQ          </a>
+        </li>
+                                <li class="visible-xs ">
+          <a href="https://www.finmas.co.id/category/seputar-finmas">
+            Seputar Finmas          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/hubungi-kami">
+            Hubungi Kami          </a>
+        </li>
+                        <div class="tkb90">TKB90=88.96%</div>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+	<section id="page_section">
+		<div class="container">
+
+			<div class="row">
+				<div class="col-xs-12">
+                      <img src='https://www.finmas.co.id/media/images/original/2019/04/23/de309d9db837d2799d7ba58b81cd90a4.jpg' alt="STRATEGI DIGITAL LENDING : Finmas Jajaki Multiple Produk" class="img-responsive" style="margin:0 auto;" id="searchartikel">
+          					<article class="post-detail">
+						<h2 class="title-post">STRATEGI DIGITAL LENDING : Finmas Jajaki Multiple Produk</h2>
+            <div class="row">
+      				<div class="col-xs-12 col-md-3">
+						          <div class="date"><i class="fas fa-calendar"></i> 26/04/2019</div>
+              </div>
+              <div class="col-xs-12 col-md-9">
+						          <div class="author">
+                                             </div>
+              </div>
+            </div><br />
+						<div class="addthis_inline_share_toolbox"></div>
+						<p>Bisnis, JAKARTA -- <strong>PT Oriente Mas Sejahtera (Finmas)</strong>, platform teknologi finansial di segmen <strong>pinjaman langsung tunai</strong> atau <strong>digital&nbsp;lending Grup Sinar Mas</strong>, optimistis untuk memasarkan multiple produk.</p>
+<p>Perseroan memilih strategi tersebut guna meningkatkan penetrasi di industri <strong>tekfin lending</strong>.</p>
+<p><strong>Presiden Direktur Finmas Peter Lydian</strong> mengatakan, di tengah industri <strong>digital&nbsp;lending</strong> yang hanya terkonsentrasi di pasar pembiayaan multiguna dan produktif, <strong>Finmas</strong> lebih memilih untuk menyasar keduanya.</p>
+<p>&ldquo;<em>Finmas agak berbeda. Kami menjadi wadah bagi nasabah untuk membentuk credit profile mereka sendiri. Klasifikasi ini untuk mempermudah bukan untuk membagi-bagi. Sehingga kami cut across beberapa macam produk,</em>&rdquo; ujarnya saat berkunjung ke redaksi Bisnis Indonesia, Rabu (24/4).</p>
+<p>Saat ini, <strong>Finmas</strong> melayani emergency loan dengan tenor 20 hari - 6 bulan. Selain itu, <strong>Finmas</strong> juga menyediakan pinjaman untuk masyarakat yang tidak memiliki gaji tetap seperti pedagang.</p>
+<p><strong>SISTEM OFFLINE</strong></p>
+<p>Ke depannya, <strong>Finmas</strong> juga bakal membentuk produk khusus untuk kredit modal usaha UMKM. Finmas juga tengah menyiapkan produk baru dengan sistem offline yang direncanakan akan dirilis pada Juni 2019.</p>
+<p>Kendati membidik pasar yang bervariasi, Peter meyakini hal itu tidak akan berpengaruh terhadap kenaikan nonperforming loan (NPL) karena setiap peminjam yang diberikan kredit oleh Finmas telah melalui serangkaian credit scoring yang ketat.</p>
+<p>Di samping itu, menurutnya, perspektif NPL dari kaca mata tekfin sangat berbeda dengan perbankan.</p>
+<p>Dia menuturkan, investasi di <strong>digital lending</strong> memang merupakan investasi yang berisiko tinggi. Untuk itu, perseroan selalu mengkurasi setiap pihak yang berminat menjadi lender.</p>
+<p>&ldquo;<em>Carilah lender yang paham risiko investasi. Investasi fintech risikonya sangat tinggi. Lender dan borrower adalah nasabah kami. Kami menyaring mana sih borrower yang masuk kriteria baik. Silakan lender lalu memutuskan</em>,&rdquo; katanya.</p>
+<p>Peter menilai edukasi masyarakat menjadi poin utama dalam mengembangkan industri <strong>digital&nbsp;lending</strong>.</p>
+<p><strong>Finmas</strong> merupakan perusahaan <strong>digital&nbsp;lending</strong> patungan antara <strong>Oriente</strong> yang berbasis di Hong Kong dan <strong>Sinar Mas Group</strong>.</p>
+<p>Pada 28 November 2018, <strong>Oriente</strong> mengumumkan, perusahaan telah menyelesaikan pendanaan putaran pertama sebesar US$105 juta. Pendanaan ini termasuk investasi dari para pendiri dan sekelompok perusahaan keluarga, termasuk anggota dalam Berjaya Group, JG Summit Holdings, Inc., dan <strong>Sinar Mas</strong>.</p>
+<p>Pendanaan ini merupakan salah satu pendanaan terbesar yang dilakukan oleh Oriente di Asia, bahkan di industri tekfin di seluruh dunia.&nbsp;</p>
+<p><em><strong>SUMBER : <a href="https://koran.bisnis.com/read/20190425/444/915315/strategi-peer-to-peer-lending-finmas-jajaki-multiple-produk" target="_blank">Bisnis.com</a><br /></strong></em><em>Ilustrasi Fintech. Dok: edgeverve.com</em></p>					</article>
+
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="footer_section">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_link hidden-xs">
+						<div class="btn_nav"><a href="/kebijakan-privasi" title="">KEBIJAKAN PRIVASI</a></div>
+						<div class="btn_nav"><a href="/syarat-ketentuan" title="">SYARAT DAN KETENTUAN</a></div>
+						<div class="btn_nav"><a href="/ojk-disclaimer" title="">OJK DISCLAIMER</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12 col-md-4">
+				<div class="address_wrap">
+					<div class="middle_tittle">
+						<span>PT. ORIENTE MAS SEJAHTERA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+					<table>
+						<tr>
+							<td>Address:</td>
+							<td>
+								Co-Hive, Lantai 3A
+								<br>Jl. Timor no. 16, Gondangdia, Menteng
+								<br>Jakarta Pusat, DKI Jakarta, Indonesia
+							</td>
+						</tr>
+						<tr>
+							<td>Phone:</td>
+							<td>021 - 278 996 66</td>
+						</tr>
+						<tr>
+							<td>Email:</td>
+							<td>cs@ﬁnmas.co.id</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-4">
+				<div class="sosmed_wrap">
+					<div class="middle_tittle">
+						<span>SOCIAL MEDIA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+				<!--	<div class="desc">
+						Lorem Ipsum is simply dummy text of the printing and typesetting industry
+					</div>-->
+					<div class="link_sosmed">
+							<a href="https://www.facebook.com/finmasid" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/fb.png" alt="" class="img_link">
+						</a>
+						<a href="https://twitter.com/finmascare" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/twitter.png" alt="" class="img_link">
+						</a>
+							<a href="https://www.instagram.com/finmasid/" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/ig.png" alt="" class="img_link">
+						</a>
+					</a>
+						<a href="https://www.linkedin.com/company/finmas-id/" title="" target="_blank">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/linkedin.png" alt="" class="img_link">
+					</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-4">
+				<div class="ojk_wrap">
+					<div class="middle_tittle">
+						<span>TERDAFTAR DAN DIAWASI OLEH</span>
+					</div>
+					<div class="desc">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-ojk_rounded.jpg" class="img-ojk" alt="">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-kominfo_rounded.jpg" class="img-kominfo" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_wrap">
+					<div class="tittle">
+						PERHATIAN
+					</div>
+					<ul class="desc">
+						<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+						<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+						<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware)  maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+						<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan FINMAS ini.</li>
+						<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+						<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+						<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+						<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “FINMAS”) dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+						<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan FINMAS, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh FINMAS sehingga FINMAS wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<script src="https://www.finmas.co.id/assets/themes/default/assets/js/jquery-3.3.1.min.js" type="text/javascript"></script>
+<script src="https://www.finmas.co.id/assets/themes/default/assets/plugins/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/jquery-migrate-1.2.1.min.js"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/slick.min.js"></script>
+<script>
+$('ul.nav li.dropdown').hover(function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+}, function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+});
+</script>
+  <!-- Go to www.addthis.com/dashboard to customize your tools --> <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5c762d557d91bf08"></script>
+  <script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5c762d557d91bf08"></script>
+</body>
+</html>

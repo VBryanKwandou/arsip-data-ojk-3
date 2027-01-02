@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale = 1.0,maximum-scale = 1.0" />
+
+      
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title>Hubungi Kami | DUHASYARIAH</title>
+    <meta name="description" content="Hubungi Kami Duha Syariah">
+    <meta name="keywords" content="">
+
+    <link rel="shortcut icon" href="http://www.duhasyariah.com/favicon.ico">
+
+    <link rel="canonical" href="http://www.duhasyariah.com/kontak-kami" />
+
+    
+    <!-- CSS -->
+<link href="http://www.duhasyariah.com/assets/frontend/css/bootstrap.min.css?v=73cdee703123bf076b32d56ab93cf007" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/custom-bootstrap-margin-padding.css?v=3781fcd64b56c6214ec12272316f3fde" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/font-awesome.min.css?v=a0e784c4ca94c271b0338dfb02055be6" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/animate.css?v=1c7ad0a97d2dc2da70b8d855ae946cae" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/style.css?v=9ac93074979b74dcb56f35509802e28a" rel="stylesheet"></link>
+	
+
+    </head>
+
+<body>
+    <nav id="nav" class="nav-fixed-scroll">
+        <div class="container">
+            <div class="inline-nav">
+                <a href="http://www.duhasyariah.com">
+                    <img class="logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="logo">
+                </a>
+
+                                    <a class="help-page-link btn" href="http://www.duhasyariah.com">
+                        <img src="http://www.duhasyariah.com/assets/frontend/images/back-icon.png" />
+                        <span>Kembali ke Duha Syariah</span>
+                    </a>
+                            </div>
+        </div>
+    </nav>
+
+    <div id="vueApp">        <section id="help-content">
+        <div class="container">
+            <div class="bantuan-banner-section">
+                <img src="http://www.duhasyariah.com/assets/frontend/images/butuh-bantuan-image.png" class="img-banner" />
+
+                <div class="content-banner">
+                    <h1 class="title">Butuh Bantuan?</h1>
+                    <p class="content">Cari dan temukan semua informasi disini</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="help-content-section pt-xs-30 pb-xs-30">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 column-navigation pr-30 pr-xs-15 mb-xs-30">
+                        <ul class="nav nav-pills flex-column">
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/faq">FAQ</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/tentang-kami">Tentang Kami</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/syarat-ketentuan">Syarat dan Ketentuan</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/kebijakan-privasi">Kebijakan Privasi</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/margin-biaya">Margin/Biaya</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/resiko-pendanaan">Resiko Pendanaan</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/disclaimer">Disclaimer</a>
+    </li>
+    <li class="nav-item active">
+        <a class="nav-link" href="http://www.duhasyariah.com/kontak-kami">Kontak Kami</a>
+    </li>
+</ul>                    </div>
+
+                    <div class="col-md-8 column-content">
+                        <h3 class="title-content mb-20">Hubungi Kami</h3>
+
+                        <div class="default-help-content">
+                            
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<span id="docs-internal-guid-33818a3e-7fff-0df2-6b28-20ef8213fb05"><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN">Silahkan menghubungi kami jika bagian FAQ tidak
+dapat menjawab pertanyaan Anda.<o:p></o:p></span></p><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN">Kami dapat dihubungi pada hari kerja Senin-Jumat,
+jam 08:00 – 17:00.<o:p></o:p></span></p><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN"><o:p>&nbsp;</o:p></span></p><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN">Telepon</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<span lang="IN" style="mso-ansi-language:IN"><span style="mso-tab-count:1"></span>:
+021-29333456</span></p><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN">Email</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; <span lang="IN" style="mso-ansi-language:IN">:
+cs@duniahalal.com</span></p><p style="text-align: justify;"><span lang="IN" style="mso-ansi-language:IN">Alamat</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang="IN" style="mso-ansi-language:IN">:
+PT Duha Madani Syariah<o:p></o:p></span></p><p style="text-align: justify;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang="IN" style="mso-ansi-language:IN">Gedung
+Office 8 Lt.31<o:p></o:p></span></p><p style="text-align: justify;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang="IN" style="mso-ansi-language:IN"><span style="mso-tab-count:2"></span>SCBD Lot 28<o:p></o:p></span></p><p style="text-align: justify;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang="IN" style="mso-ansi-language:IN"><span style="mso-tab-count:2"></span>Jl. Jend.Sudirman Kav.52-53<o:p></o:p></span></p><p style="text-align: left; line-height: 1.295; margin-top: 0pt; margin-bottom: 8pt;">
+
+
+
+
+
+
+<!--[if gte mso 9]><xml>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:View>Normal</w:View>
+  <w:Zoom>0</w:Zoom>
+  <w:TrackMoves/>
+  <w:TrackFormatting/>
+  <w:PunctuationKerning/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>JA</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:DontGrowAutofit/>
+   <w:SplitPgBreakAndParaMark/>
+   <w:EnableOpenTypeKerning/>
+   <w:DontFlipMirrorIndents/>
+   <w:OverrideTableStyleHps/>
+  </w:Compatibility>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="true"
+  DefSemiHidden="true" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="276">
+  <w:LsdException Locked="false" Priority="0" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" Name="toc 9"/>
+  <w:LsdException Locked="false" Priority="35" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" Priority="10" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" Priority="1" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" Priority="11" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" Priority="22" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" Priority="59" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Table Grid"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" UnhideWhenUsed="false" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" SemiHidden="false"
+   UnhideWhenUsed="false" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" SemiHidden="false"
+   UnhideWhenUsed="false" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:1;
+	mso-generic-font-family:roman;
+	mso-font-format:other;
+	mso-font-pitch:variable;
+	mso-font-signature:0 0 0 0 0 0;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:auto;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:Calibri;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
+p.MsoNoSpacing, li.MsoNoSpacing, div.MsoNoSpacing
+	{mso-style-priority:1;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:Calibri;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:11.0pt;
+	mso-ansi-font-size:11.0pt;
+	mso-bidi-font-size:11.0pt;
+	font-family:Calibri;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:72.0pt 90.0pt 72.0pt 90.0pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin-top:0cm;
+	mso-para-margin-right:0cm;
+	mso-para-margin-bottom:8.0pt;
+	mso-para-margin-left:0cm;
+	line-height:107%;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:Calibri;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;}
+</style>
+<![endif]-->
+
+
+
+<!--StartFragment-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--EndFragment--></p><p style="text-align: justify;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang="IN" style="mso-ansi-language:IN"><span style="mso-tab-count:1"></span>Jakarta Selatan 12190<o:p></o:p></span></p></span>
+	
+
+
+
+
+
+
+
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    <footer id="footer" class="landing pb-xs-0">
+    <div class="container">
+                    <div class="row align-items-end">
+                <div class="col-md-5 mb-xs-15">
+                    <img class="footer-logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="footer logo">
+                    <p class="copyright">© 2018 PT Duha Madani Syariah. All Right Reserved</p>
+                    <p>Duha Syariah menjamin kerahasiaan data pribadi Anda</p>
+                </div>
+                <div class="col-md-7">
+                    <div class="row">
+                        <div class="col-lg-7 col-sm-12">
+                            <ul class="footer-menu">
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kebijakan-privasi">
+                                        Kebijakan Privasi
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/disclaimer">
+                                        Disclaimer
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/tentang-kami">
+                                        Tentang Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/syarat-ketentuan">
+                                        Syarat & Ketentuan
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kontak-kami">
+                                        Kontak Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/faq">
+                                        FAQ
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-lg-5 col-sm-12">
+                            <ul class="socmed-list">
+                                <li class="item">
+                                    <a href="https://www.facebook.com/duha.syariah.9 ">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/facebook-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://twitter.com/DuhaSyariah">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/twitter-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://www.instagram.com/duhasyariah/">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/instagram-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                            </ul>
+
+                            
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></footer>
+
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Start of duhasyariah Zendesk Widget script -->
+ <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=83e3074f-e7ce-4571-8ab5-f5c85c9f86a1"> </script>
+<!-- End of duhasyariah Zendesk Widget script -->
+
+<!-- JS -->
+<script src="http://www.duhasyariah.com/assets/frontend/js/jquery-3.2.1.min.js?v=473957cfb255a781b42cb2af51d54a3b"></script><script src="http://www.duhasyariah.com/assets/frontend/js/bootstrap.min.js?v=eaa8d3390abe9a7694a217ddee4ee770"></script><script src="http://www.duhasyariah.com/assets/frontend/js/script.js?v=403f874568fd74960bd0e60fd1d7b55a"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+
+
+	<script>
+		var defaultMoney = {precision: 0, thousands: ".", decimal: ","};
+	</script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue.min.js?v=3e7fd9458a2147045ce499aa4ccc27f6"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-the-mask.js?v=cd3e8740b82d0350986109749d4c01bb"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-money.min.js?v=0e272331d6ce92ef25cd2d4e39920e67"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.select2.js?v=b9bab7232d312bd0accf5e7705bd4a56"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.image.js?v=089c9c3edbdae3d5ab5d7c712f503bf3"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.autonumeric.js?v=46549d4d9cda200e056fe100bd685b0e"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.js?v=47da9d1db0d7d5306d6325980a598ea4"></script>
+        <script>
+        var mainUrl = 'http://www.duhasyariah.com';
+    </script>
+
+</body>
+</html>

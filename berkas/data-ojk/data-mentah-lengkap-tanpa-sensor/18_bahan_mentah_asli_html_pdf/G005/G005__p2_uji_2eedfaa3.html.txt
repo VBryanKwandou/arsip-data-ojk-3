@@ -1,0 +1,1986 @@
+<!doctype html>
+<html lang="id">
+<head>
+           
+           
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      "breadcrumb_detail": "Article Page",
+      "content_category": "Finance",
+      "sub_category": "Fintech",
+      "published_date": "Rabu, 12 April 2023",
+      "detail_published_date": "Rabu, 12 April 2023 | 21:56 WIB",
+      "penulis": "Prisma Ardianto",
+      "editor": "Jauhari Mahardhika",
+      "article_id": "327033",
+      "editor_id": "jm",
+      "tags": "Investree,fintech lending,b universe,Investree untung,Laba fintech lending,fintech",
+      "judul_artikel": "2023, Investree Yakin Mulai Untung",
+      "subscription": "false"
+    });
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NGPHHM6B');</script>
+  <!-- End Google Tag Manager -->
+ 
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://img2.beritasatu.com" crossorigin>
+<title>2023, Investree Yakin Mulai Untung</title> 
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+          <meta name="google-site-verification" content="EXMlDy7GDbg4QEaLejiS3Se7_45p4uyhuayZLA737RI" />
+    <meta name="facebook-domain-verification" content="ib44y97u8x0gh2mluzjbv5a1gjp89c" />
+    <meta name="msvalidate.01" content="948CB15C4FE6ABB17D93BBC202C95F81" />
+    <meta name="googlebot-news" content="index,follow" />
+    <meta name="googlebot" content="index,follow" />
+    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="max-snippet:-1">
+    <meta name="robots" content="max-image-preview:large">
+      <meta name="language" content="id" />
+  <meta name="geo.country" content="id" />
+  <meta http-equiv="content-language" content="id" />
+  <meta name="geo.placename" content="Indonesia" />
+  <meta property="fb:app_id" content="3795043190786495" />
+  <meta property="fb:pages" content="45295656073" />
+  <meta name="format-detection" content="telephone=no">
+  <meta name="keywords" content="Berita Terkini, berita hari ini, Investree, fintech lending, b universe, Investree untung, Laba fintech lending, fintech, berita ekonomi terkini " itemprop="keywords" />
+  <meta name="description" content="PT Investree Radhika Jaya (Investree) memproyeksikan meraih keuntungan pada tahun 2023." />
+  <meta property="og:title" content="2023, Investree Yakin Mulai Untung" />
+  <meta property="og:image" content="https://img2.beritasatu.com/cache/investor/960x620-w/2023/04/1681310010-3000x1967.webp" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="investor.id" />
+  <meta property="og:description" content="PT Investree Radhika Jaya (Investree) memproyeksikan meraih keuntungan pada tahun 2023." />
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="https://investor.id/" />
+  <meta name="twitter:creator" content="investorid">
+  <meta name="twitter:title" content="2023, Investree Yakin Mulai Untung">
+  <meta name="twitter:description" content="PT Investree Radhika Jaya (Investree) memproyeksikan meraih keuntungan pada tahun 2023.">
+  <meta name="twitter:image" content="https://img2.beritasatu.com/cache/investor/960x620-w/2023/04/1681310010-3000x1967.webp">
+  <meta name="twitter:domain" content="https://investor.id/">
+  <meta name="twitter:image:src" content="https://img2.beritasatu.com/cache/investor/960x620-w/2023/04/1681310010-3000x1967.webp">
+      <meta name="refferal_url" content="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" />
+    <meta content="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" itemprop="url" />
+    <meta property="og:url" content="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" />
+    <link rel="canonical" href="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon-precomposed" href="/apple-touch-icon-precomposed.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="https://investor.id/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://investor.id/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://investor.id/favicon-16x16.png">
+  <link href="https://investor.id/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://investor.id/css/style_260410v2.css">
+  <script src="https://investor.id/js/jquery-3.6.3.min.js"></script>
+  <script defer  src="https://investor.id/js/bootstrap.bundle.min.js"></script>
+    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://investor.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+             "name": "finance",
+              "item": "https://investor.id/finance"
+                      }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "http://schema.org",
+        "@type": "WebPage",
+        "headline": "2023, Investree Yakin Mulai Untung",
+        "url": "https://investor.id/finance/327033/2023-investree-yakin-mulai-untung",
+        "datePublished": "2023-04-12T21:56:18+07:00",
+        "image": "https://img2.beritasatu.com/cache/investor/960x620-3/2023/04/1681310010-3000x1967.webp",
+        "thumbnailUrl": "https://img2.beritasatu.com/cache/investor/960x620-3/2023/04/1681310010-3000x1967.webp"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://investor.id/finance/327033/2023-investree-yakin-mulai-untung"
+        },
+        "headline": "2023, Investree Yakin Mulai Untung",
+        "description": "PT Investree Radhika Jaya (Investree) memproyeksikan meraih keuntungan pada tahun 2023.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://img2.beritasatu.com/cache/investor/960x620-3/2023/04/1681310010-3000x1967.webp"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Prisma Ardianto"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Investor.id",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://investor.id/img/logo_investorid.webp"
+          }
+        },
+        "datePublished": "2023-04-12T21:56:18+07:00",
+        "dateModified": "2023-04-12T21:56:18+07:00"
+      }
+    </script>  
+          <style>
+      div.insert_ads.unrendered, div.insert_ads.unrendered > div, div.insert_ads.unrendered > div > div, div.insert_ads.unrendered > div > div > div, div.insert_ads.unrendered > div > div > div > iframe {
+        height: auto !important;
+      }
+    </style>
+  
+                    <script>
+window.addEventListener("DOMContentLoaded", function() {
+  const s = document.createElement('script');
+  s.src = "https://securepubads.g.doubleclick.net/tag/js/gpt.js";
+  s.async = true;
+  document.head.appendChild(s);
+});
+(function () {
+  var loaded = false;
+  function loadAdsense() {
+    if (loaded) return;
+    loaded = true;
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2234961575791090';
+    script.crossOrigin = 'anonymous';
+    document.head.appendChild(script);
+    window.removeEventListener('scroll', loadAdsense);
+  }
+  window.addEventListener('scroll', loadAdsense, { passive: true });
+})();
+</script>
+
+
+        <script type="text/javascript">
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+      googletag.defineSlot('/12743180/ID_Outstream', [1, 1], 'div-gpt-ad-1753857611109-0').addService(googletag.pubads());
+      googletag.defineSlot('/12743180/invest_mobile_half_page', [300, 600], 'div-gpt-ad-halfpage').addService(googletag.pubads());
+      googletag.defineSlot('/12743180/Partner_1x1', [1, 1], 'div-gpt-ad-1789447432079-0').addService(googletag.pubads());
+                  googletag.defineSlot('/12743180/invest_desktop_finance/billboard', [[970, 250]], 'div-gpt-ad-1648615956631-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/bottom_frame', [[970, 90]], 'div-gpt-ad-1648616013395-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/leaderboard', [[970, 90]], 'div-gpt-ad-1648616051935-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/rectangle1', [[300, 250],  [300, 600]], 'div-gpt-ad-1648616133909-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/rectangle2', [[300, 250]], 'div-gpt-ad-1648616160337-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/skinner_left', [[160, 600]], 'div-gpt-ad-1648616245009-0').addService(googletag.pubads());
+                googletag.defineSlot('/12743180/invest_desktop_finance/skinner_right', [[160, 600]], 'div-gpt-ad-1648616271743-0').addService(googletag.pubads());
+            
+      
+      var topic = ["Investree,fintech lending,b universe,Investree untung,Laba fintech lending,fintech"];
+      var content = ["327033"];
+      googletag.setConfig({
+        targeting: {
+          topic: topic,
+          content: content
+        }
+      });
+        googletag.setConfig({
+    centering: true,
+    singleRequest: true,
+    collapseDiv: "ON_NO_FILL"
+  });
+  googletag.enableServices();
+});
+</script>            
+  
+  
+    
+  <script>
+    window.addEventListener('load', function() {
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18072663752';
+      s.async = true;
+      document.body.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){dataLayer.push(arguments);};
+      gtag('js', new Date());
+      gtag('config', 'AW-18072663752');
+    });
+  </script>
+      </head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGPHHM6B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header>
+  <div class="d-flex w-100 justify-content-center" style=" background-color:#f4f4f4;">
+  <div class="mx-auto">
+    <div id='div-gpt-ad-1648616051935-0' style='height: 90px;'>
+      <script>
+        googletag.cmd.push(function() {
+          googletag.display('div-gpt-ad-1648616051935-0');
+        });
+      </script>
+    </div>
+  </div>
+</div>
+
+
+  <div class="d-flex">
+    <div class="id-grid mx-auto d-flex position-relative" style="height:66px">
+      <div class="d-flex flex-fill">
+        <a href="https://investor.id/">
+                      <img src="https://investor.id/img/logo_investorid.webp" width="250" height="47" class="id-logo" style="margin-top:8px" alt="Investor Logo" fetchpriority="high">
+                  </a>
+        <div class="d-flex flex-fill justify-content-center align-items-center">
+          <form id="idSearch" class="w-100 px-4">
+            <div class="input-group">
+              <input type="search" class="form-control border-end-0" placeholder="Masukkan kata kunci pencarian.." name="search" value="" aria-label="Cari disini" aria-describedby="button-cari" required>
+              <button type="submit" id="idBtnSearch" class="btn btn-theme" type="button" aria-label="Search button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+        <div class="my-auto ms-auto pe-3">
+        <small>Sabtu, 19 Desember 2026</small>
+                  </div>
+      </div>
+      <div class="id-head-right d-flex" style="width: auto;">
+        <div class="d-flex border-start align-items-center px-3">
+          <a href="https://subscribe.investor.id/katalog" rel="nofollow" target="_blank"><img src="https://investor.id/img/epaperLogo.webp" alt="Logo E-Paper" style="height:40px;width:106px;"></a>
+        </div>
+        <div class="d-flex border-start align-items-center px-3">
+          <a href="https://investor.id/beritasatu-live-streaming" class="m-auto">
+            <img src="https://investor.id/img/idlive-blue.webp" width="40" height="40" class="img-fluid" alt="BTV Logo">
+          </a>
+        </div>
+        <div class="border-start text-center d-flex">
+                                  <button type="button"
+                    class="ms-3 my-auto border-0 bg-transparent p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modLogin">
+              <div class="h-100 w-100 d-flex">
+                <img src="https://investor.id/img/icon_user.png" width="40" height="40" alt="User Button">
+              </div>
+            </button>
+                  </div>
+      </div>
+    </div>
+  </div>
+  <div id="nav-sticky" class="position-relative shadow w-100" style="z-index:2">
+    <div class="d-flex flex-column shadow">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0 d-block py-2 w-100 bg-theme" style="height:54px;" id="main-nav">
+  <div class="collapse navbar-collapse id-grid mx-auto">
+    <ul class="navbar-nav me-auto mb-lg-0 d-flex w-100">
+      <li class="nav-item flex-grow-1 text-center">
+        <a class="nav-link" href="https://investor.id/" style="padding-top:6px" aria-label="Home buttons">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-fill" viewBox="0 0 16 16">
+            <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5Z"/>
+            <path d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293l6-6Z"/>
+          </svg>
+        </a>
+      </li>
+
+        
+                    <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/market">Market</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase active" href="https://investor.id/finance">Finance</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/business">Business</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/macroeconomy">Macroeconomy</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/investory">Investory</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/money-lab">Money Lab</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/national">National</a>
+                  </li>
+              <li class="nav-item flex-grow-1 text-center ddwn">
+          <a class="nav-link text-uppercase" href="https://investor.id/international">International</a>
+                  </li>
+          </ul>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-lg navbar-dark p-0 d-block py-2 w-100 bg-light" id="secondary-nav">
+  <div class="collapse navbar-collapse id-grid mx-auto">
+      <ul class="navbar-nav mb-2 mb-lg-0 d-flex gap-4 justify-content-center w-100" style="margin-left: 15px;">
+              <li class="nav-item text-center">
+          <a href="https://investor.id/premium"><img src="https://investor.id/img/premium/logoPremiumNew-ver.webp" class="position-relative" alt="Logo Premium Content" style="width:76px;height:25px;top:-2px;"></a>
+        </li>
+        <li class="nav-item text-center">
+          <a href="https://jakartaglobe.id"><img src="https://jakartaglobe.id/img/JG24-logo.webp" class="position-relative" alt="Jakarta Globe" style="width:158px;height:16px;top:0px;"></a>
+        </li>
+        <li class="nav-item text-center">
+          <a href="https://www.beritasatu.com/network" class="" aria-label="B-Network buttons">
+            <img src="https://investor.id/img/bNetwork-dark-logo.webp" width="97.37" height="25" class="position-relative" alt="Logo B-Network" style="top:-2px;">                      
+          </a>
+        </li>
+        <li class="nav-item text-center">
+          <a href="https://investor.id/tag/investor-daily-summit" class="" aria-label="IDS buttons">
+            <img src="https://investor.id/img/ids-logo-mn-new.webp" width="82" height="22" class="position-relative" alt="IDS SubMenu">                      
+          </a>
+        </li>
+        <li class="nav-item text-center">
+          <a href="https://investor.id/energi-mineral-festival-2026/" class="" aria-label="EMF buttons">
+            <img src="https://investor.id/img/emf-logo-mn-new.webp" width="158" height="25" class="position-relative" alt="EMF SubMenu">
+          </a>
+        </li>
+                <li class="nav-item text-center">
+          <a href="https://investor.id/tag/desa-sejahtera-astra" class="" aria-label="Desa Sejahtera Astra buttons">
+            <img src="https://investor.id/img/logo-desa-astra-text-color-update.webp" width="165" height="18" class="position-relative" alt="Desa Sejahtera Astra SubMenu">
+          </a>
+        </li>
+                <li class="nav-item text-center">
+          <a href="https://investor.id/esg-2026" class="" aria-label="ESG 2026 buttons">
+            <img src="https://investor.id/img/logo-esg-2026.png" width="32" height="22" class="position-relative" alt="ESG 2026 SubMenu">
+          </a>
+        </li>
+                <li class="nav-item text-center">
+          <a class="" href="https://investor.id/indeks">
+            <b>INDEX</b>
+          </a>
+        </li>
+              </ul>
+  </div>
+</nav>    </div>
+      </div>
+</header>
+
+  <div class="modal fade" id="modLogin2" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body text-center">
+          <button type="button" class="btn-close float-end" data-bs-dismiss="modal" aria-label="Close"></button>
+          <img src="https://investor.id/img/Logo_Investor_daily2.webp" loading="lazy" class="my-4" alt="Logo Investor Daily" style="height:30px">
+          <p>Untuk <b>Masuk</b> dan <b>Daftar</b> akan kami arahkan ke laman <span class="text-nowrap">Subscribe Investor Daily</span></p>
+          <div class="row g-3 my-3 mx-5">
+            <div class="col d-grid">
+              <a href="https://subscribe.investor.id/login" rel="nofollow" class="btn btn-theme btn-sm rounded-pill">Masuk</a>
+            </div>
+            <div class="col d-grid">
+              <a href="https://subscribe.investor.id/login" rel="nofollow" class="btn btn-outline-theme btn-sm rounded-pill">Daftar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modLogin" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body p-0">
+          <div class="col">
+            <div class="row g-0">
+              <div class="col-auto position-relative d-flex align-items-end b1-login-gradient" style="background-image: linear-gradient(to bottom, #1e6ea3, #072569) !important;">
+                <img src="https://investor.id/img/loginOrnament.webp" loading="lazy" class="img-fluid" alt="Login Side Ornament">
+                <div class="position-absolute p-3 top-50 w-100 translate-middle-y text-white">
+                  <img src="https://investor.id/img/Logo_ID_white1.webp" loading="lazy" alt="Logo B Universe White" class="mb-3" style="height:26px"><br>
+                  <div class="h5 mb-1"><b>Selamat Datang</b></div>
+                  Bergabunglah jadi bagian <span class="text-nowrap">B-Universe</span> dan dapatkan pengalaman yang menginspirasi.
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-3 text-center">
+                  <div class="text-end mb-1">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <span class="h5">Login dengan B Profile</span>
+                  <div class="px-5 mt-4">
+
+                    <form id="ssoLogin">
+
+                      <div class="alert alert-warning" role="alert" style="display:none">Email / Password tidak sesuai</div>
+
+                      <div class="input-group mb-3">
+                        <div class="form-floating">
+                          <input type="email" name="email" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="email" placeholder="Email">
+                          <label class="ms-2" for="email">&nbsp;Email</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                            <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="input-group mb-2">
+                        <div class="form-floating">
+                          <input type="password" name="password" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="password" placeholder="Password">
+                          <label class="ms-2" for="password">&nbsp;Password</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light" id="icon-password" onclick="togglePassword()">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-eye-slash-fill" viewBox="0 0 16 16">
+                            <path d="m10.79 12.912-1.614-1.615a3.5 3.5 0 0 1-4.474-4.474l-2.06-2.06C.938 6.278 0 8 0 8s3 5.5 8 5.5a7.029 7.029 0 0 0 2.79-.588zM5.21 3.088A7.028 7.028 0 0 1 8 2.5c5 0 8 5.5 8 5.5s-.939 1.721-2.641 3.238l-2.062-2.062a3.5 3.5 0 0 0-4.474-4.474L5.21 3.089z" />
+                            <path d="M5.525 7.646a2.5 2.5 0 0 0 2.829 2.829l-2.83-2.829zm4.95.708-2.829-2.83a2.5 2.5 0 0 1 2.829 2.829zm3.171 6-12-12 .708-.708 12 12-.708.708z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="px-2">
+                          <div class="row">
+                              <div class="col text-start">
+                                  <small>
+                                      Belum punya akun?
+                                      <button type="button"
+                                              class="p-0 align-baseline"
+                                              data-bs-toggle="modal"
+                                              data-bs-target="#modRegis" 
+                                              style="border:0;padding:0;background:transparent;font:inherit;color:inherit;" 
+                                              onmouseover="this.style.color='#1E6EA3'"
+                                              onmouseout="this.style.color='inherit'">
+                                          Klik di sini
+                                      </button>.
+                                  </small>
+                              </div>
+
+                              <div class="col-auto">
+                                  <small>
+                                      <button type="button"
+                                              class="p-0 align-baseline"
+                                              data-bs-toggle="modal"
+                                              data-bs-target="#modPassword" 
+                                              style="border:0;padding:0;background:transparent;font:inherit;color:inherit;"
+                                              onmouseover="this.style.color='#1E6EA3'"
+                                              onmouseout="this.style.color='inherit'">
+                                          Lupa Password
+                                      </button>
+                                  </small>
+                              </div>
+                          </div>
+                      </div>
+                      
+                      <button type="button" id="login" class="btn b1-btn-grad px-3 mt-4" style="background-image: linear-gradient(to right, #1e6ea3, #072569) !important;" onmouseover="this.style.backgroundImage='linear-gradient(to right, #144e8a, #072569)'" onmouseout="this.style.backgroundImage='linear-gradient(to right, #1e6ea3, #072569)'">Login</button>
+
+                    </form>
+
+                    <hr class="border-top my-4">
+                    
+                    <span class="h5">Login dengan Media Sosial</span>
+                    <div class="px-5 mt-3">
+                      <div class="row row-cols-6 justify-content-center g-2">
+                        <!-- <div class="col">
+                        <a href="#">
+                          <div class="rounded-circle p-1 border shadow-sm">
+                            <img src="/img/logoFB.webp" class="img-fluid" alt="Logo Facebook">
+                          </div>
+                        </a>
+                      </div> -->
+                        <div class="col">
+                            <div class="rounded-circle p-1 border shadow-sm pointer" style="cursor: pointer;">
+                              <img src="https://investor.id/img/logoG1.webp" loading="lazy" class="img-fluid login-google" alt="Logo Google">
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modRegis" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body p-0">
+          <div class="col">
+            <div class="row g-0">
+              <div class="col-auto position-relative d-flex align-items-end b1-login-gradient" style="background-image: linear-gradient(to bottom, #1e6ea3, #072569) !important;">
+                <img src="https://investor.id/img/loginOrnament.webp" loading="lazy" class="img-fluid" alt="Login Side Ornament">
+                <div class="position-absolute p-3 top-50 w-100 translate-middle-y text-white">
+                  <img src="https://investor.id/img/Logo_ID_white1.webp" loading="lazy" alt="Logo B Universe White" class="mb-3" style="height:26px"><br>
+                  <div class="h5 mb-1"><b>Selamat Datang</b></div>
+                  Bergabunglah jadi bagian <span class="text-nowrap">B-Universe</span> dan dapatkan pengalaman yang menginspirasi.
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-3 text-center">
+                  <div class="text-end mb-1">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <span class="h5">Registrasi B Profile</span>
+                  <div class="px-5 mt-4">
+
+                    <form id="ssoSignup" method="POST">
+
+                      <div class="alert alert-warning" role="alert" style="display:none"></div>
+
+                      <div class="input-group mb-3">
+                        <div class="form-floating">
+                          <input type="text" name="fullname" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="fullname" placeholder="Nama Lengkap">
+                          <label class="ms-2" for="fullname">&nbsp;Nama</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-fill" viewBox="0 0 16 16">
+                            <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3Zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="input-group mb-3">
+                        <div class="form-floating">
+                          <input type="email" name="email" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="regemail" placeholder="Email">
+                          <label class="ms-2" for="regemail">&nbsp;Email</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                            <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="input-group mb-3">
+                        <div class="form-floating">
+                          <input type="password" name="password" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="pass1" placeholder="Password">
+                          <label class="ms-2" for="pass1">&nbsp;Password</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock-fill" viewBox="0 0 16 16">
+                            <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="input-group mb-2">
+                        <div class="form-floating">
+                          <input type="password" name="pass2" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="pass2" placeholder="Password">
+                          <label class="ms-2" for="pass2">&nbsp;Konfirmasi Password</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock-fill" viewBox="0 0 16 16">
+                            <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      <div class="px-2">
+                        <div class="row">
+                                                    <div class="col text-start">
+                              <small>
+                                  Sudah punya akun?
+                                  <button type="button"
+                                          class="p-0 align-baseline"
+                                          data-bs-toggle="modal"
+                                          data-bs-target="#modLogin"
+                                          style="border:0;padding:0;background:transparent;font:inherit;color:inherit;"
+                                          onmouseover="this.style.color='#1E6EA3'"
+                                          onmouseout="this.style.color='inherit'">
+                                      Klik di sini
+                                  </button>.
+                              </small>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button type="button" id="register" class="btn b1-btn-grad px-3 mt-4" style="background-image: linear-gradient(to right, #1e6ea3, #072569) !important;" onmouseover="this.style.backgroundImage='linear-gradient(to right, #144e8a, #072569)'" onmouseout="this.style.backgroundImage='linear-gradient(to right, #1e6ea3, #072569)'">Register</button>
+
+                    </form>
+
+                    <hr class="border-top my-4">
+
+                    <span class="h5">Login dengan Media Sosial</span>
+                    <div class="px-5 mt-3">
+                      <div class="row row-cols-6 justify-content-center g-2">
+                        <!-- <div class="col">
+                        <a href="#">
+                          <div class="rounded-circle p-1 border shadow-sm">
+                            <img src="/img/logoFB.webp" class="img-fluid" alt="Logo Facebook">
+                          </div>
+                        </a>
+                      </div> -->
+                        <div class="col">
+                          <div class="rounded-circle p-1 border shadow-sm pointer" style="cursor: pointer;">
+                            <img src="https://investor.id/img/logoG1.webp" loading="lazy" class="img-fluid login-google" alt="Logo Google">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modActivation" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body p-0">
+          <div class="col">
+            <div class="row g-0">
+              <div class="col-auto position-relative d-flex align-items-end b1-login-gradient">
+                <img src="https://investor.id/img/loginOrnament.webp" loading="lazy" class="img-fluid" alt="Login Side Ornament">
+                <div class="position-absolute p-3 top-50 w-100 translate-middle-y text-white">
+                  <img src="https://investor.id/img/Logo_ID_white1.webp" loading="lazy" alt="Logo B Universe White" class="mb-3" style="height:26px"><br>
+                  <div class="h5 mb-1"><b>Selamat Datang</b></div>
+                  Bergabunglah jadi bagian <span class="text-nowrap">B-Universe</span> dan dapatkan pengalaman yang menginspirasi.
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-3 text-center">
+                  <div class="text-end mb-1">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <span class="h5">Aktivasi Email</span>
+                  <div class="px-5 mt-4">
+
+                    <form id="ssoResend">
+
+                      <div class="alert alert-warning" role="alert" style="display:none"></div>
+
+                      <div class="input-group mb-3">
+                        <div class="form-floating">
+                          <input type="email" name="email" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="resendemail" placeholder="Email">
+                          <label class="ms-2" for="email">&nbsp;Email</label>
+                        </div>
+                        <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                            <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                          </svg>
+                        </span>
+                      </div>
+
+                      
+                      <div class="px-2">
+                        <div class="row">
+                          <div class="col text-start">
+                            <small>Belum punya akun?
+                              <button type="button" class="flex-fill" data-bs-toggle="modal" data-bs-target="#modRegis" style="border:0;padding:0;background:none;font:inherit;color:inherit;">
+                                Klik di sini
+                              </button>.
+                            </small>
+                          </div>
+
+                          <div class="col-auto">
+                            <small>
+                              <button type="button" class="flex-fill" data-bs-toggle="modal" data-bs-target="#modPassword" style="border:0;padding:0;background:none;font:inherit;color:inherit;">
+                                Lupa Password
+                              </button>
+                            </small>
+                          </div>
+                        </div>
+                      </div>
+
+                      <button type="button" id="resend" class="btn b1-btn-grad px-3 mt-4">Kirim Ulang</button>
+
+                    </form>
+
+                    <hr class="border-top my-4">
+
+                    <span class="h5">Login dengan Media Sosial</span>
+                    <div class="px-5 mt-3">
+                      <div class="row row-cols-6 justify-content-center g-2">
+                        <!-- <div class="col">
+                        <a href="#">
+                          <div class="rounded-circle p-1 border shadow-sm">
+                            <img src="/img/logoFB.webp" class="img-fluid" alt="Logo Facebook">
+                          </div>
+                        </a>
+                      </div> -->
+                        <div class="col">
+                          <div class="rounded-circle p-1 border shadow-sm pointer" style="cursor: pointer;">
+                            <img src="https://investor.id/img/logoG1.webp" loading="lazy" class="img-fluid login-google" alt="Logo Google">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modPassword" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body p-0">
+          <div class="col">
+            <div class="row g-0">
+              <div class="col-auto position-relative d-flex align-items-end b1-login-gradient" style="background-image: linear-gradient(to bottom, #1e6ea3, #072569) !important;">
+                <img src="https://investor.id/img/loginOrnament.webp" loading="lazy" class="img-fluid" alt="Login Side Ornament">
+                <div class="position-absolute p-3 top-50 w-100 translate-middle-y text-white">
+                  <img src="https://investor.id/img/Logo_ID_white1.webp" loading="lazy" alt="Logo B Universe White" class="mb-3" style="height:26px"><br>
+                  <div class="h5 mb-1"><b>Selamat Datang</b></div>
+                  Bergabunglah jadi bagian <span class="text-nowrap">B-Universe</span> dan dapatkan pengalaman yang menginspirasi.
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-3 text-center">
+                  <div class="text-end mb-1">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <span class="h5">Lupa Password B Profile</span>
+                  <div class="px-5 mt-4">
+
+                    <div class="input-group mb-3">
+                      <div class="form-floating">
+                        <input type="email" name="email" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="passemail" placeholder="Email">
+                        <label class="ms-2" for="passemail">&nbsp;Email</label>
+                      </div>
+                      <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                          <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                        </svg>
+                      </span>
+                    </div>
+
+                    <button type="submit" id="forgot" class="btn b1-btn-grad px-3 mt-4" style="background-image: linear-gradient(to right, #1e6ea3, #072569) !important;" onmouseover="this.style.backgroundImage='linear-gradient(to right, #144e8a, #072569)'" onmouseout="this.style.backgroundImage='linear-gradient(to right, #1e6ea3, #072569)'">Submit</button>
+
+                    <hr class="border-top my-4">
+
+                    <span class="h5">Login dengan Media Sosial</span>
+                    <div class="px-5 mt-3">
+                      <div class="row row-cols-6 justify-content-center g-2">
+                        <!-- <div class="col">
+                        <a href="#">
+                          <div class="rounded-circle p-1 border shadow-sm">
+                            <img src="/img/logoFB.webp" class="img-fluid" alt="Logo Facebook">
+                          </div>
+                        </a>
+                      </div> -->
+                        <div class="col">
+                          <div class="rounded-circle p-1 border shadow-sm pointer" style="cursor: pointer;">
+                            <img src="https://investor.id/img/logoG1.webp" loading="lazy" class="img-fluid login-google" alt="Logo Google">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modChPass" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content overflow-hidden rounded-4">
+        <div class="modal-body p-0">
+          <div class="col">
+            <div class="row g-0">
+              <div class="col-auto position-relative d-flex align-items-end b1-login-gradient">
+                <img src="https://investor.id/img/loginOrnament.webp" loading="lazy" class="img-fluid" alt="Login Side Ornament">
+                <div class="position-absolute p-3 top-50 w-100 translate-middle-y text-white">
+                  <img src="https://investor.id/img/Logo_ID_white1.webp" loading="lazy" alt="Logo B-Universe White" class="mb-3" style="height:34px"><br>
+                  <div class="h5 mb-1 text-white"><b>Selamat Datang</b></div>
+                  Bergabunglah jadi bagian <span class="text-nowrap">B-Universe</span> dan dapatkan pengalaman yang menginspirasi.
+                </div>
+              </div>
+              <div class="col">
+                <div class="p-3 text-center">
+                  <div class="text-end mb-1">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <span class="h5">Reset Password B Profile</span>
+                  <div class="px-5 mt-4">
+
+                    <div class="alert alert-warning" role="alert" style="display:none"></div>
+
+                    <div class="input-group mb-3">
+                      <div class="form-floating">
+                        <input type="password" name="chpass1" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="chpass1" placeholder="Password">
+                        <label class="ms-2" for="chpass1">&nbsp;Password</label>
+                      </div>
+                      <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                        <svg xmlns="https://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock-fill" viewBox="0 0 16 16">
+                          <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+                        </svg>
+                      </span>
+                    </div>
+
+                    <div class="input-group mb-2">
+                      <div class="form-floating">
+                        <input type="password" name="chpass2" class="form-control rounded-pill rounded-end border-end-0 bg-light ps-4" id="chpass2" placeholder="Password">
+                        <label class="ms-2" for="chpass2">&nbsp;Konfirmasi Password</label>
+                      </div>
+                      <span class="input-group-text text-danger rounded-pill rounded-start border-start-0 bg-light">
+                        <svg xmlns="https://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock-fill" viewBox="0 0 16 16">
+                          <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
+                        </svg>
+                      </span>
+                    </div>
+
+                    <input type="hidden" id="chPassToken" name="chPassToken">
+                    <input type="hidden" id="chPassEmail" name="chPassEmail">
+
+                    <button type="submit" id="chPass" class="btn b1-btn-grad px-3 mt-4">Submit</button>
+
+                    <hr class="border-top my-4">
+
+                    <span class="h5">Login dengan Media Sosial</span>
+                    <div class="px-5 mt-3 d-flex">
+                      <div class="mx-auto rounded-circle p-1 border shadow-sm" style="cursor: pointer;">
+                        <img src="https://investor.id/img/logoG1.webp" loading="lazy" class="img-fluid login-google" role="button" alt="Logo Google">
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+      <div class="d-flex w-100 justify-content-center">
+  <div id='div-gpt-ad-1648615956631-0' class="mx-auto">
+  <script>
+  googletag.cmd.push(function() { googletag.display('div-gpt-ad-1648615956631-0'); });
+  </script>
+  </div>
+</div>
+  
+  
+<style type="text/css">
+.fsbody2 ol li{font-size:1.1rem;font-weight:500;line-height:1.6rem;margin-bottom:0}.body-content{user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}.body-content>p:first-of-type{user-select:text;-webkit-user-select:text;-moz-user-select:text;-ms-user-select:text}
+</style>
+<main>      
+  <div class="id-grid mx-auto mt-4"
+        id="article-page"
+            data-title="2023, Investree Yakin Mulai Untung"
+            data-url="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung"
+            data-author="Prisma Ardianto"
+        >
+    <div class="col">
+      <nav style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='%236c757d'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="https://investor.id/" class="text-muted">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page"><a href="https://investor.id/finance" class="text-theme">Finance</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="row">
+      <div class="col" style="max-width:740px">
+        <h1 class="h2" style="font-size: 2.1rem!important;font-weight: 700;">2023, Investree Yakin Mulai Untung</h1>
+
+        <div class="row my-3">
+          <div class="col small pt-1">
+                          Penulis :<b>
+                                                                                        <a href="https://investor.id/penulis/prisma-ardianto">Prisma Ardianto</a>
+                                                </b><br>
+             
+            <span class="text-muted">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+              12 Apr 2023 | 21:56 WIB            </span>
+          </div>
+          <div class="col">
+            <div class="border rounded-pill pt-1 pb-2 px-3">
+              <div class="row">
+                <div class="col" style="padding-top:.4rem"><b>BAGIKAN</b></div>
+                <div class="col-auto d-flex align-items-end">
+                  <a target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Finvestor.id%2Ffinance%2F327033%2F2023-investree-yakin-mulai-untung"  aria-label="Share Facebook" rel="nofollow">
+                    <div class="b1-fb">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://twitter.com/intent/tweet?text=2023,+Investree+Yakin+Mulai+Untung&url=https://investor.id/finance/327033/2023-investree-yakin-mulai-untung&via=InvestorID&related=@InvestorID" class="ms-2" aria-label="Share Twitter" rel="nofollow">
+                    <div class="d-flex">
+                      <svg width="24" height="24" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M15 30C23.2842 30 30 23.2842 30 15C30 6.71582 23.2842 0 15 0C6.71582 0 0 6.71582 0 15C0 23.2842 6.71582 30 15 30ZM22.0544 8H19.5999L15.5564 12.792L12.0623 8H7L13.0461 16.2031L7.31299 23H9.771L14.1934 17.7573L18.063 23H23L16.6931 14.3535L22.0544 8ZM20.0969 21.4785H18.7375L9.86133 9.44238H11.3215L20.0969 21.4785Z" fill="#232323"/>
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://api.whatsapp.com/send?text=2023%2C Investree Yakin Mulai Untung https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" class="ms-2" aria-label="Share Whatsapp" rel="nofollow">
+                    <div class="b1-wa d-flex">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp m-auto" viewBox="0 0 16 16">
+                        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://telegram.me/share/url?url=https://investor.id/finance/327033/2023-investree-yakin-mulai-untung&text=2023, Investree Yakin Mulai Untung" class="ms-2" aria-label="Share Telegram" rel="nofollow">
+                    <div class="b1-tg">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
+                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.287 5.906c-.778.324-2.334.994-4.666 2.01-.378.15-.577.298-.595.442-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294.26.006.549-.1.868-.32 2.179-1.471 3.304-2.214 3.374-2.23.05-.012.12-.026.166.016.047.041.042.12.037.141-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8.154 8.154 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629.093.06.183.125.27.187.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.426 1.426 0 0 0-.013-.315.337.337 0 0 0-.114-.217.526.526 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <div class="ms-2 position-relative" aria-label="url buttons">
+                    <div class="position-absolute top-50 start-50 translate-middle">
+                      <div id="copyUrl1" class="toast mt-1" role="alert" aria-live="assertive" aria-atomic="true" style="width:165px">
+                        <div class="toast-body text-center p-2 pt-1">
+                          URL berhasil di salin.
+                        </div>
+                      </div>
+                    </div>
+                    <a href="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" onclick="copyUrl(1)" aria-label="Copy Url">
+                      <div class="b1-url d-flex">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-link-45deg m-auto" viewBox="0 0 16 16">
+                          <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z" />
+                          <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z" />
+                        </svg>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <style>
+.article-preferred-source {
+    margin-top: 2rem;
+    margin-bottom: 5px;
+}
+
+.google-preferred-source {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    padding: 16px 20px;
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+
+    text-decoration: none;
+    color: #222;
+
+    transition: .2s ease;
+    height: 60px;
+}
+
+.google-preferred-source:hover {
+    border-color: #4285F4;
+    box-shadow: 0 4px 14px rgba(0,0,0,.08);
+    text-decoration: none;
+    color: inherit;
+}
+
+.google-preferred-source__google {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.google-preferred-source__text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+}
+
+.google-preferred-source__line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .45rem;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.google-preferred-source__brand {
+    height: 14px;
+    width: auto;
+}
+
+.google-preferred-source__plus {
+    font-size: 32px;
+    font-weight: 300;
+    color: #777;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+@media (max-width:576px){
+    .google-preferred-source{
+        padding:14px;
+    }
+
+    .google-preferred-source__google{
+        width:28px;
+        height:28px;
+    }
+
+    .google-preferred-source__line{
+        font-size:12px;
+        gap: .45rem;
+    }
+
+    .google-preferred-source__brand{
+        height:12px;
+    }
+
+    .google-preferred-source__plus{
+        font-size:28px;
+    }
+
+    .article-follow-source {
+        font-size: 1rem !important;
+    }
+}
+</style>
+<div class="col-md-12 article-preferred-source mt-2 mb-2">
+    <a href="https://www.google.com/preferences/source?q=investor.id"
+       class="google-preferred-source"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Add Investor.id as a preferred source on Google">
+        <!-- Google Icon -->
+        <img src="https://investor.id/img/logoG2.png"
+             class="google-preferred-source__google"
+             alt="Google"
+             width="22"
+             height="22"
+             loading="lazy">
+        <!-- Text -->
+        <span class="google-preferred-source__text">
+            <span class="google-preferred-source__line">
+                Tambahkan 
+                <img src="https://investor.id/img/logo_investorid.png"
+                     class="google-preferred-source__brand"
+                     alt="Investor.id"
+                     height="14" width="74">
+                sebagai sumber berita pilihan di Google
+            </span>
+            <!-- <span class="google-preferred-source__line">
+                pilihan di Google
+            </span> -->
+        </span>
+        <!-- Plus -->
+        <span class="google-preferred-source__plus">+</span>
+    </a>
+</div>
+                              <div class="rounded-3 overflow-hidden mb-2">
+              <img src="https://img2.beritasatu.com/cache/investor/960x620-3/2023/04/1681310010-3000x1967.webp" width="920" height="620" loading="eager" fetchpriority="high" decoding="async" class="lazy" alt="Executive Chairman B-Universe, Enggartiasto Lukita (tengah, atas), bersama CEO B-Universe Rio Abdurachman (enam kiri), Corporate Secretary B-Universe, Joy Citradewi (tengah, bawah), dan jajaran redaksi B-Universe, berfoto bersama dengan Chief Information Officer Investree Dicky Widjaja (tiga kanan), Chief Sales Officer Investree Salman Baharuddin (empat kanan) dan tim Investree, saat berkunjung ke kantor B-Universe, Jakarta, Rabu (12/4/2023). (B-Universe Photo/Joanito De Saojoao)">
+            </div>
+            <span class="text-muted small">Executive Chairman B-Universe, Enggartiasto Lukita (tengah, atas), bersama CEO B-Universe Rio Abdurachman (enam kiri), Corporate Secretary B-Universe, Joy Citradewi (tengah, bawah), dan jajaran redaksi B-Universe, berfoto bersama dengan Chief Information Officer Investree Dicky Widjaja (tiga kanan), Chief Sales Officer Investree Salman Baharuddin (empat kanan) dan tim Investree, saat berkunjung ke kantor B-Universe, Jakarta, Rabu (12/4/2023). (B-Universe Photo/Joanito De Saojoao)</span>
+                  
+                  <img
+    src="https://investor.id/img/banner-desktop-11032026.webp"
+    width="600"
+    height="67"
+    class="d-block mx-auto rounded-2 mt-3"
+    alt="Mobile Apps"
+    loading="lazy"
+>        
+        <div class="row mt-3">
+          <div class="col fsbody2 body-content">
+                        <p><strong>JAKARTA, investor.id</strong> &ndash; PT Investree Radhika Jaya (Investree) memproyeksikan meraih keuntungan pada tahun 2023. Hal ini akan dicapai dan menjadi komitmen semua insan perusahaan.</p>
+
+<p>Mengacu laporan keuangan Investree, perusahaan masih membukukan rugi komprehensif sebesar Rp 27,8 miliar pada 2021. Pendapatan perusahaan mencapai Rp 138,28 miliar, sedangkan beban operasional Rp 158,38 miliar.</p><!-- outstream -->
+<div class="my-4" style="max-width:740px">
+<div id='div-gpt-ad-1753857611109-0'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1753857611109-0'); });
+  </script>
+</div>
+</div>
+<!-- outstream -->
+
+
+<p>Di sisi lain, total aset Investree mencapai Rp 159,07 miliar dan total liabilitas Rp 130,55 miliar. Investree tercatat memiliki ekuitas cukup tebal mencapai Rp 28,52 miliar, jauh dari ketentuan minimal ekuitas dari Otoritas Jasa Keuangan (OJK).</p>
+
+<p><em>Chief of Sales</em> Investree Salman Baharuddin mengakui kabar tentang profitabilitas di <em>fintech lending</em> dalam beberapa bulan belakangan kerap menjadi sorotan. Tentu, Investree yang juga sebuah platform digital punya fokus sama untuk segera mendulang keuntungan.</p>
+
+<div class="id-group mb-3 position-relative"><h2 class="h6 text-muted mb-2">Baca Juga:</h2><b><a class="text-theme stretched-link" href="https://investor.id/finance/326828/februari-fintech-lending-cetak-laba-rp-9825-miliar?utm_source=investor&utm_medium=baca_juga&utm_campaign=februari-fintech-lending-cetak-laba-rp-9825-miliar">Februari, Fintech Lending Cetak Laba Rp 98,25 Miliar</a></b></div>
+<style type="text/css">
+  .halfpage {
+    min-height: 620px;
+  }
+</style>
+
+<div class="mt-2" style="font-family: helvetica, arial;font-size: 10px;padding: 5px 0px;background-color:#eee;;color:#333;text-align: center;">
+   ADVERTISEMENT
+</div>
+<div class="box-ads mb-3 mt-0 pt-0 halfpage">
+   <div id='div-gpt-ad-halfpage' style='min-width: 300px; min-height: 600px;display:flex'>
+      <script type="text/javascript">
+         googletag.cmd.push(function() { googletag.display('div-gpt-ad-halfpage'); });
+      </script>
+   </div>
+</div>
+
+
+<p>&quot;Yang bisa kami sampaikan, kami menuju profitabilitas. Ini sudah merupakan <em>effort</em> dari manajemen, karyawan, dan pendiri, bahwa kami akan menuju profitabilitas. Ya di tahun ini, secepatnya, kita sudah bicara 2023,&quot; ungkap Salman di sela kunjungannya ke kantor B-Universe di Jakarta, Rabu (12/4/2023).</p>
+
+<p>Mengacu statistik Otoritas Jasa Keuangan (OJK), <em>fintech lending</em> secara industri kembali membukukan laba bersih di awal tahun 2023. Hingga Februari tahun ini, <em>fintech lending</em> meraup laba bersih Rp 98,25 miliar atau berbalik dari rugi bersih Rp 23,32 miliar di periode sama tahun lalu.</p>
+
+<figure class="image"><a data-fancybox="gallery" href="https://img.beritasatu.com/cache/investor/798x449-2/2023/04/1681310154-3512x2353.webp"><img alt="2023, Investree Yakin Mulai Untung" alt="" height="auto" src="https://img.beritasatu.com/cache/investor/798x449-2/2023/04/1681310154-3512x2353.webp" /></a>
+<figcaption>Executive Chairman B-Universe, Enggartiasto Lukita (tengah), didampingi CEO B-Universe Rio Abdurachman (dua kiri), dan Corporate Secretary B-Universe, Joy Citradewi (kiri), berbincang dengan Chief Information Officer Investree Dicky Widjaja (kanan), dan Chief Sales Officer Investree Salman Baharuddin (dua kanan) saat berkunjung ke kantor B-Universe, Jakarta, Rabu (12/4/2023). (B-Universe Photo/Joanito De Saojoao)</figcaption>
+</figure>
+
+<p>Perolehan laba tersebut seiring dengan pendapatan operasional <em>fintech lending</em> yang melesat 70,19% menjadi Rp 1,88 triliun hingga Februari 2023. Dalam periode sama, beban operasional meningkat 47,75% menjadi Rp 1,68 triliun.</p>
+
+<div class="id-group mb-3 position-relative"><h2 class="h6 text-muted mb-2">Baca Juga:</h2><b><a class="text-theme stretched-link" href="https://investor.id/finance/325590/2023-penyaluran-fintech-lending-ditargetkan-capai-rp-335-triliun?utm_source=investor&utm_medium=baca_juga&utm_campaign=2023-penyaluran-fintech-lending-ditargetkan-capai-rp-335-triliun">2023, Penyaluran <em>Fintech Lending </em>Ditargetkan Capai Rp 335 Triliun</a></b></div>
+
+<p>Hasil tersebut membuat rasio beban operasional terhadap pendapatan operasional (BOPO) <em>fintech lending</em> menyusut tajam dari 103,4% pada Februari 2022 menjadi 89,16% pada Februari 2023. Alhasil, laba operasional berhasil dibukukan sebesar Rp 98,25 miliar, berbalik dari rugi operasional pada periode sama tahun sebelumnya senilai Rp 23,32 miliar.</p>
+
+<p>Salman mengatakan, profitabilitas perusahaan tersebut salah satunya ditempuh dengan meningkatkan skala bisnis perusahaan. Di tahun 2023, penyaluran pembiayaan ditargetkan tumbuh hingga 30% dan jumlah <em>borrowers</em> sampai dengan 50 ribu.</p>
+
+<p>&quot;Pertumbuhan pembiayaan di kisaran 30%, kami fokus ke sektor UMKM, baik itu proyek pengadaan dari pemerintah, industri kreatif, dan mitra lainnya yang salah satunya efishery,&quot; ungkap dia.&nbsp;</p>
+
+</p>            
+                          <div class="mt-4 mb-4">
+                Halaman:&nbsp;
+                                  <a href="/finance/327033/2023-investree-yakin-mulai-untung">
+                    <span class="paging active">1</span>&nbsp;
+                  </a>
+                                  <a href="/finance/327033/2023-investree-yakin-mulai-untung/2">
+                    <span class="paging">2</span>&nbsp;
+                  </a>
+                                                  <a href="/finance/327033/2023-investree-yakin-mulai-untung/2">
+                    <span class="paging">selanjutnya</span>
+                  </a>
+                                              </div>
+            
+            
+                        <p>
+              Editor: <b>Jauhari Mahardhika</b>
+                          </p>
+            
+            <div class="mb-3" style="line-height:2.5">
+                                                <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/investree">#Investree</a>
+                                  <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/fintech-lending">#fintech lending</a>
+                                  <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/b-universe">#b universe</a>
+                                  <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/investree-untung">#Investree untung</a>
+                                  <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/laba-fintech-lending">#Laba fintech lending</a>
+                                  <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/fintech">#fintech</a>
+                                          </div>
+
+                                                
+            <!-- <div class="d-flex justify-content-between align-items-center p-3 mb-3 rounded-3" style="background-color:#D1F3FA;column-gap:1rem;">
+              <p class="mb-0">Follow Channel <strong>Telegram Official</strong> kami untuk update artikel-artikel investor.id</p>
+              <a href="https://t.me/+oCMJPFzpWeg0OGZl" class="p-2 bg-theme rounded-2 text-white" target="_blank">Follow</a>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center p-3 mb-3 rounded-3" style="background-color:#D1F3FA;column-gap:1rem;">
+              <p class="mb-0">Baca Berita Lainnya di <strong>Google News</strong></p>
+              <a href="//news.google.com/publications/CAAqBwgKMLPRuQswwOzQAw/sections/CAQqEAgAKgcICjCz0bkLMMDs0AMwidvkBw?hl=en-ID&gl=ID&ceid=ID%3Aen" class="p-2 bg-theme rounded-2 text-white text-nowrap" target="_blank">Read Now</a>
+            </div> -->
+            <style>
+.article-preferred-source {
+    margin-top: 2rem;
+    margin-bottom: 5px;
+}
+
+.google-preferred-source {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    padding: 16px 20px;
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 14px;
+
+    text-decoration: none;
+    color: #222;
+
+    transition: .2s ease;
+    height: 60px;
+}
+
+.google-preferred-source:hover {
+    border-color: #4285F4;
+    box-shadow: 0 4px 14px rgba(0,0,0,.08);
+    text-decoration: none;
+    color: inherit;
+}
+
+.google-preferred-source__google {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.google-preferred-source__text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+}
+
+.google-preferred-source__line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .45rem;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.google-preferred-source__brand {
+    height: 14px;
+    width: auto;
+}
+
+.google-preferred-source__plus {
+    font-size: 32px;
+    font-weight: 300;
+    color: #777;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+@media (max-width:576px){
+    .google-preferred-source{
+        padding:14px;
+        height: 90px;
+    }
+
+    .google-preferred-source__google{
+        width:28px;
+        height:28px;
+    }
+
+    .google-preferred-source__line{
+        font-size:12px;
+        gap: .45rem;
+    }
+
+    .google-preferred-source__brand{
+        height:12px;
+    }
+
+    .google-preferred-source__plus{
+        font-size:28px;
+    }
+
+    .article-follow-source {
+        font-size: 1rem !important;
+    }
+}
+</style>
+
+<div class="g-3 mb-3">
+  <div class="d-flex justify-content-between align-items-center p-3 mb-1 rounded-3" style="background-color:#D1F3FA;column-gap:1rem;">
+    <p class=" article-follow-source mb-0">Follow Channel <strong>Telegram Official</strong> kami untuk update artikel-artikel investor.id</p>
+    <a href="https://t.me/+oCMJPFzpWeg0OGZl" class="p-2 bg-theme rounded-2 text-white" target="_blank">Follow</a>
+  </div>
+
+  <div class="d-flex justify-content-between align-items-center p-3 mb-3 rounded-3" style="background-color:#D1F3FA;column-gap:1rem;">
+    <p class="article-follow-source mb-0">Baca Berita Lainnya di <strong>Google News</strong></p>
+    <a href="//news.google.com/publications/CAAqBwgKMLPRuQswwOzQAw/sections/CAQqEAgAKgcICjCz0bkLMMDs0AMwidvkBw?hl=en-ID&gl=ID&ceid=ID%3Aen" class="p-2 bg-theme rounded-2 text-white text-nowrap" target="_blank">Read Now</a>
+  </div>
+  </div>
+            <div id="embed-youtube-video" class="my-4"></div>
+
+            
+            <div class="border rounded-pill pt-1 pb-2 px-3 mt-4">
+              <div class="row">
+                <div class="col" style="padding-top:.4rem"><b>BAGIKAN</b></div>
+                <div class="col-auto d-flex align-items-end">
+                  <a target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Finvestor.id%2Ffinance%2F327033%2F2023-investree-yakin-mulai-untung"  aria-label="Share Facebook" rel="nofollow">
+                    <div class="b1-fb">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://twitter.com/intent/tweet?text=2023,+Investree+Yakin+Mulai+Untung&url=https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" class="ms-2" aria-label="Share Twitter" rel="nofollow">
+                    <div class="d-flex">
+                      <svg width="24" height="24" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M15 30C23.2842 30 30 23.2842 30 15C30 6.71582 23.2842 0 15 0C6.71582 0 0 6.71582 0 15C0 23.2842 6.71582 30 15 30ZM22.0544 8H19.5999L15.5564 12.792L12.0623 8H7L13.0461 16.2031L7.31299 23H9.771L14.1934 17.7573L18.063 23H23L16.6931 14.3535L22.0544 8ZM20.0969 21.4785H18.7375L9.86133 9.44238H11.3215L20.0969 21.4785Z" fill="#232323"/>
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://api.whatsapp.com/send?text=2023%2C Investree Yakin Mulai Untung https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" class="ms-2" aria-label="Share Whatsapp" rel="nofollow">
+                    <div class="b1-wa d-flex">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp m-auto" viewBox="0 0 16 16">
+                        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <a target="_blank" href="https://telegram.me/share/url?url=https://investor.id/finance/327033/2023-investree-yakin-mulai-untung&text=2023, Investree Yakin Mulai Untung" class="ms-2" aria-label="Share Telegram" rel="nofollow">
+                    <div class="b1-tg">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
+                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.287 5.906c-.778.324-2.334.994-4.666 2.01-.378.15-.577.298-.595.442-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294.26.006.549-.1.868-.32 2.179-1.471 3.304-2.214 3.374-2.23.05-.012.12-.026.166.016.047.041.042.12.037.141-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8.154 8.154 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629.093.06.183.125.27.187.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.426 1.426 0 0 0-.013-.315.337.337 0 0 0-.114-.217.526.526 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09z" />
+                      </svg>
+                    </div>
+                  </a>
+                  <div class="ms-2 position-relative">
+                    <div class="position-absolute top-50 end-0 translate-middle-y">
+                      <div id="copyUrl2" class="toast mt-1" role="alert" aria-live="assertive" aria-atomic="true" style="width:165px">
+                        <div class="toast-body text-center p-2 pt-1">
+                          URL berhasil di salin.
+                        </div>
+                      </div>
+                    </div>
+                    <a href="https://investor.id/finance/327033/2023-investree-yakin-mulai-untung" onclick="copyUrl(2)" aria-label="Copy Url">
+                      <div class="b1-url d-flex">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-link-45deg m-auto" viewBox="0 0 16 16">
+                          <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1.002 1.002 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4.018 4.018 0 0 1-.128-1.287z" />
+                          <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243L6.586 4.672z" />
+                        </svg>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+                                      </div>
+        
+    <div id="mgid-widget" class="mt-5 mb-5" style="min-height:300px;">
+    <div data-type="_mgwidget" data-widget-id="1725286"></div>
+</div>
+
+<script>
+(function () {
+    let loaded = false;
+
+    function loadMGID() {
+        if (loaded) return;
+        loaded = true;
+
+        const s = document.createElement("script");
+        s.src = "https://jsc.mgid.com/site/866367.js";
+        s.async = true;
+
+        s.onload = function () {
+            window._mgq = window._mgq || [];
+            window._mgq.push(["_mgc.load"]);
+        };
+
+        document.head.appendChild(s);
+    }
+
+    function checkScroll() {
+        if (window.scrollY > 500) {
+            window.removeEventListener("scroll", checkScroll);
+
+            // Beri browser kesempatan menyelesaikan pekerjaan utama
+            if ("requestIdleCallback" in window) {
+                requestIdleCallback(loadMGID, { timeout: 2000 });
+            } else {
+                setTimeout(loadMGID, 100);
+            }
+        }
+    }
+    // passive = tidak mengganggu scrolling
+    window.addEventListener("scroll", checkScroll, {
+        passive: true
+    });
+})();
+</script>
+        <div class="mt-3">
+<div id="bn_IVgUsSaGUU"></div>
+<script type="text/javascript">
+    var xLazyload = !1;
+    window.addEventListener("scroll", function() {
+    (400 != document.documentElement.scrollTop && !1 === xLazyload || 400 != document.body.scrollTop && !1 === xLazyload) && (function() {
+        'use strict';(function(C,b,m,r){function t(){b.removeEventListener("scroll",t);f()}function u(){p=new IntersectionObserver(a=>{a.forEach(n=>{n.isIntersecting&&(p.unobserve(n.target),f())})},{root:null,rootMargin:"400px 200px",threshold:0});p.observe(e)}function f(){(e=e||b.getElementById("bn_"+m))?(e.innerHTML="",e.id="bn_"+v,q={act:"init",id:m,rnd:v,ms:w},(d=b.getElementById("rcMain"))?c=d.contentWindow:D(),c.rcMain?c.postMessage(q,x):c.rcBuf.push(q)):g("!bn")}function E(a,n,F,y){function z(){var h=
+        n.createElement("script");h.type="text/javascript";h.src=a;h.onerror=function(){k++;5>k?setTimeout(z,10):g(k+"!"+a)};h.onload=function(){y&&y();k&&g(k+"!"+a)};F.appendChild(h)}var k=0;z()}function D(){try{d=b.createElement("iframe"),d.style.setProperty("display","none","important"),d.id="rcMain",b.body.insertBefore(d,b.body.children[0]),c=d.contentWindow,l=c.document,l.open(),l.close(),A=l.body,Object.defineProperty(c,"rcBuf",{enumerable:!1,configurable:!1,writable:!1,value:[]}),E("https://go.rcvlink.com/static/main.js",
+        l,A,function(){for(var a;c.rcBuf&&(a=c.rcBuf.shift());)c.postMessage(a,x)})}catch(a){B(a)}}function B(a){g(a.name+": "+a.message+"\t"+(a.stack?a.stack.replace(a.name+": "+a.message,""):""))}function g(a){console.error(a);(new Image).src="https://go.rcvlinks.com/err/?code="+m+"&ms="+((new Date).getTime()-w)+"&ver="+G+"&text="+encodeURIComponent(a)}try{var G="231101-0007",x=location.origin||location.protocol+"//"+location.hostname+(location.port?":"+location.port:""),e=b.getElementById("bn_"+m),v=Math.random().toString(36).substring(2,
+        15),w=(new Date).getTime(),p,H=!("IntersectionObserver"in C),q,d,c,l,A;e?"scroll"==r?b.addEventListener("scroll",t):"lazy"==r?H?f():"loading"==b.readyState?b.addEventListener("DOMContentLoaded",u):u():f():"loading"==b.readyState?b.addEventListener("DOMContentLoaded",f):g("!bn")}catch(a){B(a)}})(window,document,"IVgUsSaGUU","");
+    }(), xLazyload = !0)
+    }, !0)
+</script>
+</div>        
+        
+
+                <h2 class="mt-5"><span class="h4 group-text">Berita Terkait</span></h2>
+        <hr class="id">
+
+        <div class="row row-cols-3 g-3">
+                      <div class="col">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+                <a href="https://investor.id/finance/466166/bri-ventures-perkuat-strategi-investasi-fintech"><img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/12/1797485747-1280x960.webp" width="253" height="142" loading="lazy" class="lazy" alt="Logo BRI Ventures. (Foto: Dok BRI Ventures )"></a>
+                              </div>
+              <a href="https://investor.id/finance/466166/bri-ventures-perkuat-strategi-investasi-fintech"><h2 class="text-truncate-2-lines h6">BRI Ventures Perkuat Strategi Investasi Fintech</h2></a>
+            </div>
+                      <div class="col">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+                <a href="https://investor.id/business/466074/maraknya-penipuan-digital-jadi-perhatian-serius"><img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/12/1797425663-1600x1068.webp" width="253" height="142" loading="lazy" class="lazy" alt="Penyelenggaraan  Bulan Fintech Nasional (BFN) 2026 oleh Asosiasi FinTech Indonesia (AFTECH) "></a>
+                              </div>
+              <a href="https://investor.id/business/466074/maraknya-penipuan-digital-jadi-perhatian-serius"><h2 class="text-truncate-2-lines h6">Maraknya Penipuan Digital Jadi Perhatian Serius</h2></a>
+            </div>
+                      <div class="col">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+                <a href="https://investor.id/finance/463832/asetku-perkenalkanlayanan-pendanaan-digital-di-bfn-fest-2026"><img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/11/1796008046-1600x1066.webp" width="253" height="142" loading="lazy" class="lazy" alt="Bulan Fintech Nasional (BFN) Fest 2026"></a>
+                              </div>
+              <a href="https://investor.id/finance/463832/asetku-perkenalkanlayanan-pendanaan-digital-di-bfn-fest-2026"><h2 class="text-truncate-2-lines h6">AsetKu Perkenalkan Layanan Pendanaan Digital di BFN Fest 2026</h2></a>
+            </div>
+                      <div class="col">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+                <a href="https://investor.id/finance/463761/aftech-dan-aftech-lpd-luncurkan-chatpindar"><img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/11/1795950308-2560x1706.webp" width="253" height="142" loading="lazy" class="lazy" alt="Ist"></a>
+                              </div>
+              <a href="https://investor.id/finance/463761/aftech-dan-aftech-lpd-luncurkan-chatpindar"><h2 class="text-truncate-2-lines h6">Aftech dan Aftech LPD Luncurkan Chatpindar</h2></a>
+            </div>
+                      <div class="col">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+                <a href="https://investor.id/finance/463715/hitung-kemampuan-bayar-sebelum-meminjam"><img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/11/1795884614-1600x900.webp" width="253" height="142" loading="lazy" class="lazy" alt="Kredit Pintar berpartisipasi pada kegiatan Bulan Fintech Nasional (BFN) 2026 yang diselenggarakan Aftech pada 26-27 November di Jakarta."></a>
+                              </div>
+              <a href="https://investor.id/finance/463715/hitung-kemampuan-bayar-sebelum-meminjam"><h2 class="text-truncate-2-lines h6">Hitung Kemampuan Bayar Sebelum Meminjam</h2></a>
+            </div>
+                  </div>
+        
+        <h2 class="mt-5"><span class="h4 group-text">Berita Terkini</span></h2>
+        <hr class="id">
+
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/market/466469/harga-emas-antam-antm-kehilangan-kenaikan-buybackterkoreksi-lebih-dalam">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2025/04/1744272211-780x445.webp" width="253" height="142" loading="lazy" class="lazy" alt="Harga Emas Antam (ANTM) Kehilangan Kenaikan, Buyback Terkoreksi Lebih Dalam">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/market"><span class="id-cat">Market</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              2 menit yang lalu            </span>
+            <a href="https://investor.id/market/466469/harga-emas-antam-antm-kehilangan-kenaikan-buybackterkoreksi-lebih-dalam"><h3 class="h4 my-3 text-truncate-2-lines">Harga Emas Antam (ANTM) Kehilangan Kenaikan, Buyback Terkoreksi Lebih Dalam</h4></a>
+            <span class="text-muted text-truncate-2-lines">Harga emas Antam (ANTM) hari ini kembali melemah, menghapus kenaikan sehari sebelunya. Harga beli kembali (buyback) terkoreksi lebih dalam</span>
+          </div>
+        </div>
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/market/466468/harga-minyak-menguat-sepekan-ancaman-pasokan-kembali-mencuat">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/03/1773107894-1500x1000.webp" width="253" height="142" loading="lazy" class="lazy" alt="Harga Minyak Menguat Sepekan, Ancaman Pasokan Kembali Mencuat">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/market"><span class="id-cat">Market</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              19 menit yang lalu            </span>
+            <a href="https://investor.id/market/466468/harga-minyak-menguat-sepekan-ancaman-pasokan-kembali-mencuat"><h3 class="h4 my-3 text-truncate-2-lines">Harga Minyak Menguat Sepekan, Ancaman Pasokan Kembali Mencuat</h4></a>
+            <span class="text-muted text-truncate-2-lines">Harga minyak Brent menguat lebih dari 5% sepekan di tengah meningkatnya serangan tanker di Timur Tengah dan kekhawatiran pasokan global.</span>
+          </div>
+        </div>
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/market/466467/wall-street-reli-3-hari-beruntun-saham-teknologi-jadi-motor">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2024/11/1731106173-1024x683.webp" width="253" height="142" loading="lazy" class="lazy" alt="Wall Street Reli 3 Hari Beruntun, Saham Teknologi Jadi Motor">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/market"><span class="id-cat">Market</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              39 menit yang lalu            </span>
+            <a href="https://investor.id/market/466467/wall-street-reli-3-hari-beruntun-saham-teknologi-jadi-motor"><h3 class="h4 my-3 text-truncate-2-lines">Wall Street Reli 3 Hari Beruntun, Saham Teknologi Jadi Motor</h4></a>
+            <span class="text-muted text-truncate-2-lines">Wall Street reli tiga hari beruntun ditopang saham teknologi, catatkan kenaikan mingguan</span>
+          </div>
+        </div>
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/market/466466/harga-emas-kembali-lemas-the-fed-bikin-pasar-tak-tenang">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/06/1782681764-1536x1024.webp" width="253" height="142" loading="lazy" class="lazy" alt="Harga Emas Kembali Lemas, The Fed Bikin Pasar Tak Tenang">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/market"><span class="id-cat">Market</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              1 jam yang lalu            </span>
+            <a href="https://investor.id/market/466466/harga-emas-kembali-lemas-the-fed-bikin-pasar-tak-tenang"><h3 class="h4 my-3 text-truncate-2-lines">Harga Emas Kembali Lemas, The Fed Bikin Pasar Tak Tenang</h4></a>
+            <span class="text-muted text-truncate-2-lines">Harga emas kembali melemah dan catat pelemahan mingguan kedua akibat sikap hawkish The Fed, penguatan dolar AS, dan kenaikan yield</span>
+          </div>
+        </div>
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/market/466465/berita-populer-jadwal-dividen-interim-bbri-hingga-prospek-bmrs-menjanjikan">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/02/1771613748-960x641.webp" width="253" height="142" loading="lazy" class="lazy" alt="BERITA POPULER: Jadwal Dividen Interim BBRI hingga Prospek BMRS Menjanjikan">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/market"><span class="id-cat">Market</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              2 jam yang lalu            </span>
+            <a href="https://investor.id/market/466465/berita-populer-jadwal-dividen-interim-bbri-hingga-prospek-bmrs-menjanjikan"><h3 class="h4 my-3 text-truncate-2-lines">BERITA POPULER: Jadwal Dividen Interim BBRI hingga Prospek BMRS Menjanjikan</h4></a>
+            <span class="text-muted text-truncate-2-lines">​​​​​​​Berita populer dalam 24 jam terakhir, mulai dari jadwal dividen interim BBRI hingga prospek BMRS menjanjikan</span>
+          </div>
+        </div>
+                <div class="row mb-4">
+          <div class="col-4">
+            <a href="https://investor.id/business/466459/apresiasi-garda-terdepan-layanan-energi-nataru">
+              <div class="ratio ratio-4x3 overflow-hidden rounded-3">
+                <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2026/12/1797609273-2560x1707.webp" width="253" height="142" loading="lazy" class="lazy" alt="Apresiasi Garda Terdepan Layanan Energi Nataru">
+                              </div>
+            </a>
+          </div>
+          <div class="col-8 pt-l">
+            <a href="https://investor.id/business"><span class="id-cat">Business</span></a>
+            <span class="px-1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/>
+              </svg>
+            </span>
+            <span class="text-muted small">
+              6 jam yang lalu            </span>
+            <a href="https://investor.id/business/466459/apresiasi-garda-terdepan-layanan-energi-nataru"><h3 class="h4 my-3 text-truncate-2-lines">Apresiasi Garda Terdepan Layanan Energi Nataru</h4></a>
+            <span class="text-muted text-truncate-2-lines">PT Pertamina Patra Niaga memberikan apresiasi ke petugas layanan energi selama Nataru.</span>
+          </div>
+        </div>
+        
+        <div class="d-grid">
+          <a href="https://investor.id/indeks" class="btn btn-theme rounded-pill shadow-sm">
+            <span class="small">Index Berita</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
+            </svg>
+          </a>
+        </div>
+      
+      </div>
+      <div class="col-auto">
+        <div class="id-width-right h-100">
+            <div class="box-ads mb-4">
+    <div id='div-gpt-ad-1648616133909-0' style='min-width: 300px; min-height: 250px;'>
+      <script type="text/javascript">
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-1648616133909-0'); });
+      </script>
+    </div>
+  </div>
+  <div class="box-ads mb-4">
+    <div id='div-gpt-ad-1648616160337-0' style='min-width: 300px; min-height: 250px;'>
+      <script type="text/javascript">
+        googletag.cmd.push(function() { googletag.display('div-gpt-ad-1648616160337-0'); });
+      </script>
+    </div>
+  </div>
+<div><span class="h4 group-text">Tag Terpopuler</span></div>
+<hr class="id">
+<div style="line-height:2.5">
+      <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/alamtri-resources-indonesia">#alamtri resources indonesia</a>
+      <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/boy-thohir">#boy thohir</a>
+      <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/gtsi">#GTSI</a>
+      <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/pt-bumi-resources-minerals-tbk-brms">#PT Bumi Resources Minerals Tbk (BRMS)</a>
+      <a class="badge bg-theme rounded-pill px-3 py-2 text-white me-2" href="https://investor.id/tag/bank-rakyat-indonesia">#Bank Rakyat Indonesia</a>
+  </div>
+<div class="pb-4"></div>
+<div class="bg-theme px-3 pb-4 mb-4">
+  <div class="text-center py-3"><span class="h4">Terpopuler</span></div>
+            <a href="https://investor.id/market/466118/perusahaan-keluarga-konglomerat-kebagian-jatah-besar">
+      <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-4">
+        <img src="https://img2.beritasatu.com/cache/investor/253x142-2/2023/11/1700189051-999x723.webp" width="288" height="162" loading="lazy" class="lazy" alt="Perusahaan Keluarga Konglomerat Kebagian Jatah Besar">
+      </div>
+      <div class="row gx-3">
+        <div class="col-auto">
+          <div class="bg-light rounded-circle text-theme position-relative" style="width:44px;height:44px">
+            <div class="position-absolute top-50 start-50 translate-middle">1</div>
+          </div>
+        </div>
+        <div class="col"><span class="h6 text-white">Perusahaan Keluarga Konglomerat Kebagian Jatah Besar</span></div>
+      </div>
+    </a>
+                <hr class="border-white border-top-1 my-4" style="opacity:1">
+      <a href="https://investor.id/market/466145/kata-boy-thohir-soal-msci">
+        <div class="row gx-3">
+          <div class="col-auto">
+            <div class="bg-light rounded-circle text-theme position-relative" style="width:44px;height:44px">
+              <div class="position-absolute top-50 start-50 translate-middle">2</div>
+            </div>
+          </div>
+          <div class="col"><span class="h6 text-white">Kata Boy Thohir soal MSCI</span></div>
+        </div>
+      </a>
+                <hr class="border-white border-top-1 my-4" style="opacity:1">
+      <a href="https://investor.id/market/466245/perusahaan-tommy-soeharto-siapkan-investasi-us-150-juta">
+        <div class="row gx-3">
+          <div class="col-auto">
+            <div class="bg-light rounded-circle text-theme position-relative" style="width:44px;height:44px">
+              <div class="position-absolute top-50 start-50 translate-middle">3</div>
+            </div>
+          </div>
+          <div class="col"><span class="h6 text-white">Perusahaan Tommy Soeharto Siapkan Investasi US$ 150 Juta</span></div>
+        </div>
+      </a>
+                <hr class="border-white border-top-1 my-4" style="opacity:1">
+      <a href="https://investor.id/market/466436/saham-bakrie-diramal-ngacir-51-jalan-pembagian-dividen-terbuka">
+        <div class="row gx-3">
+          <div class="col-auto">
+            <div class="bg-light rounded-circle text-theme position-relative" style="width:44px;height:44px">
+              <div class="position-absolute top-50 start-50 translate-middle">4</div>
+            </div>
+          </div>
+          <div class="col"><span class="h6 text-white">Saham Bakrie Diramal Ngacir 51%, Jalan Pembagian Dividen Terbuka</span></div>
+        </div>
+      </a>
+                <hr class="border-white border-top-1 my-4" style="opacity:1">
+      <a href="https://investor.id/market/466336/dividen-interim-bank-rakyat-indonesia-bbri-rp-140saham-ini-jadwalnya">
+        <div class="row gx-3">
+          <div class="col-auto">
+            <div class="bg-light rounded-circle text-theme position-relative" style="width:44px;height:44px">
+              <div class="position-absolute top-50 start-50 translate-middle">5</div>
+            </div>
+          </div>
+          <div class="col"><span class="h6 text-white">Dividen Interim Bank Rakyat Indonesia (BBRI) Rp 140/Saham, Ini Jadwalnya</span></div>
+        </div>
+      </a>
+      </div>
+<div class="sticky-top" style="top:105px"><iframe src="https://www.beritasatu.com/widget/b1widget" class="mb-4" frameborder="0" scrolling="no" style="height:320px;width:100%;border:none;overflow:hidden;" loading="lazy" title="widget-beritasatu"></iframe><iframe src="https://jakartaglobe.id/widget/jakartaglobe" class="mb-2" loading="lazy" frameborder="0" scrolling="no" style="height:345px;width:100%;border:none;overflow:hidden;" title="widget-jakartaglobe"></iframe></div>        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<style type="text/css">
+.paging { border:1px solid #1E6EA3;  color: #1E6EA3 !important;  border-radius: .375rem;  padding:.25rem .5rem;}
+.paging.active{  background-color: #1E6EA3;  color: #fff !important;}
+.body-content ul li a {
+  color: #1E6EA3 !important;
+  word-wrap: break-word;
+}
+</style>
+
+<script type="text/javascript">
+(function () {
+  const articleBody = document.getElementById('article-page');
+  if (!articleBody) {
+    console.error('[copy-attr] elemen article-page tidak ditemukan');
+    return;
+  }
+
+  const APP_LINKS = {
+    android: 'https://brt.st/ANDINV',
+    ios: 'https://brt.st/APPSINV'
+  };
+
+    function buildAttributionText() {
+      const { title, url, author } = articleBody.dataset;
+      return (
+        `\n\nKutipan artikel ini tayang di Investor.id dengan judul "${title}". ` +
+        `Klik selengkapnya: ${url}.\n\n` +
+        `Penulis : ${author}\n\n` +
+        `Download aplikasi Investor.id untuk akses lebih cepat dan nyaman:\n` +
+        `Android: ${APP_LINKS.android}\n` +
+        `iOS: ${APP_LINKS.ios}`
+      );
+    }
+
+    function buildAttributionHtml() {
+      const { title, url, author } = articleBody.dataset;
+      return (
+        `<br><br>Kutipan artikel ini tayang di <a href="https://investor.id">Investor.id</a> ` +
+        `dengan judul "${title}". Klik selengkapnya: <a href="${url}">${url}</a>.<br><br>` +
+        `Penulis : ${author}<br><br>` +
+        `Download aplikasi <a href="https://investor.id">Investor.id</a> untuk akses lebih cepat dan nyaman:<br>` +
+        `Android: <a href="${APP_LINKS.android}">${APP_LINKS.android}</a><br>` +
+        `iOS: <a href="${APP_LINKS.ios}">${APP_LINKS.ios}</a>`
+      );
+    }
+
+  function getSelectionHtml() {
+    const sel = window.getSelection();
+    if (!sel || sel.rangeCount === 0) return '';
+    const container = document.createElement('div');
+    for (let i = 0; i < sel.rangeCount; i++) {
+      container.appendChild(sel.getRangeAt(i).cloneContents());
+    }
+    return container.innerHTML;
+  }
+
+  document.addEventListener('copy', function (e) {
+    const selectionText = window.getSelection().toString();
+    if (!selectionText) return;
+
+    const plain = selectionText + buildAttributionText();
+    const html  = `<b>${getSelectionHtml()}</b>` + buildAttributionHtml();
+
+    try {
+      e.clipboardData.setData('text/plain', plain);
+      e.clipboardData.setData('text/html', html);
+      e.preventDefault();
+    } catch (err) {
+      console.error('[copy-attr] gagal set clipboard:', err);
+    }
+  }, true);
+})();
+</script>
+
+  <script type="text/javascript">
+    const userAgent = navigator.userAgent.toLowerCase();
+    const botIdentifiers = [
+      "bot", "crawl", "spider", "googlebot", "bingbot", "meta-externalagent", "facebookexternalhit", "meta-webindexer", "twitterbot",
+      "slurp", "duckduckbot", "ahrefsbot", "semrushbot", "yandexbot", "amazon", "criteobot", "cytespider", "chatgpt", "claude", "applebot", "proximic", "ias"
+    ];
+    let isBot = false;
+    for (const identifier of botIdentifiers) {
+      if (userAgent.includes(identifier)) {
+        isBot = true;
+        break;
+      }
+    }
+
+    if (!isBot) {
+      const updView = () => {
+        $.get('https://investor.id/updateview', {
+          articleid: "327033",
+          pageType: "desktop",
+          time: ""
+        });
+      };
+      setTimeout(updView, 5000);
+
+      function onScrollHandler() {
+        if (window.scrollY > 500) {
+                    const e = document.createElement("script");
+          e.type = "text/javascript";
+          e.id = "youtube-script";
+          e.async = true;
+          e.src = "https://investor.id/js/fetch_youtube_v3.js";
+          const o = document.getElementsByTagName("script")[0];
+          o.parentNode.insertBefore(e, o);
+
+          setTimeout(() => {
+            const firstKeywordTag = "Investree";
+            fetchVideo(firstKeywordTag);
+          }, 3000);
+
+          window.removeEventListener('scroll', onScrollHandler);
+                  }
+      }
+      window.addEventListener('scroll', onScrollHandler);
+    }
+  </script>
+
+
+
+    <!-- Partner_1x1 -->
+  <div id='div-gpt-ad-1789447432079-0'>
+    <script>
+      googletag.cmd.push(function() { googletag.display('div-gpt-ad-1789447432079-0'); });
+    </script>
+  </div>
+    <footer>
+  <div class="id-grid mx-auto py-5">
+    <div class="row">
+      <div class="col">
+        <img src="https://investor.id/img/logo_investorid.png" loading="lazy" class="mb-4" alt="Logo Investor.ID" style="width:180px;height:33.58px;"> <br>
+        <b>Connect With Us</b>
+        <div class="mt-2">
+          <a href="https://www.facebook.com/investor.id" rel="nofollow" target="_blank" ><img src="https://investor.id/img/iconFB.webp" loading="lazy" width="32" height="32" class="me-2" alt="Investor Daily on Facebook"></a>
+          <a href="https://twitter.com/InvestorID" rel="nofollow" target="_blank" ><img src="https://investor.id/img/iconTW.webp" loading="lazy" width="32" height="32" class="me-2" alt="Investor Daily on Twitter"></a>
+          <a href="https://www.instagram.com/investordailyid/" rel="nofollow" target="_blank" ><img src="https://investor.id/img/iconIG.webp" loading="lazy" width="32" height="32" class="me-2" alt="Investor Daily on Instagram"></a>
+          <a href="https://www.linkedin.com/company/investor-daily/" rel="nofollow" target="_blank" ><img src="https://investor.id/img/iconIN.webp" loading="lazy" width="32" height="32" class="me-2" alt="Investor Daily on LinkedIn"></a>
+          <a href="https://t.me/+ijaEXDjGdL1lZTE1" rel="nofollow" target="_blank" ><img src="https://investor.id/img/iconTelegram.webp" width="32" loading="lazy" height="32" class="me-2" alt="Investor Daily on Telegram"></a>
+        </div>
+      </div>
+      <div class="col lh2">
+        <div class="h6 sb mb-3">KATEGORI</div>
+                  <a href="https://investor.id/market">Market</a><br>
+                  <a href="https://investor.id/finance">Finance</a><br>
+                  <a href="https://investor.id/business">Business</a><br>
+                  <a href="https://investor.id/macroeconomy">Macroeconomy</a><br>
+              </div>
+      <div class="col lh2">
+        <div class="h6 sb mb-3">&nbsp;</div>
+                  <a href="https://investor.id/investory">Investory</a><br>
+                  <a href="https://investor.id/money-lab">Money Lab</a><br>
+                  <a href="https://investor.id/national">National</a><br>
+                  <a href="https://investor.id/international">International</a><br>
+                <a href="https://investor.id/indeks">Index</a>
+      </div>
+      <div class="col lh2">
+        <div class="h6 sb mb-3">INFORMASI</div>
+        <a href="https://investor.id/aboutus">Tentang Kami</a><br>
+        <a href="https://b-universe.id/career/" rel="nofollow" target="_blank">Karir</a><br>
+        <a href="https://investor.id/privacy">Privasi</a><br>
+        <a href="https://investor.id/pdf/visi-misi-Investor-id-min.pdf" rel="nofollow" target="_blank">Visi Misi</a><br>
+        <a href="https://investor.id/pedoman">Pedoman Media</a>
+      </div>
+    </div>
+    <hr class="hr-theme my-5">
+    <center><a href="https://b-universe.id" rel="nofollow" target="_blank"><img src="https://investor.id/img/buniverse40.webp" loading="lazy" width="163" height="40" class="mb-4" alt="B-Universe Logo"></a></center>
+    <div class="text-center w-100">
+      <a href="https://btv.id" rel="nofollow" target="_blank">
+        <img src="https://investor.id/img/btv-newlogo.webp" loading="lazy" class="me-4" alt="BTV Logo" style="height:24px;width:38.22px;">
+      </a>
+      <a href="https://www.beritasatu.com/btv-live-streaming" target="_blank"><img src="https://investor.id/img/pluang/logo-beritasatu-tv.webp" loading="lazy" class=" me-3" alt="BeritaSatu Logo" style="width:100.76px;height:18px"></a>
+      <a href="https://www.beritasatu.com" target="_blank"><img src="https://investor.id/img/logoB1.webp" loading="lazy" class=" me-3" alt="BeritaSatu Logo" style="width:132.23px;height:18px"></a>
+      <a href="htpps://investor.id"><img src="https://investor.id/img/investorLogo2.webp" loading="lazy" class="me-3" alt="Logo Investor Daily Indonesia" style="width:96.3px;height:18px"></a>
+      <a href="https://subscribe.investor.id" rel="nofollow"><img src="https://investor.id/img/Logo_MajalahInvestor3.webp" loading="lazy" class="me-3" alt="Logo Investor Daily Indonesia" style="width:66.6px;height:18px"></a>
+      <a href="https://subscribe.investor.id" rel="nofollow"><img src="https://investor.id/img/Logo_Investor_daily2.webp" loading="lazy" class="me-3 mt-1" alt="Logo Investor Daily Indonesia" style="width:125.1px;height:18px"></a>
+      <a href="https://jakartaglobe.id" target="_blank"><img src="https://investor.id/img/JG24-logo.webp" loading="lazy" class="me-3 mt-1" alt="JakartaGlobe Logo"  style="width:176.7px;height:18px;"></a>
+      <a href="https://datasatu.com/" target="_blank"><img src="https://investor.id/img/logo-datasatu.webp" class="mt-2" loading="lazy" alt="Datasatu Logo"  style="width:104.76px;height:18px;"></a>
+    </div>
+  </div>
+</footer>
+<div class="bg-theme text-center small py-2">
+  Copyright &copy; 2026 Investor.id<br/>PT. Bersatu Universe Digital Indonesia 
+</div>
+            <div class="sky-left position-fixed" style="z-index:2">
+    <div id='div-gpt-ad-1648616245009-0' style='min-width: 120px; min-height: 600px;text-align:right;'>
+      <script>
+        googletag.cmd.push(function() {
+          googletag.display('div-gpt-ad-1648616245009-0');
+        });
+      </script>
+    </div>
+  </div>
+      <div class="sky-right position-fixed" style="z-index:2">
+    <div id='div-gpt-ad-1648616271743-0' style='min-width: 120px; min-height: 600px;'>
+      <script>
+        googletag.cmd.push(function() {
+          googletag.display('div-gpt-ad-1648616271743-0');
+        });
+      </script>
+    </div>
+  </div>
+            <link rel="stylesheet" href="https://investor.id/css/jquery.fancybox.min.css" />
+    <script defer src="https://investor.id/js/jquery.fancybox.min.js"></script>
+    <script defer src="https://investor.id/js/detail.js"></script>
+    <script defer>
+    window.addEventListener("load", function() {
+    //$('.lazy').lazy();
+    const stickyOffset = $('#nav-sticky').offset().top;
+    window.onscroll = function() {
+      if (window.pageYOffset > stickyOffset) {
+        $('#nav-sticky').addClass('position-fixed').addClass('top-0').removeClass('position-relative');
+                  // $('#nav-sticky').removeClass('position-fixed').removeClass('top-0').addClass('position-relative');
+          $('.sky-left').addClass('sky-left-scroll');
+          $('.sky-right').addClass('sky-right-scroll');
+         
+      } else {
+        $('#nav-sticky').removeClass('position-fixed').removeClass('top-0').addClass('position-relative');
+                  // $('#nav-sticky').removeClass('position-fixed').removeClass('top-0').addClass('position-relative');
+          $('.sky-left').removeClass('sky-left-scroll');
+          $('.sky-right').removeClass('sky-right-scroll');
+              }
+    }
+
+    $('#idSearch').on('submit', function(e) {
+      e.preventDefault();
+      let param = $('#idSearch input[name="search"]').val();
+      param = encodeURIComponent(param);
+      param = param.split('%20').join('-');
+      window.location.href = '/search/' + param.toLowerCase();
+    });
+    $('#idBtnSearch').click(function() {
+      if ($('#idSearch input[name="search"]').val() != '') {
+        $('#idSearch').submit();
+      }
+    });
+
+        });
+  </script>
+  <script defer src="https://investor.id/js/idloader.js" ></script>
+
+          <script defer type="text/javascript" src="https://investor.id/js/onetap.js"></script>
+    <script defer src="https://investor.id/js/idlogin.js"></script>
+  
+        
+    
+    <script defer src="https://cdn.onesignal.com/sdks/OneSignalSDK.js"></script>
+  <script defer>
+    window.OneSignal = window.OneSignal || [];
+    OneSignal.push(function() {
+      OneSignal.init({
+        appId: "bba758c7-e48d-43e7-9aa7-81bbb7a7158a",
+      });
+    });
+  </script>
+        <script>
+    (function () {
+        let triggered = false;
+
+        function loadAnyMind() {
+            if (triggered) return;
+            triggered = true;
+
+            const s = document.createElement('script');
+            s.src = 'https://anymind360.com/js/5239/ats.js';
+            s.async = true;
+
+            document.body.appendChild(s);
+        }
+
+        function onScroll() {
+            if (window.scrollY < 600) return;
+
+            window.removeEventListener('scroll', onScroll);
+
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadAnyMind, {
+                    timeout: 1500
+                });
+            } else {
+                setTimeout(loadAnyMind, 100);
+            }
+        }
+
+        window.addEventListener('scroll', onScroll, {
+            passive: true
+        });
+
+        onScroll();
+    })();
+    </script>
+    
+  </body>
+
+</html>

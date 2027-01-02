@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Tim Jayindo</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="common/css/animate.min.css">
+		<link rel="stylesheet" href="css/team.css">
+	</head>
+
+	<body>
+		<div class="bg">
+			<div class="headTop">
+				<div class="w">
+					<div class="blWord"><span class="blink">Kami dalam proses registrasi OJK</span></div>
+					<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+						<p>TKB90=<span>100%</span></p>
+					</div>
+				</div>
+			</div>
+			<div class="w">
+				<div class="head">
+					<a href="index.html" alt="" title="">
+						<div class="logo fl">
+						</div>
+					</a>
+					<ul class="navlist">
+						<li class="navitem">
+							<a class="navlink" href="borrow.html">Peminjam</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="manageMoney.html">Pemberi pinjaman</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="information.html">Informasi</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="problem.html">FAQ</a>
+						</li>
+						<li class="navitem active contactus">
+							<a class="navlink" href="javascript:;">Tentang kami</a>
+
+							<ul class="contactlist">
+								<li class="contactitem">
+									<a class="contactlink" href="team.html">
+										Tim Jayindo
+									</a>
+								</li>
+								<li class="contactitem">
+									<a class="contactlink" href="contactUs.html">
+										Hubungi kami
+									</a>
+								</li>
+							</ul>
+						</li>
+						<!--<li class="navitem">
+							<a class="navlink" href="login.html">Daftar</a>
+						</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="w">
+				<div class="side-title">
+					<span>Tim Jayindo</span>
+				</div>
+			</div>
+		</div>
+		<div class="nav">
+			<div class="w">
+				<div class="teamInfo">
+					<div class="teamTitle">Tim Jayindo</div>
+					<ul>
+						<li class="member1">
+							<img src="img/team_05.jpg" class="animated zoomIn" />
+							<span class="animated zoomIn">Komisaris</span>
+							<h2 class="animated zoomIn">Angeline Lim</h2>
+							<p class="animated zoomIn">Gelar sarjana dalam manajemen, bekerja di industri perbankan selama sekitar 7 tahun. Pekerjaannya berkisar dari menemukan uang dan aset hingga menganalisis kredit, memantau debitur, dan menunggak. Angeline sekarang aktif mengejar gelar master dalam bidang hukum.</p>
+						</li>
+						<li class="member2">
+							<img src="img/team_07.jpg" class="animated zoomIn" />
+							<span class="animated zoomIn">Direktur</span>
+							<h2 class="animated zoomIn">Yoe Indriyani Rahwati</h2>
+							<p class="animated zoomIn">Sarjana Akuntansi, telah menciptakan bisnis KSP(Koperasi Simpan Pinjam) sendiri dan terus berkembang selama bertahun-tahun. Indri sangat baik dalam manajemen sumber daya manusia, operasi bisnis, kontrol anggaran dan perencanaan keuangan. Terutama, dengan operasi KSP-nya, Indri mengenal bisnis pinjaman <i>offline</i> di banyak kota dan akan membantu Jayindo menjadi "P2P" hebat melalui pendekatan "O2O".</p>
+						</li>
+						<li>
+							<img src="img/team_03.jpg" class="animated zoomIn" />
+							<span class="animated zoomIn">Direktur</span>
+							<h2 class="animated zoomIn">Prabhadi Nusantara Wargatjie</h2>
+							<p class="animated zoomIn">Gelar Master, dengan 15 tahun pengalaman dalam industri perbankan, bekerja sebagai manajer umum di KSP(Koperasi Simpan Pinjam), bertanggung jawab untuk operasi dan kegiatan kredit.</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<!-- 底部  -->
+		<div class="foot">
+			<span>Copyright © 2018 Jayindo</span>
+		</div>
+
+		<!-- Start of jayindosupport Zendesk Widget script -->
+		<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+		</script>
+		<!-- End of jayindosupport Zendesk Widget script -->
+		<script type="text/javascript">
+			zE('webWidget', 'setLocale', 'id');
+		</script>
+	</body>
+
+</html>

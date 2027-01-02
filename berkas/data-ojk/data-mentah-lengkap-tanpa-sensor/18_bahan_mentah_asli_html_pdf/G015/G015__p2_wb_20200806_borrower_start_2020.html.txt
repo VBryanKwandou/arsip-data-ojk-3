@@ -1,0 +1,591 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Kontanku</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Kontanku project">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+<link rel="stylesheet" type="text/css" href="include/styles/bootstrap4/bootstrap.min.css">
+<link href="include/plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link href="include/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/animate.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about_responsive.css">
+<link rel="icon" href="include/images/favicon.png" type="image/png" sizes="16x16">
+<style>
+/* top nav(header) */
+.lang_bar{
+    height: 100%;
+    margin-left:auto;
+    width:250px;
+}
+.langbtn {
+    width: 70px; 
+    height: 100%;
+    text-align: center;
+    padding-top:10px;
+}
+.langbtn a{
+    font-weight:800;
+    font-size:14px;
+    color:#f3f3f3;
+}
+.lang_pick{
+    background:#8dc641;
+}
+.lang_pick a{
+    color:black;
+}
+.mobile_lang{
+    margin-left:20px;
+}
+.lang_selected{
+    border-bottom:2px solid #039757;
+    
+}
+.lang_selected a{
+    color:#039757!important;
+}
+.top_bar{
+    background:#039757;
+}
+.main_nav li a:hover, .main_nav li.active a {
+    color: #039757;
+}
+.main_nav li.active::after {
+    background: #039757;
+}
+.menu_nav ul li a:hover{
+    color: #039757;
+}
+.hamburger:hover i {
+    color: #039757;
+}
+.header.scrolled .header_content {
+    margin-top: 40px;
+}
+/* slider */
+.home_slider_title{
+    color:#8dc641;
+}
+.home_slider_subtitle{
+    color:white;
+}
+.home_search_button{
+    background:#039757;
+}
+/* 4 step to apply */
+.course{
+    min-height:250px;
+}
+.course_title a:hover{
+    color:#039757;
+}
+/* fast easy simple */
+.milestone_counter{
+    color: #8dc641;
+}
+.counter_form_button{
+    background:#039757;
+}
+/*--- new ---*/
+.login_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white!important;
+}
+.login_topbtn:hover{
+    background:#039757;
+}
+.login_topbtn2{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #00bcd4;
+    color: white!important;
+}
+.login_topbtn2:hover{
+    background:#009688;
+}
+.account_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #2196f3;
+    color: white!important;
+}
+.account_topbtn:hover{
+    background:#00bcd4;
+}
+.logout_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #9e9e9e;
+    color: white!important;
+}
+.logout_topbtn:hover{
+    background:#666666;
+}
+.footer_contact_info a{
+    color:#CDDC39;
+}
+.footer_contact_info a:hover{
+    color:#4CAF50;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.widget .styled-icons li a {
+    margin-bottom: 0;
+}
+/*footer*/
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+</style>
+<style>
+.blacksection{
+    background-repeat: repeat;
+    background-position: center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    background-color: ;
+}
+.nav-pills>li.active>a, .nav-pills>li.active>a:focus, .nav-pills>li.active>a:hover {
+    color: #fff;
+    background-color: #00bcd4;
+    padding-right: 25px;
+    padding-left: 25px;
+}
+.btn-secondary {
+    color: #1c3541;
+    background-color: #e7eaec;
+    border-color: #e7eaec;
+}
+label{ color:#384158; }
+.btn-block { padding: 7px; }
+.nav-pills a { color: #384158; }
+.form-control { color: #191818; }
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+select.form-control:not([size]):not([multiple]) {
+     height: 34px; 
+     font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="super_container">
+	<!-- Header -->
+    <header class="header">    
+    <div class="top_bar">
+    	<div class="top_bar_container">
+    		<div class="container">
+    			<div class="row">
+    				<div class="col">
+    					<div class="top_bar_content d-flex flex-row align-items-center justify-content-start">
+    						<ul class="top_bar_contact_list">
+    							<li>
+    								<i class="fa fa-phone" aria-hidden="true"></i>
+    								<div>021-34830607</div>
+    							</li>
+    							<li> &nbsp; </li>
+    							<!--<li><span style="color:#fff;"> &nbsp; Aplikasi kontanku belum beroperasi dan masih dalam proses pendaftaran di Otoritas Jasa Keuangan.</span></li>-->
+    							<li> &nbsp; </li>
+    							<li style="position: absolute; right: 0px;"><a style="color: #fff;font-weight:bold;"><u>TKB90 = 100.00%</u></a></li>
+    						</ul>
+    					</div>
+    				</div>
+    			</div>
+    		</div>
+    	</div>				
+    </div>
+    <div class="header_container">
+    	<div class="container">
+    		<div class="row">
+    			<div class="col">
+    				<div class="header_content d-flex flex-row align-items-center justify-content-start">
+    					<div class="logo_container">
+    						<a href="index">
+    							<img src="include/images/logo_white.png" style="width:65px;height:65px;" alt="" />
+    							<img src="include/images/ojk.png" style="width:150px;height:95px;" alt="" />
+    						</a>
+    					</div>
+    					<nav class="main_nav_contaner ml-auto" id="menu-center">
+    						<ul class="main_nav">
+    							<li class=""><a href="index">Beranda</a></li>
+    							<li class=""><a href="aboutus">Tentang Kami</a></li>
+    							<li class=""><a href="faq">FAQ</a></li>
+    							<li class=""><a href="contactus">Hubungi Kami</a></li>
+    							
+    																	<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+										<li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+									    
+                    			
+    						</ul>
+    						<!-- Hamburger -->
+    						<div class="hamburger menu_mm">
+    							<i class="fa fa-bars menu_mm" aria-hidden="true"></i>
+    						</div>
+    					</nav>
+    				</div>
+    			</div>
+    		</div>
+    	</div>
+    </div>
+</header>
+
+<!-- Menu -->
+<div class="menu d-flex flex-column align-items-end justify-content-start text-right menu_mm trans_400">
+	<div class="menu_close_container"><div class="menu_close"><div></div><div></div></div></div>
+	<nav class="menu_nav">
+		<ul class="menu_mm">
+			<li class="menu_mm"><a href="index">Beranda</a></li>
+			<li class="menu_mm"><a href="aboutus">Tentang Kami</a></li>
+			<li class="menu_mm"><a href="faq">FAQ</a></li>
+			<li class="menu_mm"><a href="contactus">Hubungi Kami</a></li>
+			<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+            <li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+			<li class="menu_mm"><hr></hr></li>
+			<li class="menu_mm"><a style="color: #252525;">TKB90 = 100.00%</a></li>
+		</ul>
+	</nav>
+</div>	<!-- Home -->
+	<div class="home" style="background:#46433c;height:250px;margin-top:100px;">
+		<div class="breadcrumbs_container">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<div class="section_title_container text-center" style="padding-bottom:50px;font-family: 'Roboto', sans-serif;">
+    						<p class="section_title" style="color:#00bcd4;font-weight:700;font-size:36px;">Peminjam</p>
+    						<p style="color:#fff;font-weight:700;font-size:20px;">Masuk/Daftar</p>
+    					</div>
+					</div>
+				</div>
+			</div>
+		</div>			
+	</div>
+	<!-- About -->
+	<div class="about">
+		<div class="container">
+		    <div class="row">
+		        <div class="col-md-8 col-md-offset-2">
+		            <ul class="nav nav-pills">
+                        <li class="active"><a data-toggle="pill" href="#login">Masuk</a></li>
+                        <li><a data-toggle="pill" href="#register">Daftar</a></li>
+                    </ul>
+		        </div>
+		    </div>
+		    <div class="row">    
+		        <div class="col-md-8 col-md-offset-2">
+		             <div class="tab-content" style="padding:25px;">
+                        <div id="login" class="tab-pane fade in active">
+                            <h3>Masuk</h3><br />
+                            <p>Selamat Datang. Silahkan masuk menggunakan akun Kontanku Anda.</p><br />
+                            <form method="post">
+    				            <div class="row">
+    				                <div class="col-md-12" style="margin-bottom:15px;">
+    				                    <label>Email</label>
+    				                    <input type="text" name="loginemail" class="form-control" value=""/>
+    				                </div>
+    				                <div class="col-md-12" style="margin-bottom:25px;">
+    				                    <label>Sandi</label>
+    				                    <input type="password" name="loginpass" class="form-control" value=""/>
+    				                </div>
+    				                <div class="col-md-12" style="margin-bottom:10px;">
+    				                    <button type="submit" name="loginBtn" class="btn btn-info btn-lg btn-block mt-15">Masuk</button>
+    				                </div>
+    				                <div class="col-md-12">
+    				                    <a class="btn btn-secondary btn-lg btn-block mt-15" href="borrower_forgot_password">Lupa kata sandi?</a>
+    				                </div>
+    				            </div>
+    				        </form>
+                        </div>
+                        <div id="register" class="tab-pane fade">
+                          <h3>Daftar</h3><br />
+                          <p class="text-gray">Bergabung sebagai <span style="color:#00bcd4;">Peminjam</span>. 
+                          Angsuran dibayarkan secara bulanan dan terjangkau dengan memperhatikan profil dan kapasitas peminjam.</p><br />
+                          <form method="post">
+    				            <div class="row">
+    				                <div class="col-md-6" style="margin-bottom:15px;">
+    				                    <label>Email</label>
+    				                    <input type="text" name="email" class="form-control" value="" required/>
+    				                </div>
+    				                <div class="col-md-6" style="margin-bottom:15px;">
+    				                    <label>Jenis Peminjam</label>
+    				                    <select class="form-control" name="utype" required>
+    				                        <option value="0">Peorangan</option>
+    				                        <option value="1">Perusahaan</option>
+    				                    </select>
+    				                </div>
+    				                <div class="col-md-6" style="margin-bottom:15px;">
+    				                    <label>Nama Lengkap Sesuai KTP</label>
+    				                    <input type="text" name="name" class="form-control" value="" required/>
+    				                </div>
+    				                <div class="col-md-6" style="margin-bottom:15px;">
+    				                    <label>Nomor Telepon</label>
+    				                    <div class="row">
+    				                        <div class="col-md-4" style="padding-top:7.5px;">
+    				                            <img src="include/images/in.png" style="margin-left:10px;width:40%;height:auto;float:left;"/>
+    				                            <span style="float:left;margin-left:10%;width:35%">+62</span>
+    				                        </div>
+    				                        <div class="col-md-8">
+    				                            <input type="number" name="contact" min="0" class="form-control" value="" placeholder="ex. 81212341234" required/>
+    				                        </div>
+    				                    </div>
+    				                </div>
+    				                <div class="col-md-6" style="margin-bottom:25px;">
+    				                    <label>Sandi</label>
+    				                    <input type="password" name="password" class="form-control" value="" required/>
+    				                </div>
+    				                <div class="col-md-6" style="margin-bottom:25px;">
+    				                    <label>Sandi (Ulangi)</label>
+    				                    <input type="password" name="repassword" class="form-control" value="" required/>
+    				                </div>
+    				                <div class="col-md-12" style="margin-bottom:5px;">
+    				                    <button type="submit" name="registerBtn" class="btn btn-danger btn-lg btn-block mt-15">Daftar Sekarang</button>
+    				                </div>
+    				            </div>
+    				        </form>
+                        </div>
+                    </div>
+		        </div>
+		    </div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<footer class="footer">
+		<!-- <div class="footer_background" style="background-image:url(images/footer_background.png)"></div> -->
+<div class="container">
+	<div class="row footer_row">
+		<div class="col">
+			<div class="footer_content">
+				<div class="row">
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_about">
+							<div class="footer_logo_container">
+								<a href="index">
+									<img src="include/images/logoword.png" style="width:250px;height:55px;" alt="" />
+								</a>
+							</div>
+							<div style="padding:15px;color:#fff;">
+							    <h5 style="color:#8bc34a;margin-bottom:2px;">PT. PAM Finansial Teknologi</h5>
+                                Jl. Batu Jajar No. 37 RT. 03 / RW. 01<br />
+                                Kebon Kelapa, Kecamatan Gambir<br />
+                                Kota Jakarta Pusat<br />
+                                Daerah Khusus Ibukota Jakarta<br />
+                                10120
+							</div>
+						
+						</div>
+					</div>
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_contact">
+							<div class="footer_title">Website Kami</div>
+							<hr style="border-color:#fff;">
+							<div class="footer_contact_info" style="margin-top:0px;">
+							    <div class="row" style="padding-left:20px;">
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="index">Beranda</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="aboutus">Tentang Kami</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="faq">FAQ</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="contactus">Hubungi Kami</a></div>
+							        <!-- <div class="col-md-12" style="padding-bottom:10px;"><a href="privacy">Perseorangan</a></div> -->
+							        <!--<div class="col-md-12" style="padding-bottom:10px;"><a href="complaint_service">Layanan Pengaduan</a></div>-->
+							    </div>
+							    <!--<div class="row">    -->
+							    <!--    <div class="col-md-12">-->
+							    <!--        <table class="table">-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Utama:</b></td>-->
+           <!-- 						            <td><a href="index">https://kontanku.id/</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Nomor Kontak:</b></td>-->
+           <!-- 						            <td><a href="">082105925487</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						    </table>-->
+							    <!--    </div>-->
+							    <!--</div>-->
+    							
+						    </div>
+						    <hr style="border-color:#fff;">
+						</div>
+					</div>
+					<div class="col-lg-4 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div style="width: 100%">
+        						        <iframe width="100%" height="200" 
+        						        src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=Jl.%20Batu%20Jajar%2C%20RT.%2003%20%2F%20RW.%2001%2CKebon%20Kelapa%2C%20Kecamatan%20Gambir%2CKota%20Jakarta%20Pusat%2CDaerah%20Khusus%20Ibukota%20Jakarta%2C10120+(My%20Business%20Name)&amp;ie=UTF8&amp;t=&amp;z=13&amp;iwloc=B&amp;output=embed" 
+        						        frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+        						    </div>
+			                    </div>
+			                    <div class="col-md-12">
+			                        <hr style="border-color:#fff;">
+			                        <div class="row">
+			                            <div class="col-md-12">
+			                                <ul class="styled-icons icon-sm icon-bordered icon-circled clearfix mt-20" style="display: block;">
+                                              <li><a href="#" style="border-color:#4267b2;"><i class="fa fa-facebook" style="color:#4267b2;"></i></a></li>
+                                              <li><a href="#" style="border-color:#03a9f4;"><i class="fa fa-twitter" style="color:#03a9f4;"></i></a></li>
+                                              <li><a href="#" style="border-color:#9c27b0;"><i class="fa fa-instagram" style="color:#9c27b0;"></i></a></li>
+                                              <li><a href="#" style="border-color:#78c7ff;"><i class="fa fa-fa fa-linkedin" style="color:#78c7ff;"></i></a></li>
+                                            </ul>
+			                            </div>
+			                        </div>
+			                        <div class="row">
+			                            <div class="col-md-6">
+			                                Facebook: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                Linkedin: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                IG: <a href="#"><u>Link</u></a>
+		                                </div>
+			                        </div>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+					<div class="col-lg-2 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div class="footer_title">kode QR</div><br />
+		                            <img src="qr.png" style="width:auto;height:155px;" alt="" />
+			                    </div>
+			                </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="row copyright_row">
+		<div class="col">
+			<div class="copyright d-flex flex-lg-row flex-column align-items-center justify-content-start">
+				<div class="cr_text">Copyright &copy; 2020 Kontanku, Trading All rights reserved</div>
+				<div class="ml-lg-auto cr_links">
+					<ul class="cr_list">
+												<!--<li>Total Pengunjung : 696,939</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>	</footer>
+</div>
+<script src="include/js/jquery-3.2.1.min.js"></script>
+<script src="include/styles/bootstrap4/popper.js"></script>
+<script src="include/styles/bootstrap4/bootstrap.min.js"></script>
+<script src="include/plugins/greensock/TweenMax.min.js"></script>
+<script src="include/plugins/greensock/TimelineMax.min.js"></script>
+<script src="include/plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="include/plugins/greensock/animation.gsap.min.js"></script>
+<script src="include/plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="include/plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="include/plugins/easing/easing.js"></script>
+<script src="include/plugins/parallax-js-master/parallax.min.js"></script>
+<script src="include/js/custom.js"></script>
+</body>
+</html>

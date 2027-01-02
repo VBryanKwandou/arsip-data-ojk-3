@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <!-- CSS SAYA -->
+    <link rel="stylesheet" href="https://danakoo.id/cssLandingPage.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,600,700&display=swap" rel="stylesheet">
+    <title>Danakoo</title>
+    <link rel="shortcut icon" href="https://danakoo.id/assets/images/danakoo.png" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/logo-syariah@2x.png">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/ojk-logo-small.png">
+                    </div>
+                </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-item nav-link" href="https://danakoo.id/HomePage">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/TentangKami">Tentang Kami</a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/HubungiKamiPage">Hubungi Kami</a>
+                    
+
+            <a class="nav-item btn btn-danakoPrimary" href="https://danakoo.id/login">Masuk</a>
+            <a class="nav-item btn btn-danakoSecondary" href="https://danakoo.id/register">Daftar</a>
+        </div>
+        </div>
+        </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- CONTAINER -->
+
+    <!-- Jumbotron 1 -->
+    <div class="container-fluid op">
+    <div class="jumbotron bg-9">
+        <div class="row">
+        <div class="col-lg-8">
+        <ol>
+            <h1>DISCLAIMER</h1>
+            
+            <li class="list-step list-grup list-group">
+            <p>PT Danakoo Mitra Artha ("<span style="font-weight:bold;">Danakoo</span>") selaku Penyelenggara Layanan Pinjam
+                Meminjam Uang Berbasis Teknologi Informasi (<span style="font-weight:bold;">Peer to Peer Lending</span>) telah
+                terdaftar di Otoritas Jasa Keuangan ("OJK") dan pelaksanaan kegiatan
+                usahanya diawasi secara ketat dan diregulasi oleh OJK berdasarkan
+                Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan
+                Pinjam Meminjam Uang Berbasis Teknologi Informasi sehingga memastikan
+                legalitas dan kepatuhan Danakoo pada ketentuan hukum dan peraturan
+                perundang-undangan di Indonesia dari waktu ke waktu.</p></li>
+                <li class="list-step list-grup list-group">
+            <p>Isi dan materi yang tersedia pada situs Danakoo dimaksudkan untuk
+                memberikan informasi dan tidak dianggap sebagai sebuah penawaran,
+                permohonan, undangan, saran, maupun rekomendasi untuk
+                menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainnya.
+                Danakoo dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Pendanaan dan Pembiayaan yang ditempatkan di rekening bank milik Danakoo
+                adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan
+                oleh Danakoo seperti diatur dalam Peraturan Perundang-Undangan tentang
+                Perbankan di Indonesia. Danakoo atau setiap Direktur, Pegawai, Karyawan,
+                Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan
+                setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang
+                disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum
+                pada situs Danakoo.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Layanan Permohonan Dana dan Pendanaan Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Dana dengan Pemohon Dana, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Pemohon Dana) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud. </p></li>
+            <li class="list-step list-grup list-group">
+            <p>Pemberi Dana yang belum memiliki pengetahuan dan pengalaman pendanaan, disarankan untuk tidak menggunakan layanan ini.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Penerima Dana harus mempertimbangkan tingkat imbal hasil dan biaya lainnya sesuai dengan kemampuan dalam melunasi pendanaan. </p></li>
+            <li class="list-step list-grup list-group">
+            <p>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial. </p></li>
+            <li class="list-step list-grup list-group">
+            <p>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana. </p></li>
+            <li class="list-step list-grup list-group">
+            <p>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Dana dan/atau Penerima Dana.</p></li>
+            <li class="list-step list-grup list-group">
+            <p>Setiap transaksi dan kegiatan permohonan Dana dan pendanaan atau pelaksanaan kesepakatan  hal tersebut  antara atau yang melibatkan Penyelenggara, Pemberi Dana, dan/atau Penerima Dana wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Permohonan Dana dan Pendanaan Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata. </p></li>
+            </ol>
+        </div>
+    </div>
+    </div>
+</div>
+    <!-- Akhir Jumbotron 3 -->
+
+    <!-- AKHIR CONTAINER -->
+
+    <!-- FOOTER -->
+    <a href="https://wa.me/6281288463978" class="float" target="_blank">
+        <img src="https://danakoo.id/assets/landing_page/whatsapp.png" alt="WhatsApp" class="img-whatsup">
+    </a>
+
+    <!-- <div class="elfsight-app-ac5cd5ac-9941-4115-ac30-992ae79db894"></div> -->
+
+    <footer class="page-footer font-small pt-2">
+
+        <!-- Footer Links -->
+        <div class="container text-center text-md-left">
+
+            <!-- Grid row -->
+            <div class="row">
+
+                <!-- Grid column -->
+                <div class="col-md-6 mt-md-0 mt-3 logo-footer">
+                    <img src="https://danakoo.id/landingPageAsset/logo_syariah_white.png">
+                    <!-- Content -->
+                    <div class="row mt-3">
+                        <div class="col-lg-5 logo-barcode">
+                            <img src="https://danakoo.id/assets/landing_page/qr-code.png">
+                        </div>
+                        <div class="col-lg mt-3">
+                            <p>Sovereign Plaza Lt. MF<br>
+                                Jl. TB Simatupang No. Kav. 36<br>
+                                Cilandak Barat<br>
+                                Kota Jakarta Selatan<br>
+                                DKI Jakarta, 12430</p>
+                            <p>
+                                Telp (021) 2782 9838
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Grid column -->
+
+                <hr class="clearfix w-100 d-md-none pb-3">
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">PRODUK DANAKOO</h5>
+                    <a href="https://danakoo.id/LandingPage/multi#multigunakoo">
+                        <h6>Multigunakoo</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/multi#multijasakoo">
+                        <h6>Multijasakoo</h6>
+                    </a>
+
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">TENTANG DANAKOO</h5>
+                    <a href="https://danakoo.id/TentangKami">
+                        <h6>Tentang Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/syaratketentuan">
+                        <h6>Syarat & Ketentuan</h6>
+                    </a>
+                    <a href="https://danakoo.id/DisclaimerPage">
+                        <h6>Disclaimer</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/kebijakanprivasi">
+                        <h6>Kebijakan Privasi</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">BANTUAN</h5>
+                    <a href="https://danakoo.id/HubungiKamiPage">
+                        <h6>Hubungi Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/carakerja">
+                        <h6>Cara Kerja</h6>
+                    </a>
+                    <a href="https://danakoo.id/FAQPage">
+                        <h6>FAQ</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+
+            </div>
+            <!-- Grid row -->
+
+        </div>
+        <!-- Footer Links -->
+
+        <!-- Copyright -->
+        <div class="footer-copyright text-center py-3"><span style="font-style:italic;">Powered by</span> Deva Teknologi Indonesia © 2019 <span style="font-style:italic;">Copyright </span>:
+            <a href="#">Danakoo</a>
+        </div>
+        <!-- Copyright -->
+
+    </footer>
+    <!-- Footer -->
+    <!-- AKHIR FOOTER -->
+
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+    </script>
+    <!-- <script src="https://apps.elfsight.com/p/platform.js" defer></script> -->
+    </body>
+
+</html>

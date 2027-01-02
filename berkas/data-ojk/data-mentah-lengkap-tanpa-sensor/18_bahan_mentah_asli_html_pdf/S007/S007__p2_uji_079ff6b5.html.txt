@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://www.julo.co.id/about.html","20200810025226","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1597027946");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+    <!--
+
+    Design by PT JULO Teknologi Finansial
+
+  -->
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+    <meta name="description" content="JULO merupakan aplikasi pinjaman online tanpa jaminan yang menawarkan pinjaman uang online hingga 8 juta rupiah. Dana cepat cair dan bisa dicicil hingga 6 bulan.">
+    <meta name="keywords" content="pinjaman, pinjaman online,pinjaman uang,dana cepat,pinjaman uang tanpa jaminan,julo,pinjaman uang online,pinjaman online cepat,pinjaman online cepat cair,pinjaman online langsung cair, pinjaman tanpa agunan, pinjaman KTA, uang, dana cepat, uang teman, cicilan ringan, bunga rendah, aplikasi peminjaman, uang tunai, kredit tanpa agunan, kredit mudah, kredit cepat">
+    <title>JULO | Tentang</title>
+    <link rel="shortcut icon" href="/web/20200810025226im_/https://www.julo.co.id/assets/images/brandmark.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/css/bootstrap_all.css">
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/socicon/css/styles.min.css">
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/dropdown/css/style.min.css">
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/theme/css/style.min.css">
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/additionalcss/css/additional.min.css" type="text/css">
+    <link rel="stylesheet" href="/web/20200810025226cs_/https://www.julo.co.id/assets/icon/style.min.css">
+    <script async src="https://web.archive.org/web/20200810025226js_/https://www.googletagmanager.com/gtag/js?id=UA-112985732-2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'UA-112985732-2');
+    </script>
+    <style>
+        .hideafter.dropdown-toggle::after {
+            display: none !important;
+        }
+
+        .img {
+            width: 180px !important;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div w3-include-html="./header.html"></div>
+
+    <section class="mbr-section content5 cid-qLBLv2e5aG mbr-parallax-background" id="content5-28">
+
+
+
+        <div class="mbr-overlay" style="opacity: 0.7; background-color: rgb(0, 0, 0);">
+        </div>
+
+        <div class="container">
+            <div class="media-container-row">
+                <div class="title col-12 col-md-8">
+
+                    <h1 class="align-center mbr-bold mbr-white pb-3 mbr-fonts-style display-1">
+                        Tentang</h1>
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mbr-section content4 cid-qLHrCZfhjR" id="content4-3e">
+
+
+
+        <div class="container">
+            <div class="media-container-row">
+                <div class="title col-12 col-md-8">
+
+                    <h3 class="mbr-section-subtitle align-center mbr-light mbr-fonts-style display-7">
+                        <div><span style="font-size: 1rem;"> <strong>JULO hadir untuk memberikan solusi
+                                    pemecahan
+                                    masalah keuangan Anda</strong><br></span></div>
+                    </h3>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="mbr-section header9 cid-qPpwVbFda1 mbr-parallax-background" id="header9-h">
+
+        <div class="mbr-overlay" style="opacity: 0.9; background-color: #ffffff;">
+        </div>
+
+        <div class="container">
+            <div class="media-container-column mbr-white col-md-8">
+                <h1 class="mbr-section-title align-right mbr-bold pb-3 mbr-fonts-style display-1">
+                    Tentang JULO
+                </h1>
+                <h3 class="mbr-section-subtitle align-right mbr-light pb-3 mbr-fonts-style display-2">
+                    JULO merevolusi akses terhadap produk keuangan bagi jutaan konsumen baru di Indonesia
+                </h3>
+                <p class="mbr-text align-right pb-3 mbr-fonts-style display-5">
+                    JULO adalah perusahaan peminjaman digital yang merevolusi akses ke produk keuangan bagi jutaan
+                    konsumen baru di Indonesia.
+                    Perusahaan telah mengembangkan penjaminan kredit berbasis data digital pertama dan platform
+                    penilaian
+                    risiko untuk memproses aplikasi pinjaman konsumen dan menentukan kelayakan kredit mereka menggunakan
+                    aplikasi selulernya. <br><br>
+                    Didirikan pada akhir tahun 2016, JULO kini melayani akses pinjaman di seluruh Indonesia.
+                    JULO berbasis di Jakarta dan didukung oleh perusahaan-perusahaan modal ventura terkemuka.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--  <section class="header9 cid-qPpLaTRD0r mbr-fullscr mbr-parallax-background" id="header9-h">
+
+     <div class="mbr-overlay" style="opacity: 0.6; background-color: #000000;">
+    </div>
+
+    <div class="container">
+        <div class="media-container-column mbr-white col-lg-8 col-md-10 ml-auto">
+            <h1 class="mbr-section-title align-left mbr-bold pb-3 mbr-fonts-style display-1">
+                Misi
+            </h1>
+            <h3 class="mbr-section-subtitle align-left mbr-light pb-3 mbr-fonts-style display-2">
+                JULO merevolusi akses terhadap produk keuangan bagi jutaan konsumen baru di Indonesia
+            </h3>
+            <p class="mbr-text align-left pb-3 mbr-fonts-style display-5">
+                Click any text to edit or style it. Select text to insert a link. Click blue "Gear" icon in the top right corner to hide/show buttons, text, title and change the block background. Click red "+" in the bottom right corner to add a new block. Use the top left menu to create new pages, sites and add themes.
+            </p>
+        </div>
+
+    </div>
+</section>
+ -->
+    <section class="features1 cid-qLNBt8bqw5" id="features1-3j">
+
+
+        <div class="container">
+            <div class="media-container-row">
+                <div class="title col-12 col-md-8">
+                    <h2 class="align-center pb-3 mbr-fonts-style display-1" style="color:#5e5e5e"><strong>Komitmen
+                            JULO</strong>
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="media-container-row">
+
+                <div class="card p-3 col-12 col-md-6 col-lg-6">
+                    <div class="icon-img card-img pb-3">
+                        <img src="/web/20200810025226im_/https://www.julo.co.id/assets/images/ic-excellence.png" class="img"/>
+                    </div>
+                    <div class="card-box">
+                        <h4 class="card-title py-3 mbr-fonts-style display-5"><strong>Excellence</strong>
+                            <br/><br/><span><i>Memberikan yang terbaik</i></span></h4>
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Memberikan pelayanan terbaik di setiap aspek kegiatan perusahaan
+                            dan terus berproses untuk mencapai yang terbaik
+                            sehingga menjadi sebuah lembaga yang dapat diandalkan.</p>
+                    </div>
+                </div>
+
+                <div class="card p-3 col-12 col-md-6 col-lg-6">
+                    <div class="icon-img card-img pb-3">
+                        <img src="/web/20200810025226im_/https://www.julo.co.id/assets/images/ic-right-thing.png" class="img"/>
+                    </div>
+                    <div class="card-box">
+                        <h4 class="card-title py-3 mbr-fonts-style display-5"><strong>Do The Right Thing</strong>
+                            <br/><br/><span><i>Berintegritas</i></span>
+                        </h4>
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Memberikan pelayanan terbaik di setiap aspek kegiatan perusahaan
+                            dan terus berproses untuk mencapai yang terbaik
+                            sehingga menjadi sebuah lembaga yang dapat diandalkan.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="features1 cid-qLNBt8bqw5" id="features1-3j">
+        <div class="container">
+            <div class="media-container-row">
+                <div class="title col-12 col-md-8">
+                    <h2 class="align-center pb-3 mbr-fonts-style display-1" style="color:#5e5e5e"><strong>Misi
+                            JULO</strong>
+                    </h2>
+                    <br> <br>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="media-container-row">
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission1.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission1.png" class="img"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Kami menyediakan pinjaman tanpa jaminan dengan suku bunga rendah untuk ...</p>
+                    </div>
+                </div>
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission2.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission2.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            ... mereka yang tak memiliki rekening bank, mereka yang tidak memiliki sejarah kredit dan
+                            ditolak oleh bank ...</p>
+                    </div>
+                </div>
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission3.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/mission3.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            ... menggunakan penilaian kredit yang canggih untuk penilaian resiko</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features1 cid-qLNBt8bqw5" id="features1-3j">
+        <div class="container">
+            <div class="media-container-row">
+                <div class="title col-12 col-md-8">
+                    <h2 class="align-center pb-3 mbr-fonts-style display-1" style="color:#5e5e5e"><strong>Visi
+                            JULO</strong>
+                    </h2>
+                    <br> <br>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="media-container-row">
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission1.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission1.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Proses verifikasi tercepat</p>
+                    </div>
+                </div>
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission2.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission2.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Buku pinjaman terbesar di antara fintech</p>
+                    </div>
+                </div>
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission3.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission3.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            Inklusi keuangan di seluruh Indonesia</p>
+                    </div>
+                </div>
+                <div class="card p-3 col-12 col-md-6 col-lg-3">
+                    <div class="card-img pb-3">
+                        <picture>
+                            <source srcset="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission4.webp" type="image/webp" alt="aplikasi pinjaman JULO cicil">
+                            <img class="img" src="/web/20200810025226im_/https://www.julo.co.id/assets/images/vission4.png"/>
+                        </picture>
+                    </div>
+                    <div class="card-box">
+                        <p class="mbr-text mbr-fonts-style display-7">
+                            NPL terbaik di industri</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cid-qM3GDckMbC" id="video1-3s">
+
+
+
+        <figure class="mbr-figure align-center container">
+            <div class="video-block" style="width: 50%;">
+                <div id="iframeVideo">
+
+                </div>
+                <!-- <div><iframe class="mbr-embedded-video" src="https://www.youtube.com/embed/38ee36NgsVQ?rel=0&amp;amp;showinfo=0&amp;autoplay=0&amp;loop=0"
+                        width="1280" height="720" frameborder="0" allowfullscreen></iframe></div> -->
+            </div>
+        </figure>
+    </section>
+
+
+    <div w3-include-html="footer.html"></div>
+
+    <script src="/web/20200810025226js_/https://www.julo.co.id/w3include.js"></script>
+
+    <script>
+        includeHTML();
+
+        function prepareFrame() {
+            var ifrm = document.createElement("iframe");
+            ifrm.setAttribute("class", "mbr-embedded-video");
+            ifrm.setAttribute("src",
+                "https://web.archive.org/web/20200810025226/https://www.youtube.com/embed/38ee36NgsVQ?rel=0&amp;amp;showinfo=0&amp;autoplay=0&amp;loop=0");
+            ifrm.setAttribute("frameborder", "0");
+            ifrm.setAttribute("allowfullscreen", true);
+            ifrm.setAttribute("width", "1280");
+            ifrm.setAttribute("height", "720");
+            document.getElementById("iframeVideo").appendChild(ifrm);
+        }
+        (function () {
+            prepareFrame();
+        })();
+    </script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/web/assets/jquery/jquery.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/popper/popper.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/tether/tether.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/smoothscroll/smooth-scroll.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/touchswipe/jquery.touch-swipe.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/viewportchecker/jquery.viewportchecker.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/parallax/jarallax.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/dropdown/js/script.min.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/theme/js/script.js"></script>
+    <script src="/web/20200810025226js_/https://www.julo.co.id/assets/bsheet/js/popUpBanners.js"></script>
+
+
+    <div id="scrollToTop" class="scrollToTop mbr-arrow-up"><a class="icon-icon_arrow_up"></a></div>
+
+    <input name="animation" type="hidden">
+</body>
+
+</html>
+<!--
+     FILE ARCHIVED ON 02:52:26 Aug 10, 2020 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:24:41 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.43
+  exclusion.robots: 0.038
+  exclusion.robots.policy: 0.024
+  esindex: 0.008
+  cdx.remote: 95.279
+  LoadShardBlock: 575.412 (3)
+  PetaboxLoader3.datanode: 513.896 (4)
+  Locations.resolve: 167.619 (2)
+  load_resource: 316.521
+-->

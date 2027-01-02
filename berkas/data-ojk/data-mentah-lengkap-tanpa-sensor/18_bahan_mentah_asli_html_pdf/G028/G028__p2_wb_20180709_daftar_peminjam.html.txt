@@ -1,0 +1,195 @@
+<!DOCTYPE HTML><html><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"><meta content='width=device-width, initial-scale=1, maximum-scale=1' name='viewport'/><meta name="keywords" content="berita, ternate, tidore, maluku utara, moti, hiri, morotai, tobelo" /><meta name="robots" content="index, follow"><meta charset="UTF-8"><meta name="robots" content="all" /><meta property="og:title" content="Registration - Karapoto P2P Lending System" /><meta name="description" content="Karapoto P2P Lending System" /><meta property="og:image" content="https://karapoto.co.id/images/logo.png" /><meta property="og:type" content="website" /><meta property="og:description" content="Karapoto P2P Lending System"/><meta property="og:url" content="/register/borrower" /><meta property="og:site_name" content="Karapoto"/><title>Registration - Karapoto P2P Lending System</title><link rel="author" href="https://plus.google.com/106632136090978746992" /><link rel="icon" href="https://karapoto.co.id/images/favicon.ico" /><link rel="stylesheet" href="https://karapoto.co.id/inc/themes/karaprod/style.min.css?1531177966" /><link rel="stylesheet" href="https://karapoto.co.id/inc/css/static.min.css" /><link rel="stylesheet" href="https://karapoto.co.id/inc/css/../plugins/autoComplete/auto-complete.css" /><script src="https://karapoto.co.id/inc/js/function.min.js?1531177966"></script><script src="https://karapoto.co.id/inc/js/../css/fontawesome-pro-5.0.8/svg-with-js/js/fontawesome-all.min.js?1531177966"></script><script src="https://karapoto.co.id/inc/js/cafeDOM-0.2.1.min.js"></script><script src="https://karapoto.co.id/inc/js/jFunction-0.2.min.js"></script></head><body><div class=main>
+	<div class=header-me>
+	<div class=header-content>
+		<div class=grid>
+			<div class=header-logo>
+				<div class=grid>
+					<div class=header-logo-icon>
+						<img src="https://karapoto.co.id/images/logo.png?">
+					</div>
+					<div class=header-logo-text>
+						<div class=site-title>KARAPOTO</div>
+						<div class=site-subtitle>PEER TO PEER LENDING</div>
+					</div>
+					<div class=header-logo-ojk>
+						<img src="https://karapoto.co.id/images/ojk2.png">
+					</div>
+				</div>
+			</div>
+			<div class=header-menu>
+				<div style="display:table-cell;vertical-align:middle">
+					<div class="topnav" id="myTopnav">
+					  <a href="https://karapoto.co.id/">Home</a>
+					  <a href="https://karapoto.co.id/#about">About</a>
+					  <a href="#contact">Contact Us</a>
+					  					  <a href="https://karapoto.co.id/login">Login</a>
+					  <!--<a href="notify?me">Register</a>
+					  <a href="#" onclick="showregisteras()">Register</a>-->
+					  <a href="https://karapoto.co.id/#register">Register</a>
+					  					  <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+					</div>
+				</div>
+			</div>
+		</div><div style="clear:both"></div>
+	</div>
+</div>
+
+<div class=m-menu id=menu>
+	<div class=grid style="height:100%">
+		<div class=m-menu-box id=menu-box>
+			<div class=m-menu-box-title>
+				<div class=grid>
+					<div class=m-menu-box-title-info><img src="https://karapoto.co.id/images/logo.png"> Karapoto</div>
+					<div class=m-menu-box-title-close onclick="menu('close')"><i class="fa fa-chevron-left"></i></div>
+				</div>
+				<div style="clear:both"></div>
+			</div>
+			<div class=m-menu-box-list>
+				<div class=m-menu-box-list-content>
+					<a href="https://karapoto.co.id/"><div class=m-menu-list>Home</div></a>
+					<a href="https://karapoto.co.id/?#about"><div class=m-menu-list>About</div></a>
+					<a href="?#contact"><div class=m-menu-list>Contact Us</div></a>
+
+			<a href="https://karapoto.co.id/login/lender"><div class=m-menu-list>Login</div></a>
+			<a href="#" onclick="showregisteras()"><div class=m-menu-list>Register</div></a>				</div>
+			</div>
+		</div>
+		<div class=m-menu-close onclick="menu('close')"></div>
+	</div><div style="clear:both"></div>
+</div>
+		<div class=content id=top><script src="https://karapoto.co.id/inc/plugins/autoComplete/auto-complete.min.js"></script>
+<div class=div-borrower>
+	<div class=borrower-content>
+		<img src="https://karapoto.co.id/images/borrower.png" align=left> <br /><br /><span class=borrower-title><strong>KARAPOTO</strong> PEER TO PEER LENDING</span><br /><br />
+		<span class=borrower-subtitle>Hadir sebagai solusi keuangan Anda dengan memanfaatkan kemudahan teknologi</span>
+		<p style="text-align:center">
+			<br /><br />
+		<iframe src="//www.youtube.com/embed/KfMJq4psccE?autoplay=1&amp;loop=1&amp;rel=0" width="100%" height="420" allowfullscreen="allowfullscreen"></iframe></p>
+	</div>
+	<div class=borrower-choose>
+		<div class=borrower-choose-content>
+			<img src="https://karapoto.co.id/images/choose.png" align=left> Ajukan pinjaman Anda sekarang dan buktikan kemudahannya</span>
+		</div>
+		<div class=grid style="margin-top:50px;text-align:center">
+			<input type=button onclick="goto('./borrower/start')" class=button value="Daftar Sekarang">
+			<!--
+			<div class=box-borrow-type onclick="goto('borrower/micro')">
+				<div class=box-borrow-content>
+					<div class=box-borrow-title style="color:#1bd11b">MICRO LOAN</div>
+					<div class=box-borrow-text>Pinjaman minimal 10jt dengan maksimal 50jt</div>
+				</div>
+			</div>
+			<div class=box-borrow-type onclick="goto('borrower/small')">
+				<div class=box-borrow-content>
+					<div class=box-borrow-title style="color:#acbc14">SMALL LOAN</div>
+					<div class=box-borrow-text>Pinjaman minimal 50jt dengan maksimal 100jt</div>
+				</div>
+			</div>
+			<div class=box-borrow-type onclick="goto('borrower/medium')">
+				<div class=box-borrow-content>
+					<div class=box-borrow-title style="color:#ff7500">MEDIUM LOAN</div>
+					<div class=box-borrow-text>Pinjaman minimal 100jt dengan maksimal 1M</div>
+				</div>
+			</div>
+			<div class=box-borrow-type onclick="goto('borrower/big')">
+				<div class=box-borrow-content>
+					<div class=box-borrow-title style="color:#f65b5b">BIG LOAN</div>
+					<div class=box-borrow-text>Pinjaman minimal 1M dengan maksimal 2M</div>
+				</div>
+			</div>
+			-->
+		</div><div style="clear:both"></div>
+	</div>
+</div>
+</div><div class=footer>
+	<div class=footer-top>
+		<div class=grid>
+			<div class=footer-m id=contact>
+				<h2>HUBUNGI KAMI</h2>
+				<b style="color:gold">Kantor Pusat</b><br />
+				Jl. Stadion, RT 06 RW 03, Kel. Stadion, Kec. Ternate Tengah, 97712<br />
+				<i class="fa fa-phone"></i> (0921) 3115377 &nbsp;&nbsp;&nbsp;<i class="fa fa-fax"></i> (0921) 3115377 &nbsp;&nbsp;&nbsp;<br /><br />
+				<b style="color:gold">Kantor Cabang</b><br />
+				Kompleks UNHAS Blok JX 7, Jl. Sunu RT 03 RW 06, Makassar, Sulawesi Selatan<br />
+				<br /><br /><i class="fa fa-envelope"></i> <a href="mailto:cs@karapoto.co.id">cs@karapoto.co.id</a><br /><br />
+				<div class=socmed>
+					<a href="https://www.facebook.com/">
+						<i class="fab fa-facebook"></i>
+					</a>
+					<a href="https://twitter.com/">
+						<i class="fab fa-twitter"></i>
+					</a>
+					<a href="https://instagram.com/">
+						<i class="fab fa-instagram"></i>
+					</a>
+					<a href="https://www.youtube.com/channel/UCORKg-oBKwfQkoMk2qE-D6g" target="_blank">
+						<i class="fab fa-youtube"></i>
+					</a>
+				</div>
+			</div>
+			<div class=footer-l>
+				<img src="https://karapoto.co.id/images/ojk4.png"><br />
+				<p>"Terus bertumbuh membangun negeri"</p>
+								<iframe src="https://pse.kominfo.go.id/embed/706" style="width: 150px;height: 150px; overflow: hidden;" frameborder="0" scrolling="no"></iframe>
+							</div>
+		</div><div style="clear:both"></div>
+	</div>
+	<div class=footer-bottom>
+		<div class=footer-bottom-content>
+			<span style="color:#fff"><p>PERHATIAN:</p><br />
+<ol style="text-align: justify;" type="1"><br />
+<li>Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (Fintech Lending) merupakan kesepakatan dan keputusan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko atas pinjaman ditanggung sepenuhnya oleh masing-masing pihak.</li><br />
+<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li><br />
+<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li><br />
+<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman Pinjam-Meminjam, disarankan tidak menggunakan layanan ini.</li><br />
+<li>Penerima Pinjaman wajib mempertimbangkan tingkat bunga pinjaman dan biaya-biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li><br />
+<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li><br />
+<li>Masyarakat pengguna wajib membaca dan memahami <a style="color: #1fb5d5;" href="../tos" target="_blank" rel="noopener noreferrer">Syarat dan Ketentuan</a> penggunaan layanann Karapoto P2P Lending serta informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li><br />
+<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li><br />
+<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata. Semua transaksi wajib melalui sistem perbankan, penyelenggara dan pengguna Karapoto dilarang menerima atau memberi uang baik secara tunai atau melalui kuitansi pembayaran serta dalam bentuk lain apapun.</li><br />
+<li>Seluruh aktivitas pinjam-meminjam baik pendanaan maupun pengajuan pinjaman hanya dapat dilakukan secara online melalui Karapoto P2P Lending yang hanya dapat diakses melalui www.karapoto.co.id dan aplikasi Karapoto untuk perangkat mobile dengan Sistem Operasi Android. Setiap aktivitas yang mengatasnamakan PT. Karapoto Teknologi Finansial dengan tujuan untuk mencari keuntungan tanpa melalui sistem Karapoto P2P Lending adalah melanggar hukum dan dapat dipidana serta dapat diproses secara langsung oleh pihak yang berwajib.</li><br />
+</ol><br />
+<p style="text-align: justify;">PT. Karapoto Teknologi Finansial (&ldquo;Karapoto&rdquo;) yang berkantor Pusat di Wilayah Indonesia Timur adalah Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (Peer to Peer Lending) dan telah terdaftar di Otoritas Jasa Keuangan (&ldquo;OJK&rdquo;) dengan Surat Tanda Bukti Terdaftar dari OJK Nomor S-18/NB.213/2018 tanggal 24 Januari 2018 dan pelaksanaan kegiatan usahanya diawasi secara ketat dan diregulasi oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi sehingga memastikan legalitas dan kepatuhan Karapoto pada ketentuan hukum dan peraturan perundang-undangan di Indonesia dari waktu ke waktu.</p></span>			<br /><br />
+			© 2018 PT. Karapoto Teknologi Finansial
+		</div>
+	</div>
+</div>
+</div>
+<div class=cover id=cover style="display:none">
+	<div class=cover-box id=cover-box>
+		<div class=cover-content id=cover-content>
+			<div class=cover-content-box id=cover-content-box>
+				<div class=cover-content-box-message id=alert-message>
+					Whoops.
+				</div>
+				<div class=cover-content-box-nav id=cover-content-box>
+					<input type=button class=btn-cover value=OK id=btn-cover>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class=cover-disclaimer id=popup-disclaimer style="display:none">
+	<div style="width:100%" id=popup-content-disclaimer></div>
+</div>
+<script>
+function myFunction(){
+    var x = document.getElementById("myTopnav");
+    if (x.className === "topnav"){
+        x.className += " responsive";
+    } else {
+        x.className = "topnav";
+    }
+}
+var lpath=location.pathname.split("/");
+if(localStorage.disclaimer==undefined && lpath[lpath.length-1]!="tos"){
+	if(oo("home")){
+		oo("home").style.display="none";
+	} else {
+		oo("top").style.display="none";
+	}
+var disclaimer='<p><strong>PERHATIAN</strong>:</p>\<ol style="text-align: justify;" type="1">\<li>Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (Fintech Lending) merupakan kesepakatan dan keputusan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko atas pinjaman ditanggung sepenuhnya oleh masing-masing pihak.</li>\<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>\<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>\<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman Pinjam-Meminjam, disarankan tidak menggunakan layanan ini.</li>\<li>Penerima Pinjaman wajib mempertimbangkan tingkat bunga pinjaman dan biaya-biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>\<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>\<li>Masyarakat pengguna wajib membaca dan memahami <a style="color: #1fb5d5;" href="../tos" target="_blank" rel="noopener noreferrer">Syarat dan Ketentuan</a> penggunaan layanann Karapoto P2P Lending serta informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>\<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>\<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata. Semua transaksi wajib melalui sistem perbankan, penyelenggara dan pengguna Karapoto dilarang menerima atau memberi uang baik secara tunai atau melalui kuitansi pembayaran serta dalam bentuk lain apapun.</li>\<li>Seluruh aktivitas pinjam-meminjam baik pendanaan maupun pengajuan pinjaman hanya dapat dilakukan secara online melalui Karapoto P2P Lending yang hanya dapat diakses melalui www.karapoto.co.id dan aplikasi Karapoto untuk perangkat mobile dengan Sistem Operasi Android. Setiap aktivitas yang mengatasnamakan PT. Karapoto Teknologi Finansial dengan tujuan untuk mencari keuntungan tanpa melalui sistem Karapoto P2P Lending adalah melanggar hukum dan dapat dipidana serta dapat diproses secara langsung oleh pihak yang berwajib.</li>\</ol>\<p style="text-align: justify;">PT. Karapoto Teknologi Finansial (&ldquo;Karapoto&rdquo;) yang berkantor Pusat di Wilayah Indonesia Timur adalah Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (Peer to Peer Lending) dan telah terdaftar di Otoritas Jasa Keuangan (&ldquo;OJK&rdquo;) dengan Surat Tanda Bukti Terdaftar dari OJK Nomor S-18/NB.213/2018 tanggal 24 Januari 2018 dan pelaksanaan kegiatan usahanya diawasi secara ketat dan diregulasi oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi sehingga memastikan legalitas dan kepatuhan Karapoto pada ketentuan hukum dan peraturan perundang-undangan di Indonesia dari waktu ke waktu.</p>';popup_disclaimer(disclaimer);}
+</script>
+
+
+</body></html>

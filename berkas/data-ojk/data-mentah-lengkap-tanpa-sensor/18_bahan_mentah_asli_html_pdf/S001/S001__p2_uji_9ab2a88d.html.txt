@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://www.cashcepat.id/index","20231210131434","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1702214074");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="HandheldFriendly" content="true">
+    <link rel="stylesheet" href="/web/20231210131434cs_/https://www.cashcepat.id/css/total.css">
+    <link rel="stylesheet" href="/web/20231210131434cs_/https://www.cashcepat.id/css/bootstrap.min.css">
+    <title>Cashcepat</title>
+    <link rel="shortcut icon" href="/web/20231210131434im_/https://www.cashcepat.id/image/icon.png?v=1.0">
+    <script src="https://web.archive.org/web/20231210131434js_/https://cdn.static.runoob.com/libs/jquery/1.10.2/jquery.min.js">
+    </script>
+    <script type="text/javascript" src="https://web.archive.org/web/20231210131434js_/https://libs.baidu.com/jquery/1.6.4/jquery.min.js"></script>
+    <script type="text/javascript" src="/web/20231210131434js_/https://www.cashcepat.id/js/jquery.reveal.js"></script>
+    <script type="text/javascript" src="/web/20231210131434js_/https://www.cashcepat.id/js/jquery-1.12.4.js"></script>
+    <script type="text/javascript" src="https://web.archive.org/web/20231210131434js_/https://libs.baidu.com/bootstrap/3.0.3/js/bootstrap.min.js"></script>
+    <style type="text/css">
+        .reveal-modal-bg {
+            position: fixed;
+            height: 100%;
+            width: 100%;
+            z-index: 100;
+            display: none;
+            top: 0;
+            left: 0;
+            background: rgba(00, 00, 00, 0.8)
+        }
+
+        .reveal-modal {
+            visibility: hidden;
+            top: 150px;
+            left: 55%;
+            margin-left: -28%;
+            width: 49%;
+            position: absolute;
+            z-index: 101;
+            /* padding: 30px 40px 34px; */
+            -moz-border-radius: 5px;
+            -webkit-border-radius: 5px;
+            border-radius: 5px;
+            -moz-box-shadow: 0 0 10px rgba(0, 0, 0, .4);
+            -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, .4);
+            -box-shadow: 0 0 10px rgba(0, 0, 0, .4);
+        }
+
+        .reveal-modal.small {
+            width: 200px;
+            margin-left: -140px;
+        }
+
+        .reveal-modal.medium {
+            width: 400px;
+            margin-left: -240px;
+        }
+
+        .reveal-modal.large {
+            width: 600px;
+            margin-left: -340px;
+        }
+
+        .reveal-modal.xlarge {
+            width: 800px;
+            margin-left: -440px;
+        }
+
+        .reveal-modal .close-reveal-modal {
+            width: 4%;
+            height: 8%;
+            position: absolute;
+            top: -1%;
+            right: 4%;
+            text-shadow: 0 -1px 1px rgba(0, 0, 0, .6);
+            cursor: pointer;
+        }
+
+        .reveal-modal h1 {
+            margin-top: -4%;
+            margin-left: -5%;
+        }
+    </style>
+    <!--[if lt IE 9]><style>.reveal-modal-bg{filter: progid:DXimageTransform.Microsoft.gradient(startColorstr=#cc000000,endColorstr=#cc000000);}</style><![endif]-->
+    <script>
+	var indexF = window.location.href;
+	if(/Android|webOS|iPhone|iPod|BlackBerry/i.test(navigator.userAgent)) {
+		if(indexF.indexOf("mobile") == -1){
+			window.location.href = "https://web.archive.org/web/20231210131434/http://www.cashcepat.id/mobile";
+		}
+	} else {
+		if(indexF.indexOf("mobile") != -1){
+			window.location.href = "https://web.archive.org/web/20231210131434/http://www.cashcepat.id";
+		}
+	}
+        $(function () {
+
+            $('#privacyModal').modal('show');
+            $(".li").click(function () {
+                $(this).addClass("background-color").siblings().removeClass("background-color");
+            })
+            // $("#contact").click(function () {
+            //     $("#window").fadeTo(200);
+            // })
+
+            // $("#close").click(function () {
+            //     $("#myModal").fadeOut(200);
+            // })
+
+            // var w_width = $(window).width();
+            // if (w_width < 600) {
+            //     $("ul").first().prepend('<img src="image/menu.png" style="width:65%;height:18px;margin-top:20px;margin-bottom:20px;margin-left:10px;">');
+            // } else {
+
+            // }
+        })
+    </script>
+
+    <style>
+        @media  screen and (max-width: 600px) {
+
+            .nav li {
+                font-size: 1.875rem;
+            }
+
+            .nav li:nth-child(1),
+            .nav li:nth-child(2),
+            .nav li:nth-child(3) {
+                display: none;
+            }
+
+            .nav li:nth-child(4) {
+                width: 40%;
+                text-align: left;
+            }
+
+            .target {
+                margin-top: -14px;
+                width: 56px;
+                height: 13px;
+                position: relative;
+                float: left;
+                top: -39px;
+                left: 121px;
+                border-radius: 30px;
+            }
+
+            .line2 {
+                color: white;
+                position: relative;
+                top: 20px;
+                left: -19%;
+            }
+
+            .font2 {
+                font-size: 1.5rem!important;
+                width: 18%;
+
+            }
+            .margin2 {
+                margin-left: 0%;
+            }
+        }
+        .ehome{
+            position: relative;
+            z-index: 10;
+        }
+        .newly-added{
+            font-size: 15px;
+            position: absolute;
+            top: 15px;
+            right: 70px;
+        }
+        .modal-content {
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <!-- <div> -->
+        <img src="/web/20231210131434im_/https://www.cashcepat.id/image/image/快速现金.png" alt="">
+        <!-- </div> -->
+        <ul>
+            <li class="background-color li current">
+                <a href="/web/20231210131434/https://www.cashcepat.id/">
+                    <b>Home</b>
+                </a>
+            </li>
+            <li class="li">
+                <a href="#product">
+                    <b>Product</b>
+                </a>
+            </li>
+            <li class="li">
+                <a href="#howto">
+                    <b>How to</b>
+                </a>
+            </li>
+
+            <li class="li">
+                <a href="/web/20231210131434/https://www.cashcepat.id/PrivacyPolicy">
+                    <b>Privacy policy</b>
+                </a>
+            </li>
+
+            <li id="contact">
+                <a href="#" class="xbig-link" data-reveal-id="myModal" data-animation="fade" style="display:block">
+                    <b>Contact us</b>
+                </a>
+            </li>
+
+            <li class="font font2 margin2">
+                <a href="/web/20231210131434/https://www.cashcepat.id/index">
+                    <b class="language Color">English</b>
+                </a>
+            </li>
+            <li class="font font2">
+                <!-- <span style="color:white;margin-top:20px;">|</span> -->
+                <a href="/web/20231210131434/https://www.cashcepat.id/">
+                    <b class="language">&nbsp;Indonesian</b>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div>
+        <div class="message" style="height:60px;"></div>
+        <!-- home -->
+        <div id="home" class="ehome">
+
+        <a target="blank" href="https://web.archive.org/web/20231210131434/https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&amp;hl=en"><img style="width:100%;" src="/web/20231210131434im_/https://www.cashcepat.id/image/img/E-HOME.png" alt=""></a>
+            <div class="newly-added"><span></span><span>Hari ini <strong>TKB90</strong> = </span><span>93.52 %</span></div>
+            <a target="blank" href="https://web.archive.org/web/20231210131434/https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&amp;hl=en">
+                <div class="target Etarget"></div>
+            </a>
+
+        </div>
+
+        <!-- how to -->
+        <div id="product">
+            <img style="width:100%" src="/web/20231210131434im_/https://www.cashcepat.id/image/image/En-how-1.png" alt="">
+        </div>
+
+        <!-- product -->
+        <div id="howto">
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/image/En-product.png" alt="">
+        </div>
+
+        <div>
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/image/En-to.png" alt="">
+        </div>
+
+        <div>
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-total-4.png" alt="">
+            
+        </div>
+
+        <div>
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/img/E-EVENT-2.png" alt="">
+        </div>
+
+        <div>
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-new-1.png" alt="">
+            
+        </div>
+
+        <div>
+            <img style="width:100%;margin-top:-5px;" src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-new-2.png" alt="">
+            
+        </div>
+
+        <div>
+            <img src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-new-4.png" alt="" style="width:100%;margin-top:-5px;">
+        </div>
+
+        <div>
+            <img src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-new-5.png" alt="" style="width:100%;margin-top:-5px;">
+        </div>
+
+        <div>
+            <img src="/web/20231210131434im_/https://www.cashcepat.id/image/img/e-new-14.jpg" alt="" style="width:100%;margin-top:-5px;">
+        </div>
+        <!-- Contact us -->
+    </div>
+    <footer>
+        <img src="/web/20231210131434im_/https://www.cashcepat.id/image/img/E_foot.jpg" alt="">
+        <div class="footerbar"></div>
+    </footer>
+    <div id="myModal" class="reveal-modal">
+        <h1>
+            <img style="width:100%" src="/web/20231210131434im_/https://www.cashcepat.id/image/image/2020_windo.png" alt="">
+        </h1>
+        <a class="close-reveal-modal"></a>
+        <!-- <div> -->
+        <!-- <div id="close"></div>
+        <img src="image/英语弹窗.png" alt=""> -->
+        <!-- </div> -->
+    </div>
+    <div class="modal fade" tabindex="-1" role="dialog" id="privacyModal">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title">DISCLAIMER RISIKO:</h4>
+                </div>
+                <div class="modal-body">
+                    <html>
+                    <head>
+                        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+                        <meta http-equiv="Content-Style-Type" content="text/css"/>
+                        <meta name="generator" content="Aspose.Words for .NET 17.1.0.0"/>
+                        <title></title>
+                    </head>
+                    <body>
+                    <div>
+                        <ol type="1" style="margin:0pt; padding-left:0pt">
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</span></li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</span></li>
+                            <li style="margin-left:31.76pt; margin-bottom:14pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><span>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 10 /POJK.05/2022 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</span></li>
+                        </ol>
+                        <p style="margin-left:31.76pt; margin-bottom:14pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt"><strong>PT Artha Permata Makmur</strong> merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p>
+                        <p style="margin-left:31.76pt; margin-bottom:14pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">Isi dan materi yang tersedia pada situs <strong>www.cashcepat.id</strong> dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.</p>
+                        <p style="margin-left:31.76pt; margin-bottom:14pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">Pendanaan dan pinjaman yang ditempatkan di rekening <strong>Cashepat</strong> adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+                        <p style="margin-top:0pt; margin-bottom:8pt; line-height:108%; font-size:11pt"><span style="font-family:Calibri">&#xa0;</span></p>
+                    </div>
+                    </body>
+                    </html>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">SETUJU</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    //监听滚动，当滚动到某个锚点，头部颜色也相应改动
+    $(window).scroll(function() {
+        if($(document).scrollTop() <= 20) { 
+            $(".li").eq(0).addClass("background-color").siblings().removeClass("background-color");
+        }
+        if($("#product").offset().top-document.documentElement.scrollTop<=20) {
+            $(".li").eq(1).addClass("background-color").siblings().removeClass("background-color");
+        }
+        if($("#howto").offset().top-document.documentElement.scrollTop<=20) {
+            $(".li").eq(2).addClass("background-color").siblings().removeClass("background-color");
+        }
+    });
+</script>
+</html>
+<!--
+     FILE ARCHIVED ON 13:14:34 Dec 10, 2023 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:17:34 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.565
+  exclusion.robots: 0.045
+  exclusion.robots.policy: 0.03
+  esindex: 0.011
+  cdx.remote: 4.974
+  LoadShardBlock: 329.561 (3)
+  PetaboxLoader3.datanode: 220.921 (4)
+  Locations.resolve: 187.114 (2)
+  load_resource: 127.786
+-->

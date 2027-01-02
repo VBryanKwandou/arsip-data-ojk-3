@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Komunal</title>
+    <meta charset="utf-8" >
+    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="theme-color" content="#2a2b2f">
+    
+    <!-- FAVICONS -->
+    <link rel="shortcut icon" href="http://komunal.co.id/web_assets/images/favicon.png">
+    
+    <link rel="icon" sizes="192x192" href="http://komunal.co.id/web_assets/images/favicon.png">
+    
+    <!-- CSS -->
+    <!--  GOOGLE FONT -->
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:300,400,600,700' rel='stylesheet' type='text/css'>
+    
+    <!-- REVOSLIDER CSS SETTINGS -->
+    
+    <!-- REVOLUTION STYLE SHEETS -->
+    <link href="http://komunal.co.id/web_assets/revo-slider/css/settings.css" rel="stylesheet" type="text/css">
+    
+    <!--  BOOTSTRAP -->
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/bootstrap.min.css">
+    
+    <!-- ICONS ELEGANT FONT & FONT AWESOME & LINEA ICONS  -->
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/icons-fonts.css" >
+    
+    <!--  CSS THEME -->
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/style.css" >
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/custom.css" >
+    
+    
+    <!-- ANIMATE -->
+    <link rel='stylesheet' href="http://komunal.co.id/web_assets/css/animate.min.css">
+
+    <script type="text/javascript" src="http://komunal.co.id/assets/js/core/libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="http://komunal.co.id/assets/js/core/libraries/jquery-ui.min.js"></script>
+
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/jquery-ui.structure.min.css" />
+    <link rel="stylesheet" href="http://komunal.co.id/web_assets/css/jquery-ui.theme.min.css" />
+    
+    <!-- IE Warning CSS -->
+    <!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="css/ie-warning.css" ><![endif]-->
+    <!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="css/ie8-fix.css" ><![endif]-->
+    
+    <!-- Magnific popup, Owl Carousel Assets in style.css -->
+    
+    <!-- CSS end -->
+    <!-- JS begin some js files in bottom of file-->
+    
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    
+  </head>
+  <body class="font-montserrat">
+    
+    <!-- LOADER -->
+    <div id="loader-overflow">
+      <div id="loader3" class="loader-cont">Please enable JS</div>
+    </div>
+    <div id="wrap" class="boxed ">
+      <div class="grey-bg"> <!-- Grey BG  -->
+      
+      <!--[if lte IE 8]>
+      <div id="ie-container">
+          <div id="ie-cont-close">
+              <a href='#' onclick='javascript&#058;this.parentNode.parentNode.style.display="none"; return false;'><img src='images/ie-warn/ie-warning-close.jpg' style='border: none;' alt='Close'></a>
+          </div>
+          <div id="ie-cont-content" >
+              <div id="ie-cont-warning">
+                  <img src='images/ie-warn/ie-warning.jpg' alt='Warning!'>
+              </div>
+              <div id="ie-cont-text" >
+                  <div id="ie-text-bold">
+                      You are using an outdated browser
+                  </div>
+                  <div id="ie-text">
+                      For a better experience using this site, please upgrade to a modern web browser.
+                  </div>
+              </div>
+              <div id="ie-cont-brows" >
+                  <a href='http://www.firefox.com' target='_blank'><img src='images/ie-warn/ie-warning-firefox.jpg' alt='Download Firefox'></a>
+                  <a href='http://www.opera.com/download/' target='_blank'><img src='images/ie-warn/ie-warning-opera.jpg' alt='Download Opera'></a>
+                  <a href='http://www.apple.com/safari/download/' target='_blank'><img src='images/ie-warn/ie-warning-safari.jpg' alt='Download Safari'></a>
+                  <a href='http://www.google.com/chrome' target='_blank'><img src='images/ie-warn/ie-warning-chrome.jpg' alt='Download Google Chrome'></a>
+              </div>
+          </div>
+      </div>
+      <![endif]-->
+      
+      <!-- HEADER 1 FONT MONTSERRAT BLACK TRANSPARENT -->
+      <header id="nav" class="header header-1 header-black affix-on-mobile affix">
+        <div class="header-wrapper">
+          <div class="container-m-30 clearfix">
+            <div class="logo-row">
+              
+              <!-- LOGO -->
+              <div class="logo-container-2">
+                <div class="logo-2">
+                  <a href="http://komunal.co.id" class="clearfix">
+                    <img src="http://komunal.co.id/web_assets/images/logo-komunal.png">
+                  </a>
+                </div>
+                
+              </div>
+              <!-- BUTTON -->
+              <div class="menu-btn-respons-container">
+                <button id="menu-btn" type="button" class="navbar-toggle btn-navbar collapsed" data-toggle="collapse" data-target="#main-menu .navbar-collapse">
+                <span aria-hidden="true" class="icon_menu hamb-mob-icon"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- MAIN MENU CONTAINER -->
+          <div class="main-menu-container">
+            
+            <div class="container-m-30 clearfix">
+              
+              <!-- MAIN MENU -->
+              <div id="main-menu" class="font-montserrat">
+                <div class="navbar navbar-default" role="navigation">
+                  <!-- MAIN MENU LIST -->
+                  <nav class="collapse collapsing navbar-collapse right-1024">
+                    <ul class="nav navbar-nav">
+                      
+                      <!-- MENU ITEM -->
+                      <li class="">
+                        <a href="http://komunal.co.id"><div class="main-menu-title">Beranda</div></a>
+                        
+                      </li>
+                      <!-- MENU ITEM -->
+                      <li class="">
+                        <a href="http://komunal.co.id/pendanaan"><div class="main-menu-title">Pendanaan</div></a>
+                        
+                      </li>
+                      <!-- MEGA MENU ITEM -->
+                      <li class="">
+                        <a href="http://komunal.co.id/pinjaman"><div class="main-menu-title">Pinjaman</div></a>
+                        
+                      </li>
+                      
+                      <!-- MENU ITEM -->
+                      <li class="">
+                        <a href="http://komunal.co.id/informasi"><div class="main-menu-title">FAQ</div></a>
+                        
+                      </li>
+                      
+                      <!-- MENU ITEM -->
+                      <li class="parent current">
+                        <a href="#" class="open-sub"><div class="main-menu-title">Tentang Kami</div></a>
+                        <ul class="sub">
+                          <li><a href="http://komunal.co.id/profil">Profil</a></li>
+                          <li><a href="http://komunal.co.id/blog">Blog</a></li>
+                          <li><a href="http://komunal.co.id/karir">Karir</a></li>
+                          <li><a href="http://komunal.co.id/hubungi-kami">Hubungi Kami</a></li>
+                        </ul>
+                      </li>
+                      
+                    </ul>
+                    
+                  </nav>
+                  
+                </div>
+              </div>
+              <!-- END main-menu -->
+              
+            </div>
+            <!-- END container-m-30 -->
+            
+          </div>
+          <!-- END main-menu-container -->
+          
+          <!-- SEARCH READ DOCUMENTATION -->
+          <ul class="cd-header-buttons">
+            <li><a href="http://komunal.co.id/masuk" class="button-login">MASUK</a></li>
+            </ul> <!-- cd-header-buttons -->
+            <!--<div id="cd-search" class="cd-search">
+                <form class="form-search" id="searchForm" action="page-search-results.html" method="get">
+                    <input type="text" value="" name="q" id="q" placeholder="Search...">
+                </form>
+            </div>-->
+            
+          </div>
+          <!-- END header-wrapper -->
+          
+        </header>
+
+			<!-- PAGE TITLE LARGE 2 GRAY -->
+	<div class="page-title-cont page-title-large2-cont" style="background: url('http://komunal.co.id/uploads/2018/09/19/team-brainstorm-in-modern-office-4460x4460-copy.jpg') no-repeat;">
+		<div class="relative container align-left">
+			<div class="row">
+				
+				<div class="col-md-8">
+					<h1 class="page-title2 text-white font-montserrat">Profil Kami</h1>
+				</div>
+				
+				
+				
+			</div>
+		</div>
+	</div>
+	<div class="page-section">
+		<div class="container-fluid">
+			<div data-equal=".equal-height2" class="row row-sm-fix">
+				
+				
+				
+				<div class="col-md-6 fes12-img equal-height2" style="background-image: url(http://komunal.co.id/uploads/2018/09/19/stocksnap-1vwafo2klq.jpg)">
+					
+				</div>
+				<div class="col-md-6 fes12-img equal-height2" style="">
+					<div class="profil-right">
+						<h2>Bersama Membangun Indonesia </br> Lebih Baik</h2>
+						<span style="color: rgb(107, 109, 111); font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px;">Komunal merupakan perusahaan berbasis teknologi finansial yang memberikan layanan&nbsp;</span><i style="margin: 0px; padding: 0px; border: 0px; outline: 0px; color: rgb(107, 109, 111); font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px;">peer - to - peer</i><span style="color: rgb(107, 109, 111); font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px;">&nbsp;di Indonesia yang membantu menciptakan hubungan antara UMKM berpotensi dan para pemberi dana untuk mendukung pertumbuhan perekonomian di Indonesia.</span>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+	
+	<!-- COTENT CONTAINER -->
+	<div class="container p-100-cont">
+		<div class="row">
+			<div class="square-title">
+				<h1>Tim<br/>Komunal</h1>
+			</div>
+			<div class="team-wrap">
+				
+						            		                							<div class="team-block">
+								<div class="img"><img src="http://komunal.co.id/uploads/2018/08/28/pendiri-5.png"></div>
+								<h3>Hendry Lievant, CFA</h3>
+								<span>Co-founder &amp; CEO</span>
+								<p>Hendry memiliki pengalaman bekerja di bidang perbankan dan manajemen kredit di bank investasi internasional seperti Barclays Investment Bank dan Goldman Sachs di Singapura. Selain itu, Hendry juga dipercaya untuk mengelola manajemen resiko kredit di perusahaan multinasional Swiss Glencore dengan otoritas kredit mencapai 80juta USD. Hendry lulus dengan double degree dalam Manajemen Business Keuangan dan Akuntansi dari Singapore Management University. Pada tahun 2017, Ia juga menyelesaikan program Chartered Financial Analyst (CFA) dari CFA Institute, USA.</p>
+							</div>
+													<div class="team-block">
+								<div class="img"><img src="http://komunal.co.id/uploads/2018/08/28/pendiri-6.png"></div>
+								<h3>Rico Tedyono</h3>
+								<span>Co-founder &amp; COO</span>
+								<p>Rico memiliki pengalaman lebih dari 10tahun di berbagai posisi strategis di bidang operasional dan perencanaan strategis di HSBC Bank, Toppan CFI Japan, Uni President Indonesia, Tetrapack China dan PT Indonesia Multi Colour Printing. Sebelum bergabung dengan Komunal, Rico adalah General Manager Operasional dari PT Indonesia Multi Colour Printing yang membawahi lebih dari 1500 karyawan yang tersebar pada 4 kawasan industri di Jawa Timur dan Jabodetabek. Rico meraih gelar sarjana Teknik dari Universitas Surabaya pada tahun 2007 dan gelar Master di bidang Science dari National Cheng Kung University, Taiwan pada tahun 2009 serta gelar Magister Management dengan konsentrasi Keuangan dan Manajemen Investasi dari Universitas Surabaya pada tahun 2017. Rico juga berpartisipasi dalam berbagai program pelatihan, workshop dan seminar Internasional bertemakan "Inovasi Teknologi Finansial di Era Disrupsi"</p>
+							</div>
+													<div class="team-block">
+								<div class="img"><img src="http://komunal.co.id/uploads/2018/08/28/pendiri-7.png"></div>
+								<h3>Alvin Amadeo Witirto</h3>
+								<span>Founding Advisory Committee</span>
+								<p>Alvin memiliki pengalaman bekerja di bidang perbankan dan kredit dengan Citibank Corporate Banking dan Citibank Cards, di bidang ekuitas dengan Standard Chartered Bank dan di bidang investasi dengan Seatown Holdings. Alvin lulus dengan double degree dalam Ekonomi dan Sosiologi dari Singapore Management University. Saat ini, Alvin bekerja di perusahaan konsultan manajemen multinasional yang berbasis di Singapura.</p>
+							</div>
+													<div class="team-block">
+								<div class="img"><img src="http://komunal.co.id/uploads/2018/08/28/pendiri-8.png"></div>
+								<h3>Kendrick Winoto</h3>
+								<span>Founding Advisory Committee</span>
+								<p>Kendrick memiliki pengalaman bertahun-tahun di industri jasa keuangan. Setelah bekerja di bidang Bank Investasi, Ekuitas Swasta dan Keuangan Perusahaan. Kendrick memulai karinya sebagai Financial Analyst di General Electric Singapore, dilanjutkan bergabung dengan Quvat Management yang merupakan suatu perusahaan ekuitas swasta dengan fokus di Indonesia. Saat ini, Kendrick merupakan Vice-President di Avantgarde Capital yang merupakan perusahaan butik Bank Investasi dengan basis di Jakarta, Indonesia. Kendrick lulus dengan double-major di bidang Finance dan Ekonomi dari Singapore Management University.</p>
+							</div>
+													<div class="team-block">
+								<div class="img"><img src="http://komunal.co.id/uploads/2018/08/28/pendiri-9.png"></div>
+								<h3>Boby Dores</h3>
+								<span>Founding Advisory Committee</span>
+								<p>Boby memiliki pengalaman lebih dari 10tahun sebagai Senior IT Konsultan dan Manager di berbagai perusahaan konsultan dan perbankan seperti Multipolar dan BTPN. Sebelum bergabung di Komunal, Boby bekerja di salah satu perusahaan penyedia layanan jasa konsultasi IT di SIngapura yang menyediakan solusi terhadap masalah data dan performance management untuk berbagai perusahaan dan bank berskala internasional. Boby lulus dari Universitas Lampung dengan gelar Sarjana Teknik Elektro.</p>
+							</div>
+																		</div>
+
+		</div>
+		
+	</div>
+
+		<!-- FOOTER 3 FONT MONTSERRAT -->
+    <footer id="footer7" class="page-section pt-95 pb-50">
+      <div class="container">
+        <div class="row">
+          
+          <div class="col-md-3 col-sm-3 widget">
+            <div class="logo-footer-cont">
+              <a href="http://komunal.co.id">
+                <img src="http://komunal.co.id/web_assets/images/logo-komunal.png" class="logo-footer">
+              </a>
+            </div>
+            <div class="footer2-text-cont">
+              <address>
+                Jln. Greges No. 3A<br>
+                Sawahan<br>
+                Kec. Sawahan, Surabaya<br> 
+                Jawa Timur, 60251
+              </address>
+            </div>
+            <div class="footer2-text-cont">
+              +62 31 123 4567<br>
+              <a class="a-text" href="mailto:contact@komunal.com">contact@komunal.com</a>
+            </div>
+            <div class="footer2-text-cont">
+              <a class="mfp-plugin popup-gmaps font-blue" href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.835078072294!2d112.72358521405505!3d-7.259602773335877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7f950685d333f%3A0x280d3f71af15b012!2sJl.+Greges+No.3A%2C+Sawahan%2C+Kec.+Sawahan%2C+Kota+SBY%2C+Jawa+Timur+60251!5e0!3m2!1sen!2sid!4v1537862957894">Google Map</a>
+            </div>
+          </div>
+          
+          <div class="col-md-3 col-sm-3 widget">
+            <h4 class="font-montserrat font-blue"><strong>Navigasi</strong></h4>
+            <ul class="links-list a-text-cont">
+              <li><a href="http://komunal.co.id">Beranda</a></li>
+              <li><a href="http://komunal.co.id/pendanaan">Pendanaan</a></li>
+              <li><a href="http://komunal.co.id/pinjaman">Pinjaman</a></li>
+              <li><a href="http://komunal.co.id/informasi">Informasi</a></li>
+              <li><a href="http://komunal.co.id/profil">Tentang Kami</a></li>
+              <li><a href="http://komunal.co.id/masuk">Masuk</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="col-md-3 col-sm-3 widget">
+            <h4 class="font-montserrat font-blue"><strong>Legalitas</strong></h4>
+            <ul class="links-list a-text-cont" >
+              <li><a href="http://komunal.co.id/syarat-ketentuan">Syarat & Ketentuan</a></li>
+              <li><a href="http://komunal.co.id/data-pribadi">Data Pribadi</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="col-md-3 col-sm-3 widget">
+            <p>Unduh aplikasi Komunal segera di Google Play Store untuk kemudahan peminjaman dana anda!</p>
+            <p><a href=""><img src="http://komunal.co.id/web_assets/images/apple-store.png"></a></p>
+            <p><a href=""><img src="http://komunal.co.id/web_assets/images/google-play.png"></a></p>
+            <div class="footer2-soc-a">
+            <a href="" title="Facebook" target="_blank"><i class="fa fa-facebook"></i></a>
+            <a href="" title="Twitter" target="_blank"><i class="fa fa-twitter"></i></a>
+           
+            <a href="" title="LinkedIn+" target="_blank"><i class="fa fa-linkedin"></i></a>
+           
+          </div>
+          </div>
+          
+        </div>
+        <div class="attention">
+          <h3>PERHATIAN:</h3>
+          <ol>
+            <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+            <li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+            <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+            <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+            <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+            <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+            <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+            <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian pengguna) terhadap ketentuan peraturan peundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman</li>
+            <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+          </ol>
+        </div>
+        <!-- SUB FOOTER -->
+        <div class="footer2-copy-cont clearfix">
+          <!-- Social Links -->
+          <!--<div class="footer2-soc-a right">
+            <a href="" title="Facebook" target="_blank"><i class="fa fa-facebook"></i></a>
+            <a href="" title="Twitter" target="_blank"><i class="fa fa-twitter"></i></a>
+            <a href="" title="Behance" target="_blank"><i class="fa fa-behance"></i></a>
+            <a href="" title="LinkedIn+" target="_blank"><i class="fa fa-linkedin"></i></a>
+            <a href="" title="Dribbble" target="_blank"><i class="fa fa-dribbble"></i></a>
+          </div>-->
+          
+          <!-- Copyright -->
+          <div class="left">
+            <a class="footer2-copy" href="http://komunal.co.id" target="_blank">&copy; Copyright 2018. Komunal. All Rights Reserved.</a>
+          </div>
+        </div>
+        
+      </div>
+    </footer>
+    
+    <!-- BACK TO TOP -->
+    <p id="back-top">
+      <a href="#top" title="Back to Top"><span class="icon icon-arrows-up"></span></a>
+    </p>
+    
+    </div><!-- End BG -->
+    </div><!-- End wrap -->
+    
+    <!-- JS begin -->
+    <!-- jQuery  -->
+    
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script src="http://komunal.co.id/web_assets/js/bootstrap.min.js"></script>
+    <!-- MAGNIFIC POPUP -->
+    <script src='http://komunal.co.id/web_assets/js/jquery.magnific-popup.min.js'></script>
+    
+    <!-- PORTFOLIO SCRIPTS -->
+    <script  src="http://komunal.co.id/web_assets/js/isotope.pkgd.min.js"></script>
+    <script  src="http://komunal.co.id/web_assets/js/imagesloaded.pkgd.min.js"></script>
+    <script  src="http://komunal.co.id/web_assets/js/masonry.pkgd.min.js"></script>
+    
+    <!-- APPEAR -->
+    <script  src="http://komunal.co.id/web_assets/js/jquery.appear.js"></script>
+    
+    <!-- OWL CAROUSEL -->
+    <script  src="http://komunal.co.id/web_assets/js/owl.carousel.min.js"></script>
+    
+    <!-- PARALLAX -->
+    <script  src="http://komunal.co.id/web_assets/js/jquery.stellar.min.js"></script>
+    
+    <!-- MAIN SCRIPT -->
+    <script src="http://komunal.co.id/web_assets/js/main.js"></script>
+    
+    <!-- REVOSLIDER SCRIPTS  -->
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/jquery.themepunch.tools.min.js" >
+    </script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/jquery.themepunch.revolution.min.js" >
+    </script>
+    
+    <!-- SLIDER REVOLUTION 5.0 EXTENSIONS
+    (Load Extensions only on Local File Systems !
+    The following part can be removed on Server for On Demand Loading) -->
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.actions.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.carousel.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.kenburn.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.layeranimation.min.js" >
+    </script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.migration.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.navigation.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.parallax.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.slideanims.min.js" ></script>
+    <script src="http://komunal.co.id/web_assets/revo-slider/js/extensions/revolution.extension.video.min.js" ></script>
+    
+    <!-- SLIDER REVOLUTION INITIALIZATION  -->
+    <script>
+    jQuery(document).ready(function() {
+    
+    jQuery("#rev_slider_280_1").show().revolution({
+    sliderType: "hero",
+    jsFileLocation: "revo-slider/js/",
+    // sliderLayout: "fullscreen",
+    dottedOverlay: "none",
+    delay: 9000,
+    /*navigation: {},*/
+    responsiveLevels: [1240, 1024, 778, 480],
+    visibilityLevels: [1240, 1024, 778, 480],
+    gridwidth: [1240, 1024, 778, 480],
+    gridheight: [868, 768, 960, 720],
+    lazyType: "none",
+    parallax: {
+    type: "off",
+    origo: "slidercenter",
+    speed: 1000,
+    levels: [0],
+    type: "scroll",
+    disable_onmobile: "on"
+    },
+    shadow: 0,
+    spinner: "spinner2",
+    autoHeight: "off",
+    fullScreenAutoWidth: "off",
+    fullScreenAlignForce: "off",
+    fullScreenOffsetContainer: "",
+    fullScreenOffset: "",
+    disableProgressBar: "on",
+    hideThumbsOnMobile: "off",
+    hideSliderAtLimit: 0,
+    hideCaptionAtLimit: 0,
+    hideAllCaptionAtLilmit: 0,
+    debugMode: false,
+    fallbacks: {
+    simplifyAll: "off",
+    disableFocusListener: false,
+    }
+    });
+    
+    }); /*ready*/
+    </script>
+    <!-- JS end -->
+    
+  </body>
+</html>

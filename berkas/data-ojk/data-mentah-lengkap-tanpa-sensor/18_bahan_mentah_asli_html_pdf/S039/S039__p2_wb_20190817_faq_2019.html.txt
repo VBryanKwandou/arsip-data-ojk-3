@@ -1,0 +1,748 @@
+	<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:url" content="https://avantee.co.id/faq" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Avantee" />
+	<meta property="og:title" content="FAQ & Cara Kerja Peer-to-Peer Lending | Avantee" />
+	<meta property="og:description" content="" />
+	<meta property="og:image" content="https://avantee.co.id/assets/images/logo.png" />
+	<meta name="Description" CONTENT="">
+	<meta name="Keywords " CONTENT="avantee, avantee.co.id, p2p, lending, pinjaman, bunga, menguntungkan, proses, cepat, investasi, peminjam, investor, borrower, jakarta, indonesia, ukm, bisnis, terpercaya, diandalkan, pendanaan">
+	<meta name="google-site-verification" content="m0Cnu3h6cOym-69vHBXYiDgAPM_KZQT-EsZX2trW5a8" />
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#2E9947">
+	<!-- Windows Phone -->
+	<meta name="msapplication-navbutton-color" content="#2E9947">
+	<!-- iOS Safari -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="#2E9947">
+	<link rel='stylesheet' id='avantee-fonts-css'  href='https://fonts.googleapis.com/css?family=Nunito+Sans:400,400i,700' type='text/css' media='all' />
+	<title>FAQ & Cara Kerja Peer-to-Peer Lending | Avantee</title>
+	<link rel="shortcut icon" type="image/x-icon" href="https://avantee.co.id/assets/images/icon.png?v=1" />
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/avantee/css/avantee-icons.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/iconsfont/css/iconsfont.css" rel="stylesheet" />
+	<link href="https://avantee.co.id/assets/plugins/sweetalert2/css/sweetalert2.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/plugins/icheck/css/green.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+	<link href="https://avantee.co.id/assets/style/avtstyle.css?v=201908180435th" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/style/avtavantee.css?v=201908180435th" rel="stylesheet">
+	<script type="text/javascript">var baseurl = 'https://avantee.co.id/';</script>
+	<script type='application/ld+json'>
+	{
+		"@context" : "http://schema.org",
+		"@type" : "Organization",
+		"name" : "Avantee",
+		"url" : "https://avantee.co.id",
+		"logo": "https://avantee.co.id/assets/images/logo.png",
+		"contactPoint": [{
+			"@type": "ContactPoint",
+			"telephone": "+6221 5738288",
+			"contactType": "customer service"
+		}]
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+		"@context": "http://schema.org",
+		"@type": "Person",
+		"name": "Avantee",
+		"url": "https://avantee.co.id/",
+		"sameAs": [
+			"https://www.facebook.com/avantee.id",
+			"https://www.linkedin.com/company/avantee-p2p-indonesia",
+			"https://www.instagram.com/avantee.id"
+		]
+	}
+	</script>
+	<noscript>
+		<style>
+			body * {
+				display: none;
+			}
+			h1 {
+				display: block;
+				text-align: center;
+			}
+			</style>
+			<h1>JavaScript is not enabled, please check your browser settings.</h1>
+	</noscript>
+</head>
+<body class="page-site-index homepage">
+	<div id="preloader">
+		<div class="load-img">
+			<img src="https://avantee.co.id/assets/images/logo-loading.png">
+		</div>
+		<div class="preloader--bounce">
+			<span class="line line-1"></span>
+			<span class="line line-2"></span>
+			<span class="line line-3"></span>
+			<span class="line line-4"></span>
+			<span class="line line-5"></span>
+			<span class="line line-6"></span>
+			<span class="line line-7"></span>
+			<span class="line line-8"></span>
+			<div class="load">Loading</div>
+		</div>
+	</div>
+
+	<div id="page-site-index" class="header-wrapper hfeed site clearfix">
+		<header id="masthead header" role="banner" class="header-section">
+			<a href="#main-menu-slide" class="btn-navbar-wrapper">
+				<div class="btn-navbar">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</div>
+			</a>
+			<div class="container">
+				<div class="row">
+					<section class="logo col-lg-3 col-md-12 col-xs-12">
+						<a href="https://avantee.co.id/" rel="Avantee">
+							<img src="https://avantee.co.id/assets/images/logo.png" title="Avantee"/>
+						</a>
+					</section>
+					<section id="nav-container" class="navbar col-lg-6"><nav id="nav" class="top-menu"><ul class="menu"><li><a href="https://avantee.co.id/investasi">Pendanaan</a></li><li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li><li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li><li><a href="https://avantee.co.id/informasi">Informasi</a></li></ul></nav></section><section class="quick-links col-lg-3 col-md-12 col-xs-12"><a class="btn btn-medium btn-green empty white avt-mr10" href="https://avantee.co.id/login">Masuk</a><a class="btn btn-medium btn-blue empty white" href="https://avantee.co.id/register">Daftar</a></section>				</div>
+			</div>
+		</header>
+	</div>
+	
+	<div class="wrapper avt-mb0">
+<section class="page-content avt-ptb70" ui-jp="dashboard">
+	<div class="container">
+		<div class="row">
+			<article class="col-md-12 col-xs-12">
+				<section class="heading-centered triggerAnimation animated" data-animate="fadeInLeft" style="">
+					<h3>Daftar Pertanyaan yang paling sering diajukan</h3>
+				</section>
+			</article>
+		</div>
+		<div class="row">
+			<div class="col-md-6 col-xs-12">
+				<div class="triggerAnimation animated" data-animate="fadeInUp" style="">
+					<section class="accordion">
+						<div class="title">
+							<a href="#">Pengenalan <i>Fintech</i>/Tekfin</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apa itu <i>Fintech</i>/Tekfin?
+							</p>
+							<p><i>Fintech</i>/Tekfin adalah inovasi bisnis di bidang jasa keuangan dengan memanfaatkan kemajuan di bidang teknologi modern.</p>
+							<p><i>Fintech</i>/Tekfin hadir sebagai alternatif industri perbankan tradisional yang sering kali terbentur warisan sistem operasional, kapasitas untuk berinovasi, kelincahan, serta keahlian teknologi.</p>
+							<p><i>Fintech</i>/Tekfin menyediakan layanan jasa keuangan berbasis internet.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Peluang Industri
+							</p>
+							<p>Laporan We Are Social (perusahaan Inggris yang bekerjasama dengan Hootsuite dalam laporannya yang berjudul Essential Insight Into Internet, Social Media, Mobile, and E-Commerce Use Around the World) mengungkapkan bahwa dari total populasi Indonesia yang mencapai 265,4 juta jiwa, sekitar setengah dari populasi, yakni 132,7 juta (143,26 juta menurut Asosiasi Penyelenggara Jasa Internet Indonesia/APJII) adalah pengguna internet. Dari 132,7 juta pengguna internet, sekitar 130 juta adalah pengguna aktif di medsos dengan penetrasi 49% (54,68% menurut APJII).</p>
+							<p>Orang Indonesia rata-rata menghabiskan waktu untuk berselancar di internet hingga 9 jam, dan untuk medsos sendiri sekitar hampir 3,5 jam, sehingga Indonesia berada di urutan teratas.</p>
+							<p>Keadaan ini diharapkan akan membuka peluang bagi industri pelayanan jasa keuangan, dimana diharapkan <i>Fintech</i>/Tekfin dapat memainkan peran sebagai salah satu katalis dalam meningkatkan inklusi finansial. Kedepannya, <i>Fintech</i>/Tekfin akan menjadi salah satu tulang punggung utama dalam mendorong pertumbuhan ekonomi di Indonesia.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Jenis Layanan <i>Fintech</i>/Tekfin
+							</p>
+							<p>Ada beberapa Jenis <i>Fintech</i>/Tekfin yang kita umumnya kenal, mulai dari Manajemen Investasi, Penggalangan Dana, <i>e-money</i>, <b><i>P2P Lending</i></b>, <i>Payment Gateway</i>, <i>Remittance</i>, dll.</p>
+						</div>
+
+						<div class="title">
+							<a href="#"><i>P2P Lending</i></a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apa itu <i>Peer-to-Peer Lending</i> (<i>P2P Lending</i>)?
+							</p>
+							<p>Salah satu layanan <i>Fintech</i>/Tekfin yang menyediakan platform pinjaman secara daring/online, yang umumnya mekanisme pembiayaannya melalui Penggalangan Dana atau <b><i>Crowdfunding</i></b>.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Mengapa Mekanisme <i>Peer-to-Peer Lending</i> Dibutuhkan?
+							</p>
+							<p>Sering kali kita menemui keadaan dimana seseorang ingin meminjam untuk keperluan modal usaha. Mengharap bantuan dari lembaga keuangan konvensional seperti bank, leasing atau sejenisnya, sangat sulit karena terbentur masalah klasik seperti ketiadaan jaminan atau jaminan tidak cukup. Faktor-faktor seperti rekam jejak usaha/pemilik usaha yang bersih, prospek usaha yang bagus, dan dasar peminjaman (<i>underlying transaction</i>) yang jelas ternyata tidak cukup untuk menggerakan lembaga keuangan konvensional tersebut untuk mengucurkan pinjaman.</p>
+							<p>Di lain pihak, kita juga sering mendengar ada orang-orang yang memiliki dana berlebih dan ingin mendapatkan imbal hasil lebih tinggi daripada produk-produk keuangan konvensional seperti tabungan, deposito, atau sejenisnya. Untuk meminjamkan uang kepada pihak-pihak yang memerlukan seperti contoh di atas juga ragu-ragu karena tidak kenal dan tidak memiliki kompetensi untuk menganalisa risiko-risiko yang ada. Kalau salah pinjam, bisa-bisa uang yang telah ditanamkan itu ludes tidak dibayar. Bukannya untung malah buntung.</p>
+							<p>Untuk itulah <i>Peer-to-Peer Lending</i> berbasis teknologi informasi hadir menjembatani kebutuhan peminjam dan pemberi pinjaman, yang diakomodir dalam suatu media atau wadah yang disebut <i>Marketplace</i>.</p>
+							<p>Avantee bertindak sebagai pengelola <i>Marketplace</i> ini. Adalah tugas Avantee untuk menganalisa semua risiko-risiko yang ada, sebelum memutuskan apakah seorang peminjam layak untuk mendapat tempat di <i>Marketplace</i>. Proses ini kami lakukan secara hati-hati/<i>prudent</i> guna melindungi kepentingan pemberi pinjaman.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa itu <i>Crowdfunding</i>?
+							</p>
+							<p><i>Crowdfunding</i> adalah <i>Fintech</i>/Tekfin yang menyediakan platform penggalangan/pengumpulan dana dari para pemberi pinjaman untuk kemudian disalurkan kembali kepada pihak-pihak yang membutuhkan.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Karakteristik <i>P2P Lending</i>
+							</p>
+							<p>Pertama kali diperkenalkan di tahun 2005. Secara umum, <i>P2P Lending</i> mengacu kepada praktek pemberian pinjaman kepada pihak peminjam tanpa melalui perantara keuangan tradisional, seperti bank.</p>
+							<p>Ada beberapa karakteristik unik atau khusus yang melekat dalam model pengoperasiannya:</p>
+							<ol>
+								<li>Umumnya tanpa agunan/jaminan.</li>
+								<li>Sumber pendanaan yang luas (tapi tidak diperkenankan menerima deposit).</li>
+								<li>Model penilaian kredit yang inovatif.</li>
+								<li>Susunan operasional yang sangat ramping.</li>
+								<li>Regulasi yang lebih ringan, dan</li>
+								<li>Pengarahan modal untuk penggunaan produktif.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah <i>P2P Lending</i> Diatur Oleh OJK?
+							</p>
+							<p><i>P2P Lending</i> termasuk dalam Industri Keuangan Non-Bank (IKNB) yang terintegrasi terhadap keseluruhan  kegiatan di sektor jasa keuangan di OJK.</p>
+							<p>Peraturan Otoritas Jasa Keuangan (OJK) Nomor 77/POJK.01/2016 tertanggal 29 Desember 2016. OJK mengatur perizinan dan pemantauan perusahaan <i>Fintech</i>/Tekfin dalam menyediakan, mengelola, dan mengoperasikan layanan pinjam meminjam dengan mekanisme <i>P2P Lending</i>. Penerimaan dana nasabah dalam bentuk simpanan sebagai sumber dana bisnis penyaluran pinjaman, resmi dilarang.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Target <i>P2P Lending</i></a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Target <i>P2P Lending</i>?
+							</p>
+							<p>Para pelaku Usaha Kecil dan Menengah (UKM) dengan kebutuhan modal kerja jangka pendek.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Mengapa Pelaku UKM Mencari Pendanaan Dari <i>P2P Lending</i>?
+							</p>
+							<ol>
+								<li>Belum <i>bankable</i>.</li>
+								<li>Kekurangan jaminan <i>fixed asset</i>.</li>
+								<li>Alternatif pinjaman dari tengkulak.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Pelaku UKM Mendapat Pinjaman?
+							</p>
+							<p>Para pelaku UKM yang membutuhkan dana dapat mengakses aplikasi penyelenggara <i>P2P Lending</i> untuk mengunggah informasi terkait jumlah dana yang dibutuhkan, tujuan penggunaan dana, serta informasi-informasi lainnya. Bagi mereka yang memenuhi persyaratan akan ditampilkan dalam wadah yang popular disebut sebagai <b><i>Marketplace</i></b>.</p>
+							<p>Melalui mekanisme aplikasi yang sama, pihak pemberi pinjaman potensial dapat melihat daftar pemohon dana dan memilih salah satu atau beberapa debitur potensial.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa itu <i>Marketplace</i>?
+							</p>
+							<p>Definisi <i>Marketplace</i> dalam Bahasa sederhananya adalah “Pasar Online”. Dalam kasus <i>P2P Lending</i>, pasar ini akan mempertemukan peminjam dan pemberi pinjaman. Tujuan utama <i>Marketplace</i> adalah terpenuhinya suatu pendanaan dengan bunga pinjaman yang kompetitif untuk pihak peminjam, dan imbal hasil yang menguntungkan untuk pihak pemberi pinjaman.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Target Pemberi Pinjaman</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Siapa Saja Yang Bisa Mendanai di <i>P2P Lending</i>?
+							</p>
+							<p>Perorangan maupun institusi yang bisa menerima tingkat risiko yang lebih tinggi.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Pelaku UKM Mendapat Pinjaman?
+							</p>
+							<p>Karena setiap pinjaman yang dipilih merupakan risiko dari masing-masing pemberi pinjaman, dalam arti tidak ada jaminan pengembalian dana yang telah dipinjamkan.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Memitigasi Risiko Gagal Pembayaran Pinjaman?
+							</p>
+							<p>Salah satunya adalah dengan mengacu pada skor kredit yang diberikan oleh penyelenggara <i>P2P Lending</i>. Semakin tinggi skor kreditnya, kemungkinan gagal bayar semakin kecil (<i>disclaimer on</i>).</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Mengapa Pendanaan di <i>P2P Lending</i> Relatif Lebih Aman?
+							</p>
+							<p>Karena industri <i>Fintech</i>/tekfin diawasi oleh OJK. Mekanisme penyelenggaraan terus dipantau oleh OJK, termasuk pengkinian mekanisme skor kredit yang harus secara periodik dilakukan agar sesuai dengan kebutuhan pasar dan risiko kredit yang ada.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">GDB – Avantee</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Penyelenggara <i>Fintech</i>/Tekfin <i>P2P Lending</i>
+							</p>
+							<p>PT Grha Dana Bersama (“GDB”) adalah perusahaan <i>Fintech</i>/Tekfin yang berkedudukan di Jakarta dan didirikan pada tahun 2017 oleh 7 orang profesional yang berpengalaman dan memiliki rekam jejak yang panjang di bidang perbankan komersial, perbankan investasi, dan teknologi informasi.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa itu Avantee?
+							</p>
+								<p>Nama platform <i>Fintech</i>/Tekfin <i>P2P Lending</i> yang dibangun dan dikembangkan oleh GDB.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah GDB – Avantee Dalam Pengawasan OJK?
+							</p>
+ 							<p>Sejak terdaftar pada tanggal 23 Mei 2018 dengan nomor surat S-320/NB.213/2018, Avantee berada dalam pengawasan OJK.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Cara Kerja Avantee?
+							</p>
+							<p>Seluruh proses pengajuan pinjaman dan penempatan dana pinjaman dilakukan secara daring/<i>online</i> dengan mengakses situs www.avantee.co.id melalui computer, tablet, atau HP.</p>
+							<p>Adapun kepatutan suatu pengajuan pinjaman dilakukan melalui Model Penilaian Risiko Kredit yang di dalamnya terdapat aspek acuan Kriteria Penerimaan Risiko (<i>Risk Acceptance Criteria</i>) dan bobot risiko tertimbang, Proses melalui model ini akan menghasilkan kategori risiko kredit (<i>Credit Grading</i>) untuk dinilai apakah pengajuan pinjaman ini layak untuk ditempatkan di <i>Marketplace</i> guna mendapatkan pendanaan, dan pada tingkat suku bunga berapa.</p>
+							<p>Persetujuan listing pinjaman untuk ditampilkan dalam <i>Marketplace</i> harus terlebih dahulu mendapat persetujuan dari anggota Komite Kredit Avantee sesuai dengan kewenangan masing-masing anggota.</p>
+							<p>Avantee pada dasarnya hanya mengambil Komisi (<i>Market Placement Fee</i>) dari nasabah peminjam. Sedangkan bunga pinjaman hampir seluruhnya diserahkan kepada pihak pemberi pinjaman.</p>
+							<p>Sebagai perusahaan tekfin <i>Peer-to-Peer Lending</i>, Avantee tidak diperbolehkan untuk menerima simpanan dari pihak pemberi pinjaman. Semua dana tetap atas nama pemberi pinjaman di rekening Virtual Account. Pada saat pendanaan <i>crowdfunding</i> telah selesai, barulah dana tersebut dipindahkan ke rekening Virtual Account peminjam.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Produk dan Nasabah Pinjam Avantee</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Produk-Produk Yang Ditawarkan Oleh Avantee
+							</p>
+							<ol>
+								<li>Pembiayaan Proyek/Kontrak.</li>
+								<li>Tagihan Piutang/Receivables, dan</li>
+								<li>Pembiayaan Purchase Order.</li>
+								<li>Pembiayaan Multiguna.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Siapa Yang Boleh Meminjam Di Avantee?
+							</p>
+							<p>Badan usaha berbentuk PT, CV, UD/PD.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Persyaratan Umum Untuk Meminjam?
+							</p>
+							<ol>
+								<li>Minimum 2 tahun beroperasi.</li>
+								<li>Omset tahunan Rp 5 milyar – Rp 50 milyar.</li>
+								<li>Memiliki kelengkapan dokumen hukum (Akta Pendirian, NPWP, SIUP, TDP) yang masih berlaku.</li>
+								<li>Pemilik/Pengurus memiliki KTP dan NPWP yang masih berlaku.</li>
+								<li>Perusahaan/Pemilik/Pengurus tidak pernah tercatat dalam Daftar Hitam Nasional.</li>
+								<li>Kolektibilitas Pinjaman Bank Indonesia dengan status 1 (Lancar).</li>
+								<li>Memiliki laporan keuangan 2 tahun terakhir.</li>
+								<li>Memiliki rekening koran/tabungan operasional 3 bulan terakhir.</li>
+								<li>Pemilik perusahaan dapat membuka cek pribadi sebagai alternatif pembayaran jika terjadi gagal bayar oleh perusahaan peminjam.</li>
+								<li>Pemilik/Pengurus memiliki email pribadi dan no HP yang bisa dihubungi, dan</li>
+								<li>Memiliki dokumen asli dasar peminjaman (<i>underlying transaction document</i>) yang masih berlaku dan belum dipakai untuk meminjam dari tempat lain.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Cara Mengajukan Pinjaman Di Avantee?
+							</p>
+							<p>Ikuti langkah-langkah berikut ini:</p>
+							<ol>
+								<li>Akses ke situs https://avantee.co.id.</li>
+								<li>Masuk ke sistem dengan menggunakan alamat email dan kata sandi.</li>
+								<li>Ajukan pinjaman dengan memilih produk pinjaman yang sesuai dengan kebutuhan perusahaan Anda.</li>
+								<li>Isi aplikasi pinjaman dan melengkapi semua informasi yang dibutuhkan.</li>
+								<li>Unggah semua dokumen yang diminta.</li>
+								<li>Periksa kembali kebenaran dan kelengkapan semua informasi/data yang telah Anda masukkan sebelum dikirim kepada Avantee.</li>
+								<li>Dalam waktu yang relatif singkat, tunggu jawaban dari Avantee mengenai status proposal pinjaman perusahaan Anda.</li>
+								<li>Apabila memenuhi kriteria Avantee, kami akan melakukan survei ke tempat usaha Anda untuk mendapatkan informasi dan dokumen lanjutan, dan</li>
+								<li>Perusahaan Anda akan dimasukkan ke Marketplace Avantee jika memenuhi kriteria penilaian risiko kredit.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Nominal Pinjaman Yang Bisa Diajukan?
+							</p>
+							<p>Berkisar antara Rp 100 juta – Rp 2 milyar.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Suku Bunga Pinjaman?
+							</p>
+							<p>Tergantung hasil Model Penilaian Risiko Kredit Institusi Avantee dan jangka waktu pinjaman. Saat ini berkisar antara 14%-25% per tahun.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Komisi Marketplace Avantee?
+							</p>
+							<p>Tergantung jangka waktu pinjaman. Saat ini berkisar antara 1%-7%.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Lama Jangka Waktu Pinjaman?
+							</p>
+							<p>Antara 2 minggu - 12 bulan.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Hal-Hal Tentang Pinjaman</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apakah Saya Bertanggung Jawab Penuh Atas Semua Informasi Dan Dokumen Yang Saya Berikan?
+							</p>
+							<p>Benar. Dan tidak tertutup kemungkinan terjadinya indikasi tindakan pidana apabila informasi dan dokumen yang diberikan itu ternyata palsu dan menimbulkan kerugian terhadap pihak pemberi pinjaman.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Saya Perlu Menghubungi Avantee Untuk Menanyakan Status Proposal Pinjaman?
+							</p>
+							<p>Tidak perlu. Kami akan menghubungi Anda lewat email apabila sudah ada keputusan kredit.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Selama Proses Penggalangan Dana Di <i>Marketplace</i>, Apakah Saya Bisa Membatalkan Proposal Pinjaman?
+							</p>
+							<p>Bisa, tapi Anda akan dikenakan biaya pembatalan sebesar Rp 2.000.000 (Dua Juta Rupiah).</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Saya Bisa Mengajukan Keberatan Atau Menanyakan Alasan Ditolaknya Proposal Pinjaman?
+							</p>
+							<p>Tidak bisa. Kewenangan dan hak keputusan kredit sepenuhnya ada di pihak Avantee. Dan kami berhak untuk tidak memberikan alasan dibalik penolakan.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Virtual Account?
+							</p>
+							<p>Virtual Account adalah rekening tidak nyata (<i>virtual</i>) yang berisikan ID customer, yang dibuat oleh bank penyelenggara Virtual Account atas permintaan perusahaan, untuk melakukan transaksi keuangan. Saldo minimum untuk Virtual Account Peminjam adalah Rp 3 (tiga) juta.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Kapan Saya Menyerahkan Cek Pribadi Saya?
+							</p>
+							<p>Cek pribadi diserahkan pada saat survei dengan tanda terima resmi dari Avantee. Cek-cek yang dikeluarkan mencakup masing-masing untuk pembayaran bunga dan untuk pembayaran hutang pokok</p>
+							<p>Mohon cantumkan di atas cek pribadi sebagai berikut:</p>
+							<ol>
+								<li>Nilai Pinjaman Yang Diajukan dan nilai kewajiban pembayaran bunga bulanan (dengan asumsi bunga 20% per tahun),</li>
+								<li>PT Grha Dana Bersama sebagai pihak yang diuntungkan (<i>beneficiary</i>),</li>
+							</ol>
+							<p>Tanda tangan sepatutnya (<i>duly signed</i>) oleh pihak (pihak-pihak) yang berwenang</p>
+							<p>Catatan: Tanggal di atas cek pribadi tersebut dikosongkan/jangan diisi</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Cek Pribadi Yang Saya Serahkan Ke Avantee Aman Dan Tidak Disalahgunakan?
+							</p>
+							<p>Sepenuhnya aman karena cek pribadi dibuka atas nama PT Grha Dana Bersama sebagai pihak yang diuntungkan (<i>beneficiary</i>) sehingga risiko disalahgunakan oleh pihak lain yang tidak berhak sangat kecil. Selama dalam penguasaan kami, cek pribadi Anda akan kami simpan di kotak simpan (<i>safe deposit</i>).</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bila Proposal Pinjaman Saya Ditolak, Apakah Cek Pribadi Saya Akan Dikembalikan?
+							</p>
+							<p>Kami memberikan 2 alternatif:</p>
+							<ol>
+								<li>Kami akan coret silang dan menuliskan/stempel GAGAL PENDANAAN. Lalu kami akan foto dan kirim ke email Anda, atau</li>
+								<li>Kami akan coret silang dan menuliskan/stempel GAGAL PENDANAAN. Kemudian Anda mengirimkan kurir Anda untuk mengambil cek yang bersangkutan.</li>
+							</ol>
+							<p>Apabila cek tidak diambil dalam waktu 7 (tujuh) hari kerja, maka kami akan memusnahkannya.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Jika Pinjaman Sudah Saya Lunasi, Apakah Cek Pribadi Saya Akan Dikembalikan?
+							</p>
+							<p>Kami memberikan 2 alternatif:</p>
+							<ol>
+								<li>Kami akan coret silang dan menuliskan/stempel TELAH LUNAS. Lalu kami akan foto dan kirim ke email Anda, atau</li>
+								<li>Kami akan coret silang dan menuliskan/stempel TELAH LUNAS. Kemudian Anda mengirimkan kurir Anda untuk mengambil cek yang bersangkutan.</li>
+							</ol>
+							<p>Apabila cek tidak diambil dalam waktu 7 (tujuh) hari kerja, maka kami akan memusnahkannya.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apabila Perusahaan Saya Gagal Bayar, Bagaimana Perlakuan Terhadap Cek Pribadi Saya?
+							</p>
+							<p>Sesuai dengan perjanjian yang telah disetujui, maka cek pribadi Anda akan dikliringkan sebagai alternatif pelunasan kewajiban pembayaran bunga/hutang pokok.</p>
+						</div>
+					</section>
+				</div>
+			</div>
+
+			<div class="col-md-6 col-xs-12">
+				<div class="triggerAnimation animated" data-animate="fadeInDown" style="">
+					<section class="accordion">
+						<div class="title">
+							<a href="#">Produk-Produk Avantee</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Pembiayaan Proyek/Kontrak?
+							</p>
+							<p>Sudah umum rasanya kita dengar bahwa suatu perusahaan sering kali harus melalui suatu prosedur yang memakan banyak waktu, tenaga dan pikiran untuk mendapatkan tender suatu proyek/kontrak. Belum lagi persaingan ketat dengan perusahaan-perusahaan lain yang tentunya ingin mendapatkan proyek/kontrak tersebut.</p>
+							<p>Beberapa contoh apa itu Proyek, bisa berupa proyek pengaspalan jalan, proyek pembangunan rumah, proyek pembuatan sistem komputerisasi, dll. Sedangkan contoh apa itu Kontrak, bisa berupa kontrak penyediaan bahan makanan ke hotel, kontrak pembuatan stan pameran, kontrak pengadaan kendaraan sewa, dsb.</p>
+							<p>Setelah berhasil mendapatkan proyek/kontrak yang diimpikan, timbul masalah selanjutnya yang kerap kali muncul yaitu kekurangan modal usaha untuk menjalankan proyek/kontrak yang telah dimenangkan.</p>
+							<p>Pembiayaan melalui institusi keuangan konvensional seperti Bank atau BPR sering kali terbentur masalah jaminan kredit. Meskipun memiliki pengalaman yang mumpuni, agak sulit rasanya bagi pelaku usaha UKM untuk mendapatkan pendanaan hanya dengan bermodalkan Surat Perintah Kerja (SPK) Proyek atau Kontrak tersebut.</p>
+							<p>Kekurangan modal usaha bisa berisiko kegagalan dalam memenuhi tugas dan kewajiban sebagaimana yang telah disyaratkan oleh pemberi proyek/kontrak. Bukannya tidak mampu, tapi bagaimana mau kerja kalau modalnya kurang.</p>
+							<p>Imbas dari kegagalan ini tentunya <i>image</i> perusahaan akan menjadi rusak, dan selanjutnya perusahaan yang bersangkutan tidak akan dipercaya lagi untuk mengikuti tender proyek-proyek/kontrak-kontrak lainnya.</p>
+							<p>Bagaimana Avantee dapat membantu Anda mengatasi masalah di atas?</p>
+							<p>Kami hadir dengan produk inovatif yaitu Pembiayaan Proyek/Kontrak. Alternatif pembiayaan ini memungkinkan SPK Proyek/Kontrak Anda dijadikan sebagai dasar untuk mendapatkan pembiayaan. Dana yang diperoleh tentu akan sangat membantu Anda dalam menyelesaikan proyek/kontrak dengan baik dan tepat waktu.</p>
+							<p>Mari kita lihat bagaimana garis besar alur kerja untuk mendapatkan Pembiayaan Proyek/Kontrak:</p>
+							<ol>
+								<li>Akses ke platform Pinjaman Avantee.</li>
+								<li>Pengajuan pembiayaan dengan mengisi sejumlah informasi yang diminta, dan mengunggah beberapa dokumen terkait, termasuk SPK Proyek/Kontrak.</li>
+								<li>Selanjutnya tim analis kami akan melakukan analisa atas semua informasi dan dokumen yang telah diberikan.</li>
+								<li>Apabila dinilai layak, maka perusahaan Anda akan mendapatkan akses pendanaan melalui Marketplace Avantee.</li>
+								<li>
+									Pembiayaan untuk produk ini maksimum 80% dari nilai proyek/kontrak, tergantung jenis pekerjaan, dan cara pembayaran, seperti apakah ada DP atau termin.
+									<p>Contoh:</p>
+									<p>PT ABC menerima proyek pengaspalan jalan dengan nilai proyek sebesar Rp 1 milyar dengan uang muka sebesar Rp 100 juta. Dengan asumsi PT ABC memperoleh maksimum pembiayaan sebesar 80%, maka jumlah pembiayaan yang diperoleh adalah 80% x (Rp 1 milyar - Rp 100 juta = Rp 900 juta) = Rp 720 juta.</p>
+									<p>PT XYZ mendapat kontrak supply daging kepada sebuah hotel berbintang dengan nilai kontrak sebesar Rp 200 juta. Dengan asumsi PT XYZ memperoleh maksimum pembiayaan sebesar 70%, maka jumlah pembiayaan yang diperoleh adalah 70% x Rp 200 juta = Rp 140 juta.</p>
+								</li>
+								<li>Jika berhasil didanai pemberi pinjaman, setelah dipotong komisi <i>Marketplace</i> (berkisar antara 1%-7.0% flat, tergantung jangka waktu pinjaman), Avantee akan mencairkan dana yang terkumpul tersebut ke Virtual Account perusahaan Anda untuk selanjutnya dilakukan penarikan ke rekening perusahaan Anda.</li>
+								<li>
+									Selama jangka waktu pinjaman, perusahaan Anda harus membayar bunga bulanan sebagaimana yang telah ditentukan sebelumnya (berkisar antara 14% per tahun - 25% per tahun, tergantung penilaian risiko kredit perusahaan dan proyek/kontrak yang bersangkutan).
+									<p>Contoh:</p>
+									<p>PT ABC di atas yang menerima pinjaman sebesar Rp 720 juta (sebelum dipotong komisi administrasi) dengan jangka waktu 3 bulan dan bunga pinjaman sebesar 15% per tahun. Maka bunga yang harus dibayarkan oleh PT ABC setiap bulan adalah Rp 720 juta x 15% x 30/360 = Rp 9 juta.</p>
+								</li>
+								<li>Pada saat tanggal jatuh tempo pinjaman, yang mana telah disesuaikan dengan prakiraan tanggal pembayaran oleh pemberi proyek/kontrak, hutang pokok dan bunga harus dilunasi, dan dana nya dikembalikan kepada para pemberi pinjaman.</li>
+							</ol>
+							<p>Yang menarik dalam Pembiayaan Proyek/Kontrak ini adalah apabila perusahaan Anda mendapat proyek/kontrak dari perusahaan-perusahaan ternama, baik itu perusahaan pemerintah atau swasta, dan perusahaan Anda memiliki rekam jejak yang baik dengan perusahaan-perusahaan tersebut, maka kemungkinan perusahaan Anda mendapatkan pinjaman akan jauh lebih besar.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Pembiayaan Tagihan Piutang/Invoice?
+							</p>
+							<p>Salah satu persoalan klasik yang kerap kali menjadi momok para pelaku usaha adalah tagihan piutang/<i>invoice</i> yang sering tertunda pembayarannya dengan beribu macam alasan. Apalagi dalam kondisi perekonomian sekarang ini yang cenderung agak kurang kondusif, persoalan keterlambatan pembayaran ini makin sering terjadi.</p>
+							<p>Ini tentu berarti diperlukannya modal kerja tambahan untuk menambal arus kas/<i>cash flow</i> akibat belum tertagihnya piutang/<i>invoice</i>. Bagi para pelaku usaha yang relatif besar dan memiliki fasilitas kredit perbankan yang cukup, tentu saja hal ini bukan menjadi masalah besar. Bahkan masalah ini bisa diputarbalikan menjadi suatu peluang untuk memperbesar pangsa pasar.</p>
+							<p>Namun bagaimana dengan UKM yang pada umumnya hanya memiliki modal kerja pas-pasan dihadapkan pada masalah keterlambatan pembayaran tagihan piutang/<i>invoice</i>? Tentu saja bisnis akan sangat terganggu karena modal tidak lagi mencukupi untuk menutupi biaya-biaya operasional. Pencairan tagihan piutang yang tadinya diharapkan untuk memperpanjang nafas tidak kunjung datang. Akibat terjelek dari kejadian ini bisa mengakibatkan pelaku usaha UKM gulung tikar dan pasrah melihat usaha mereka diambil oleh pelaku-pelaku usaha yang lebih besar dan kuat.</p>
+							<p>Apakah Avantee dapat memberikan jalan keluar bagi para pelaku bisnis UKM dalam menghadapi masalah ini? Tentu saja bisa... Pembiayaan Tagihan Piutang/Invoice solusinya... Sebagai alternatif pembiayaan, Pembiayaan Tagihan Piutang/Invoice memungkinkan tagihan piutang/<i>invoice</i> Anda dijadikan dasar transaksi (<i>underlying transaction</i>) untuk mendapatkan modal kerja tambahan untuk menggerakan roda bisnis, mampu mengambil peluang bisnis yang sebelumnya tidak memungkinkan karena kekurangan modal, dan pada akhirnya bisnis Anda semakin maju karena mampu bersaing dengan perusahaan-perusahaan lainnya.</p>
+							<p>Bagaimana cara mendapatkan Pembiayaan Tagihan Piutang/Invoice? Mari kita lihat bagaimana garis besar alur kerja:</p>
+							<oL>
+								<li>Akses ke platform Pinjaman Avantee.</li>
+								<li>Pengajuan pembiayaan dengan mengisi sejumlah informasi yang diminta, dan mengunggah beberapa dokumen terkait, termasuk PO/SPK dan Tagihan/<i>Invoice</i>.</li>
+								<li>Selanjutnya tim analis kami akan melakukan analisa atas semua informasi dan dokumen yang telah diberikan.</li>
+								<li>Apabila dinilai layak, maka perusahaan Anda akan mendapatkan akses pendanaan melalui Marketplace Avantee.</li>
+								<li>
+									Pembiayaan untuk produk ini maksimum 90% dari nilai tagihan, tergantung jenis pekerjaan.
+									<p>Contoh:</p>
+									<p>PT ABC memasok perangkat komputer kepada sebuah bank senilai Rp 500 juta. Setelah perangkat diterima dan dites dengan baik, pihak bank memberikan persetujuan tertulis untuk membayar tagihan/<i>invoice</i> yang diajukan dengan tenggang waktu pembayaran 3 bulan. Dengan asumsi PT ABC memerlukan modal kerja untuk proyek-proyek lainnya, PT ABC menggunakan platform Avantee untuk Pembiayaan Tagihan Piutang/Invoice dari bank tersebut diatas, dan memperoleh maksimum pembiayaan sebesar 90% yang berarti 90% x Rp 500 juta = Rp 450 juta.</p>
+								</li>
+								<li>Jika berhasil didanai pemberi pinjaman, setelah dipotong komisi <i>Marketplace</i> (berkisar antara 1%-7% flat, tergantung jangka waktu pinjaman), Avantee akan mencairkan dana yang terkumpul tersebut ke Virtual Account perusahaan Anda untuk selanjutnya dilakukan penarikan ke rekening perusahaan Anda.</li>
+								<li>Selama jangka waktu pinjaman, perusahaan Anda harus membayar bunga bulanan sebagaimana yang telah ditentukan sebelumnya (berkisar antara 14% per tahun - 25% per tahun, tergantung penilaian risiko kredit perusahaan Anda dan perusahaan klien Anda yang bersangkutan).</li>
+								<li>Pada saat tanggal jatuh tempo pinjaman, yang mana telah disesuaikan dengan prakiraan tanggal pembayaran tagihan piutang/<i>invoice</i>, hutang pokok dan bunga harus dilunasi, dan dana nya dikembalikan kepada para pemberi pinjaman.</li>
+							</oL>
+							<p>Yang menarik dalam Pembiayaan Tagihan Piutang/Invoice ini adalah apabila perusahaan Anda mendapat tagihan piutang/<i>invoice</i> yang berasal dari perusahaan-perusahaan ternama, baik itu perusahaan pemerintah atau swasta, dan perusahaan Anda memiliki rekam jejak yang baik dengan perusahaan-perusahaan tersebut, maka kemungkinan perusahaan Anda mendapatkan pinjaman akan jauh lebih besar.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Pembiayaan Purchase Order?
+							</p>
+							<p>Pengelolaan arus kas suatu perusahaan tidaklah semudah yang dibayangkan orang. Ada hal-hal di luar prakiraan yang menggangu pemasukan kas, seperti penjualan di luar target, terlambatnya pembayaran tagihan piutang, biaya operasional yang membengkak, dan sebagainya.</p>
+							<p>Sedangkan kewajiban pembayaran kepada pihak ketiga, seperti pelunasan pembelian barang dagangan, pembelian bahan baku/bahan penunjang, pembelian mesin/suku cadang, dan sebagainya, tidak dapat ditunda lagi karena sudah jatuh tempo. Penundaan pembayaran dapat mengakibatkan berkurangnya atau hilangnya kepercayaan dari para supplier. Pengiriman barang/mesin/suku cadang berisiko tersendat, yang ujungnya bisa berimbas buruk terhadap kelancaran perdagangan atau produksi.</p>
+							<ol>
+								<li style="font-weight: bold;">
+									PO Refinancing
+									<p style="font-weight: normal;">
+										PO/Tagihan Utang sudah dibayar, tapi ironisnya pemasukan kas ternyata tidaklah sesuai dengan perhitungan kita. Kebutuhan kas untuk kelancaran bisnis/usaha menjadi timpang. Bagaimana menyiasati keadaan ini?
+									</p>
+									<p style="font-weight: normal;">
+										Avantee memberikan solusi melalui alternatif pembiayaan, yaitu Pembiayaan Kembali (PO Refinancing). PO/Tagihan Utang yang telah Anda bayarkan akan dijadikan sebagai dasar peminjaman (<i>underlying transaction</i>) untuk mendapat dana segar guna menunjang usaha Anda.
+									</p>
+									<p style="font-weight: normal;">Contoh:</p>
+									<p style="font-weight: normal;">PT AAA membuka PO untuk membeli 2 ton daging sapi senilai Rp 250 juta. Tagihan utang sudah dilunasi. Seminggu sesudah pelunasan, PT AAA tiba-tiba dihadapkan pada kekurangan arus kas senilai Rp 150 juta. Untuk menutupi kebutuhan kas tersebut, PT AAA mengakses platform Avantee untuk pengajuan PO Refinancing. Dengan pembiayaan maksimum sebesar 70% dari nilai PO/Tagihan Utang = 70% x Rp 250 juta = Rp 175 juta, dan jangka waktu pembayaran dan pengajuan pinjaman adalah 7 hari, maka proposal sebesar Rp 150 juta dapat dipertimbangkan.</p>
+								</li>
+								<li style="font-weight: bold;">
+									PO Financing
+									<p style="font-weight: normal;">
+										Pihak supplier mensyaratkan untuk pembayaran secara tunai ketika barang dikirimkan sedang penjualan kita ke user menggunakan tempo pembayaran. Kebutuhan kas untuk kelancaran bisnis/usaha menjadi timpang. Bagaimana menyiasati keadaan ini?
+									</p>
+									<p style="font-weight: normal;">
+										Avantee memberikan solusi melalui alternatif pembiayaan, yaitu Pembiayaan PO. PO/Tagihan Utang yang akan Anda bayarkan akan dijadikan sebagai dasar peminjaman (<i>underlying transaction</i>) untuk mendapat dana segar guna menunjang usaha Anda.
+									</p>
+									<p style="font-weight: normal;">Contoh:</p>
+									<p style="font-weight: normal;">PT BBB membuka PO untuk membeli 2 ton daging ayam senilai Rp 150 juta. Tagihan tersebut harus dilunasi ketika barang dikirimkan. Maka PT BBB dapat mengajukan ke Avantee untuk menutupi kebutuhan kas tersebut berdasarkan PO yang dibuat oleh PT BBB. Dengan pembiayaan minimum sebesar 70% dari nilai PO/Tagihan Utang = 70% x Rp 150 juta = Rp 105 juta, dan jangka waktu pembayaran dan pengajuan pinjaman adalah 7 hari, maka proposal sebesar Rp 100 juta dapat dipertimbangkan. Pencairan pembiayaan ini akan dilakukan setelah PT BBB menerima invoice / tagihan dari supplier.</p>
+								</li>
+							</ol>
+							<p>Bagaimana cara mendapatkan Pembiayaan PO? Kita lihat garis besar alur kerjanya:</p>
+							<ol>
+								<li>Akses ke platform Pinjaman Avantee.</li>
+								<li>Pengajuan pembiayaan dengan mengisi sejumlah informasi yang diminta, dan mengunggah beberapa dokumen terkait, termasuk PO, Tagihan/Invoice dari pihak penjual, dan Bukti Bayar/Transfer Bank (untuk PO refinancing).</li>
+								<li>Selanjutnya tim analis kami akan melakukan analisa atas semua informasi dan dokumen yang telah diberikan.</li>
+								<li>Apabila dinilai layak, maka perusahaan Anda akan mendapatkan akses pendanaan melalui Marketplace Avantee.</li>
+								<li>Pembiayaan untuk produk ini maksimum 70% dari nilai PO/Tagihan Utang, tergantung jenis produk/jasa yang dibeli.</li>
+								<li>Tanggal pengajuan pinjaman dan tanggal pelunasan PO/Tagihan Utang berjarak tidak lebih dari 14 (empat belas) hari kalendar.</li>
+								<li>Maksimum jangka waktu hutang adalah 3 (tiga) bulan.</li>
+								<li>Jika berhasil didanai pemberi pinjaman, setelah dipotong komisi <i>Marketplace</i> (berkisar antara 1%-7% flat, tergantung jangka waktu pinjaman), Avantee akan mencairkan dana yang terkumpul tersebut ke Virtual Account perusahaan Anda untuk selanjutnya dilakukan penarikan ke rekening perusahaan Anda.</li>
+								<li>Selama jangka waktu pinjaman, perusahaan Anda harus membayar bunga bulanan sebagaimana yang telah ditentukan sebelumnya (berkisar antara 14% per tahun - 25% per tahun, tergantung penilaian risiko kredit perusahaan Anda dan perusahaan klien Anda yang bersangkutan).</li>
+								<li>Hutang pokok dan bunga harus dilunasi pada saat jatuh tempo, dan dananya dikembalikan kepada para pemberi pinjaman.</li>
+							</ol>
+
+
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Pembiayaan Multiguna?
+							</p>
+							<p>Kredit Multiguna (KMG) adalah salah satu produk pembiayaan yang memberikan fasilitas pinjaman dimana peminjam diharuskan untuk memberikan agunan atau jaminan. Besaran nilai pembiayaan akan tergantung pada berapa nilai taksiran harga jaminannya. Di Avantee, kami hanya menerima jaminan aset tetap / tidak bergerak yaitu tanah dan bangunan.</p>
+							<p>Avantee memberikan solusi melalui alternatif pembiayaan, yaitu Pembiayaan Multiguna. Aset Tetap / tidak bergerak akan dijadikan sebagai dasar peminjaman (<i>underlying transaction</i>) untuk mendapat dana segar guna menunjang usaha Anda.</p>
+							<p>Bagaimana cara mendapatkan Pembiayaan Multiguna ? Kita lihat garis besar alur kerjanya:</p>
+							<ol>
+								<li>Akses ke platform Pinjaman Avantee.</li>
+								<li>Pengajuan pembiayaan dengan mengisi sejumlah informasi yang diminta, dan mengunggah beberapa dokumen terkait, termasuk sertifikasi aset.</li>
+								<li>Selanjutnya tim analis kami akan melakukan analisa atas semua informasi dan dokumen yang telah diberikan.</li>
+								<li>Apabila dinilai layak, maka perusahaan Anda akan mendapatkan akses pendanaan melalui Marketplace Avantee.</li>
+								<li>Pembiayaan untuk produk ini maksimum 70% dari nilai taksiran aset / NJOP, tergantung jenis produk/jasa yang dibeli.</li>
+								<li>
+									Maksimum jangka waktu hutang adalah 12 (Duabelas) bulan.
+									<p>Contoh:</p>
+									<p>PT XYZ ingin mengembangkan usaha dan saat ini mereka mempunyai aset berubah tanah dan bangunan. nilai NJOPnya adalah Rp. 500 juta Untuk melakukan perluasan usaha / bisnis, PT XYZ mengakses platform Avantee untuk pengajuan Pembiayaan Multiguna. Dengan pembiayaan maksimum sebesar 70% dari nilai taksiran harga aset / NJOP = 70% x Rp 500 juta = Rp 350 juta,.</p>
+								</li>
+								<li>Jika berhasil didanai pemberi pinjaman, setelah dipotong komisi <i>Marketplace</i> (berkisar antara 1%-7% flat, tergantung jangka waktu pinjaman), Avantee akan mencairkan dana yang terkumpul tersebut ke Virtual Account perusahaan Anda untuk selanjutnya dilakukan penarikan ke rekening perusahaan Anda.</li>
+								<li>Selama jangka waktu pinjaman, perusahaan Anda harus membayar bunga bulanan sebagaimana yang telah ditentukan sebelumnya (berkisar antara 14% per tahun - 25% per tahun, tergantung penilaian risiko kredit perusahaan Anda dan perusahaan klien Anda yang bersangkutan).</li>
+								<li>Hutang pokok dan bunga harus dilunasi pada saat jatuh tempo, dan dananya dikembalikan kepada para pemberi pinjaman.</li>
+							</ol>
+						</div>
+
+						<div class="title">
+							<a href="#">Model Penilaian Risiko Kredit Institusi Avantee</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apa Itu Model Penilaian Risiko Kredit Institusi Avantee?
+							</p>
+							<p>Merupakan mekanisme skor kredit untuk menilai kepatutan suatu pengajuan pinjaman. Tugas Avantee untuk menganalisa semua risiko-risiko kredit berdasarkan informasi-informasi yang ada sebelum memutuskan apakah layak untuk mendapat tempat di <i>Marketplace</i>.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Faktor-Faktor Apa Saja Yang Dilihat Dalam Model Penilaian Risiko Kredit Institusi Avantee?
+							</p>
+							<p>Avantee memisahkan antara risiko kredit yang dibawa oleh perusahaan peminjam dengan risiko kredit dasar peminjaman.</p>
+							<p>Untuk perusahaan peminjam, hal-hal yang dianalisa meliputi risiko KYC, Industri, Perusahaan & Manajemen, Operasional, dan Keuangan. Sedangkan untuk dasar peminjamkan mencakup risiko KYC, Industri, dan Perusahaan & Bisnis.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Ada Kerjasama Dengan Pihak Ketiga?
+							</p>
+							<p>Avantee menjalin kerjasama dengan biro kredit Pefindo. Hasil pengecekan Pefindo di-<i>mapping</i> dengan hasil dari Model Penilaian Risiko Kredit Institusi Avantee.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Legalitas Hukum</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Apakah Ada Perjanjian Pinjam Meminjam?
+							</p>
+							<p>Ada. Perjanjian dibuat oleh Kantor Pengacara FSP Lawyers. Semua pengikatan hukum dilakukan secara OTP (<i>One Time Password</i>).</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Penanganan Kredit Bermasalah?
+							</p>
+							<p>Avantee bekerja sama dengan pihak ketiga yang independen dalam menangani kredit bermasalah.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Pemberi Pinjaman</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Siapa Yang Boleh Memberi Pinjaman di Avantee?
+							</p>
+							<p>Boleh siapa saja, baik perorangan maupun institusi yang berdomisili di Indonesia.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Jumlah Dana Yang Boleh Ditanam?
+							</p>
+							<p>Minimal Rp 1 juta.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apa Yang Dimaksud Dengan Virtual Account?
+							</p>
+							<p>Virtual Account adalah rekening tidak nyata (virtual) yang berisikan ID customer, yang dibuat oleh bank penyelenggara virtual account atas permintaan perusahaan, untuk melakukan transaksi keuangan. Tidak ada saldo minimum untuk Virtual Account Pemberi Pinjaman.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Bagaimana Cara Untuk Memberikan Pinjaman Di Avantee?
+							</p>
+							<p>Ikuti langkah-langkah berikut ini:</p>
+							<ol>
+								<li>Akses ke situs https://avantee.co.id.</li>
+								<li>Masuk ke apikasi dengan menggunakan alamat email dan kata sandi.</li>
+								<li>Isi aplikasi pemberi pinjaman dan melengkapi semua informasi yang dibutuhkan.</li>
+								<li>Unggah semua dokumen yang diminta.</li>
+								<li>Periksa kembali kebenaran dan kelengkapan semua informasi/data yang telah Anda masukkan sebelum dikirim kepada Avantee.</li>
+								<li>Dalam waktu yang relatif singkat, tunggu jawaban dari Avantee mengenai status KYC Anda.</li>
+								<li>Isi rekening Virtual Account Anda, dan</li>
+								<li>Masuk ke <i>Marketplace</i>, lalu mulai lah memberi pinjaman dengan memilih UKM yang ingin Anda dukung.</li>
+							</ol>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Saya Dapat Transfer Dana Dari Bank Lain Ke Rekening Virtual Account Saya?
+							</p>
+							<p>Bisa, selama dananya dari bank umum komersial (bank asing, bank pemerintah, bank swasta nasional, dan bank pembangunan daerah) yang beroperasi di Indonesia.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Ada Jaminan/Garansi Dari Avantee Atas Pemberi Pinjaman Saya?
+							</p>
+							<p>Tidak ada jaminan/garansi atas pemberi pinjaman. Akan tetapi apabila terjadi hal-hal yang tidak diinginkan, Avantee akan tetap membantu pengembalian pinjaman dengan menunjuk pihak ketiga yang berkompeten untuk melakukan tagihan. Risiko penagihan ada seluruhnya dipihak ketiga tersebut, dan baik Avantee maupun pihak pemberi pinjaman dibebaskan dari seluruh tanggung jawab yang mungkin timbul dalam proses penagihan.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Apakah Saya Boleh Menghubungi Staf Avantee Untuk Memperoleh Advis Tentang UKM Mana Yang Harus Dipilih di <i>Marketplace</i>?
+							</p>
+							<p>Sangat tidak disarankan karena staf Avantee tidak berwenang/berkompeten memberikan advis tentang pilihan pinjaman. Avantee hanya pengelola <i>Marketplace</i>, bukan manager investasi.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Referral</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Siapa Yang Boleh Memberikan Referral Peminjam?
+							</p>
+							<p>Hanya nama-nama pribadi yang telah disetujui oleh Avantee dan telah dimasukkan ke dalam Sistem Tekfin Avantee.</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Komisi Yang Diterima Dari Referral Peminjam?
+							</p>
+							<p>Lifetime Commission tapi tidak bisa diwariskan.</p>
+							<p>Untuk pinjaman-pinjaman yang dilakukan oleh nasabah peminjam, <i>referral</i> akan mendapat 10% dari komisi <i>Marketplace</i> yang diterima oleh Avantee. Komisi ini baru akan dibayarkan apabila peminjam yang bersangkutan telah melunasi kewajiban pinjamannya. </p>
+							<p>Syarat dan ketentuan berlaku. Avantee berhak merubah kapan saja tanpa persetujuan terlebih dahulu dari pihak manapun. </p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Siapa Yang Boleh Memberikan Referral Pemberi Pinjaman?
+							</p>
+							<p>Boleh siapa saja</p>
+							<p style="margin-bottom: 0px; padding-top: 5px; font-size: 16px; font-weight: bold;">
+								Berapa Komisi Yang Diterima Dari Referral Pemberi Pinjaman?
+							</p>
+							<p>Lifetime Commission tapi tidak bisa diwariskan</p>
+							<p>Untuk pemberian pinjaman yang dilakukan oleh nasabah pemberi pinjaman, <i>refferal</i> akan mendapat 10% dari imbal hasil yang diterima oleh pemberi pinjaman yang dikenalkan/direferensikan tersebut. Komisi ini baru akan dibayarkan apabila pemberi pinjaman yang bersangkutan telah menerima imbal hasil dari pemberian pinjaman yang telah dilakukan.</p>
+							<p>Syarat dan ketentuan berlaku. Avantee berhak merubah kapan saja tanpa persetujuan terlebih dahulu dari pihak manapun.</p>
+						</div>
+
+						<div class="title">
+							<a href="#">Kontak Avantee</a>
+						</div>
+						<div class="content">
+							<p style="margin-bottom: 0px; font-size: 16px; font-weight: bold;">
+								Bagaimana Cara Menghubungi Avantee?
+							</p>
+							<p>Semua pertanyaan dan permintaan informasi umum dapat ditujukan melalui email <b>info@avantee.co.id</b>.</p>
+							<p>Adapun untuk semua pertanyaan dan permintaan informasi dari nasabah peminjam maupun pemberi pinjaman dapat ditujukan melalui email <b>support@avantee.co.id</b>.</p>
+							<p>Informasi, masukan dan kritik Anda sangat kami hargai demi kemajuan kita bersama, dan akan kami tindak lanjuti secepatnya.</p>
+						</div>
+					</section>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+		<footer class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-12">
+						<div class="footer-section">
+							<div class="row row-footer">
+								<div class="col-md-9 col-xs-12">
+									<ul class="footer-menu" style="font-size: 14px;">
+										<li><a href="https://avantee.co.id/hubungi-kami">Hubungi Kami</a></li>
+										<li><a href="https://avantee.co.id/faq">FAQ</a></li>
+										<li><a href="https://avantee.co.id/syarat-ketentuan">Syarat & Ketentuan</a></li>
+																				<li><a href="https://avantee.co.id/karir">Karir</a></li>
+									</ul>
+									<p style="font-size: 14px;">&copy; 2018 Avantee All rights reserved</p>
+									<div class="row">
+										<div class="col-md-10">
+											<ul class="footer-social">
+												<li>
+													<a href="https://www.facebook.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.linkedin.com/company/avantee-p2p-indonesia" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.instagram.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+											</ul>
+
+										</div>
+									</div>
+								</div>
+								<div class="col-md-3 col-xs-12">
+									<p>PT Grha Dana Bersama <br>ANZ Tower Lt 16 <br>Jl Jend. Sudirman Kav 33A <br>Jakarta 10220</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		 <a href="#" class="scroll-up">Scroll</a>
+	</div>
+	<div class="modal fade" id="myModal" tabindex="-1" role="dialog"></div>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/df-number-format/2.1.6/jquery.number.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/stellar.js/0.6.2/jquery.stellar.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.4/moment-with-locales.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.14/moment-timezone-with-data-2012-2022.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+	<script src="https://avantee.co.id/assets/plugins/sweetalert2/js/sweetalert2.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/iCheck/1.0.1/icheck.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-throttle-debounce/1.1/jquery.ba-throttle-debounce.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/hideShowPassword.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/nicescroll.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/plugins.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/config.lazyload.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/ui-load.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/avantee.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/scripts.js?v=043509"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/include.js"></script>
+	<div id="main-menu-slide" class="side-mobilemenu">
+		<div class="mm-inner">
+			<ul class="menu">
+				<li><a href="https://avantee.co.id/investasi">Pendanaan</a></li>
+				<li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li>
+				<li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li>
+				<li><a href="https://avantee.co.id/informasi">Informasi</a></li>
+			</ul>
+		</div>
+	</div>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-117413906-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-117413906-1');
+	</script>
+</body>
+</html>

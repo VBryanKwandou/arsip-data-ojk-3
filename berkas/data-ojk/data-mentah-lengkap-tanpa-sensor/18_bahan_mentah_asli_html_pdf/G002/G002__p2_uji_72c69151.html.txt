@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="id" prefix="og: http://ogp.me/ns#" xml:lang="id"><head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://danafix.id/about-danafix","20200814131028","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1597410628");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"d068e79f09","applicationID":"435248090","transactionName":"dA5YQhBWWFlWSxkTBVAERRkRUVtC","queueTime":0,"applicationTime":253,"agent":""}</script>
+<script type="text/javascript">(window.NREUM||(NREUM={})).loader_config={licenseKey:"d068e79f09",applicationID:"435248090"};window.NREUM||(NREUM={}),__nr_require=function(e,n,t){function r(t){if(!n[t]){var i=n[t]={exports:{}};e[t][0].call(i.exports,function(n){var i=e[t][1][n];return r(i||n)},i,i.exports)}return n[t].exports}if("function"==typeof __nr_require)return __nr_require;for(var i=0;i<t.length;i++)r(t[i]);return r}({1:[function(e,n,t){function r(){}function i(e,n,t){return function(){return o(e,[u.now()].concat(f(arguments)),n?null:this,t),n?void 0:this}}var o=e("handle"),a=e(4),f=e(5),c=e("ee").get("tracer"),u=e("loader"),s=NREUM;"undefined"==typeof window.newrelic&&(newrelic=s);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],l="api-",d=l+"ixn-";a(p,function(e,n){s[n]=i(l+n,!0,"api")}),s.addPageAction=i(l+"addPageAction",!0),s.setCurrentRouteName=i(l+"routeName",!0),n.exports=newrelic,s.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(e,n){var t={},r=this,i="function"==typeof n;return o(d+"tracer",[u.now(),e,t],r),function(){if(c.emit((i?"":"no-")+"fn-start",[u.now(),r,i],t),i)try{return n.apply(this,arguments)}catch(e){throw c.emit("fn-err",[arguments,this,e],t),e}finally{c.emit("fn-end",[u.now()],t)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(e,n){m[n]=i(d+n)}),newrelic.noticeError=function(e,n){"string"==typeof e&&(e=new Error(e)),o("err",[e,u.now(),!1,n])}},{}],2:[function(e,n,t){function r(e,n){var t=e.getEntries();t.forEach(function(e){"first-paint"===e.name?c("timing",["fp",Math.floor(e.startTime)]):"first-contentful-paint"===e.name&&c("timing",["fcp",Math.floor(e.startTime)])})}function i(e,n){var t=e.getEntries();t.length>0&&c("lcp",[t[t.length-1]])}function o(e){if(e instanceof s&&!l){var n,t=Math.round(e.timeStamp);n=t>1e12?Date.now()-t:u.now()-t,l=!0,c("timing",["fi",t,{type:e.type,fid:n}])}}if(!("init"in NREUM&&"page_view_timing"in NREUM.init&&"enabled"in NREUM.init.page_view_timing&&NREUM.init.page_view_timing.enabled===!1)){var a,f,c=e("handle"),u=e("loader"),s=NREUM.o.EV;if("PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){a=new PerformanceObserver(r),f=new PerformanceObserver(i);try{a.observe({entryTypes:["paint"]}),f.observe({entryTypes:["largest-contentful-paint"]})}catch(p){}}if("addEventListener"in document){var l=!1,d=["click","keydown","mousedown","pointerdown","touchstart"];d.forEach(function(e){document.addEventListener(e,o,!1)})}}},{}],3:[function(e,n,t){function r(e,n){if(!i)return!1;if(e!==i)return!1;if(!n)return!0;if(!o)return!1;for(var t=o.split("."),r=n.split("."),a=0;a<r.length;a++)if(r[a]!==t[a])return!1;return!0}var i=null,o=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var f=navigator.userAgent,c=f.match(a);c&&f.indexOf("Chrome")===-1&&f.indexOf("Chromium")===-1&&(i="Safari",o=c[1])}n.exports={agent:i,version:o,match:r}},{}],4:[function(e,n,t){function r(e,n){var t=[],r="",o=0;for(r in e)i.call(e,r)&&(t[o]=n(r,e[r]),o+=1);return t}var i=Object.prototype.hasOwnProperty;n.exports=r},{}],5:[function(e,n,t){function r(e,n,t){n||(n=0),"undefined"==typeof t&&(t=e?e.length:0);for(var r=-1,i=t-n||0,o=Array(i<0?0:i);++r<i;)o[r]=e[n+r];return o}n.exports=r},{}],6:[function(e,n,t){n.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(e,n,t){function r(){}function i(e){function n(e){return e&&e instanceof r?e:e?c(e,f,o):o()}function t(t,r,i,o){if(!l.aborted||o){e&&e(t,r,i);for(var a=n(i),f=v(t),c=f.length,u=0;u<c;u++)f[u].apply(a,r);var p=s[y[t]];return p&&p.push([b,t,r,a]),a}}function d(e,n){h[e]=v(e).concat(n)}function m(e,n){var t=h[e];if(t)for(var r=0;r<t.length;r++)t[r]===n&&t.splice(r,1)}function v(e){return h[e]||[]}function g(e){return p[e]=p[e]||i(t)}function w(e,n){u(e,function(e,t){n=n||"feature",y[t]=n,n in s||(s[n]=[])})}var h={},y={},b={on:d,addEventListener:d,removeEventListener:m,emit:t,get:g,listeners:v,context:n,buffer:w,abort:a,aborted:!1};return b}function o(){return new r}function a(){(s.api||s.feature)&&(l.aborted=!0,s=l.backlog={})}var f="nr@context",c=e("gos"),u=e(4),s={},p={},l=n.exports=i();l.backlog=s},{}],gos:[function(e,n,t){function r(e,n,t){if(i.call(e,n))return e[n];var r=t();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,n,{value:r,writable:!0,enumerable:!1}),r}catch(o){}return e[n]=r,r}var i=Object.prototype.hasOwnProperty;n.exports=r},{}],handle:[function(e,n,t){function r(e,n,t,r){i.buffer([e],r),i.emit(e,n,t)}var i=e("ee").get("handle");n.exports=r,r.ee=i},{}],id:[function(e,n,t){function r(e){var n=typeof e;return!e||"object"!==n&&"function"!==n?-1:e===window?0:a(e,o,function(){return i++})}var i=1,o="nr@id",a=e("gos");n.exports=r},{}],loader:[function(e,n,t){function r(){if(!x++){var e=E.info=NREUM.info,n=d.getElementsByTagName("script")[0];if(setTimeout(s.abort,3e4),!(e&&e.licenseKey&&e.applicationID&&n))return s.abort();u(y,function(n,t){e[n]||(e[n]=t)}),c("mark",["onload",a()+E.offset],null,"api");var t=d.createElement("script");t.src="https://"+e.agent,n.parentNode.insertBefore(t,n)}}function i(){"complete"===d.readyState&&o()}function o(){c("mark",["domContent",a()+E.offset],null,"api")}function a(){return O.exists&&performance.now?Math.round(performance.now()):(f=Math.max((new Date).getTime(),f))-E.offset}var f=(new Date).getTime(),c=e("handle"),u=e(4),s=e("ee"),p=e(3),l=window,d=l.document,m="addEventListener",v="attachEvent",g=l.XMLHttpRequest,w=g&&g.prototype;NREUM.o={ST:setTimeout,SI:l.setImmediate,CT:clearTimeout,XHR:g,REQ:l.Request,EV:l.Event,PR:l.Promise,MO:l.MutationObserver};var h=""+location,y={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-1173.min.js"},b=g&&w&&w[m]&&!/CriOS/.test(navigator.userAgent),E=n.exports={offset:f,now:a,origin:h,features:{},xhrWrappable:b,userAgent:p};e(1),e(2),d[m]?(d[m]("DOMContentLoaded",o,!1),l[m]("load",r,!1)):(d[v]("onreadystatechange",i),l[v]("onload",r)),c("mark",["firstbyte",f],null,"api");var x=0,O=e(6)},{}],"wrap-function":[function(e,n,t){function r(e){return!(e&&e instanceof Function&&e.apply&&!e[a])}var i=e("ee"),o=e(5),a="nr@original",f=Object.prototype.hasOwnProperty,c=!1;n.exports=function(e,n){function t(e,n,t,i){function nrWrapper(){var r,a,f,c;try{a=this,r=o(arguments),f="function"==typeof t?t(r,a):t||{}}catch(u){l([u,"",[r,a,i],f])}s(n+"start",[r,a,i],f);try{return c=e.apply(a,r)}catch(p){throw s(n+"err",[r,a,p],f),p}finally{s(n+"end",[r,a,c],f)}}return r(e)?e:(n||(n=""),nrWrapper[a]=e,p(e,nrWrapper),nrWrapper)}function u(e,n,i,o){i||(i="");var a,f,c,u="-"===i.charAt(0);for(c=0;c<n.length;c++)f=n[c],a=e[f],r(a)||(e[f]=t(a,u?f+i:i,o,f))}function s(t,r,i){if(!c||n){var o=c;c=!0;try{e.emit(t,r,i,n)}catch(a){l([a,t,r,i])}c=o}}function p(e,n){if(Object.defineProperty&&Object.keys)try{var t=Object.keys(e);return t.forEach(function(t){Object.defineProperty(n,t,{get:function(){return e[t]},set:function(n){return e[t]=n,n}})}),n}catch(r){l([r])}for(var i in e)f.call(e,i)&&(n[i]=e[i]);return n}function l(n){try{e.emit("internal-error",n)}catch(t){}}return e||(e=i),t.inPlace=u,t.flag=a,t}},{}]},{},["loader"]);</script><title>DanaFix - Solusi finansial anda 24 jam / DanaFix</title><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=0" name="viewport"/><meta content="6gaYsNpb4VEZ1AAmFlHMWbCapvJkGGpRe83qYV1QikM" name="google-site-verification"/><meta property="og:title" content="DanaFix"/><meta property="og:type" content="website"/><meta property="og:url" content="https://web.archive.org/web/20200814131028/https://danafix.id/about-danafix"/><meta property="og:image" content="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/images/logo-og-6b76144baf9a882baeeee3e9569614bb.jpg"/><meta property="og:image:type" content="image/png"/><meta property="og:image:width" content="400"/><meta property="og:image:height" content="400"/><meta property="og:description" content="Danafix – layanan pinjaman online dengan standar pelayanan pelanggan internasional. Selalu menyediakan kenyamanan dalam pelayanan pinjaman instan secara online. Tanpa jaminan, tanpa antrian, selalu online!"/><meta property="og:locale" content="en_EN"/><meta property="og:site_name" content="Danafix"/><meta name="title" content="DanaFix - Solusi finansial anda 24 jam / DanaFix"/><meta name="description" content="DanaFix adalah solusi finansial secara online yang menyediakan pinjaman jangka pendek dalam 24 jam, tanpa jaminan dan proses cepat"/><meta name="keywords" content="DanaFix,danafix,Danafix"/><link href="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/images/favicons/favicon-56837eb20bb0f0553f793359bc45b1d1.ico" rel="icon" type="image/x-icon"/><link href="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/images/favicons/48-1db38986f95e85badaea87d300c10436.png" rel="icon" sizes="48x48" type="image/png"/><link href="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/images/favicons/32-de41a7b08e74197eb74479c01479a873.png" rel="icon" sizes="32x32" type="image/png"/><link href="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/images/favicons/16-d57c99716f879e01bea4360806cb6961.png" rel="icon" sizes="16x16" type="image/png"/><link rel="stylesheet" media="screen" href="//web.archive.org/web/20200814131028cs_/https://fonts.googleapis.com/css?family=Open+Sans:300,400,600&amp;subset=latin" defer="defer"/><link rel="stylesheet" media="screen" href="https://web.archive.org/web/20200814131028cs_/https://danafix.id/packs/danafix-02795ce9132b8bc37665e707c5e4be4a.css"/><script>
+//<![CDATA[
+window.gon={};gon.locale="id";gon.recaptchaSiteKey="6Ldkk7UUAAAAAEzvVascGZyfJYVbtve1mN-uupkB";gon.emailAutocomplete=["gmail.com","yahoo.com","yahoo.co.id","ymail.com","rocketmail.com","hotmail.com","icloud.com","outlook.com"];gon.translations={"js.slider.needAmount":"Rp","js.slider.tip":"Lebih dari Rp. 1.500.000 hanya untuk peminjam ulang","js.slider.day":"hari","js.slider.month":"bulan","js.schedule.amount":"Anda terima","js.schedule.total":"Total Anda bayar","js.schedule.paymentMonth":"Pembayaran sekali dalam sebulan","js.schedule.monthlyPayment":"Angsuran per bulan","js.schedule.firstPaymentDate":"Tanggal pembayaran pertama","js.schedule.payment":"Pembayaran","js.schedule.loanToDay":"Anda terima pinjaman hari ini","js.schedule.info":"Bayar pada tanggal gajian - lebih nyaman","errors.messages.phoneShouldByValid":"Masukkan nomor telephone dengan benar"};gon.calculator={"amount":[500000,1000000,1500000,2000000],"term":[3,4,5],"denominator":1000000,"amountLimitation":2000000,"commissions":{"500000":{"3":242000,"4":200000,"5":175000},"1000000":{"3":484000,"4":400000,"5":350000},"1500000":{"3":725000,"4":600000,"5":525000},"2000000":{"3":967000,"4":800000,"5":700000}},"paymentDates":["13.09.2020","13.10.2020","12.11.2020","12.12.2020","11.01.2021"],"fistPaymentDayAfter":30};
+//]]>
+</script><meta name="csrf-param" content="authenticity_token"/>
+<meta name="csrf-token" content="9aVzdIUP7lOAUhMETNBiIonLGR/2r6RTqsD3b6TBXWkC0KCzT/z6P3xEpIOenZ4VuBhHf04+0xf1c/GnNNIyoQ=="/></head><body class="body" role="body"><script>var dataLayer = [];</script>
+<noscript><iframe src="//web.archive.org/web/20200814131028if_/https://www.googletagmanager.com/ns.html?id=GTM-PTKQ98" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//web.archive.org/web/20200814131028/https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PTKQ98');</script>
+<script src="https://web.archive.org/web/20200814131028js_/https://danafix.id/packs/main/global/lib/ramadhan_banner-bc37a7f176a3e10d069a.js"></script><div class="navbar" role="navbar"><div class="wrapper wrapper-large custom_wrapper"><div class="navbar__header"><div class="navbar__item navbar__item-toggle"><div class="navbar__toggle navbarToggle" role="navbarToggle"><button role="toggle" class="toggle"><span class="toggle__bar"></span><span class="toggle__bar"></span><span class="toggle__bar"></span><span class="toggle__bar"></span></button></div></div><div class="navbar__item navbar__item-logo"><a href="/web/20200814131028/https://danafix.id/"><img class="navbar__logo" alt="Danafix" src="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/packs/images/main/logo-0b25ad64b9400cc0d5435e4ffdaa78ca.png"/></a></div><div class="navbar__item navbar__item-menu"><nav class="menu"><li class="menu__item menu__item true"><a class="menu__link" href="/web/20200814131028/https://danafix.id/about-danafix"><span>Tentang DanaFix</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/loan-repayment"><span>Pembayaran Pinjaman</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/faq"><span>Tanya Jawab</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/contact-us"><span>Hubungi kami</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/blog"><span>Blog</span></a></li><li class="menu__item menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/regulatory_disclosures"><span>Keterbukaan Regulasi</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/collection"><span>Kesulitan Membayar</span></a></li></nav></div></div></div></div><div class="sidebar" role="sidebar"><noindex class="sidebar__menu"><nav class="menu"><li class="menu__item menu__item true"><a class="menu__link" href="/web/20200814131028/https://danafix.id/about-danafix"><span>Tentang DanaFix</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/loan-repayment"><span>Pembayaran Pinjaman</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/faq"><span>Tanya Jawab</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/contact-us"><span>Hubungi kami</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/blog"><span>Blog</span></a></li><li class="menu__item menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/regulatory_disclosures"><span>Keterbukaan Regulasi</span></a></li><li class="menu__item menu__item false"><a class="menu__link" href="/web/20200814131028/https://danafix.id/collection"><span>Kesulitan Membayar</span></a></li></nav></noindex><div class="sidebar__phone"><div class="phone"><div class="phone__title">Layanan Konsumen</div><div class="phone__number"><a href="https://web.archive.org/web/20200814131028/tel:14086">14086</a></div><div class="phone__sub">Senin - Jumat, 09:00 - 18:00</div></div></div></div><div class="container container-gray" role="container"><section class="section section-static_pages"><div class="wrapper wrapper-large"><div class="section__body"><div class="static_pages static_pages-about_danafix"><h1>Tentang DanaFix</h1>
+<p>DanaFix menghadirkan layanan keuangan yang inovatif di Indonesia untuk membantu masyarakat Indonesia mendapatkan pinjaman tanpa membutuhkan banyak dokumen, tanpa agunan, dan tanpa proses yang panjang dan rumit. DanaFix beroperasi di bawah naungan PT DanaFix Online Indonesia.</p>
+<p>Tujuan kami adalah untuk berkontribusi pada peningkatan pasar layanan keuangan di Indonesia, dengan cara menyediakan fasilitas pinjaman online dengan teknologi tinggi, transparan dan sederhana. Kami membuat hidup Anda lebih mudah!</p>
+<ul>
+<li>
+<h3>Cepat</h3>
+<p>Ini adalah semboyan utama DanaFix. Hanya dengan dengan satu klik untuk mengakses www.danafix.id, beberapa menit untuk mengisi aplikasi dan menunggu konfirmasi, uang akan ditransfer ke rekening Anda..</p>
+</li>
+<li>
+<h3>Prosedur Sederhana</h3>
+<p>Lewati semua proses yang rumit dan prosedur serta dokumen saat mengajukan pinjaman. Tidak perlu Anda buang waktu untuk pergi ke kantor cabang atau mengisi formulir aplikasi. Anda cukup akses internet dan klik <a href="/web/20200814131028/https://danafix.id/">www.danafix.id</a>.</p>
+</li>
+<li style="vertical-align:top">
+<h3>Transparan</h3>
+<p>Sebelum pengajuan pinjaman DanaFix akan menginformasikan secara jelas mengenai jumlah pinjaman, jatuh tempo, total tagihan yang harus dibayar dan jangka waktu pinjaman yang Anda pilih. Selain itu, tidak ada biaya yang dikenakan pada Anda.</p>
+</li>
+<li>
+
+<div style="overflow-x:auto;">
+<style>
+        .product-x {
+                                                                                        	width:100%
+                                                                                           }
+                                                                                           .product-x .header-text {
+                                                                                           padding-top:20px;
+                                                                                           padding-bottom:10px;
+                                                                                           font-size:1.1em;
+                                                                                           font-weight: bold;
+                                                                                           }
+                                                                                           div.num {
+                                                                                           width:40px;
+                                                                                           float: left;
+                                                                                           }
+                                                                                           .product-x td {
+                                                                                           min-width:30%;
+                                                                                           vertical-align: top;
+                                                                                           }
+                                                                                           .product-x .row-num{
+                                                                                           width:30px;
+                                                                                           }
+                                                                                           .product-x .row-value{
+                                                                                           min-width:100px;
+                                                                                           max-width:200px;
+                                                                                           }
+                                                                                           .product-x .row-desc {
+                                                                                           min-width:200px;
+                                                                                           }
+                                                                                           .product-x td {
+                                                                                           max-width:400px;
+                                                                                           }
+                                                                                           .product-x .inset {
+                                                                                           margin: 0px;
+                                                                                           border-spacing: 0;
+                                                                                           border-collapse: collapse;
+                                                                                           padding: 0px;
+                                                                                           }
+                                                                                           .product-x .inset td {
+                                                                                           min-width:40px;
+                                                                                           padding: 0px;
+                                                                                           margin: 0px;
+                                                                                           }
+                                                                                           .product-x .inset .desc {
+        
+                                                                                           }
+      </style>
+<table class="product-x">
+<tr>
+<td colspan="4" class="header-text">
+Karakteristik Bisnis Layanan Pinjam Meminjam Berbasis Teknologi Informasi (Umum):
+</td>
+</tr>
+<tr>
+<td class="row-num">1.</td>
+<td class="row-desc">Proses Pinjaman</td>
+<td>:</td>
+<td class="row-value">online</td>
+</tr>
+<tr>
+<td class="row-num">2.</td>
+<td class="row-desc">Dokumen</td>
+<td>:</td>
+<td class="row-value">sesuai kebutuhan </td>
+</tr>
+<tr>
+<td class="row-num">3.</td>
+<td class="row-desc">Jaminan</td>
+<td>:</td>
+<td class="row-value">tidak tersedia</td>
+</tr>
+<tr>
+<td class="row-num">4.</td>
+<td class="row-desc">Lama Proses</td>
+<td>:</td>
+<td class="row-value">online -10 jam</td>
+</tr>
+<tr>
+<td class="row-num">5.</td>
+<td class="row-desc">Proses Penagihan</td>
+<td>:</td>
+<td class="row-value">online</td>
+</tr>
+<tr>
+<td class="row-num">6.</td>
+<td class="row-desc">Proses Pelunasan</td>
+<td>:</td>
+<td class="row-value">online (melalui escrow)</td>
+</tr>
+<tr>
+<td colspan="4" class="header-text">
+Karakteristik Bisnis Layanan Pinjam Meminjam Berbasis Teknologi Informasi:
+</td>
+</tr>
+<tr>
+<td>1.</td>
+ <td class="row-desc">Tenor Pinjaman</td>
+<td>:</td>
+<td class="row-value">91-180 hari</td>
+</tr>
+<tr>
+<td>2.</td>
+<td class="row-desc">Jumlah Pinjaman</td>
+<td>:</td>
+<td class="row-value">Rp. 500.000 sampai Rp 10.000.000,-</td>
+</tr>
+<tr>
+<td>3.</td>
+<td class="row-desc">Biaya</td>
+<td colspan="2">
+</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td class="row-desc">
+<table class="inset">
+<tr>
+<td>3.1.</td>
+<td class="desc">Biaya platform</td>
+</tr>
+</table>
+</td>
+<td>:</td>
+<td class="row-value">Rp. 3% per bulan<br/>
+(dikurangi sebagai Biaya)</td>
+</tr>
+<tr>
+<td></td>
+<td class="row-desc">
+<table class="inset">
+<tr>
+<td>3.2.</td>
+<td class="desc">Biaya Pemberi Pinjaman</td>
+</tr>
+</table>
+</td>
+<td>:</td>
+<td class="row-value">Rp. 12% per bulan<br/>
+(dikurangi sebagai Biaya)</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td class="row-desc">
+<table class="inset">
+<tr>
+<td>3.3.</td>
+<td class="desc">Biaya keterlambatan pembayaran (kepada Pemberi Pinjaman)</td>
+</tr>
+</table>
+</td>
+<td>:</td>
+<td class="row-value">Rp 100.000,-</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td class="row-desc">
+<table class="inset">
+<tr>
+<td>3.4.</td>
+<td class="desc">Total biaya untuk Konsumen</td>
+</tr>
+</table>
+</td>
+<td>:</td>
+<td class="row-value">15% per bulan</td>
+</tr>
+</table>
+</div>
+
+</li>
+</ul><div class="section__action"><a class="btn btn-primary btn-md btn-block btn-margin" href="/web/20200814131028/https://danafix.id/">Lanjutkan</a></div></div></div></div></section></div><div class="footer"><div class="wrapper wrapper-large"><div class="footer__row footer__row-top"><div class="footer__col footer__col-menu"><div class="footer__menu"><nav class="menu"><li class="menu__item"><a href="/web/20200814131028/https://danafix.id/"><div class="only_desctop"><img class="footer__logo lazyload" alt="Danafix" src="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/packs/images/main/logo-inverse-min2-07d75dcc8ae62fb02aa1e35045c23b88.png"/></div><div class="only_mobile"><span class="menu__link">Beranda</span></div></a></li><li class="menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/about-danafix">Tentang DanaFix</a></li><li class="menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/loan-repayment">Pembayaran Pinjaman</a></li><li class="menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/faq">Tanya Jawab</a></li><li class="menu__item"><a class="menu__link" href="/web/20200814131028/https://danafix.id/contact-us">Hubungi kami</a></li></nav></div></div><div class="footer__col footer__col-partner"><div class="footer__partner"><div class="logo_wrapper"><img class="afpi_logo" src="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/packs/images/main/footer/afpi-e2b3dc6d32f5fa4c16d0b18cc1e29413.png" alt="Afpi"/><img class="footer__ojk_logo lazyload" src="https://web.archive.org/web/20200814131028im_/https://danafix.id/packs/packs/images/main/footer/logo_ojk_mini-footer-min2-eb3ea8d7081db025753612b73b608369.png" alt="Logo ojk mini footer min2"/></div><p>DanaFix adalah perusahaan finansial teknologi, penyedia layanan pinjaman online, yang telah terdaftar dan diawasi oleh Otoritas Jasa Keuangan di Indonesia dengan nomor registrasi S-1111/NB.213/2018 atas nama PT. Danafix Online Indonesia, sesuai dengan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi.</p></div></div><div class="footer__col"><div class="footer__info"><strong class="footer__strong">Butuh bantuan?</strong><a class="btn btn-sm btn-outline" target="_blank" rel="noopener" href="https://web.archive.org/web/20200814131028/https://m.facebook.com/messages/thread/1000639100099415/?force_thread_view=1"><span>Facebook chat</span></a><div class="footer__phone"><div class="phone phone-inverse"><div class="phone__title">Layanan Konsumen</div><div class="phone__number"><a href="https://web.archive.org/web/20200814131028/tel:14086">14086</a></div><div class="phone__sub">Senin - Jumat, 09:00 - 18:00</div></div></div></div></div></div><ul><li>Rate Tahunan (APR) termasuk semua komisi adalah 180% per tahun.</li><li>Alamat lengkap: Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jl Mega Kuningan Barat Kav E4.3 No 1-2. Kuningan Timur, Setiabudi, Jakarta Selatan, DKI Jakarta 12950</li><li>INFORMASI UTAMA PRODUK PINJAMAN DANA TUNAI YANG ADA DI Danafix<ul><li>Kisaran pinjaman: 500.000 - 15.000.000</li><li>Periode pinjaman: 91 hari - 180 hari</li><li>Tingkat pinjaman: 15% bulan</li><li>Area jangkauan: mencakup seluruh wilayah Indonesia</li></ul></li><li>Jika Anda ingin mengetahui bagaimana bunga pada produk pinjaman dihitung, berikut ini adalah contoh dari perhitungan pinjaman:
+Jika Anda meminjam 15% dari bunga pinjaman selama 3 bulan untuk meminjam IDR 500.000, maka Anda harus membayar IDR 500.000 * (1 + 15% * 3) = IDR 727.000</li></ul><hr class="hr hr-above_secondary"/><div class="footer__row footer__row-bottom"><div class="footer__col footer__col-copy"><div class="footer__copy">Semua Hak Milik DanaFix.</div></div><div class="footer__col"><div class="footer__links"><a class="footer__link footer__link-email" href="/web/20200814131028/https://danafix.id/cdn-cgi/l/email-protection#452c2b232a0521242b24232c3d6b2c21"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+<title>email</title>
+<path d="M16,7.39a1.1,1.1,0,0,0-.06-.25.75.75,0,0,0-.12-.22l0,0-.08-.09-.09-.09L13,4.09V2.48a.51.51,0,0,0-.5-.5H10.92L9.09.42A1.44,1.44,0,0,0,8,0,1.44,1.44,0,0,0,7,.42L5.16,2H3.5a.51.51,0,0,0-.5.5V4.13L.45,6.67A1.09,1.09,0,0,0,.13,7,1,1,0,0,0,0,7.52V15a1,1,0,0,0,.3.71A1,1,0,0,0,1,16H15a1,1,0,0,0,.7-.29A1,1,0,0,0,16,15V7.46A.15.15,0,0,0,16,7.39ZM13,5.48l1,1h0l.86.86L13,9ZM7.67,1.13A.71.71,0,0,1,7.84,1a.47.47,0,0,1,.38,0,.71.71,0,0,1,.17.1l1,.86H6.67ZM4,3h8v7l-.89.8L9,8.8a1.62,1.62,0,0,0-1-.35,1.59,1.59,0,0,0-1,.37l-2,1.84L4,9.83ZM1.59,6.92h0L3,5.55V8.94L1.17,7.33ZM1,8.52l3.2,2.83-3.2,3ZM1.72,15l3.45-3.19.09-.06.09-.08,0,0,0-.05,2.16-2a.67.67,0,0,1,.18-.1.59.59,0,0,1,.42,0l.16.09,6,5.44ZM15,14.25l-3.16-2.84L15,8.61Z"></path>
+</svg>
+<span><span class="__cf_email__" data-cfemail="5831363e37183c3936393e312076313c">[email&#160;protected]</span></span></a><a rel="noopener" target="_blank" class="footer__link footer__link-fb" href="https://web.archive.org/web/20200814131028/https://www.facebook.com/DanaFix.id"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 8.03 15.48">
+<title>facebook</title>
+<path d="M6.09,1.25a4.6,4.6,0,0,0-1.21.32Q4,1.89,4,3.42V5.75H2v1.5H4v7.5h1.5V7.25H7.66L8,5.75H5.48V3.38l.09-.3q.09-.3.62-.3h1.3V1.27H6.09Zm0-1H7.5a1,1,0,0,1,.7.29,1,1,0,0,1,.29.71v1.5a1,1,0,0,1-.3.7,1,1,0,0,1-.7.3h-1v1H8a1,1,0,0,1,.45.1.9.9,0,0,1,.35.3A1,1,0,0,1,9,5.57.87.87,0,0,1,9,6l-.34,1.5A1,1,0,0,1,8.27,8a1,1,0,0,1-.61.2H6.48v6.48a1,1,0,0,1-.3.71,1,1,0,0,1-.7.29H4a1,1,0,0,1-1-1V8.25H2a1,1,0,0,1-.7-.3,1,1,0,0,1-.3-.7V5.75a1,1,0,0,1,.08-.38,1,1,0,0,1,.54-.54A1,1,0,0,1,2,4.75H3V3.42a3,3,0,0,1,.45-1.79A3.24,3.24,0,0,1,4.36.72a2.94,2.94,0,0,1,1-.38A4.61,4.61,0,0,1,6.09.25Z" transform="translate(-0.98 -0.25)"></path>
+</svg>
+<span>danafix.id</span></a><a target="_blank" class="footer__link footer__link-email" href="/web/20200814131028/https://danafix.id/privacy_policy_web"><svg aria-hidden="true" focusable="false" data-prefix="far" data-icon="file-alt" class="svg-inline--fa fa-file-alt fa-w-12" role="img" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 384 512"><path fill="currentColor" d="M288 248v28c0 6.6-5.4 12-12 12H108c-6.6 0-12-5.4-12-12v-28c0-6.6 5.4-12 12-12h168c6.6 0 12 5.4 12 12zm-12 72H108c-6.6 0-12 5.4-12 12v28c0 6.6 5.4 12 12 12h168c6.6 0 12-5.4 12-12v-28c0-6.6-5.4-12-12-12zm108-188.1V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V48C0 21.5 21.5 0 48 0h204.1C264.8 0 277 5.1 286 14.1L369.9 98c9 8.9 14.1 21.2 14.1 33.9zm-128-80V128h76.1L256 51.9zM336 464V176H232c-13.3 0-24-10.7-24-24V48H48v416h288z"></path></svg>
+<span>Kebijakan Privasi</span></a></div></div></div></div></div><div class="modal" role="modal"><div class="modal-dialog"><div class="modal-content modalContent" role="modalContent"></div></div></div><script data-cfasync="false" src="/web/20200814131028js_/https://danafix.id/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://web.archive.org/web/20200814131028js_/https://danafix.id/packs/application-62e6ad5c153a40f5e4ec.js" defer="defer"></script><script src="https://web.archive.org/web/20200814131028js_/https://danafix.id/packs/main/global-20e3ab55f808fa330be4.js" defer="defer"></script><script src="https://web.archive.org/web/20200814131028js_/https://danafix.id/packs/main/desktop-02d01b53af0194ebd6fc.js" defer="defer"></script></body></html><!--
+     FILE ARCHIVED ON 13:10:28 Aug 14, 2020 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:29:20 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.564
+  exclusion.robots: 0.044
+  exclusion.robots.policy: 0.032
+  esindex: 0.009
+  cdx.remote: 16.851
+  LoadShardBlock: 435.299 (3)
+  PetaboxLoader3.datanode: 199.464 (4)
+  Locations.resolve: 2022.325 (2)
+  load_resource: 2045.406
+-->

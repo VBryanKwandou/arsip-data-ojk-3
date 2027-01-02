@@ -1,0 +1,933 @@
+<!DOCTYPE html><html lang="en-CA" prefix="og: https://ogp.me/ns#"><head itemscope="itemscope" itemtype="https://schema.org/WebSite">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+
+<script>
+(()=>{var e={};e.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(e){if("object"==typeof window)return window}}(),function({ampUrl:n,isCustomizePreview:t,isAmpDevMode:r,noampQueryVarName:o,noampQueryVarValue:s,disabledStorageKey:i,mobileUserAgents:a,regexRegex:c}){if("undefined"==typeof sessionStorage)return;const d=new RegExp(c);if(!a.some((e=>{const n=e.match(d);return!(!n||!new RegExp(n[1],n[2]).test(navigator.userAgent))||navigator.userAgent.includes(e)})))return;e.g.addEventListener("DOMContentLoaded",(()=>{const e=document.getElementById("amp-mobile-version-switcher");if(!e)return;e.hidden=!1;const n=e.querySelector("a[href]");n&&n.addEventListener("click",(()=>{sessionStorage.removeItem(i)}))}));const g=r&&["paired-browsing-non-amp","paired-browsing-amp"].includes(window.name);if(sessionStorage.getItem(i)||t||g)return;const u=new URL(location.href),m=new URL(n);m.hash=u.hash,u.searchParams.has(o)&&s===u.searchParams.get(o)?sessionStorage.setItem(i,"1"):m.href!==u.href&&(window.stop(),location.replace(m.href))}({"ampUrl":"https:\/\/finteksyariah.co.id\/?amp=1","noampQueryVarName":"noamp","noampQueryVarValue":"mobile","disabledStorageKey":"amp_mobile_redirect_disabled","mobileUserAgents":["Mobile","Android","Silk\/","Kindle","BlackBerry","Opera Mini","Opera Mobi"],"regexRegex":"^\\\/((?:.|\\n)+)\\\/([i]*)$","isCustomizePreview":false,"isAmpDevMode":false})})();
+</script>
+
+<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
+<title>FintekSyariah - Seputar Keuangan ! Trusted Since 1988</title>
+<meta name="description" content="Portal informasi FintekSyariah menyajikan berita terlengkap untuk kamu yang ingin up to date setiap hari !">
+<meta name="robots" content="follow, index">
+<link rel="canonical" href="https://finteksyariah.co.id/">
+<link href="https://finteksyariah.co.id/page/2/" rel="next">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FintekSyariah - Seputar Keuangan ! Trusted Since 1988">
+<meta property="og:description" content="Portal informasi FintekSyariah menyajikan berita terlengkap untuk kamu yang ingin up to date setiap hari !">
+<meta property="og:url" content="https://finteksyariah.co.id/">
+<meta property="og:site_name" content="FintekSyariah">
+<meta property="og:image" content="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png">
+<meta property="og:image:secure_url" content="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png">
+<meta property="og:image:width" content="1250">
+<meta property="og:image:height" content="202">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FintekSyariah - Seputar Keuangan ! Trusted Since 1988">
+<meta name="twitter:description" content="Portal informasi FintekSyariah menyajikan berita terlengkap untuk kamu yang ingin up to date setiap hari !">
+<meta name="twitter:image" content="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png">
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://finteksyariah.co.id/#person","name":"FintekSyariah","image":{"@type":"ImageObject","@id":"https://finteksyariah.co.id/#logo","url":"https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-icon.png","contentUrl":"https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-icon.png","caption":"FintekSyariah","inLanguage":"en-CA","width":"500","height":"500"}},{"@type":"WebSite","@id":"https://finteksyariah.co.id/#website","url":"https://finteksyariah.co.id","name":"FintekSyariah","publisher":{"@id":"https://finteksyariah.co.id/#person"},"inLanguage":"en-CA","potentialAction":{"@type":"SearchAction","target":"https://finteksyariah.co.id/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"CollectionPage","@id":"https://finteksyariah.co.id/#webpage","url":"https://finteksyariah.co.id/","name":"FintekSyariah - Seputar Keuangan ! Trusted Since 1988","about":{"@id":"https://finteksyariah.co.id/#person"},"isPartOf":{"@id":"https://finteksyariah.co.id/#website"},"inLanguage":"en-CA"}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link rel="dns-prefetch" href="//cdn-reach.hostinger.com">
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="alternate" type="application/rss+xml" title="FintekSyariah » Feed" href="https://finteksyariah.co.id/feed/">
+<link rel="alternate" type="application/rss+xml" title="FintekSyariah » Comments Feed" href="https://finteksyariah.co.id/comments/feed/">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+ 
+<link rel="stylesheet" id="post-views-counter-frontend-css" href="https://finteksyariah.co.id/wp-content/plugins/post-views-counter/css/frontend.css?ver=1.8.3" media="all">
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:var(--wp--style--block-background-padding,1.25em 2.375em)}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://finteksyariah.co.id/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://finteksyariah.co.id/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="newkarma-core-css" href="https://finteksyariah.co.id/wp-content/plugins/newkarma-core/css/newkarma-core.css?ver=2.0.8" media="all">
+<link crossorigin="anonymous" rel="stylesheet" id="newkarma-fonts-css" href="https://fonts.googleapis.com/css?family=Quicksand%3Aregular%2C700%2C300%26subset%3Dlatin%2C&amp;ver=2.1.1" media="all">
+<link rel="stylesheet" id="newkarma-style-css" href="https://finteksyariah.co.id/wp-content/themes/newkarma-child/style.css?ver=2.1.1" media="all">
+<style id="newkarma-style-inline-css">
+body{color:#323233;font-family:"Quicksand","Helvetica", Arial;font-weight:500;font-size:14px;}h1.entry-title{color:#00725b;}kbd,a.button,button,.button,button.button,input[type="button"],input[type="reset"],input[type="submit"],.tagcloud a,.tagcloud ul,.prevnextpost-links a .prevnextpost,.page-links .page-link-number,ul.page-numbers li span.page-numbers,.sidr,#navigationamp,.gmr_widget_content ul.gmr-tabs,.index-page-numbers,.cat-links-bg{background-color:#00725b;}blockquote,a.button,button,.button,button.button,input[type="button"],input[type="reset"],input[type="submit"],.gmr-theme div.sharedaddy h3.sd-title:before,.gmr_widget_content ul.gmr-tabs li a,.bypostauthor > .comment-body{border-color:#00725b;}.gmr-meta-topic a,.newkarma-rp-widget .rp-number,.gmr-owl-carousel .gmr-slide-topic a,.tab-comment-number{color:#00725b;}.page-title span,h3.comment-reply-title,.widget-title span,.gmr_widget_content ul.gmr-tabs li a.js-tabs__title-active{border-color:#00725b;}.gmr-menuwrap #primary-menu > li > a:hover,.gmr-menuwrap #primary-menu > li.page_item_has_children:hover > a,.gmr-menuwrap #primary-menu > li.menu-item-has-children:hover > a,.gmr-mainmenu #primary-menu > li:hover > a,.gmr-mainmenu #primary-menu > .current-menu-item > a,.gmr-mainmenu #primary-menu > .current-menu-ancestor > a,.gmr-mainmenu #primary-menu > .current_page_item > a,.gmr-mainmenu #primary-menu > .current_page_ancestor > a{box-shadow:inset 0px -5px 0px 0px#00725b;}.tab-content .newkarma-rp-widget .rp-number,.owl-theme .owl-controls .owl-page.active span{background-color:#00725b;}a{color:#000000;}a:hover,a:focus,a:active{color:#e54e2c;}.site-title a{color:#00725b;}.site-description{color:#999999;}.gmr-menuwrap,.gmr-sticky .top-header.sticky-menu,.gmr-mainmenu #primary-menu .sub-menu,.gmr-mainmenu #primary-menu .children{background-color:#00725b;}#gmr-responsive-menu,.gmr-mainmenu #primary-menu > li > a,.gmr-mainmenu #primary-menu .sub-menu a,.gmr-mainmenu #primary-menu .children a,.sidr ul li ul li a,.sidr ul li a,#navigationamp ul li ul li a,#navigationamp ul li a{color:#ffffff;}.gmr-mainmenu #primary-menu > li.menu-border > a span,.gmr-mainmenu #primary-menu > li.page_item_has_children > a:after,.gmr-mainmenu #primary-menu > li.menu-item-has-children > a:after,.gmr-mainmenu #primary-menu .sub-menu > li.page_item_has_children > a:after,.gmr-mainmenu #primary-menu .sub-menu > li.menu-item-has-children > a:after,.gmr-mainmenu #primary-menu .children > li.page_item_has_children > a:after,.gmr-mainmenu #primary-menu .children > li.menu-item-has-children > a:after{border-color:#ffffff;}#gmr-responsive-menu:hover,.gmr-mainmenu #primary-menu > li:hover > a,.gmr-mainmenu #primary-menu .current-menu-item > a,.gmr-mainmenu #primary-menu .current-menu-ancestor > a,.gmr-mainmenu #primary-menu .current_page_item > a,.gmr-mainmenu #primary-menu .current_page_ancestor > a,.sidr ul li ul li a:hover,.sidr ul li a:hover{color:#ffffff;}.gmr-mainmenu #primary-menu > li.menu-border:hover > a span,.gmr-mainmenu #primary-menu > li.menu-border.current-menu-item > a span,.gmr-mainmenu #primary-menu > li.menu-border.current-menu-ancestor > a span,.gmr-mainmenu #primary-menu > li.menu-border.current_page_item > a span,.gmr-mainmenu #primary-menu > li.menu-border.current_page_ancestor > a span,.gmr-mainmenu #primary-menu > li.page_item_has_children:hover > a:after,.gmr-mainmenu #primary-menu > li.menu-item-has-children:hover > a:after{border-color:#ffffff;}.gmr-mainmenu #primary-menu > li:hover > a,.gmr-mainmenu #primary-menu .current-menu-item > a,.gmr-mainmenu #primary-menu .current-menu-ancestor > a,.gmr-mainmenu #primary-menu .current_page_item > a,.gmr-mainmenu #primary-menu .current_page_ancestor > a{background-color:#4e8e20;}.gmr-secondmenuwrap,.gmr-secondmenu #primary-menu .sub-menu,.gmr-secondmenu #primary-menu .children{background-color:#ffffff;}.gmr-secondmenu #primary-menu > li > a,.gmr-secondmenu #primary-menu .sub-menu a,.gmr-secondmenu #primary-menu .children a{color:#444444;}.gmr-secondmenu #primary-menu > li.page_item_has_children > a:after,.gmr-secondmenu #primary-menu > li.menu-item-has-children > a:after,.gmr-secondmenu #primary-menu .sub-menu > li.page_item_has_children > a:after,.gmr-secondmenu #primary-menu .sub-menu > li.menu-item-has-children > a:after,.gmr-secondmenu #primary-menu .children > li.page_item_has_children > a:after,.gmr-secondmenu #primary-menu .children > li.menu-item-has-children > a:after{border-color:#444444;}.gmr-topnavwrap{background-color:#00725b;}#gmr-topnavresponsive-menu svg,.gmr-topnavmenu #primary-menu > li > a,.gmr-top-date,.search-trigger .gmr-icon{color:#ffffff;}.gmr-topnavmenu #primary-menu > li.menu-border > a span,.gmr-topnavmenu #primary-menu > li.page_item_has_children > a:after,.gmr-topnavmenu #primary-menu > li.menu-item-has-children > a:after,.gmr-topnavmenu #primary-menu .sub-menu > li.page_item_has_children > a:after,.gmr-topnavmenu #primary-menu .sub-menu > li.menu-item-has-children > a:after,.gmr-topnavmenu #primary-menu .children > li.page_item_has_children > a:after,.gmr-topnavmenu #primary-menu .children > li.menu-item-has-children > a:after{border-color:#ffffff;}#gmr-topnavresponsive-menu:hover,.gmr-topnavmenu #primary-menu > li:hover > a,.gmr-topnavmenu #primary-menu .current-menu-item > a,.gmr-topnavmenu #primary-menu .current-menu-ancestor > a,.gmr-topnavmenu #primary-menu .current_page_item > a,.gmr-topnavmenu #primary-menu .current_page_ancestor > a,.gmr-social-icon ul > li > a:hover{color:#ba9751;}.gmr-topnavmenu #primary-menu > li.menu-border:hover > a span,.gmr-topnavmenu #primary-menu > li.menu-border.current-menu-item > a span,.gmr-topnavmenu #primary-menu > li.menu-border.current-menu-ancestor > a span,.gmr-topnavmenu #primary-menu > li.menu-border.current_page_item > a span,.gmr-topnavmenu #primary-menu > li.menu-border.current_page_ancestor > a span,.gmr-topnavmenu #primary-menu > li.page_item_has_children:hover > a:after,.gmr-topnavmenu #primary-menu > li.menu-item-has-children:hover > a:after{border-color:#ba9751;}.gmr-owl-carousel .gmr-slide-title a{color:#ffffff;}.gmr-owl-carousel .item:hover .gmr-slide-title a{color:#cccccc;}.site-main-single{background-color:#ffffff;}.gmr-related-infinite .view-more-button:hover{color:#ffffff;}.site-main-archive{background-color:#ffffff;}ul.page-numbers li span.page-numbers{color:#ffffff;}.site-main-archive,a.read-more{color:#323233;}.site-main-archive h2.entry-title a,.site-main-archive .gmr-ajax-text{color:#000000;}.site-main-archive .gmr-archive:hover h2.entry-title a{color:#e54e2c;}.gmr-focus-news.gmr-focus-gallery h2.entry-title a,.item .gmr-slide-title a,.newkarma-rp-widget .gmr-rp-bigthumbnail .gmr-rp-bigthumb-content .title-bigthumb{color:#ffffff;}.gmr-focus-news.gmr-focus-gallery:hover h2.entry-title a,.item:hover .gmr-slide-title a,.newkarma-rp-widget .gmr-rp-bigthumbnail:hover .gmr-rp-bigthumb-content .title-bigthumb{color:#ffff00;}h1,h2,h3,h4,h5,h6,.heading-font,.menu,.rp-title,.rsswidget,.gmr-metacontent,.gmr-metacontent-single,.gmr-ajax-text,.view-more-button,ul.single-social-icon li.social-text,.page-links,.gmr-top-date,ul.page-numbers li{font-family:"Quicksand","Helvetica", Arial;}.entry-content-single{font-size:14px;}h1{font-size:20px;}h2{font-size:18px;}h3{font-size:16px;}h4{font-size:14px;}h5{font-size:20px;}h6{font-size:18px;}.site-footer{background-color:#00725b;color:#ffffff;}ul.footer-social-icon li a{color:#ffffff;}ul.footer-social-icon li a,.footer-content{border-color:#ffffff;}ul.footer-social-icon li a:hover{color:#999;border-color:#999;}.site-footer a{color:#d7d7d7;}.site-footer a:hover{color:#999;}
+/*# sourceURL=newkarma-style-inline-css */
+</style>
+<link rel="https://api.w.org/" href="https://finteksyariah.co.id/wp-json/"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://finteksyariah.co.id/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 7.2">
+<link rel="alternate" type="text/html" media="only screen and (max-width: 640px)" href="https://finteksyariah.co.id/?amp=1"><style id="custom-background-css">
+body.custom-background { background-color: #0c424b; background-image: url("https://diamondergo.com/wp-content/uploads/2024/08/desktop-wallpaper-cool-dark-backgrounds-backgrounds-black.jpg"); background-position: left top; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
+</style>
+<link rel="amphtml" href="https://finteksyariah.co.id/?amp=1"><style>#amp-mobile-version-switcher{left:0;position:absolute;width:100%;z-index:100}#amp-mobile-version-switcher>a{background-color:#444;border:0;color:#eaeaea;display:block;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;font-size:16px;font-weight:600;padding:15px 0;text-align:center;-webkit-text-decoration:none;text-decoration:none}#amp-mobile-version-switcher>a:active,#amp-mobile-version-switcher>a:focus,#amp-mobile-version-switcher>a:hover{-webkit-text-decoration:underline;text-decoration:underline}</style><link rel="icon" href="https://finteksyariah.co.id/wp-content/uploads/2025/08/cropped-finteksyariah-icon-32x32.png" sizes="32x32">
+<link rel="icon" href="https://finteksyariah.co.id/wp-content/uploads/2025/08/cropped-finteksyariah-icon-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://finteksyariah.co.id/wp-content/uploads/2025/08/cropped-finteksyariah-icon-180x180.png">
+<meta name="msapplication-TileImage" content="https://finteksyariah.co.id/wp-content/uploads/2025/08/cropped-finteksyariah-icon-270x270.png">
+<style id="wp-custom-css">
+.gmr-logo img
+{
+	height:100px;
+}
+
+.gmr-headwrapper
+{
+	display: block;
+	text-align:center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.other-content-thumbnail
+{
+	max-height:400px;
+}
+
+
+.gmr-secondmenuwrap
+{
+	-webkit-box-shadow: 0px 7px 10px -6px rgba(0,0,0,0.75);
+-moz-box-shadow: 0px 7px 10px -6px rgba(0,0,0,0.75);
+box-shadow: 0px 7px 10px -6px rgba(0,0,0,0.75);
+}
+
+@media (max-width: 900px) {
+    .only-mobile .gmr-logo img {
+        width:100%
+    }
+}
+
+.size-full
+{
+	margin-bottom:30px;
+}
+</style>
+<style></style><style></style><script src="https://finteksyariah.co.id/wp-includes/js/wp-emoji-release.min.js?ver=7.2" defer=""></script></head>
+
+<body class="home blog custom-background wp-theme-newkarma wp-child-theme-newkarma-child gmr-theme gmr-sticky hfeed" itemscope="itemscope" itemtype="https://schema.org/WebPage">
+
+<a class="skip-link screen-reader-text" href="#main">Skip to content</a>
+
+
+<div class="gmr-topnavwrap clearfix">
+	<div class="container-topnav">
+		<div class="list-flex">
+								<div class="row-flex gmr-table-date">
+						<span class="gmr-top-date" data-lang="en-CA">Tuesday, December 22, 2026</span>
+					</div>
+					
+			<div class="row-flex gmr-table-menu">
+								<a id="gmr-topnavresponsive-menu" href="#menus" title="Menus" rel="nofollow" data-sidr="topnavmenus"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z" fill="currentColor"></path></svg></a>
+				<div class="close-topnavmenu-wrap"><a id="close-topnavmenu-button" rel="nofollow" href="#"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1024 1024"><path d="M685.4 354.8c0-4.4-3.6-8-8-8l-66 .3L512 465.6l-99.3-118.4l-66.1-.3c-4.4 0-8 3.5-8 8c0 1.9.7 3.7 1.9 5.2l130.1 155L340.5 670a8.32 8.32 0 0 0-1.9 5.2c0 4.4 3.6 8 8 8l66.1-.3L512 564.4l99.3 118.4l66 .3c4.4 0 8-3.5 8-8c0-1.9-.7-3.7-1.9-5.2L553.5 515l130.1-155c1.2-1.4 1.8-3.3 1.8-5.2z" fill="currentColor"></path><path d="M512 65C264.6 65 64 265.6 64 513s200.6 448 448 448s448-200.6 448-448S759.4 65 512 65zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372s372 166.6 372 372s-166.6 372-372 372z" fill="currentColor"></path></svg></a></div>
+				<nav id="site-navigation" class="gmr-topnavmenu pull-right" role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement">
+									</nav><!-- #site-navigation -->
+							</div>
+			<div class="row-flex gmr-menu-mobile-wrap text-center">
+				<div class="only-mobile gmr-mobilelogo"><div class="gmr-logo"><a href="https://finteksyariah.co.id/" class="custom-logo-link" itemprop="url" title="FintekSyariah"><img src="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png" alt="FintekSyariah" title="FintekSyariah"></a></div></div>			</div>
+			<div class="row-flex gmr-table-search last-row">
+									<div class="gmr-search-btn">
+								<a id="search-menu-button" class="topnav-button gmr-search-icon" href="#" rel="nofollow"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m21 21l-4.486-4.494M19 10.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 0 1 17 0Z"></path></svg></a>
+								<div id="search-dropdown-container" class="search-dropdown search">
+								<form method="get" class="gmr-searchform searchform" action="https://finteksyariah.co.id/">
+									<input type="text" name="s" id="s" placeholder="Search News">
+								</form>
+								</div>
+							</div><div class="gmr-search">
+							<form method="get" class="gmr-searchform searchform" action="https://finteksyariah.co.id/">
+								<input type="text" name="s" id="s" placeholder="Search News">
+								<button type="submit" role="button" aria-label="Submit" class="gmr-search-submit"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></g></svg></button>
+							</form>
+						</div>			</div>
+		</div>
+
+			</div>
+</div>
+
+	<div class="container">
+		<div class="clearfix gmr-headwrapper">
+			<div class="gmr-logo"><a href="https://finteksyariah.co.id/" class="custom-logo-link" itemprop="url" title="FintekSyariah"><img src="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png" alt="FintekSyariah" title="FintekSyariah"></a></div>					</div>
+	</div>
+
+	<header id="masthead" class="site-header" role="banner" itemscope="itemscope" itemtype="https://schema.org/WPHeader">
+		<div class="top-header">
+			<div class="container">
+				<div class="gmr-menuwrap clearfix">
+					<nav id="site-navigation" class="gmr-mainmenu" role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement">
+						<ul id="primary-menu" class="menu"><li id="menu-item-996" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-996"><a href="https://finteksyariah.co.id" aria-current="page" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="menu-item-25" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-25"><a href="https://finteksyariah.co.id/category/life-style/" itemprop="url"><span itemprop="name">Life Style</span></a></li>
+<li id="menu-item-26" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26"><a href="https://finteksyariah.co.id/category/finance/" itemprop="url"><span itemprop="name">Finance</span></a></li>
+<li id="menu-item-27" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-27"><a href="https://finteksyariah.co.id/category/game/" itemprop="url"><span itemprop="name">Game</span></a></li>
+<li id="menu-item-28" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-28"><a href="https://finteksyariah.co.id/category/technology/" itemprop="url"><span itemprop="name">Technology</span></a></li>
+<li id="menu-item-29" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-29"><a href="https://finteksyariah.co.id/category/fashion/" itemprop="url"><span itemprop="name">Fashion</span></a></li>
+</ul>					</nav><!-- #site-navigation -->
+				</div>
+											<div class="gmr-secondmenuwrap clearfix">
+								<nav id="site-navigation" class="gmr-secondmenu" role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement">
+									<ul id="primary-menu" class="menu"><li id="menu-item-1083" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1083"><a href="https://finteksyariah.co.id/tag/tips/" itemprop="url"><span itemprop="name">Tips</span></a></li>
+<li id="menu-item-1084" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1084"><a href="https://finteksyariah.co.id/tag/pernikahan/" itemprop="url"><span itemprop="name">Pernikahan</span></a></li>
+<li id="menu-item-1085" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1085"><a href="https://finteksyariah.co.id/tag/selebriti/" itemprop="url"><span itemprop="name">Selebriti</span></a></li>
+<li id="menu-item-1086" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1086"><a href="https://finteksyariah.co.id/tag/rekomendasi/" itemprop="url"><span itemprop="name">Rekomendasi</span></a></li>
+<li id="menu-item-1087" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1087"><a href="https://finteksyariah.co.id/tag/budaya/" itemprop="url"><span itemprop="name">Budaya</span></a></li>
+<li id="menu-item-1088" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1088"><a href="https://finteksyariah.co.id/tag/cowok/" itemprop="url"><span itemprop="name">Cowok</span></a></li>
+<li id="menu-item-1089" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1089"><a href="https://finteksyariah.co.id/tag/sepatu/" itemprop="url"><span itemprop="name">Sepatu</span></a></li>
+<li id="menu-item-1090" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1090"><a href="https://finteksyariah.co.id/tag/hair-style/" itemprop="url"><span itemprop="name">Hair Style</span></a></li>
+<li id="menu-item-1091" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1091"><a href="https://finteksyariah.co.id/tag/bisnis/" itemprop="url"><span itemprop="name">Bisnis</span></a></li>
+<li id="menu-item-1092" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1092"><a href="https://finteksyariah.co.id/tag/investasi/" itemprop="url"><span itemprop="name">Investasi</span></a></li>
+<li id="menu-item-1093" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1093"><a href="https://finteksyariah.co.id/tag/bisnis/" itemprop="url"><span itemprop="name">Bisnis</span></a></li>
+<li id="menu-item-1094" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1094"><a href="https://finteksyariah.co.id/tag/saham/" itemprop="url"><span itemprop="name">Saham</span></a></li>
+<li id="menu-item-1095" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1095"><a href="https://finteksyariah.co.id/tag/ihsg/" itemprop="url"><span itemprop="name">IHSG</span></a></li>
+<li id="menu-item-1096" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-1096"><a href="https://finteksyariah.co.id/tag/entertainment/" itemprop="url"><span itemprop="name">Entertainment</span></a></li>
+</ul>								</nav><!-- #site-navigation -->
+							</div>
+								</div>
+		</div><!-- .top-header -->
+	</header><!-- #masthead -->
+
+
+<div class="site inner-wrap" id="site-container">
+		<div id="content" class="gmr-content">
+				<div class="container">
+			<div class="row">
+
+<div id="primary" class="content-area col-md-content">
+
+			<div class="clearfix gmr-modulehome"><div class="tns-outer" id="bigmoduleslide-ow"><div class="tns-nav" aria-label="Carousel Pagination"><button type="button" data-nav="0" aria-controls="bigmoduleslide" style="" aria-label="Carousel Page 1" class="" tabindex="-1"></button><button type="button" data-nav="1" aria-controls="bigmoduleslide" style="" aria-label="Carousel Page 2 (Current Slide)" class="tns-nav-active"></button><button type="button" data-nav="2" tabindex="-1" aria-controls="bigmoduleslide" style="" aria-label="Carousel Page 3"></button></div><div class="tns-liveregion tns-visually-hidden" aria-live="polite" aria-atomic="true">slide <span class="current">3</span>  of 3</div><div id="bigmoduleslide-mw" class="tns-ovh"><div class="tns-inner" id="bigmoduleslide-iw"><div id="bigmoduleslide" class="gmr-widget-carousel gmr-big-carousel owl-carousel owl-theme  tns-slider tns-carousel tns-subpixel tns-calc tns-horizontal" style="transform: translate3d(-40%, 0px, 0px);"><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"><div class="other-content-thumbnail"><a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="750" height="400" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-750x400.webp" class="attachment-idt-bigger-thumb size-idt-bigger-thumb wp-post-image" alt="Pulau Padar" decoding="async" title="Pulau Padar"></a></div><div class="gmr-slide-title"><div class="cat-links-bg"><a href="https://finteksyariah.co.id/category/life-style/" rel="category tag">Life Style</a></div>							<a href="https://finteksyariah.co.id/pulau-padar/" class="rp-title" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>							<div class="gmr-metacontent">
+								<span class="posted-on">December 11, 2026</span>							</div>
+						</div>
+					</div><div class="item gmr-slider-content tns-item" id="bigmoduleslide-item0" aria-hidden="true" tabindex="-1"><div class="other-content-thumbnail"><a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="750" height="400" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-750x400.avif" class="attachment-idt-bigger-thumb size-idt-bigger-thumb wp-post-image" alt="Path of Exile 2" decoding="async" fetchpriority="high" title="Path of Exile 2"></a></div><div class="gmr-slide-title"><div class="cat-links-bg"><a href="https://finteksyariah.co.id/category/game/" rel="category tag">Game</a></div>							<a href="https://finteksyariah.co.id/path-of-exile-2/" class="rp-title" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>							<div class="gmr-metacontent">
+								<span class="posted-on">December 14, 2026</span>							</div>
+						</div>
+					</div>
+					<div class="item gmr-slider-content tns-item tns-slide-active" id="bigmoduleslide-item1"><div class="other-content-thumbnail"><a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="750" height="400" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-750x400.webp" class="attachment-idt-bigger-thumb size-idt-bigger-thumb wp-post-image" alt="Paylater" decoding="async" title="Paylater"></a></div><div class="gmr-slide-title"><div class="cat-links-bg"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></div>							<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" class="rp-title" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>							<div class="gmr-metacontent">
+								<span class="posted-on">December 12, 2026</span>							</div>
+						</div>
+					</div>
+					<div class="item gmr-slider-content tns-item" id="bigmoduleslide-item2" aria-hidden="true" tabindex="-1"><div class="other-content-thumbnail"><a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="750" height="400" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-750x400.webp" class="attachment-idt-bigger-thumb size-idt-bigger-thumb wp-post-image" alt="Pulau Padar" decoding="async" title="Pulau Padar"></a></div><div class="gmr-slide-title"><div class="cat-links-bg"><a href="https://finteksyariah.co.id/category/life-style/" rel="category tag">Life Style</a></div>							<a href="https://finteksyariah.co.id/pulau-padar/" class="rp-title" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>							<div class="gmr-metacontent">
+								<span class="posted-on">December 11, 2026</span>							</div>
+						</div>
+					</div>
+					<div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"><div class="other-content-thumbnail"><a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="750" height="400" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-750x400.avif" class="attachment-idt-bigger-thumb size-idt-bigger-thumb wp-post-image" alt="Path of Exile 2" decoding="async" fetchpriority="high" title="Path of Exile 2"></a></div><div class="gmr-slide-title"><div class="cat-links-bg"><a href="https://finteksyariah.co.id/category/game/" rel="category tag">Game</a></div>							<a href="https://finteksyariah.co.id/path-of-exile-2/" class="rp-title" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>							<div class="gmr-metacontent">
+								<span class="posted-on">December 14, 2026</span>							</div>
+						</div>
+					</div></div></div></div></div></div>
+		<div id="moduleslide" class="clearfix gmr-element-carousel"><div class="gmr-owl-wrap"><div class="tns-outer" id="tns1-ow"><div class="tns-controls" aria-label="Carousel Navigation" tabindex="0"><button type="button" data-controls="prev" tabindex="-1" aria-controls="tns1">«</button><button type="button" data-controls="next" tabindex="-1" aria-controls="tns1">»</button></div><div class="tns-liveregion tns-visually-hidden" aria-live="polite" aria-atomic="true">slide <span class="current">6 to 8</span>  of 5</div><div id="tns1-mw" class="tns-ovh"><div class="tns-inner" id="tns1-iw"><div class="gmr-owl-carousel owl-carousel owl-theme  tns-slider tns-carousel tns-subpixel tns-calc tns-horizontal" id="tns1" style="transition-duration: 0s; transform: translate3d(-33.3333%, 0px, 0px);"><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-300x178.avif" class="attachment-large size-large wp-post-image" alt="Path of Exile 2" decoding="async" title="Path of Exile 2"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/path-of-exile-2/" class="gmr-slide-titlelink rp-title" title="Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-300x178.webp" class="attachment-large size-large wp-post-image" alt="Paylater" decoding="async" title="Paylater"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" class="gmr-slide-titlelink rp-title" title="Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-300x178.webp" class="attachment-large size-large wp-post-image" alt="Pulau Padar" decoding="async" title="Pulau Padar"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/pulau-padar/" class="gmr-slide-titlelink rp-title" title="Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-300x178.webp" class="attachment-large size-large wp-post-image" alt="Investasi Baterai EV" decoding="async" title="Investasi Baterai EV"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" class="gmr-slide-titlelink rp-title" title="Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi">Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-300x178.webp" class="attachment-large size-large wp-post-image" alt="social engineering" decoding="async" title="social engineering"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" class="gmr-slide-titlelink rp-title" title="Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online">Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online</a>
+					</div>
+				</div>				<div class="item gmr-slider-content tns-item tns-slide-active" id="tns1-item0">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-300x178.avif" class="attachment-large size-large wp-post-image" alt="Path of Exile 2" decoding="async" title="Path of Exile 2"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/path-of-exile-2/" class="gmr-slide-titlelink rp-title" title="Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>
+					</div>
+				</div>
+								<div class="item gmr-slider-content tns-item tns-slide-active" id="tns1-item1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-300x178.webp" class="attachment-large size-large wp-post-image" alt="Paylater" decoding="async" title="Paylater"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" class="gmr-slide-titlelink rp-title" title="Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>
+					</div>
+				</div>
+								<div class="item gmr-slider-content tns-item tns-slide-active" id="tns1-item2">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-300x178.webp" class="attachment-large size-large wp-post-image" alt="Pulau Padar" decoding="async" title="Pulau Padar"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/pulau-padar/" class="gmr-slide-titlelink rp-title" title="Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>
+					</div>
+				</div>
+								<div class="item gmr-slider-content tns-item" id="tns1-item3" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-300x178.webp" class="attachment-large size-large wp-post-image" alt="Investasi Baterai EV" decoding="async" title="Investasi Baterai EV"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" class="gmr-slide-titlelink rp-title" title="Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi">Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi</a>
+					</div>
+				</div>
+								<div class="item gmr-slider-content tns-item" id="tns1-item4" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-300x178.webp" class="attachment-large size-large wp-post-image" alt="social engineering" decoding="async" title="social engineering"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" class="gmr-slide-titlelink rp-title" title="Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online">Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online</a>
+					</div>
+				</div>
+				<div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-300x178.avif" class="attachment-large size-large wp-post-image" alt="Path of Exile 2" decoding="async" title="Path of Exile 2"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/path-of-exile-2/" class="gmr-slide-titlelink rp-title" title="Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-300x178.webp" class="attachment-large size-large wp-post-image" alt="Paylater" decoding="async" title="Paylater"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" class="gmr-slide-titlelink rp-title" title="Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-300x178.webp" class="attachment-large size-large wp-post-image" alt="Pulau Padar" decoding="async" title="Pulau Padar"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/pulau-padar/" class="gmr-slide-titlelink rp-title" title="Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-300x178.webp" class="attachment-large size-large wp-post-image" alt="Investasi Baterai EV" decoding="async" title="Investasi Baterai EV"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" class="gmr-slide-titlelink rp-title" title="Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi">Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi</a>
+					</div>
+				</div><div class="item gmr-slider-content tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1">
+										<div class="other-content-thumbnail">
+							<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-300x178.webp" class="attachment-large size-large wp-post-image" alt="social engineering" decoding="async" title="social engineering"></a>						</div>
+
+										<div class="gmr-slide-title">
+						<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" class="gmr-slide-titlelink rp-title" title="Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online">Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online</a>
+					</div>
+				</div></div></div></div></div></div></div>
+		<div class="row">
+<aside id="secondary" class="widget-area col-md-sb-l pos-sticky" role="complementary">
+	<div id="newkarma-mostview-5" class="widget newkarma-widget-post"><h3 class="widget-title"><span>Paling Sering Dilihat</span></h3>			<div class="newkarma-rp-widget">
+				<div class="newkarma-rp">
+					<ul>
+													<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/100-shortcut-keyboard-dan-fungsinya-di-semua-komputer/" itemprop="url" title="Permalink to: 100 Shortcut Keyboard dan Fungsinya di Semua Komputer atau Laptop" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/64c9a79f8b08c-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="100 Shortcut Keyboard dan Fungsinya di Semua Komputer atau Laptop" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/64c9a79f8b08c-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/64c9a79f8b08c-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="100 Shortcut Keyboard dan Fungsinya di Semua Komputer atau Laptop"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/100-shortcut-keyboard-dan-fungsinya-di-semua-komputer/" class="rp-title" itemprop="url" title="Permalink to: 100 Shortcut Keyboard dan Fungsinya di Semua Komputer atau Laptop">100 Shortcut Keyboard dan Fungsinya di Semua Komputer atau Laptop</a>									<div class="gmr-metacontent">
+										4221 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/waspadai-tanda-keterlambatan-perkembangan-motorik-anak/" itemprop="url" title="Permalink to: Waspadai Tanda Keterlambatan Perkembangan Motorik Anak Sesuai Usianya" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66aed5633e118-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Waspadai Tanda Keterlambatan Perkembangan Motorik Anak Sesuai Usianya" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66aed5633e118-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66aed5633e118-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Waspadai Tanda Keterlambatan Perkembangan Motorik Anak Sesuai Usianya"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/waspadai-tanda-keterlambatan-perkembangan-motorik-anak/" class="rp-title" itemprop="url" title="Permalink to: Waspadai Tanda Keterlambatan Perkembangan Motorik Anak Sesuai Usianya">Waspadai Tanda Keterlambatan Perkembangan Motorik Anak Sesuai Usianya</a>									<div class="gmr-metacontent">
+										2468 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/membuat-gif-dari-video-di-whatsapp-bikin-chatting-lebih-seru/" itemprop="url" title="Permalink to: Membuat GIF dari Video di WhatsApp: Bikin Chatting Lebih Seru!" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/ilustrasi-whatsapp-90x90.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Membuat GIF dari Video di WhatsApp: Bikin Chatting Lebih Seru!" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/ilustrasi-whatsapp-90x90.webp 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/ilustrasi-whatsapp-150x150.webp 150w" sizes="(max-width: 90px) 100vw, 90px" title="ilustrasi-whatsapp"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/membuat-gif-dari-video-di-whatsapp-bikin-chatting-lebih-seru/" class="rp-title" itemprop="url" title="Permalink to: Membuat GIF dari Video di WhatsApp: Bikin Chatting Lebih Seru!">Membuat GIF dari Video di WhatsApp: Bikin Chatting Lebih Seru!</a>									<div class="gmr-metacontent">
+										1785 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/xiaomi-14t-pro-resmi-masuk-indonesia-siap-dibeli/" itemprop="url" title="Permalink to: Xiaomi 14T Pro Resmi Masuk Indonesia, Siap Dibeli Mulai 1 Oktober 2024!" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66f5355228251-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Xiaomi 14T Pro Resmi Masuk Indonesia, Siap Dibeli Mulai 1 Oktober 2024!" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66f5355228251-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66f5355228251-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Xiaomi 14T Pro Resmi Masuk Indonesia, Siap Dibeli Mulai 1 Oktober 2024!"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/xiaomi-14t-pro-resmi-masuk-indonesia-siap-dibeli/" class="rp-title" itemprop="url" title="Permalink to: Xiaomi 14T Pro Resmi Masuk Indonesia, Siap Dibeli Mulai 1 Oktober 2024!">Xiaomi 14T Pro Resmi Masuk Indonesia, Siap Dibeli Mulai 1 Oktober 2024!</a>									<div class="gmr-metacontent">
+										1765 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/tangis-bahagia-denny-cagur-dan-istri-saat-bertemu-anak-yang-sekolah-di-semi-militer/" itemprop="url" title="Permalink to: Tangis Bahagia Denny Cagur dan Istri Saat Bertemu Anak yang Sekolah di Semi Militer" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/potret-shanty-denny-mellow-jelang-anak-asrama-7_169-90x90.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Tangis Bahagia Denny Cagur dan Istri Saat Bertemu Anak yang Sekolah di Semi Militer" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/potret-shanty-denny-mellow-jelang-anak-asrama-7_169-90x90.jpeg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/potret-shanty-denny-mellow-jelang-anak-asrama-7_169-150x150.jpeg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Tangis Bahagia Denny Cagur dan Istri Saat Bertemu Anak yang Sekolah di Semi Militer"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/tangis-bahagia-denny-cagur-dan-istri-saat-bertemu-anak-yang-sekolah-di-semi-militer/" class="rp-title" itemprop="url" title="Permalink to: Tangis Bahagia Denny Cagur dan Istri Saat Bertemu Anak yang Sekolah di Semi Militer">Tangis Bahagia Denny Cagur dan Istri Saat Bertemu Anak yang Sekolah di Semi Militer</a>									<div class="gmr-metacontent">
+										1682 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/cara-mengaktifkan-dan-mematikan-komputer-desktop-yang-benar/" itemprop="url" title="Permalink to: Cara Mengaktifkan dan Mematikan Komputer Desktop Yang Benar" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/64f157aa5ea96-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Cara Mengaktifkan dan Mematikan Komputer Desktop Yang Benar" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/64f157aa5ea96-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/64f157aa5ea96-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Cara Mengaktifkan dan Mematikan Komputer Desktop Yang Benar"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/cara-mengaktifkan-dan-mematikan-komputer-desktop-yang-benar/" class="rp-title" itemprop="url" title="Permalink to: Cara Mengaktifkan dan Mematikan Komputer Desktop Yang Benar">Cara Mengaktifkan dan Mematikan Komputer Desktop Yang Benar</a>									<div class="gmr-metacontent">
+										1549 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/oppo-reno-12-5g-inovasi-membaca-teks-artikel/" itemprop="url" title="Permalink to: Oppo Reno 12 5G: Inovasi Membaca Teks Artikel Seperti Mendengarkan" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66ed115458b1a-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Oppo Reno 12 5G: Inovasi Membaca Teks Artikel Seperti Mendengarkan" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66ed115458b1a-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66ed115458b1a-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Oppo Reno 12 5G: Inovasi Membaca Teks Artikel Seperti Mendengarkan"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/oppo-reno-12-5g-inovasi-membaca-teks-artikel/" class="rp-title" itemprop="url" title="Permalink to: Oppo Reno 12 5G: Inovasi Membaca Teks Artikel Seperti Mendengarkan">Oppo Reno 12 5G: Inovasi Membaca Teks Artikel Seperti Mendengarkan</a>									<div class="gmr-metacontent">
+										1517 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/5-merek-tas-kulit-lokal-untuk-pria-mulai-dari-rp-300-000-an/" itemprop="url" title="Permalink to: 5 Merek Tas Kulit Lokal untuk Pria Mulai dari Rp 300.000-an" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66547236d2a2d-90x90.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="5 Merek Tas Kulit Lokal untuk Pria Mulai dari Rp 300.000-an" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66547236d2a2d-90x90.png 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66547236d2a2d-150x150.png 150w" sizes="(max-width: 90px) 100vw, 90px" title="5 Merek Tas Kulit Lokal untuk Pria Mulai dari Rp 300.000-an"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/5-merek-tas-kulit-lokal-untuk-pria-mulai-dari-rp-300-000-an/" class="rp-title" itemprop="url" title="Permalink to: 5 Merek Tas Kulit Lokal untuk Pria Mulai dari Rp 300.000-an">5 Merek Tas Kulit Lokal untuk Pria Mulai dari Rp 300.000-an</a>									<div class="gmr-metacontent">
+										1452 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/komunitas-bekasi-berkain-lebih-dari-sekadar-ootd-dengan-batik/" itemprop="url" title="Permalink to: Komunitas Bekasi Berkain: Lebih dari Sekadar OOTD dengan Batik" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/10/67024a6fef382-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Komunitas Bekasi Berkain: Lebih dari Sekadar OOTD dengan Batik" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/10/67024a6fef382-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/10/67024a6fef382-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Komunitas Bekasi Berkain: Lebih dari Sekadar OOTD dengan Batik"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/komunitas-bekasi-berkain-lebih-dari-sekadar-ootd-dengan-batik/" class="rp-title" itemprop="url" title="Permalink to: Komunitas Bekasi Berkain: Lebih dari Sekadar OOTD dengan Batik">Komunitas Bekasi Berkain: Lebih dari Sekadar OOTD dengan Batik</a>									<div class="gmr-metacontent">
+										1423 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/7-tips-penting-sebelum-membeli-tws-temukan-earbud-ideal/" itemprop="url" title="Permalink to: 7 Tips Penting Sebelum Membeli TWS: Temukan Earbud Ideal" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66cf3a3abf1a5-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="7 Tips Penting Sebelum Membeli TWS: Temukan Earbud Ideal" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66cf3a3abf1a5-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66cf3a3abf1a5-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="7 Tips Penting Sebelum Membeli TWS: Temukan Earbud Ideal"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/7-tips-penting-sebelum-membeli-tws-temukan-earbud-ideal/" class="rp-title" itemprop="url" title="Permalink to: 7 Tips Penting Sebelum Membeli TWS: Temukan Earbud Ideal">7 Tips Penting Sebelum Membeli TWS: Temukan Earbud Ideal</a>									<div class="gmr-metacontent">
+										1416 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/seberapa-keras-volume-tws-atau-headset-yang-aman/" itemprop="url" title="Permalink to: Seberapa Keras Volume TWS atau Headset yang Aman Agar Pendengaran Tak Terganggu?" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/10/668c8fb392e1c-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Seberapa Keras Volume TWS atau Headset yang Aman Agar Pendengaran Tak Terganggu?" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/10/668c8fb392e1c-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/10/668c8fb392e1c-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Seberapa Keras Volume TWS atau Headset yang Aman Agar Pendengaran Tak Terganggu?"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/seberapa-keras-volume-tws-atau-headset-yang-aman/" class="rp-title" itemprop="url" title="Permalink to: Seberapa Keras Volume TWS atau Headset yang Aman Agar Pendengaran Tak Terganggu?">Seberapa Keras Volume TWS atau Headset yang Aman Agar Pendengaran Tak Terganggu?</a>									<div class="gmr-metacontent">
+										1400 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/drone-mungil-dji-neo-masuk-indonesia-harga-mulai-rp-3-jutaan/" itemprop="url" title="Permalink to: Drone Mungil DJI Neo Masuk Indonesia, Harga Mulai Rp 3 Jutaan" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/66da5ed1956d3-90x90.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Drone Mungil DJI Neo Masuk Indonesia, Harga Mulai Rp 3 Jutaan" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/66da5ed1956d3-90x90.png 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/66da5ed1956d3-150x150.png 150w" sizes="(max-width: 90px) 100vw, 90px" title="Drone Mungil DJI Neo Masuk Indonesia, Harga Mulai Rp 3 Jutaan"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/drone-mungil-dji-neo-masuk-indonesia-harga-mulai-rp-3-jutaan/" class="rp-title" itemprop="url" title="Permalink to: Drone Mungil DJI Neo Masuk Indonesia, Harga Mulai Rp 3 Jutaan">Drone Mungil DJI Neo Masuk Indonesia, Harga Mulai Rp 3 Jutaan</a>									<div class="gmr-metacontent">
+										1392 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/cara-mengganti-nama-di-google-meet-dengan-mudah-dan-cepat/" itemprop="url" title="Permalink to: Cara Mengganti Nama di Google Meet dengan Mudah dan Cepat" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/Google-Meet-Logo-Fix-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Cara Mengganti Nama di Google Meet dengan Mudah dan Cepat" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/Google-Meet-Logo-Fix-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/Google-Meet-Logo-Fix-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Cara Mengganti Nama di Google Meet dengan Mudah dan Cepat"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/cara-mengganti-nama-di-google-meet-dengan-mudah-dan-cepat/" class="rp-title" itemprop="url" title="Permalink to: Cara Mengganti Nama di Google Meet dengan Mudah dan Cepat">Cara Mengganti Nama di Google Meet dengan Mudah dan Cepat</a>									<div class="gmr-metacontent">
+										1385 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/hindari-memakai-two-way-cake-dengan-foundation/" itemprop="url" title="Permalink to: Hindari Memakai Two Way Cake dengan Foundation: Kenali Alasannya!" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/65b464945042b-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Hindari Memakai Two Way Cake dengan Foundation: Kenali Alasannya!" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/65b464945042b-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/65b464945042b-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="Hindari Memakai Two Way Cake dengan Foundation: Kenali Alasannya!"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/hindari-memakai-two-way-cake-dengan-foundation/" class="rp-title" itemprop="url" title="Permalink to: Hindari Memakai Two Way Cake dengan Foundation: Kenali Alasannya!">Hindari Memakai Two Way Cake dengan Foundation: Kenali Alasannya!</a>									<div class="gmr-metacontent">
+										1353 Views									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/15-juta-mobil-listrik-ditargetkan-mengaspal-di-tahun-2030/" itemprop="url" title="Permalink to: 15 Juta Mobil Listrik Ditargetkan Mengaspal di Tahun 2030" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/658a906bb6c0d-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="15 Juta Mobil Listrik Ditargetkan Mengaspal di Tahun 2030" decoding="async" srcset="https://finteksyariah.co.id/wp-content/uploads/2024/09/658a906bb6c0d-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2024/09/658a906bb6c0d-150x150.jpg 150w" sizes="(max-width: 90px) 100vw, 90px" title="15 Juta Mobil Listrik Ditargetkan Mengaspal di Tahun 2030"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/15-juta-mobil-listrik-ditargetkan-mengaspal-di-tahun-2030/" class="rp-title" itemprop="url" title="Permalink to: 15 Juta Mobil Listrik Ditargetkan Mengaspal di Tahun 2030">15 Juta Mobil Listrik Ditargetkan Mengaspal di Tahun 2030</a>									<div class="gmr-metacontent">
+										1348 Views									</div>
+								</div>
+							</li>
+												</ul>
+				</div>
+			</div>
+			</div></aside><!-- #secondary -->
+<div class="col-md-content-c">	
+		<h2 class="page-title" itemprop="headline"><span>News Feed</span></h2>
+		<main id="main" class="site-main site-main-archive gmr-infinite-selector" role="main">
+								<header>
+						<h1 class="page-title screen-reader-text">FintekSyariah</h1>
+					</header>
+					<div id="gmr-main-load">
+<article id="post-2193" class="gmr-smallthumb clearfix item-infinite post-2193 post type-post status-publish format-standard has-post-thumbnail category-game" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-150x150.avif" class="attachment-medium size-medium wp-post-image" alt="Path of Exile 2" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-150x150.avif 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-90x90.avif 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Path of Exile 2"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/path-of-exile-2/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/game/" rel="category tag">Game</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-14T16:12:16+07:00">December 14, 2026</time><time class="updated" datetime="2026-12-14T16:12:33+07:00">December 14, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Path of Exile 2 resmi meninggalkan fase Early Access pada 11 Desember 2026 dan beralih menjadi game free to play. <a class="read-more" href="https://finteksyariah.co.id/path-of-exile-2/" title="Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2188" class="gmr-smallthumb clearfix item-infinite post-2188 post type-post status-publish format-standard has-post-thumbnail category-finance" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-150x150.webp" class="attachment-medium size-medium wp-post-image" alt="Paylater" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-150x150.webp 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-90x90.webp 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Paylater"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-12T16:59:57+07:00">December 12, 2026</time><time class="updated" datetime="2026-12-12T17:00:10+07:00">December 12, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Paylater menjadi salah satu fasilitas pembayaran digital yang semakin dikenal masyarakat. Layanan ini memungkinkan konsumen membeli barang atau menggunakan jasa <a class="read-more" href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" title="Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2183" class="gmr-smallthumb clearfix item-infinite post-2183 post type-post status-publish format-standard has-post-thumbnail category-life-style" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-150x150.webp" class="attachment-medium size-medium wp-post-image" alt="Pulau Padar" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-150x150.webp 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-90x90.webp 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Pulau Padar"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/pulau-padar/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/life-style/" rel="category tag">Life Style</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-11T20:10:34+07:00">December 11, 2026</time><time class="updated" datetime="2026-12-11T20:10:35+07:00">December 11, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Pulau Padar menjadi salah satu tujuan wisata alam paling ikonik di Labuan Bajo, Nusa Tenggara Timur. Dari punggungan bukitnya, wisatawan <a class="read-more" href="https://finteksyariah.co.id/pulau-padar/" title="Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2177" class="gmr-smallthumb clearfix item-infinite post-2177 post type-post status-publish format-standard has-post-thumbnail category-finance" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-150x150.webp" class="attachment-medium size-medium wp-post-image" alt="Investasi Baterai EV" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-150x150.webp 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-90x90.webp 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Investasi Baterai EV"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark">Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-10T22:43:29+07:00">December 10, 2026</time><time class="updated" datetime="2026-12-10T22:43:30+07:00">December 10, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Investasi Baterai EV di Indonesia memasuki tahap baru setelah pemerintah meresmikan fasilitas produksi sel baterai kendaraan listrik di Karawang, Jawa <a class="read-more" href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" title="Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2172" class="gmr-smallthumb clearfix item-infinite post-2172 post type-post status-publish format-standard has-post-thumbnail category-technology" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-150x150.webp" class="attachment-medium size-medium wp-post-image" alt="social engineering" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-150x150.webp 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-90x90.webp 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="social engineering"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark">Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/technology/" rel="category tag">Technology</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-09T21:51:23+07:00">December 9, 2026</time><time class="updated" datetime="2026-12-09T21:51:25+07:00">December 9, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Social engineering merupakan teknik penipuan yang memanfaatkan kepercayaan, emosi, dan kebiasaan seseorang untuk memperoleh informasi rahasia atau mendorong tindakan tertentu. <a class="read-more" href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" title="Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2167" class="gmr-smallthumb clearfix item-infinite post-2167 post type-post status-publish format-standard has-post-thumbnail category-fashion" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/bag-charm-tren-gen-z/" itemprop="url" title="Permalink to: Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-150x150.jpg" class="attachment-medium size-medium wp-post-image" alt="Bag Charm" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm.jpg 554w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Bag Charm"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/bag-charm-tren-gen-z/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas" rel="bookmark">Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/fashion/" rel="category tag">Fashion</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-08T19:30:21+07:00">December 8, 2026</time><time class="updated" datetime="2026-12-08T19:30:22+07:00">December 8, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Tas kini tidak hanya berfungsi sebagai tempat menyimpan barang saat beraktivitas. Bagi banyak anak muda, tas juga menjadi bagian dari <a class="read-more" href="https://finteksyariah.co.id/bag-charm-tren-gen-z/" title="Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2162" class="gmr-smallthumb clearfix item-infinite post-2162 post type-post status-publish format-standard has-post-thumbnail category-finance" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/peter-schiff-kripto-emas/" itemprop="url" title="Permalink to: Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-150x150.jpg" class="attachment-medium size-medium wp-post-image" alt="Peter Schiff" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-90x90.jpg 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Peter Schiff"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/peter-schiff-kripto-emas/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas" rel="bookmark">Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-07T15:21:46+07:00">December 7, 2026</time><time class="updated" datetime="2026-12-07T15:21:47+07:00">December 7, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Komentator ekonomi Peter Schiff kembali melontarkan kritik terhadap Bitcoin. Ia menilai kemerosotan pasar kripto berpotensi membuat investor mencari alternatif penyimpan <a class="read-more" href="https://finteksyariah.co.id/peter-schiff-kripto-emas/" title="Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2157" class="gmr-smallthumb clearfix item-infinite post-2157 post type-post status-publish format-standard has-post-thumbnail category-technology" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/smart-lock-biometrik-3d/" itemprop="url" title="Permalink to: Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-150x150.jpg" class="attachment-medium size-medium wp-post-image" alt="Smart Lock" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock.jpg 554w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Smart Lock"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/smart-lock-biometrik-3d/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah" rel="bookmark">Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/technology/" rel="category tag">Technology</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-05T20:37:02+07:00">December 5, 2026</time><time class="updated" datetime="2026-12-05T20:37:03+07:00">December 5, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Perkembangan teknologi keamanan hunian semakin mengarah pada penggunaan sistem identifikasi biometrik. Salah satu inovasi yang menarik perhatian adalah Smart Lock <a class="read-more" href="https://finteksyariah.co.id/smart-lock-biometrik-3d/" title="Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2152" class="gmr-smallthumb clearfix item-infinite post-2152 post type-post status-publish format-standard has-post-thumbnail category-finance" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/hilirisasi-mineral-ekosistem-baterai-2027/" itemprop="url" title="Permalink to: Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-150x150.jpg" class="attachment-medium size-medium wp-post-image" alt="Hilirisasi Mineral" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-90x90.jpg 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Hilirisasi Mineral"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/hilirisasi-mineral-ekosistem-baterai-2027/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik" rel="bookmark">Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-04T17:30:16+07:00">December 4, 2026</time><time class="updated" datetime="2026-12-04T17:30:33+07:00">December 4, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Hilirisasi Mineral diperkirakan menjadi salah satu penggerak penting pertumbuhan industri dan ekspor Indonesia pada 2027. Setelah membangun kapasitas pengolahan nikel <a class="read-more" href="https://finteksyariah.co.id/hilirisasi-mineral-ekosistem-baterai-2027/" title="Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+
+<article id="post-2147" class="gmr-smallthumb clearfix item-infinite post-2147 post type-post status-publish format-standard has-post-thumbnail category-finance" itemscope="itemscope" itemtype="https://schema.org/CreativeWork">
+
+	<div class="gmr-box-content hentry gmr-archive clearfix">
+
+		<div class="content-thumbnail"><a href="https://finteksyariah.co.id/inflasi-tahunan-november-2026/" itemprop="url" title="Permalink to: Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan" rel="bookmark"><img width="150" height="150" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-150x150.jpg" class="attachment-medium size-medium wp-post-image" alt="Inflasi Tahunan" itemprop="image" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-90x90.jpg 90w" sizes="auto, (max-width: 150px) 100vw, 150px" title="Inflasi Tahunan"></a></div>
+		<div class="item-article">
+			
+			<header class="entry-header">
+				<h2 class="entry-title" itemprop="headline">
+					<a href="https://finteksyariah.co.id/inflasi-tahunan-november-2026/" itemscope="itemscope" itemtype="https://schema.org/url" title="Permalink to: Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan" rel="bookmark">Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan</a>				</h2>
+
+			</header><!-- .entry-header -->
+
+			<div class="entry-meta">
+				<div class="gmr-metacontent"><span class="cat-links"><a href="https://finteksyariah.co.id/category/finance/" rel="category tag">Finance</a></span><span class="posted-on"><span class="byline">|</span><time class="entry-date published" itemprop="datePublished" datetime="2026-12-03T19:13:32+07:00">December 3, 2026</time><time class="updated" datetime="2026-12-03T19:13:44+07:00">December 3, 2026</time></span><span class="screen-reader-text">by <span class="entry-author vcard screen-reader-text" itemprop="author" itemscope="itemscope" itemtype="https://schema.org/person"><a class="url fn n" href="https://finteksyariah.co.id/author/rdswljkc/" title="Permalink to: RDSwLjKC" itemprop="url"><span itemprop="name">RDSwLjKC</span></a></span></span></div>			</div><!-- .entry-meta -->
+
+			<div class="entry-content entry-content-archive" itemprop="text">
+				<p>Inflasi tahunan Indonesia tercatat sebesar 3,01 persen pada November 2026. Angka tersebut menunjukkan kenaikan harga barang dan jasa dibandingkan periode <a class="read-more" href="https://finteksyariah.co.id/inflasi-tahunan-november-2026/" title="Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan" itemprop="url"></a></p>
+			</div><!-- .entry-content -->
+
+		</div><!-- .item-article -->
+
+	
+	</div><!-- .gmr-box-content -->
+
+</article><!-- #post-## -->
+</div><div class="pagination"><ul class="page-numbers">
+	<li><span aria-current="page" class="page-numbers current">1</span></li>
+	<li><a class="page-numbers" href="https://finteksyariah.co.id/page/2/">2</a></li>
+	<li><a class="page-numbers" href="https://finteksyariah.co.id/page/3/">3</a></li>
+	<li><span class="page-numbers dots">…</span></li>
+	<li><a class="page-numbers" href="https://finteksyariah.co.id/page/37/">37</a></li>
+	<li><a class="next page-numbers" href="https://finteksyariah.co.id/page/2/">Next</a></li>
+</ul>
+</div>
+		</main><!-- #main -->
+	</div>
+		</div></div><!-- #primary -->
+
+
+<aside id="secondary" class="widget-area col-md-sb-r pos-sticky" role="complementary">
+	<div id="newkarma-mostview-3" class="widget newkarma-widget-post"><h3 class="widget-title"><span>Berita Keuangan Terbaru</span></h3>			<div class="newkarma-rp-widget">
+				<div class="newkarma-rp">
+					<ul>
+													<li class="has-post-thumbnail clearfix">
+								<div class="content-big-thumbnail"><a href="https://finteksyariah.co.id/setelah-lolos-seleksi-ini-waktu-cpns-terima-gaji-pertama/" itemprop="url" title="Permalink to: Setelah Lolos Seleksi, Ini Waktu CPNS Terima Gaji Pertama" rel="bookmark"><img width="300" height="178" src="https://finteksyariah.co.id/wp-content/uploads/2024/09/proses-screening-tes-cpns-di-surabaya-3_169-300x178.jpeg" class="attachment-large size-large wp-post-image" alt="Setelah Lolos Seleksi, Ini Waktu CPNS Terima Gaji Pertama" decoding="async" loading="lazy" title="Setelah Lolos Seleksi, Ini Waktu CPNS Terima Gaji Pertama"></a></div>								<div class="rp-number pull-left">1</div>
+								<div class="gmr-rp-number-content">
+									<a href="https://finteksyariah.co.id/setelah-lolos-seleksi-ini-waktu-cpns-terima-gaji-pertama/" class="rp-title" itemprop="url" title="Permalink to: Setelah Lolos Seleksi, Ini Waktu CPNS Terima Gaji Pertama">Setelah Lolos Seleksi, Ini Waktu CPNS Terima Gaji Pertama</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span>1318 Views									</div>
+								</div>
+							</li>
+																					<li>
+								<div class="rp-number pull-left">2</div>
+								<div class="gmr-rp-number-content">
+									<a href="https://finteksyariah.co.id/thailand-dan-vietnam-jadi-pemasok-tetap-beras-untuk-ri/" class="rp-title" itemprop="url" title="Permalink to: Thailand dan Vietnam Jadi Pemasok Tetap Beras untuk RI:">Thailand dan Vietnam Jadi Pemasok Tetap Beras untuk RI:</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span>1317 Views									</div>
+								</div>
+							</li>
+																					<li>
+								<div class="rp-number pull-left">3</div>
+								<div class="gmr-rp-number-content">
+									<a href="https://finteksyariah.co.id/lansia-di-jepang-perusahaan-terancam-kekurangan-karyawan/" class="rp-title" itemprop="url" title="Permalink to: Lonjakan Jumlah Lansia di Jepang: Perusahaan Terancam Kekurangan Karyawan">Lonjakan Jumlah Lansia di Jepang: Perusahaan Terancam Kekurangan Karyawan</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span>1290 Views									</div>
+								</div>
+							</li>
+																					<li>
+								<div class="rp-number pull-left">4</div>
+								<div class="gmr-rp-number-content">
+									<a href="https://finteksyariah.co.id/kppu-ungkap-4-faktor-penyebab-tingginya-harga-tiket-pesawat/" class="rp-title" itemprop="url" title="Permalink to: KPPU Ungkap 4 Faktor Penyebab Tingginya Harga Tiket Pesawat">KPPU Ungkap 4 Faktor Penyebab Tingginya Harga Tiket Pesawat</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span>1284 Views									</div>
+								</div>
+							</li>
+																					<li>
+								<div class="rp-number pull-left">5</div>
+								<div class="gmr-rp-number-content">
+									<a href="https://finteksyariah.co.id/menkop-protes-produk-asing-gampang-masuk-ekspor-ri-sulit/" class="rp-title" itemprop="url" title="Permalink to: Menkop Protes: Produk Asing Gampang Masuk, Ekspor RI Sulit">Menkop Protes: Produk Asing Gampang Masuk, Ekspor RI Sulit</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span>1261 Views									</div>
+								</div>
+							</li>
+																			</ul>
+				</div>
+			</div>
+		</div><div id="newkarma-rp-3" class="widget newkarma-widget-post"><h3 class="widget-title"><span>Artikel Terbaru</span></h3>			<div class="newkarma-rp-widget">
+				<div class="newkarma-rp">
+					<ul>
+													<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/path-of-exile-2/" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-90x90.avif" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Path of Exile 2" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-90x90.avif 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Path-of-Exile-2-150x150.avif 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Path of Exile 2"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/path-of-exile-2/" class="rp-title" itemprop="url" title="Permalink to: Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server">Path of Exile 2 Resmi Gratis, Hampir Satu Juta Pemain Padati Server</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Game</span><div class="date-links">December 14, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-90x90.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Paylater" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-90x90.webp 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Paylater-150x150.webp 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Paylater"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/paylater-tips-keuangan-tetap-aman/" class="rp-title" itemprop="url" title="Permalink to: Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan">Lima Cara Menggunakan Paylater agar Cicilan Tidak Mengganggu Keuangan</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span><div class="date-links">December 12, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/pulau-padar/" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-90x90.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Pulau Padar" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-90x90.webp 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Pulau-Padar-150x150.webp 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Pulau Padar"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/pulau-padar/" class="rp-title" itemprop="url" title="Permalink to: Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk">Pulau Padar Menyuguhkan Trekking Menawan dengan Pemandangan Tiga Teluk</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Life Style</span><div class="date-links">December 11, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-90x90.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Investasi Baterai EV" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-90x90.webp 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Investasi-Baterai-EV-150x150.webp 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Investasi Baterai EV"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/investasi-baterai-ev-karawang/" class="rp-title" itemprop="url" title="Permalink to: Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi">Investasi Baterai EV Rp104,67 Triliun Perkuat Industri Nasional, Karawang Jadi Titik Penting Produksi</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span><div class="date-links">December 10, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-90x90.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="social engineering" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-90x90.webp 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/social-engineering-150x150.webp 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="social engineering"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/social-engineering-modus-penipuan-online/" class="rp-title" itemprop="url" title="Permalink to: Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online">Social Engineering Mengandalkan Manipulasi Psikologis untuk Menjebak Korban Penipuan Online</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Technology</span><div class="date-links">December 9, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/bag-charm-tren-gen-z/" itemprop="url" title="Permalink to: Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Bag Charm" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Bag-Charm.jpg 554w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Bag Charm"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/bag-charm-tren-gen-z/" class="rp-title" itemprop="url" title="Permalink to: Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas">Bag Charm Jadi Cara Gen Z Menampilkan Gaya Personal Lewat Tas</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Fashion</span><div class="date-links">December 8, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/peter-schiff-kripto-emas/" itemprop="url" title="Permalink to: Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Peter Schiff" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Peter-Schiff-150x150.jpg 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Peter Schiff"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/peter-schiff-kripto-emas/" class="rp-title" itemprop="url" title="Permalink to: Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas">Peter Schiff Sebut Kejatuhan Bitcoin Bisa Mengalihkan Minat Investor ke Emas</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span><div class="date-links">December 7, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/smart-lock-biometrik-3d/" itemprop="url" title="Permalink to: Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Smart Lock" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock-150x150.jpg 150w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Smart-Lock.jpg 554w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Smart Lock"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/smart-lock-biometrik-3d/" class="rp-title" itemprop="url" title="Permalink to: Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah">Smart Lock Hadir dengan Biometrik 3D untuk Memperkuat Keamanan Rumah</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Technology</span><div class="date-links">December 5, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/hilirisasi-mineral-ekosistem-baterai-2027/" itemprop="url" title="Permalink to: Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Hilirisasi Mineral" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Hilirisasi-Mineral-150x150.jpg 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Hilirisasi Mineral"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/hilirisasi-mineral-ekosistem-baterai-2027/" class="rp-title" itemprop="url" title="Permalink to: Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik">Hilirisasi Mineral 2027, Peluang Besar Indonesia Menguasai Pasar Ekspor Baterai Kendaraan Listrik</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span><div class="date-links">December 4, 2026</div>									</div>
+								</div>
+							</li>
+														<li class="has-post-thumbnail clearfix">
+								<div class="content-thumbnail"><a href="https://finteksyariah.co.id/inflasi-tahunan-november-2026/" itemprop="url" title="Permalink to: Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan" rel="bookmark"><img width="90" height="90" src="https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-90x90.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Inflasi Tahunan" decoding="async" loading="lazy" srcset="https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-90x90.jpg 90w, https://finteksyariah.co.id/wp-content/uploads/2026/12/Inflasi-Tahunan-150x150.jpg 150w" sizes="auto, (max-width: 90px) 100vw, 90px" title="Inflasi Tahunan"></a></div>								<div class="gmr-rp-content">
+									<a href="https://finteksyariah.co.id/inflasi-tahunan-november-2026/" class="rp-title" itemprop="url" title="Permalink to: Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan">Inflasi Tahunan 3,01 Persen pada November 2026, Beras dan Bahan Pangan Jadi Sorotan</a>									<div class="gmr-metacontent">
+										<span class="cat-links">In Finance</span><div class="date-links">December 3, 2026</div>									</div>
+								</div>
+							</li>
+												</ul>
+				</div>
+			</div>
+			</div></aside><!-- #secondary -->
+
+			</div><!-- .row -->
+		</div><!-- .container -->
+		<div id="stop-container"></div>
+	</div><!-- .gmr-content -->
+</div><!-- #site-container -->
+
+
+	<div id="footer-container">
+		<div id="footer-sidebar" class="widget-footer" role="complementary">
+			<div class="container">
+				<div class="row">
+											<div class="footer-column col-md-main">
+							<div id="custom_html-3" class="widget_text widget widget_custom_html"><h3 class="widget-title"><span>Mengenai FintekSyariah</span></h3><div class="textwidget custom-html-widget">Finteksyariah.co.id hadir sebagai portal berita keuangan dan lifestyle syariah 2025 yang bahas isu finansial anak muda dengan vibe kekinian. Di fintekstariah, semua info keuangan disajikan ringkas, anti ribet, dan selalu update dari ngatur cashflow sampai tren investasi halal yang relatable. Fokusnya tetap syariah yang transparan, amanah, dan no riba supaya keputusan keuangan kamu makin mantap tanpa kompromi. Kalau mau glow up finansial di 2025, rutin cek Finteksyariah.co.id biar FOMOnya keisi insight syariah yang bikin hidup makin on track.</div></div>						</div>
+																								</div>
+			</div>
+		</div>
+	</div><!-- #footer-container -->
+		
+
+	<footer id="colophon" class="site-footer" role="contentinfo">
+		<div class="container">
+				<div class="clearfix footer-content">
+					<div class="gmr-footer-logo pull-left"><a href="https://finteksyariah.co.id/" class="custom-footerlogo-link" itemprop="url" title="FintekSyariah"><img src="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png" alt="FintekSyariah" title="FintekSyariah" itemprop="image"></a></div>					<ul class="footer-social-icon pull-right"><li><a href="https://finteksyariah.co.id/feed/" title="RSS" class="rss" target="_blank" rel="nofollow"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 20 20"><path d="M14.92 18H18C18 9.32 10.82 2.25 2 2.25v3.02c7.12 0 12.92 5.71 12.92 12.73zm-5.44 0h3.08C12.56 12.27 7.82 7.6 2 7.6v3.02c2 0 3.87.77 5.29 2.16A7.292 7.292 0 0 1 9.48 18zm-5.35-.02c1.17 0 2.13-.93 2.13-2.09c0-1.15-.96-2.09-2.13-2.09c-1.18 0-2.13.94-2.13 2.09c0 1.16.95 2.09 2.13 2.09z" fill="currentColor"></path></svg></a></li></ul>				</div>
+				<span class="pull-left theme-copyright">Copyright @ <a href="https://finteksyariah.co.id/">FintekSyariah</a> 2024 - 2025</span>										</div>
+	</footer><!-- #colophon -->
+
+<div class="gmr-ontop gmr-hide"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><g fill="none"><path d="M12 22V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 14l7-7l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M3 2h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></g></svg></div>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/newkarma-child/*","/wp-content/themes/newkarma/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<div id="amp-mobile-version-switcher" hidden="">
+			<a rel="" href="https://finteksyariah.co.id/?amp=1">
+				Go to mobile version			</a>
+		</div>
+
+				<script data-wp-strategy="defer" defer="" id="hostinger-reach-embed-js" src="https://cdn-reach.hostinger.com/js/embed.js"></script>
+<script id="newkarma-js-plugin-js" src="https://finteksyariah.co.id/wp-content/themes/newkarma/js/js-plugin-min.js?ver=2.1.1"></script>
+<script id="newkarma-tinyslider-bigmodule-js" src="https://finteksyariah.co.id/wp-content/themes/newkarma/js/tiny-slider-bigmodule.js?ver=2.1.1"></script>
+<script id="newkarma-tinyslider-module-js" src="https://finteksyariah.co.id/wp-content/themes/newkarma/js/tiny-slider-module.js?ver=2.1.1"></script>
+<script id="newkarma-customscript-js" src="https://finteksyariah.co.id/wp-content/themes/newkarma/js/customscript.js?ver=2.1.1"></script><div id="topnavmenus" class="sidr sidr-left" style="transition: left 0.2s;"><div class="sidr-inner"><a id="sidr-id-close-topnavmenu-button" rel="nofollow" href="#"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" width="1em" height="1em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1024 1024"><path d="M685.4 354.8c0-4.4-3.6-8-8-8l-66 .3L512 465.6l-99.3-118.4l-66.1-.3c-4.4 0-8 3.5-8 8c0 1.9.7 3.7 1.9 5.2l130.1 155L340.5 670a8.32 8.32 0 0 0-1.9 5.2c0 4.4 3.6 8 8 8l66.1-.3L512 564.4l99.3 118.4l66 .3c4.4 0 8-3.5 8-8c0-1.9-.7-3.7-1.9-5.2L553.5 515l130.1-155c1.2-1.4 1.8-3.3 1.8-5.2z" fill="currentColor"></path><path d="M512 65C264.6 65 64 265.6 64 513s200.6 448 448 448s448-200.6 448-448S759.4 65 512 65zm0 820c-205.4 0-372-166.6-372-372s166.6-372 372-372s372 166.6 372 372s-166.6 372-372 372z" fill="currentColor"></path></svg></a></div><div class="sidr-inner"><div class="sidr-class-gmr-logo"><a href="https://finteksyariah.co.id/" class="sidr-class-custom-logo-link" itemprop="url" title="FintekSyariah"><img src="https://finteksyariah.co.id/wp-content/uploads/2025/08/finteksyariah-logo.png" alt="FintekSyariah" title="FintekSyariah"></a></div></div><div class="sidr-inner">
+						<ul id="sidr-id-primary-menu" class="sidr-class-menu"><li id="sidr-id-menu-item-996" class="sidr-class-menu-item sidr-class-menu-item-type-custom sidr-class-menu-item-object-custom sidr-class-current-menu-item sidr-class-current_page_item sidr-class-menu-item-home sidr-class-menu-item-996"><a href="https://finteksyariah.co.id" aria-current="page" itemprop="url"><span itemprop="name">Home</span></a></li>
+<li id="sidr-id-menu-item-25" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-category sidr-class-menu-item-25"><a href="https://finteksyariah.co.id/category/life-style/" itemprop="url"><span itemprop="name">Life Style</span></a></li>
+<li id="sidr-id-menu-item-26" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-category sidr-class-menu-item-26"><a href="https://finteksyariah.co.id/category/finance/" itemprop="url"><span itemprop="name">Finance</span></a></li>
+<li id="sidr-id-menu-item-27" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-category sidr-class-menu-item-27"><a href="https://finteksyariah.co.id/category/game/" itemprop="url"><span itemprop="name">Game</span></a></li>
+<li id="sidr-id-menu-item-28" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-category sidr-class-menu-item-28"><a href="https://finteksyariah.co.id/category/technology/" itemprop="url"><span itemprop="name">Technology</span></a></li>
+<li id="sidr-id-menu-item-29" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-category sidr-class-menu-item-29"><a href="https://finteksyariah.co.id/category/fashion/" itemprop="url"><span itemprop="name">Fashion</span></a></li>
+</ul>					</div><div class="sidr-inner">
+								<nav id="sidr-id-site-navigation" class="sidr-class-gmr-secondmenu" role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement">
+									<ul id="sidr-id-primary-menu" class="sidr-class-menu"><li id="sidr-id-menu-item-1083" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1083"><a href="https://finteksyariah.co.id/tag/tips/" itemprop="url"><span itemprop="name">Tips</span></a></li>
+<li id="sidr-id-menu-item-1084" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1084"><a href="https://finteksyariah.co.id/tag/pernikahan/" itemprop="url"><span itemprop="name">Pernikahan</span></a></li>
+<li id="sidr-id-menu-item-1085" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1085"><a href="https://finteksyariah.co.id/tag/selebriti/" itemprop="url"><span itemprop="name">Selebriti</span></a></li>
+<li id="sidr-id-menu-item-1086" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1086"><a href="https://finteksyariah.co.id/tag/rekomendasi/" itemprop="url"><span itemprop="name">Rekomendasi</span></a></li>
+<li id="sidr-id-menu-item-1087" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1087"><a href="https://finteksyariah.co.id/tag/budaya/" itemprop="url"><span itemprop="name">Budaya</span></a></li>
+<li id="sidr-id-menu-item-1088" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1088"><a href="https://finteksyariah.co.id/tag/cowok/" itemprop="url"><span itemprop="name">Cowok</span></a></li>
+<li id="sidr-id-menu-item-1089" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1089"><a href="https://finteksyariah.co.id/tag/sepatu/" itemprop="url"><span itemprop="name">Sepatu</span></a></li>
+<li id="sidr-id-menu-item-1090" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1090"><a href="https://finteksyariah.co.id/tag/hair-style/" itemprop="url"><span itemprop="name">Hair Style</span></a></li>
+<li id="sidr-id-menu-item-1091" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1091"><a href="https://finteksyariah.co.id/tag/bisnis/" itemprop="url"><span itemprop="name">Bisnis</span></a></li>
+<li id="sidr-id-menu-item-1092" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1092"><a href="https://finteksyariah.co.id/tag/investasi/" itemprop="url"><span itemprop="name">Investasi</span></a></li>
+<li id="sidr-id-menu-item-1093" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1093"><a href="https://finteksyariah.co.id/tag/bisnis/" itemprop="url"><span itemprop="name">Bisnis</span></a></li>
+<li id="sidr-id-menu-item-1094" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1094"><a href="https://finteksyariah.co.id/tag/saham/" itemprop="url"><span itemprop="name">Saham</span></a></li>
+<li id="sidr-id-menu-item-1095" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1095"><a href="https://finteksyariah.co.id/tag/ihsg/" itemprop="url"><span itemprop="name">IHSG</span></a></li>
+<li id="sidr-id-menu-item-1096" class="sidr-class-menu-item sidr-class-menu-item-type-taxonomy sidr-class-menu-item-object-post_tag sidr-class-menu-item-1096"><a href="https://finteksyariah.co.id/tag/entertainment/" itemprop="url"><span itemprop="name">Entertainment</span></a></li>
+</ul>								</nav><!-- #site-navigation -->
+							</div></div>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://finteksyariah.co.id/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://finteksyariah.co.id/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+
+
+
+</body></html>

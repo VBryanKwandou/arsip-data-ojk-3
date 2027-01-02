@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- SITE TITTLE -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modal Nasional</title>
+
+    <!-- PLUGINS CSS STYLE -->
+    <script src="/plugins/jquery/jquery.js"></script>
+    <!-- Bootstrap -->
+    <link href="/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <!-- themify icon -->
+    <link rel="stylesheet" href="/plugins/themify-icons/themify-icons.css">
+    <!-- Slick Carousel -->
+    <link href="/plugins/slick/slick.css" rel="stylesheet">
+    <!-- Slick Carousel Theme -->
+    <link href="/plugins/slick/slick-theme.css" rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
+    <link href="/css/style.css" rel="stylesheet">
+
+    <!-- FAVICON -->
+    <link href="/image/favicon.ico" rel="shortcut icon">
+
+    <script>
+                $(document).ready(function() {
+            $("#myModal").modal('show');
+        });
+            </script>
+</head>
+
+<body class="body-wrapper">
+    <nav class="navbar main-nav fixed-top navbar-expand-lg large">
+    <div class="container">
+        <a class="navbar-brand" href="/"><img src="/image/logo.png" alt="logo"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="ti-menu text-white"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/">Home</a>
+                </li>
+                                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/product">Produk</a>
+                </li>
+                                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/events">Events</a>
+                </li>
+                                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/faq">Faq</a>
+                </li>
+                                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/about-us">Tentang Kami</a>
+                </li>
+                                                                <li class="nav-item">
+                    <a class="nav-link scrollTo" href="/contact-us">Hubungi Kami</a>
+                </li>
+                                                <li>
+                    <a class="nav-link scrollTo" href="#">TKB90 = 93.66%</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>    <!--==========================
+=            Team            =
+===========================-->
+
+<section class="section team bg-shape-two" id="team">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="section-title mb-4">
+                    <h2 class="mb-3">Profil Komisaris, Direksi & Pemegang Saham</h2>
+                    <p>Modal Nasional (Monas) adalah salah satu produk dari PT. Solusi Teknologi Finansial, yang merupakan layanan finansial P2P Lending untuk mengembangkan modal usaha dari kecil ke menengah.
+                        Modal Nasional juga sekaligus menjadi solusi bagi UMKM untuk membantu menyediakan modal bagia para pelaku usaha UMKM. Modal Nasional mengimplementasikan prinsip-prinsip finansial, penggunaan data sebagai acuan, dan teknologi mutakhir demi mewujudkan perekonomian inklusif bagi masyarakat Indonesia.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="skenario-ina">
+            <img class="img-struktur" src="/image/team/Struktur.png" alt="Analis Data">
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-4">
+                <!-- Team Member -->
+                <div class="team-member text-center mb-4 mb-lg-0">
+                    <div class="image">
+                        <img class="img-fluid" src="/image/team/Even.png" alt="team-member">
+                    </div>
+                    <div class="name">
+                        <h5>Even</h5>
+                    </div>
+                    <div class="position">
+                        <p>Direktur Utama</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <!-- Team Member -->
+                <div class="team-member text-center mb-4 mb-lg-0">
+                    <div class="image">
+                        <img class="img-fluid" src="/image/team/Kartini.png" alt="team-member">
+                    </div>
+                    <div class="name">
+                        <h5>Frekartini J P.</h5>
+                    </div>
+                    <div class="position">
+                        <p>Direktur</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <!-- Team Member -->
+                <div class="team-member text-center mb-4 mb-lg-0">
+                    <div class="image">
+                        <img class="img-fluid" src="/image/team/Rezky.png" alt="team-member">
+                    </div>
+                    <div class="name">
+                        <h5>Yan Rezky Fahza</h5>
+                    </div>
+                    <div class="position">
+                        <p>Komisaris Utama</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <!-- Team Member -->
+                <div class="team-member text-center mb-4 mb-lg-0">
+                    <div class="image">
+                        <img class="img-fluid" src="/image/team/Indra.png" alt="team-member">
+                    </div>
+                    <div class="name">
+                        <h5>Indra Halim</h5>
+                    </div>
+                    <div class="position">
+                        <p>Komisaris</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--====  End of Team  ====-->
+
+<!--===========================
+=     Team Description        =
+============================-->
+
+<section class="about section bg-gray" id="about">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-10 m-md-auto align-self-center ml-auto">
+                <div class="about-block">
+                    <!-- Team Description 01 -->
+                    <div class="about-item">
+                        <div class="image">
+                            <img src="/image/team/Even.png" alt="team-member">
+                        </div>
+                        <div class="content">
+                            <h5>Even</h5>
+                            <p>Even seorang Direktur Utama di PT. Solusi Teknologi Finansial sekaligus pemegang saham terbesar 72%, dengan background seorang Enginering lulusan Singapore.
+                            Ketertarikannya terhadap dunia teknologi mendorong keras untuk mendirikan perusahaan financial yang berbasis technology pertama dan terbesar di Indonesia.
+                            Even percaya bahwa masa depan akan mengarah pada serba digital teknologi, maka dari itu mendirikan usaha financial technology dapat mendorong pertumbuhan 
+                            perekonomian khususnya bagi masyarakat dan UMKM di Indonesia.</p>
+                        </div>
+                    </div>
+                    <!-- Team Description 02 -->
+                    <div class="about-item">
+                        <div class="image">
+                            <img src="/image/team/Kartini.png" alt="team-member">
+                        </div>
+                        <div class="content">
+                            <h5>Frekartini J P.</h5>
+                            <p>Frekartini J P. seorang Direktur di PT. Solusi Teknologi Finansial sekaligus pemegang saham sebanyak 25%, ibu Frekartini memiliki background yang berpengalaman khususnya dengan latar belakang keuangan.
+                                Dengan dibantu pengalaman dari ibu Frekartini, diharapkan PT. Solusi Teknologi Finansial dapat membantu memberikan solusi dan inovatif terhadap produk
+                                yang ada di Modal Nasional demi terwujudnya solusi keuangan inklusif.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-10 m-md-auto align-self-center ml-auto">
+                <div class="about-block">
+                    <!-- Team Description 03 -->
+                    <div class="about-item">
+                        <div class="image">
+                            <img src="/image/team/Putra.png" alt="team-member">
+                        </div>
+                        <div class="content">
+                            <h5>Putra Yuris Dwikarya</h5>
+                            <p>Putra Yuris Dwikarya merupakan pemegang saham sebanyak 3% di PT. Solusi Teknologi Finansial. Dengan background Magister Hukum Lulusan Universitas Gajah Mada, Kami berharap Putra Yuris Dwikarya dapat memberikan
+                                dan menuntun PT. Solusi Teknologi Finansial | Modal Nasional untuk patuh dan tunduk terhadap semua regulasi yang berlaku di negara Republik Indonesia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--====  End of Team Description  ====-->
+
+
+<!--===================================
+=            Pricing Table            =
+====================================-->
+
+<section class="pricing section bg-shape" id="pricing">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="section-title mb-4">
+                    <h2 class="mb-3">Laporan Keuangan PT. Solusi Teknologi Finansial</h2>
+                    <p>Lampiran Berkas dapat di lihat maupun di unduh oleh pengunjung website Modal Nasional.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 col-md-6">
+                <!-- Pricing Table -->
+                <div class="pricing-table text-center">
+                    <!-- Title -->
+                    <div class="title">
+                        <h5>Tahun 2020</h5>
+                    </div>
+                    <!-- Take Action -->
+                    <div class="action-button">
+                        <a href="https://drive.google.com/file/d/1Wq1Jh99GQP4KBpIbhxArvvcLqX4ep383/view?usp=sharing" target="_blank" class="btn btn-main-rounded">Preview</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <!-- Pricing Table -->
+                <div class="pricing-table featured text-center">
+                    <!-- Title -->
+                    <div class="title">
+                        <h5>Tahun 2021</h5>
+                    </div>
+                    <!-- Take Action -->
+                    <div class="action-button">
+                        <a href="https://drive.google.com/file/d/1vRwpSkZolaOqlKZGOCXr7zwECXQZf80H/view?usp=sharing" target="_blank" class="btn btn-main-rounded">Preview</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 m-md-auto">
+                <!-- Pricing Table -->
+                <div class="pricing-table text-center">
+                    <!-- Title -->
+                    <div class="title">
+                        <h5>Tahun 2022</h5>
+                    </div>
+                    <!-- Take Action -->
+                    <div class="action-button">
+                        <a href="" class="btn btn-main-rounded">Cooming Soon!</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--====  End of Pricing Table  ====-->
+
+<!--=============================================
+=            Call to Action Download            =
+==============================================-->
+
+<section class="cta-download">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5 text-center">
+                <div class="image-block"><img class="phone-thumb img-fluid" src="/image/phones/iphone-chat.png" alt=""></div>
+            </div>
+            <div class="col-lg-7">
+                <div class="content-block">
+                    <!-- Title -->
+                    <h2>Download Sekarang Juga!</h2>
+                    <!-- Desctcription -->
+                    <div class="app-license">
+                        <ul class="list-inline">
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/afpi_20211227.jpg" alt="Anggota AFPI">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/ojk.png" alt="Berizin OJK">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/iso27001.png" alt="Sertifikasi ISO27001">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- App Badge -->
+                    <div class="app-badge">
+                        <ul class="list-inline">
+                            <li class="list-inline-item">
+                                <a href="https://play.google.com/store/apps/details?id=com.modalnasional.fintech" target="_blank" class="btn btn-download"><i class="ti-android"></i>
+                                    <div>Get it on the<span>GOOGLE PLAY</span></div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--====  End of Call to Action Download  ====-->
+    <!--============================
+=            Footer            =
+=============================-->
+<div class="protocol">
+    <div class="contents">
+        <h4>Disclaimer Risiko</h4>
+        <div class="leftcontent">
+            <div class="p">
+                <div>1.</div>
+                <div class="protocolContent">
+                    Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                </div>
+            </div>
+            <div class="p">
+                <div>2.</div>
+                <div class="protocolContent">
+                    Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                </div>
+            </div>
+            <div class="p">
+                <div>3.</div>
+                <div class="protocolContent">
+                    Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                </div>
+            </div>
+            <div class="p">
+                <div>4.</div>
+                <div class="protocolContent">
+                    Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+                </div>
+            </div>
+            <div class="p">
+                <div>5.</div>
+                <div class="protocolContent">
+                    Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+                </div>
+            </div>
+            <div class="p">
+                <div>6.</div>
+                <div class="protocolContent">
+                    Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                </div>
+            </div>
+        </div>
+
+        <div class="rightcontent">
+            <div class="p">
+                <div>7.</div>
+                <div class="protocolContent">
+                    Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman
+                </div>
+            </div>
+            <div class="p">
+                <div>8.</div>
+                <div class="protocolContent">
+                    Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                </div>
+            </div>
+            <div class="p">
+                <div>9.</div>
+                <div class="protocolContent">
+                    Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<footer class="footer-main">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 mr-auto">
+                <div class="footer-logo">
+                    <img src="/image/logo.png" alt="footer-logo">
+                </div>
+                <div class="copyright">
+                    <p>PT. Solusi Teknologi Finansial</p>
+                    <p>Email : cs@modalnasional.co.id</p>
+                    <p>Call Center : 021-31196770 </p>
+                    <p>Alamat: Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147</p>
+                    <p><span>@</span>2023 All Rights Reserved</p>
+                </div>
+            </div>
+            <div class="col-lg-6 text-lg-right">
+                <!-- Social Icons -->
+                <ul class="social-icons list-inline">
+                    <li class="list-inline-item">
+                        <a target="_blank" href="https://www.instagram.com/modalnasional/"><i class="text-primary ti-instagram"></i></a>
+                    </li>
+                </ul>
+                <!-- Footer Links -->
+                <ul class="footer-links list-inline">
+                                                            <li class="list-inline-item">
+                        <a class="scrollTo" href="/product">Produk</a>
+                    </li>
+                                                                                <li class="list-inline-item">
+                        <a class="scrollTo" href="/events">Events</a>
+                    </li>
+                                                                                <li class="list-inline-item">
+                        <a class="scrollTo" href="/faq">Faq</a>
+                    </li>
+                                                                                <li class="list-inline-item">
+                        <a class="scrollTo" href="/about-us">Tentang Kami</a>
+                    </li>
+                                                        </ul>
+            </div>
+            <div class="app-license col-lg-6">
+                <div class="list-inline">
+                    <img class="img-license" src="/image/app-badge/afpi_20211227.jpg" alt="Anggota AFPI">
+                    <img class="img-license" src="/image/app-badge/ojk.png" alt="Berizin OJK">
+                    <img class="img-license" src="/image/app-badge/iso27001.png" alt="Sertifikasi ISO27001">
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>        
+
+
+    <div id="myModal" class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">PT. Solusi Teknologi Finansial</h5>
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p>1. Nama Produk yang terdaftar resmi di Kementerian Komunikasi dan Informatika adalah "Modal Nasional" dengan website www.modalnasional.co.id
+                        sesuai dengan nomor surat 01184/DJAI.PSE/10/2018.
+                    </p>
+                    <p>
+                        2. PT. Solusi Teknologi Finansial - Modal Nasional telah secara resmi ber Izin di Otoritas Jasa Keuangan (OJK) sesuai dengan
+                        nomor KEP-50/D.05/2021
+                    </p>
+                    <p>
+                        3. Selalu ber Hati-hati terhadap semua pihak yang mengatasnamakan Modal Nasional, Apabila anda ragu harap hubungi Customer Service atau Email yang tertera di aplikasi Modal Nasional.
+                    </p>
+                    <p>
+                        4. Pembayaran hanya dilakukan ke nomor Virtual Account yang tertera pada Aplikasi Modal Nasional.
+                    </p>
+                    <div style="padding-top: 5%"></div>
+                    <p>
+                        Kami tidak bertanggung jawab atas website/oknum yang mengklaim sebagai penyelenggara jasa keuangan diluar website/aplikasi/platform Resmi Modal Nasional.
+                    </p>
+                    <div class="app-license">
+                        <ul class="list-inline">
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/afpi_20211227.jpg" alt="Anggota AFPI">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/ojk.png" alt="Berizin OJK">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/iso27001.png" alt="Sertifikasi ISO27001">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- JAVASCRIPTS -->
+
+
+    <script src="/plugins/bootstrap/bootstrap.min.js"></script>
+    <script src="/plugins/slick/slick.min.js"></script>
+    <script src="/js/custom.js"></script>
+</body>
+
+</html>

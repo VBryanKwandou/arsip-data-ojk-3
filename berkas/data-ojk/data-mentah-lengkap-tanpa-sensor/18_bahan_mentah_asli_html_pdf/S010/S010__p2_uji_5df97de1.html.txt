@@ -1,0 +1,911 @@
+
+
+
+<!DOCTYPE html>
+<html class="no-js" lang="id">
+<head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://danamas.co.id/web/HomeAction_home.action","20181114183325","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1542220405");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+<meta name="description" content="P2P Danamas Peminjam dan Pemodal. ">
+<meta name="keywords" content="P2P, Danamas, Peminjam, Pemodal">
+<meta name="referrer" content="no-referrer">
+<link rel="shortcut icon" type="image/x-icon" href="/web/20181114183325im_/https://danamas.co.id/assets/img/favicon.ico;jsessionid=5817643FDF05E8F59A144C10B7389CD4"/>
+<link rel="shortcut icon" type="image/x-icon" href="/web/20181114183325im_/https://danamas.co.id/assets/img/favicon.ico;jsessionid=5817643FDF05E8F59A144C10B7389CD4"/>
+<title>DANAMAS</title> 
+
+	<link rel="apple-touch-icon" href="/web/20181114183325im_/https://danamas.co.id/assets/img/apple-touch-icon.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+
+	<link rel="stylesheet" href="/web/20181114183325cs_/https://danamas.co.id/assets/bootstrap/css/bootstrap.min.css;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+	<link rel="stylesheet" href="/web/20181114183325cs_/https://danamas.co.id/assets/plugins/font-awesome/css/font-awesome.min.css;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+	<link rel="stylesheet" href="/web/20181114183325cs_/https://danamas.co.id/assets/css/main.css;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+	<link rel="stylesheet" href="/web/20181114183325cs_/https://danamas.co.id/assets/css/banner.css;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+	
+	<!-- SWIPER -->
+	<link rel="stylesheet" href="/web/20181114183325cs_/https://danamas.co.id/assets/css/swiper.min.css;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+	
+	<script src="/web/20181114183325js_/https://danamas.co.id/assets/plugins/modernizr/modernizr-2.8.3.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+
+	<style>
+	/* br {
+    	line-height: 10px;
+ 	} */
+    html, body {
+      position: relative;
+      height: 200%;
+    }
+    body {
+      background: #eee;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color:#000;
+      margin: 0;
+      padding: 0;
+    }
+    .swiper-container {
+      width: 100%;
+       height: 100px;/*
+      margin: 20px auto; */
+    }
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      /* background: #fff; */
+
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-box-pack: center;
+      -ms-flex-pack: center;
+      -webkit-justify-content: center;
+      justify-content: center;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      -webkit-align-items: center;
+      align-items: center;
+      
+    }
+    
+    .big-btn {
+        width: 100px;
+        height: 400px;
+    }
+    .button {
+        background-color: #000000;
+        color: #FFFFFF;
+        padding: 10px;
+        border-radius: 10px;
+        -moz-border-radius: 10px;
+        -webkit-border-radius: 10px;
+        margin:10px;
+        font-size: 10px;
+        text-align: center;
+    	text-decoration: none;
+    	display: inline-block;
+    	/*background-color: #4CAF50; /* Green */
+	    /*border: none;
+	    color: black;
+	    padding: 15px 32px;
+	    text-align: left;
+	    text-decoration: none;
+	    display: inline-block;
+	    margin: 4px 2px;
+	    cursor: pointer;
+	    font-size: 24px;*/
+    }
+    
+    .divnya{
+    	text-align:center; 
+    	margin: 30px 0px; 
+    	height:70px;
+    }
+
+    .imgnya{
+    	max-width:75%; 
+    	margin:auto; 
+    }
+
+    .imgnya2{
+    	max-height:100%; 
+    	margin:auto; 
+    }
+
+    .liputan-media{
+    	margin-top: 80px;
+    }
+
+    .mitra-danamas{
+    	margin-bottom: 50px; 
+    	margin-top: 20px;
+    }
+    
+  </style>
+  
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+      <script src="/js/html5shiv-3.7.3.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+      <script src="/js/respond-1.4.2.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+    <![endif]-->
+</head>
+<body>
+
+<!-- tp header -->
+
+<script src="https://web.archive.org/web/20181114183325js_/https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript">
+
+/* $("#mydiv")
+    .html('<object data="https://web.archive.org/web/20181114183325/http://localhost:8080/danamas-web-1.2/cms/MessageBoardAction_showContent.action"/>'); */
+/*     $("#div1").load("/pages/account/messageBoard/MessageBoardAction_showContent.jsp", "totUnreadMessage", function(){
+    	alert("test");
+    }); */
+</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://web.archive.org/web/20181114183325js_/https://www.googletagmanager.com/gtag/js?id=UA-113620672-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-113620672-1');
+</script>
+
+	<header>
+		<div class="top-nav">
+			<div class="container">
+				<ul id="phoneText" class="pull-right">
+					
+						<li class="footer-1-title"><img align="left" width="17" height="17" src="/web/20181114183325im_/https://danamas.co.id/assets/img/phone_or.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+							0800 1588 588 
+						</li>
+					
+					&emsp;&emsp;&emsp;&emsp;
+					&emsp;&emsp;&emsp;&emsp;					
+					
+					<li><a href="https://web.archive.org/web/20181114183325/https://p2p.danamas.co.id/basic/LogonAction_form.action?caller=web_danamas_co_id">Login</a></li>
+					<li><a href="https://web.archive.org/web/20181114183325/https://p2p.danamas.co.id/cms/OtherHomeAction_register.action">Daftar</a></li>
+					
+        	
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/HelpAction_support.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Bantuan</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/ContactUsAction_add.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Hubungi Kami</a></li>
+					
+				</ul>
+			</div>
+		</div>
+		<nav id="main-nav" class="navbar navbar-default navbar-static-top">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#myNavbar" aria-expanded="false">
+						<span class="sr-only">Toggle navigation</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<a class="navbar-brand" href="/web/20181114183325/https://danamas.co.id/index.jsp;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+						<img alt="Danamas" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logo.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+					</a>
+				</div>
+				
+				<div class="collapse navbar-collapse" id="myNavbar">
+					<ul class="nav navbar-nav navbar-right">
+						
+
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4#cara-kerja">Cara Kerja</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/LenderAction_detail.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Pendanaan</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/BorrowerAction_detail.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Pinjaman</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/AboutUsAction_detail.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Tentang Kami</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_list.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Berita</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/CareerAction_list.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Karir</a></li>
+					<li><a href="/web/20181114183325/https://danamas.co.id/web/BranchLocationAction_list.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Lokasi Kantor</a></li>
+					
+					</ul>
+				</div>
+			</div>
+		</nav>
+		
+		
+	
+	
+	
+	</header>
+	
+	
+
+
+<!-- /.tp header --> 
+
+
+
+
+
+
+
+<!-- content -->
+	<section id="first-section" class="home-slide bg-d">
+		<div class="container">
+			<div id="carousel-example" class="carousel slide" data-ride="carousel">
+				<ol class="carousel-indicators">
+					<li data-target="#carousel-example" data-slide-to="0" class="active"></li>
+					<li data-target="#carousel-example" data-slide-to="1"></li>
+					<li data-target="#carousel-example" data-slide-to="2"></li>
+				</ol>
+
+				<div class="row">
+					<div class="col-md-offset-1 col-md-7">
+						<div class="carousel-inner">
+							<div class="item active">
+								<div class="home-slide-content">
+									<div class="home-slide-content-text">
+									Maksimalkan usaha produktif
+									<br>
+									dengan pendanaan mudah
+									</div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="home-slide-content">
+									<div class="home-slide-content-text">
+									Memberi pinjaman dengan resiko yang terukur
+									<br>
+									
+									</div>
+								</div>
+							</div>
+							<div class="item">
+								<div class="home-slide-content">
+									<div class="home-slide-content-text">
+									Peer to peer lending
+									<br>
+									
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<a class="left carousel-control" href="#carousel-example" data-slide="prev">
+					<span class="glyphicon glyphicon-chevron-left"></span>
+				</a>
+				<a class="right carousel-control" href="#carousel-example" data-slide="next">
+					<span class="glyphicon glyphicon-chevron-right"></span>
+				</a>
+			</div>
+		</div>
+	</section>
+	<section class="home-info">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-2 col-xs-6 home-info-box">
+					<div class="home-info-icon-1"></div>
+					<div class="home-info-number">
+						495,853
+					</div>
+					<div class="home-info-text">
+						Jumlah Pinjaman Terealisasi
+					</div>
+				</div>
+				<div class="col-md-3 col-xs-6 home-info-box">
+					<div class="home-info-icon-2"></div>
+					<div class="home-info-number">
+						Rp. 1,047,400,707,391
+					</div>
+					<div class="home-info-text">
+						Pinjaman Yang Telah Dicairkan
+					</div>
+				</div>
+				<div class="col-md-2 col-xs-6 home-info-box">
+					<div class="home-info-icon-3"></div>
+					<div class="home-info-number">
+						169,457
+					</div>
+					<div class="home-info-text">
+						Jumlah Pinjaman Lunas
+					</div>
+				</div>
+				<div class="col-md-3 col-xs-6 home-info-box">
+					<div class="home-info-icon-4"></div>
+					<div class="home-info-number">
+						Rp. 859,987,158,501
+					</div>
+					<div class="home-info-text">
+						Pinjaman Lunas
+					</div>
+				</div>
+				<div class="col-md-2 col-xs-6 home-info-box">
+					<div class="home-info-icon-5"></div>
+					<div class="home-info-number">
+						<a href="#" style="color: #3C92CA" onclick="window.open(' https://www.google.com/maps/d/edit?hl=id&amp;authuser=0&amp;mid=1aSVHDTrVzZkFewltGjdoFbaOylKdDTGe','gg','toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=1300,height=800');">						
+						28,363
+						</a>
+					</div>
+					<div class="home-info-text">
+						Pemodal Terdaftar
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="cara-kerja" class="home-concept">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1 class="section-title">konsep danamas</h1>
+					<h2 class="section-subtitle">Saling menguntungkan antara pemberi dan penerima pinjaman</h2>
+					<img class="m-c img-responsive" src="/web/20181114183325im_/https://danamas.co.id/assets/img/flow.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="Konsep Danamas">
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="home-benefit bg-b">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1 class="section-title txt-w">keuntungan bertransaksi dengan danamas</h1>
+				</div>
+				<div class="col-md-6">
+					<div class="home-benefit-box clearfix">
+						<div class="home-benefit-icon-1"></div>
+						<div class="home-benefit-text">Pemberi Pinjaman</div>
+					</div>
+					<ul style="height: 260px;" class="home-benefit-list">
+						<li>Dapat menentukan sendiri return/hasil yang diinginkan dari peminjam</li>
+						<li>Dapat memberikan pinjaman dengan jumlah minimal kepada banyak peminjam agar resiko dapat tersebar</li>
+						<li>Dapat menarik dana yang dipinjamkan walaupun belum jatuh tempo</li>
+						<li>Bunga Pinjaman diterima di muka pada saat mendanai Pinjaman untuk Pendanaan kepada Reseller Pulsa</li>
+						<li>Pengembalian pokok dan bunga secara bulanan</li>
+					</ul>
+                     <div class="btn-boxleft">				
+					<a href="https://web.archive.org/web/20181114183325/https://p2p.danamas.co.id/cms/LenderRegistrationAction_add.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4" class="btnhome">Daftar Pemodal</a>			
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="home-benefit-box clearfix">
+						<div class="home-benefit-icon-2"></div>
+						<div class="home-benefit-text">Penerima Pinjaman</div>
+					</div>
+					<ul style="height: 250px;">
+						<li>Dapat memaksimalkan usaha yang ada</li>
+						<li>Fleksibel dalam mengatur pengembalian sesuai dengan pendapatan yang diperoleh</li>
+						<li>Proses yang tidak berbelit-belit</li>
+						<li>Kelayakan usaha yang menjadi agunan utama</li>
+						<li>Biaya yang terjangkau</li>
+						<li>Pencairan kredit yang cepat</li>
+					</ul>
+                    <div class="btn-boxright">				
+					<a href="https://web.archive.org/web/20181114183325/https://p2p.danamas.co.id/cms/BorrowerRegistrationAction_add.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4" class="btnhome">Daftar Peminjam</a>			
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-6">
+					
+				</div>
+				<div class="col-md-6">
+					
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<section class="liputan-media" style="margin-top: 80px;">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1 class="section-title">Liputan Media</h1>
+					<!--<h2 class="section-subtitle">Saatnya mengembangkan usaha yang produktif</h2>-->
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_bisnisList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/bisnis.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="bisnis">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_kompasList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/kompas-rev.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="kompas">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_kontanList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/kontan-rev.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="kontan">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_katadataList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logo_katadata.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="katadata">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_skanaaList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logo_skanaa.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="skanaa">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_okezoneList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/okezone.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="okezone">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_sindoNewsList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/sindonews.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="sindonews">
+					</a>
+				</div>
+				
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_suaraList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/suara.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="suara">
+					</a>
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-4" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<a href="/web/20181114183325/https://danamas.co.id/web/NewsAction_metronewsList.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">			
+						<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/metro-rev.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="metrotv news">
+					</a>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<section class="home-marketplace">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1 class="section-title">marketplace danamas</h1>
+					<h2 class="section-subtitle">Saatnya mengembangkan usaha yang produktif</h2>
+				</div>
+				<div class="col-md-4">
+					<div class="home-marketplace-box">
+						<div class="home-marketplace-title">
+							<div class="home-marketplace-icon-1"></div>
+							<div class="home-marketplace-text">Pemberi Pinjaman</div>
+						</div>
+						<ul>
+							<li>Mulai memberi pinjaman Rp. 500,000</li>
+							<li>Jangka waktu mulai dari 1 minggu hingga 1 tahun</li>
+							<li>Return sampai dengan 20%++ p.a.</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="home-marketplace-box">
+						<div class="home-marketplace-title">
+							<div class="home-marketplace-icon-logo"></div>
+						</div>
+						<ul>
+							<li>Menyeleksi para peminjam yang mengajukan pinjaman</li>
+							<li>Memfasilitasi keinginan pemberi pinjaman sesuai dengan resiko yang minimal</li>
+							<li>Mengedepankan kelayakan usaha dan kemampuan mengembalikan pinjaman</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="home-marketplace-box">
+						<div class="home-marketplace-title">
+							<div class="home-marketplace-icon-2"></div>
+							<div class="home-marketplace-text">Peminjam</div>
+						</div>
+						<ul>
+							<li>Pinjaman modal kerja mulai dari Rp. 500,000</li>
+							<li>Jangka waktu mulai dari 1 minggu hingga 1 tahun</li>
+							<li>Bunga pinjaman sesuai dengan pendapatan pelaku usaha</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<section class="disclaimer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="home-disclaimer-box">
+						<div class="home-disclaimer-title">
+							<!-- <div class="home-disclaimer-icon-1"></div> -->
+							<div class="home-disclaimer-text">Perhatian</div>
+						</div>
+						<!-- <ol>
+							<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+							<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+							<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+							<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+							<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+							<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li> 						
+							<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li> 						
+							<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li> 						
+							<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing - masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li> 						
+						</ol> -->
+						
+						<footer>
+							<div class="grid-x expanded ojk">
+						        <div class="grid-container">
+						            <ol>
+						 				
+							            <tr>
+								            <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (&quot;Pemanfaatan Data&quot;) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.<br></li>
+							            </tr>
+							            
+							            <tr>
+								            <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing - masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.<br></li>
+							            </tr>
+							            
+						           </ol>
+						        </div>
+						    </div>
+ 						</footer>
+					</div>
+				</div>
+			</div>
+		</div>			
+	</section>
+	<br/>
+	
+	<section class="mitra-danamas">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<h1 class="section-title">Mitra Danamas</h1>
+					<!--<h2 class="section-subtitle">Saatnya mengembangkan usaha yang produktif</h2>-->
+				</div>
+
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logoasm.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="asuransi sinarmas">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logoasset.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="asset management sinarmas">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logobsm.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="bank sinarmas">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logoorangetv.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="orange tv">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/kioson.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="kioson">
+				</div>
+				
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/narindo.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="narindo">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-width:75%; margin:auto; " class="imgnya" src="/web/20181114183325im_/https://danamas.co.id/assets/img/logotraveloka.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="traveloka">
+				</div>
+
+				<div class="col-xs-6 col-sm-3 col-md-3" class="divnya" style="text-align:center; margin: 30px 0px; height:70px;">
+					<img style="max-height:100%; margin:auto; " class="imgnya2" src="/web/20181114183325im_/https://danamas.co.id/assets/img/kimo.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="kimo">
+				</div>
+
+			</div>
+		</div>
+	</section>
+	
+	
+
+
+
+
+<!-- /.footer -->
+
+
+
+
+	<footer>
+		<div class="footer-1">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-xs-6">
+						<ul>
+							<li class="footer-1-title">Danamas</li>
+							<li><a href="/web/20181114183325/https://danamas.co.id/web/HomeAction_home.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Home</a></li>
+							<!-- <li><a href="#">Karir</a></li> -->
+							<li><a href="/web/20181114183325/https://danamas.co.id/web/SitemapAction_list.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Sitemap</a></li>
+						</ul>
+						<ul>
+							<li class="footer-1-title">Layanan Pelanggan</li>
+							<!-- <li><a href="#">Syarat & Ketentuan</a></li> -->
+							<!-- <li><a href="#">Privacy Policy</a></li> -->
+							<li><a href="/web/20181114183325/https://danamas.co.id/web/ContactUsAction_add.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Kontak</a></li>
+							<li><a href="/web/20181114183325/https://danamas.co.id/web/HelpAction_support.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">FAQ</a></li>
+						</ul>
+					</div>
+					<div class="col-md-3 col-xs-6">
+						<!-- <ul>
+							<li class="footer-1-title">Layanan Pinjaman</li>
+							<li><a href="#">Retail Outlet Pulsa</a></li>
+						</ul> -->
+						<ul>
+							<li class="footer-1-title">Keamanan</li>
+							<li>
+								<a href="#">
+									<img src="/web/20181114183325im_/https://danamas.co.id/assets/img/godaddy.jpg;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="Google Play">
+								</a>
+							</li>
+						</ul>
+                        <ul>
+                          <li>
+                              <img src="/web/20181114183325im_/https://danamas.co.id/assets/img/kominfo_logo.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+                              <img src="/web/20181114183325im_/https://danamas.co.id/assets/img/ojk_logo.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4">
+                          </li>
+                        </ul>
+					</div>
+					<div class="col-md-3 col-xs-6">
+						<ul>
+							<li class="footer-1-title">Hubungi Kami</li>
+							<li>
+								<span class="fa-stack fa-lg">
+									<i class="fa fa-circle fa-stack-2x"></i>
+									<i class="fa fa-phone fa-stack-1x fa-inverse"></i>
+								</span>
+								0800 1588 588
+							</li>
+							
+							<li>
+								<span class="fa-stack fa-lg">
+									<i class="fa fa-circle fa-stack-2x"></i>
+									<i class="fa fa-whatsapp fa-stack-1x fa-inverse"></i>
+								</span>
+								08812001907 (WhatsApp chat only)
+								
+							</li>
+							<li>
+								<span class="fa-stack fa-lg">
+									<i class="fa fa-circle fa-stack-2x"></i>
+									<i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+								</span>
+								<a href="https://web.archive.org/web/20181114183325/mailto:cs@danamas.co.id?Subject=" target="_top">cs@danamas.co.id</a>
+							</li>
+						</ul>
+						<ul>
+							<li class="footer-1-title">Social Media</li>
+							<li>
+								<a href="#">
+									<span class="fa-stack fa-lg">
+										<i class="fa fa-circle fa-stack-2x"></i>
+										<i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+									</span>
+								</a>
+								<a href="https://web.archive.org/web/20181114183325/https://www.instagram.com/" target="_blank">
+									<span class="fa-stack fa-lg">
+										<i class="fa fa-circle fa-stack-2x"></i>
+										<i class="fa fa-twitter fa-stack-1x fa-inverse"></i>
+									</span>
+								</a>
+								<a href="#">
+									<span class="fa-stack fa-lg">
+										<i class="fa fa-circle fa-stack-2x"></i>
+										<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+									</span>
+								</a>
+								<a href="https://web.archive.org/web/20181114183325/https://www.instagram.com/danamas.p2p/" target="_blank">
+									<span class="fa-stack fa-lg">
+										<i class="fa fa-circle fa-stack-2x"></i>
+										<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+									</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+					<div class="col-md-3 col-xs-6">
+						<ul>
+							<li>
+								<span class="fa-stack fa-lg">
+									<i class="fa fa-circle fa-stack-2x"></i>
+									<i class="fa fa-download fa-stack-1x fa-inverse"></i>
+								</span>
+								Download GRATIS Aplikasinya
+							</li>
+							<li>
+								<a href="https://web.archive.org/web/20181114183325/https://itunes.apple.com/us/app/danamas-p2p/id1278852666?ls=1&amp;mt=8">
+								<img height="37" width="108" src="/web/20181114183325im_/https://danamas.co.id/assets/img/appstore.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="Apple Store">
+								</a>
+								<a href="https://web.archive.org/web/20181114183325/https://play.google.com/store/apps/details?id=id.co.danamas.v5&amp;hl=in">
+								<img height="37" width="108" src="/web/20181114183325im_/https://danamas.co.id/assets/img/google-play.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="Google Play">
+								</a>
+							</li>
+						</ul>
+					</div>
+					
+					
+				</div>
+			</div>
+		</div>
+		<div class="footer-2">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-4">
+						<span class="fa-stack fa-lg">
+							<i class="fa fa-circle fa-stack-2x"></i>
+							<i class="fa fa-map-marker fa-stack-1x fa-inverse"></i>
+						</span>
+						<div class="footer-2-title">
+							Kantor Pusat
+						</div>
+						<div class="footer-2-text">
+							Sinar Mas Land Plaza Tower I Lt. 9, 
+Jl. MH Thamrin No 51 
+&nbsp;Jakarta Pusat&nbsp;10350
+						</div>
+					</div>
+					<div class="col-md-4">
+						<span class="fa-stack fa-lg">
+							<i class="fa fa-circle fa-stack-2x"></i>
+							<i class="fa fa-map-marker fa-stack-1x fa-inverse"></i>
+						</span>
+						<div class="footer-2-title">
+							Kantor Operasional
+						</div>
+						<div class="footer-2-text">
+							Roxy Square Lt 5 Blok B No.1, 
+Jl. Kyai Tapa No. 1, Grogol Petamburan &nbsp;Jakarta Barat&nbsp;11450
+						</div>
+					</div>
+					<div class="col-md-4">
+						<span class="fa-stack fa-lg">
+							<i class="fa fa-circle fa-stack-2x"></i>
+							<i class="fa fa-map-marker fa-stack-1x fa-inverse"></i>
+						</span>
+						<div class="footer-2-title">
+							<a href="/web/20181114183325/https://danamas.co.id/web/BranchLocationAction_list.action;jsessionid=5817643FDF05E8F59A144C10B7389CD4">Lokasi Kantor Cabang</a>
+						</div>
+						<div class="footer-2-text">
+							PT. Pasar Dana Pinjaman (Danamas) 
+						</div>
+					</div>
+					<!--div class="col-md-12" align="middle">
+						<img src="/assets/img/Danamas-Terdaftar.png;jsessionid=5817643FDF05E8F59A144C10B7389CD4" alt="OJK">
+					</div-->
+				</div>
+				<div class="row">
+					<div class="col-md-12">
+						<div class="footer-2-notes">
+							Layanan pinjam meminjam uang berbasis teknologi informasi telah diatur dengan POJK
+						Nomor 77/POJK01/2016. PT. Pasar Dana Pinjaman (Danamas) telah mendapatkan izin operasional dari Otoritas Jasa Keuangan tertanggal 6 Juli 2017 dengan Nomor <a href="/web/20181114183325/https://danamas.co.id/assets/pdf/ojk.pdf;jsessionid=5817643FDF05E8F59A144C10B7389CD4" target="_blank">KEP-49/D.05/2017</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-3">
+			<div class="container">
+				&copy; Copyright 2018, DANAMAS. All Right Reserved.
+			</div>
+		</div>
+	</footer>
+
+
+<!-- /.Tiny footer --> 
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+<a href="javascript:" id="return-to-top"><i class="fa fa-chevron-up"></i></a>
+<script src="/web/20181114183325js_/https://danamas.co.id/assets/plugins/jquery/jquery-1.12.4.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+<script src="/web/20181114183325js_/https://danamas.co.id/assets/plugins/jquery-ui/jquery-ui.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+<script src="/web/20181114183325js_/https://danamas.co.id/assets/plugins/jquery-matchheight/jquery.matchHeight-min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+<script src="/web/20181114183325js_/https://danamas.co.id/assets/bootstrap/js/bootstrap.min.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+<script src="/web/20181114183325js_/https://danamas.co.id/assets/js/main.js;jsessionid=5817643FDF05E8F59A144C10B7389CD4"></script>
+
+
+  <script>
+  <!-- Initialize Swiper -->
+    var swiper = new Swiper('.swiper-container', {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      centeredSlides: false,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      /* virtual: {
+          slides: (function () {
+            var slides = [];
+            for (var i = 0; i < 600; i += 1) {
+              slides.push('Slide ' + (i + 1));
+            }
+            return slides;
+          }()),
+        }, */
+        breakpoints: {
+            // when window width is <= 320px
+            320: {
+              slidesPerView: 1,
+              spaceBetween: 5
+            },
+            // when window width is <= 480px
+            480: {
+              slidesPerView: 1,
+              spaceBetween: 5
+            },
+            // when window width is <= 640px
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 10
+            }
+          }
+    });
+  </script>
+  
+</body>
+</html><!--
+     FILE ARCHIVED ON 18:33:25 Nov 14, 2018 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:28:23 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.523
+  exclusion.robots: 0.049
+  exclusion.robots.policy: 0.038
+  esindex: 0.008
+  cdx.remote: 6.523
+  LoadShardBlock: 202.391 (3)
+  PetaboxLoader3.datanode: 96.945 (4)
+  load_resource: 203.026
+  Locations.resolve: 106.781
+-->

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Saya Modalin</title>
+<!-- for-mobile-apps -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Modalin" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+		function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- //for-mobile-apps -->
+<link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+<link href="css/main.css" rel="stylesheet" type="text/css" media="all" />
+<!-- js -->
+<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+<!-- //js -->
+    <style>
+        .title{
+            font-size: 20px;
+        }
+        .li-alpha{
+            list-style-type: upper-alpha;
+        }
+    </style>
+</head>
+<body>
+<header class="header header-shadow">
+    <div class="container header-wrap">
+        <div class="col-md-3 col-xs-12"><a href="index.html"><img src="images/logo.jpg" alt="Modalin" width="250" height="80"></a></div>
+        <div class="col-md-9 hidden-xs hidden-sm">
+            <ul class="pull-right">
+                <li><a href="index.html">Halaman Utama</a></li>
+                <li><a href="borrow.html">Pinjaman</a></li>
+                <li><a href="invest.html">Investasi</a></li>
+                <li><a href="aboutus.html">Tentang Kami</a></li>
+                <li><a href="helpcenter.html">Pusat Bantuan</a></li>
+                <li><img src="images/top-phone.png" alt="0811-8757-889">0811-8757-889</li>
+            </ul>
+        </div>
+    </div>
+</header>
+<div class="container aboutus">
+
+    <div class="about-title">Ketentuan Layanan Pengaduan Pengguna</div>
+
+    Ketentuan ini disusun berdasarkan Peraturan Otoritas Jasa Keuangan No.18/POJK.07/2018 tentang Layanan Pengaduan Konsumen di Sektor Jasa Keuangan, Pasal 40 jo. Pasal 45 ayat (1) huruf d Peraturan Otoritas Jasa Keuangan No. 77/POJK.01/2016 tentang layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan Peraturan Ototritas Jasa Keuangan No.1/POJK/07/2013 tentang Perlindungan Konsumen di Sektor Jasa Keuangan, serta Undang Undang No.8 Tahun 1999 tentang Perlindungan Konsumen.
+    <br />
+    <br />Saya Modalin menyusun ketentuan ini agar kegiatan jasa keuangan di dalam sektor jasa keuangan dapat terselenggara secara teratur, adil, transaparan, akuntabel serta mampu untuk mewujudkan system keuangan yang tumbuh secara berkelanjutan, stabil.
+    <br />
+    <br />Setiap pengaduan yang diterima akan diberikan tanda bukti terima pengaduan yang wajib disimpan Pengguna, yang didalamnya terdapat nomor tiket pengaduan dan nomor atau kontak tim layanan Saya Modalin.
+    <br />
+    <br /><b class="title">Jalur Pengaduan Pengguna</b>
+    <br />Pengaduan dapat disampaikan melalui beberapa jalur yaitu :
+    <ol>
+        <li>
+            Telepon 
+            <br />Saya Modalin menyediakan nomor telepon khusus yang dapat digunakan menyampaikan pengaduan. Waktu resmi untuk penyampaian pengaduan melalui jalur telepon adalah jam 09.00 – 17.30 WIB di hari kerja. Customer Service : 08118757889
+        </li>
+        <li>
+            Email 
+            <br />Konsumen dapat mengirimkan email pengaduan ke alamat email : sayamodalin@gmail.com
+        </li>
+    </ol>
+    <br /><b class="title">Waktu Penyelesaian Aduan</b>
+    <br />Waktu yang dibutuhkan untuk memberikan respon terhadap aduan adalah paling lambat 3 hari setelah aduan diterima. Waktu penyelesaian yang dibutuhkan untuk setiap aduan sendiri dapat berbeda sesuai dengan tingkat kesulitan masalah.
+    <ol>
+        <li>
+            Aduan Lisan 
+            <br />Tim Layanan Konsumen melakukan tindak lanjut atas Aduan yang dilakukan secara lisan paling lama 5 (lima) Hari Kerja sejak tanggal diterimanya Aduan oleh Tim Layanan Konsumen. Tim Layanan Konsumen Saya Modalin / CS dapat meminta dokumen pendukung jika diperlukan dan mengarahkan pelapor untuk menyampaikan aduan secara tertulis serta melampirkan dokumen pendukung yang diperlukan.
+        </li>
+        <li>
+            Aduan Tertulis 
+            <br />Tindak lanjut atas dan penyelesaian Aduan yang dilakukan secara tertulis dilaksanakan oleh Tim Layanan Konsumen dalam jangka waktu paling lama 20 (dua puluh) Hari Kerja sejak dokumen yang berkaitan yang diminta oleh Tim Layanan Konsumen diterima secara lengkap.
+        </li>
+    </ol>
+
+    <br /><b class="title">Alur Penanganan Pengaduan</b>
+    <br /><img src="images/flow.png" alt="">
+    <br />
+    <br /><b class="title">Penyelesaian Pengaduan</b>
+    <br />Setiap pengaduan wajib untuk diselesaikan terlebih dahulu secara internal, dengan alur penanganan pengaduan yang tertera diatas.
+    <ol>
+        <li>
+            Tim Layanan Konsumen memberikan hasil penanganan aduan kepada Konsumen dan/atau Perwakilan Konsumen dengan ketentuan sebagai berikut: Hasil penanganan aduan dapat disampaikan secara lisan dan/atau tertulis.
+        </li>
+        <li>
+            Hasil penanganan aduan yang disampaikan dapat berupa:
+            <ul class="li-alpha">
+                <li>Penjelasan permasalahan dalam hal tidak terdapat kesalahan Saya Modalin yang menyebabkan adanya kerugian dan/atau potensi kerugian Konsumen; atau</li>
+                <li>Penawaran penyelesaian, dalam hal terdapat kesalahan Saya Modalin yang terbukti menyebabkan adanya kerugian dan/atau potensial kerugian Konsumen. Penawaran penyelesaian diantaranya adalah pernyataan maaf, perbaikan layanan dan produk yang disediakan, dan dapat disertai dengan penawaran ganti rugi (redress/remedy) apabila jika Aduan Konsumen terbukti benar dan menyebabkan kerugian material terhadap Konsumen.</li>
+            </ul>
+        </li>
+        <li>
+            Jika pelapor menolak untuk menerima perjanjian penyelesaian, dalam waktu 20 (dua puluh) hari kerja saya modalin akan memberikan tanggapan lebih lanjut serta penegasan mengenai hasil penanganan aduan termasuk penawaran penyelesaian kepada pelapor dalam hal pelapor menyampaikan penolakan atas penawaran penyelesaian. Apabila tidak tercapainya kesepakatan dan penyelesaian, maka Tim Layanan Konsumen menginformasikan kepada Konsumen dan/atau Perwakilan Konsumen mengenai upaya penyelesaian sengketa yang dapat dilakukan melalui pengadilan atau di luar pengadilan yaitu melalui Lembaga Alternatif Penyelesaian Sengketa yang ditetapkan oleh OJK.
+        </li>
+    </ol>
+    <br />
+    <br /><b class="title">Prosedur Penyampaian Aduan Kepada OJK</b>
+    <br /><b>Laporan Bulanan</b>
+    <br />Tim Layanan Konsumen wajib mempersiapkan dan menyampaikan Laporan Aduan bulanan paling lambat pada 10 hari kerja bulan berikutnya.
+    Laporan bulanan disampaikan kepada OJK cq Kepala Eksekutif Pengawas Perasuransian Dana Pensiun, Lembaga Pembiayaan dan Lembaga Jasa Keuangan Lainnya.
+    <br /><b>Susunan Laporan Aduan Bulanan ini paling sedikit memuat informasi terkait</b>
+    <ol>
+        <li>Jenis produk dan/atau layanan dan permasalahan yang diadukan</li>
+        <li>Pengaduan yang diselesaikan dalam masa laporan</li>
+        <li>Penyebab Pengaduan</li>
+        <li>Publikasi Negatif Pengaduan</li>
+    </ol>
+    <br /><b>Laporan Triwulan</b>
+    <br />Tim Layanan konsumen wajib mempersiapkan dan menyampaikan Laporan Aduan triwulan paling lambat pada tanggal 10 bulan berikutnya setelah periode triwulanan berakhir (apabila tanggal 10 jatuh pada hari Sabtu, Minggu atau hari libur, maka penyampaian laporan dilakukan pada Hari Kerja pertama berikutnya).
+    Dalam hal penyampaian Laporan Aduan Triwulan melalui sistem elektronik mengalami gangguan, maka penyampaian dilakukan melalui surat kepada OJK cq. Kepala Eksekutif Bidang Pengawasan sesuai dengan Layanan Perusahaan dengan tembusan kepada satuan kerja di Bidang Edukasi dan Perlindungan Konsumen.
+    <br /><b>Susunan Laporan Aduan Triwulan memuat informasi terkait:</b>
+    <ol>
+        <li>Jenis produk dan/atau layanan dan permasalahan yang diadukann</li>
+        <li>Pengaduan yang diselesaikan dalam masa laporan</li>
+        <li>Penyebab Pengaduan</li>
+        <li>Publikasi Negatif Pengaduan</li>
+    </ol>
+    <br /><br /><br /><br />
+
+
+
+
+
+</div>
+<footer class="bottom">
+    <div class="container">
+        <div class="col-md-4 col-sm-4">
+            <div class="sitelink">
+                <ul>
+                    <li><a href="syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                    <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                    <li><a href="ketentuan-layanan-pengaduan-pengguna.html">Ketentuan Layanan Pengaduan Pengguna</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="bottom-title">Download Saya Modalin</div>
+            <div class="bottom-googleplay">
+                <img src="images/Googleplay.png" alt="google paly" style="cursor:pointer;">
+            </div>
+            <div class="bottom-download">Anda dapat langsung menikmati produk kami <br />dengan mengunduh aplikasi kami.</div>
+        </div>
+        <div class="col-md-4 col-sm-4 bottom-right">
+            <div class="bottom-title">Hotline Layanan Pelanggan</div>
+            <div class="bottom-phone"><img src="images/bottom-phone.png" alt="0811-8757-889">0811-8757-889</div>
+            <div class="bottom-sevice">Senin-Jumat dari pukul 09.00-17.30 WIB</div>
+            <div class="bottom-links">
+                <a href="" target="_blank"><img src="images/Facebook.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/t.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/ins.png" alt=""></a>
+            </div>
+        </div>
+        <div class="col-md-12 col-sm-12 bottom-copyright">Copyright © 2019 Modalin All rights reserved</div>
+    </div>
+</footer>
+</body>
+</html>

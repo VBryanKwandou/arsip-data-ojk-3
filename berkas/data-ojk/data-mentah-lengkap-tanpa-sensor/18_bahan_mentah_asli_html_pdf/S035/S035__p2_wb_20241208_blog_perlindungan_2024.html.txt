@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="shortcut icon" type="image/png" href="https://lahansikam.co.id/assets/frontend/images/favicon.png">
+    <title>Pentingnya Perlindungan Konsumen Sektor Jasa Keuangan - Lahansikam.co.id</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="wpOceans">
+	<meta property="og:type" content="article" />
+    	<meta property="og:site_name" content="Lahan Sikam" />
+    	<meta property="og:title" content="Pentingnya Perlindungan Konsumen Sektor Jasa Keuangan" />
+    	<meta property="og:image" content="https://lahansikam.co.id/storage/photos/904ccaa6-160f-44a3-9ed4-df417a6ee534/66e3e09620cd7.jpg" />
+    	<meta property="og:description" content="Pentingnya! Perlindungan Konsumen Sektor Jasa keuangan" />
+    	<meta property="og:url" content="https://lahansikam.co.id/blog/read/1726210269/pentingnya-perlindungan-konsumen-sektor-jasa-keuangan" />
+    	
+    	<meta property="og:image:type" content="image/jpeg" />
+    	<meta property="og:image:width" content="650" />
+    	<meta property="og:image:height" content="366" />
+		
+		<meta name="robots" content="index, follow" />
+		<meta name="googlebot-news" content="index, follow" />
+		<meta name="googlebot" content="index, follow" />
+        <meta name="articleid" content="7181610"  />
+        <meta name="articletype" content="singlepage"  />
+        <meta name="articlehoax" content="default"  />
+        <meta name="createdate" content="2024-09-13 06:51:09"  />
+        <meta name="publishdate" content="2024-12-08 07:55:52"  />
+        <meta name="contenttype" content="singlepagenews"  />
+        <meta name="platform" content="desktop"  />
+		
+		<meta name="keywords" content="Pentingnya! Perlindungan Konsumen Sektor Jasa keuangan">
+		
+   
+    <link href="https://lahansikam.co.id/assets/frontend/css/themify-icons.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/flaticon.css" rel="stylesheet">
+	<link href="https://lahansikam.co.id/assets/frontend/css/font-awesome-pro.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://lahansikam.co.id/assets/frontend/font-awesome/6.4.2/css/all.min.css">
+	<link href="https://lahansikam.co.id/assets/frontend/fonts/uicons/css/uicons-solid-rounded.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/animate.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.carousel.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/slick-theme.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/swiper.min.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/owl.transitions.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/jquery.fancybox.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/odometer-theme-default.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/component.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/typography.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/aos.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/sass/style.css" rel="stylesheet">
+    <link href="https://lahansikam.co.id/assets/frontend/css/master.css" rel="stylesheet">
+	
+    <link href="https://lahansikam.co.id/assets/frontend/css/responsive.css" rel="stylesheet">
+	
+	<script src="https://lahansikam.co.id/assets/frontend/js/jquery.min.js"></script>
+	<script src="https://lahansikam.co.id/assets/dashboard/js/vendor/notifications/sweet_alert.min.js"></script>
+	<script>
+		var BaseUrl = "https://lahansikam.co.id";
+		//var ServUrl = "";
+		let ServUrl = 'https://dev.lahansikam.co.id';
+        function getUrlVars() {
+            var vars = {};
+            var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+                vars[key] = value.replace(/\+/g, ' ').replace(/\#/g, ' ');
+            });
+            return vars;
+        }
+	</script>
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-133161435-1" type="text/javascript"></script>
+	<script type="text/javascript">
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-133161435-1');
+	</script>
+	<script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=65b9babb2bb34700194aa469&product=sticky-share-buttons&source=platform" async="async"></script>
+	<meta name="csrf-token" content="QFVa704qB8lT0XNUbSqWI0G1gpdkDlGe0LpMQeS0">
+	<script type="text/javascript">
+		var Tawk_API = Tawk_API || {},
+			Tawk_LoadStart = new Date();
+		(function() {
+			var s1 = document.createElement("script"),
+				s0 = document.getElementsByTagName("script")[0];
+			s1.async = true;
+			s1.src = 'https://embed.tawk.to/5f574d30f0e7167d000e563d/default';
+			s1.charset = 'UTF-8';
+			s1.setAttribute('crossorigin', '*');
+			s0.parentNode.insertBefore(s1, s0);
+		})();
+	</script>
+</head>
+
+<body>
+
+    <!-- start page-wrapper -->
+    <div class="page-wrapper">
+        <!-- start preloader -->
+
+<!-- Start header -->
+        <header id="header" class="wpo-site-header">
+            <div class="topbar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-10 col-md-10 col-sm-12 col-12">
+                             <div class="contact-intro mb-2">
+                                <ul>
+                                    <li class="update d-none d-sm-block"><span><i class="fi flaticon-megaphone"></i> Pengumuman</span></li>
+                                    <li>Waspada penipuan yang mengatasnamakan Lahansikam! Kami tidak memiliki Aplikasi untuk Peminjam dan Pendanaan !</li>
+                                </ul>
+                            </div> 
+                        </div>
+                        <div class="col col-lg-2 col-md-2 col-sm-12 col-12">
+                            <div class="contact-info fw-bold">
+                                <ul id="tkb_all">
+                                    <li><h5><a href="#">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">98.07%</span></h5></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- end topbar -->
+            <nav class="navigation navbar navbar-expand-lg navbar-light mb-2 shadow-sm bg-body rounded">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-3 col-md-3 col-3 d-lg-none dl-block">
+                            <div class="mobail-menu">
+                                <button type="button" class="navbar-toggler open-btn">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar first-angle"></span>
+                                    <span class="icon-bar middle-angle"></span>
+                                    <span class="icon-bar last-angle"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <div class="navbar-header">
+                                <a class="navbar-brand" href="https://lahansikam.co.id"><img style="max-width:300px; max-height:65px" src="https://lahansikam.co.id/assets/images/web/1704870620logo.jpg" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-1 col-1">
+                            <div id="navbar" class="collapse navbar-collapse navigation-holder">
+                                <button class="menu-close"><i class="ti-close"></i></button>
+                                <ul class="nav navbar-nav mb-2 mb-lg-0">
+									<li><a class="" href="https://lahansikam.co.id">Beranda</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pendanaan">Pendanaan</a></li>
+									<li><a class="" href="https://lahansikam.co.id/pinjaman">Pinjaman</a></li>
+									<li><a class="active" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+									<li><a class="" href="https://lahansikam.co.id/karir">Karir</a></li>	
+									<li class="menu-item-has-children">
+										<a class="" href="#">Tentang Kami</a>
+										<ul class="sub-menu">
+                                            <li><a href="https://lahansikam.co.id/about">Manajemen</a></li>
+                                            <li><a href="https://lahansikam.co.id/sejarah">Sejarah Berdiri</a></li>
+                                            
+                                        </ul>
+									</li>                                   
+                                </ul>
+                            </div><!-- end of nav-collapse -->
+                        </div>
+                        <div class="col-lg-2 col-md-2 col-2 d-none d-sm-block">
+                            <div class="header-right">
+                                
+								<div class="btn-group">
+								  <a type="button" class="btn consulting9 text-light fw-bold px-5"id="dropdownMenuClickable" data-bs-toggle="dropdown" aria-expanded="false">
+									Masuk
+								  </a>
+									<ul class="dropdown-menu px-2" style="width: 180px" aria-labelledby="dropdownMenuClickable">
+										<li><h6 class="dropdown-header mb-2 font-12 text-success text-uppercase">Pilih masuk sebagai</h6></li>
+									  <li><a class="btn btn-outline-secondary text-dark font-13 weight-600 px-1 col-12 py-2" href="https://pendana.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pendanaan</a></li>
+									   <li><hr class="dropdown-divider mb-2"></li>
+									  <li class="mb-1"><a class="btn btn-outline-secondary text-dark font-13 weight-600  col-12 py-2" href="https://relasi.lahansikam.co.id/"><i class="fa-solid fa-arrow-right-to-bracket fa-fw me-2"></i> Pinjaman</a></li>
+									</ul>
+								</div>
+                                    
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end of container -->
+            </nav>
+        </header>
+        <!-- end of header --> 
+ 
+	
+		
+    
+        <!-- start wpo-blog-single-section -->
+        <section class="wpo-blog-single-section wpo-blog-single-left-sidebar-section section-padding">
+            <div class="container">
+                <div class="row">
+				<div class="col col-lg-12">
+						<nav class="margin-b30" style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M2.5 0L1 1.5 3.5 4 1 6.5 2.5 8l4-4-4-4z' fill='currentColor'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+						  <ol class="breadcrumb font-ks font-14">
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id">Beranda</a></li>
+							<li class="breadcrumb-item"><a class="text-muted" href="https://lahansikam.co.id/blog">Blog & News</a></li>
+							
+							<li class="breadcrumb-item active" aria-current="page"><a class="active" href="#">Pentingnya! Perlindungan Konsumen Sektor Jasa keuangan</a></li>
+						  </ol>
+						</nav> 
+					</div>
+                    <div class="col col-lg-8 col-12 order-lg-2">
+                        <div class="wpo-blog-content">
+                            <div class="post format-standard-image">
+                                <div class="entry-media">
+                                    <img src="https://lahansikam.co.id/storage/photos/904ccaa6-160f-44a3-9ed4-df417a6ee534/66e3e09620cd7.jpg" alt>
+                                </div>
+                                <div class="entry-meta">
+                                    <ul>
+                                        <li><i class="fi flaticon-user"></i> By <a href="#">Rani Amelia</a> </li>
+                                        <li><i class="fi flaticon-calendar"></i> Jumat, 13 September 2024</li>
+                                        <li><i class="fi flaticon-magnifiying-glass"></i> 268x dibaca</li>
+                                    </ul>
+                                </div>
+                                <h2>Pentingnya! Perlindungan Konsumen Sektor Jasa keuangan</h2>
+									<p><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">Perlindungan
+konsumen merupakan suatu upaya yang dilakukan untuk melindungi hak-hak konsumen
+dalam bertransaksi atau menggunakan produk. </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">P</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">ng</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">rti</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">n
+tent</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.25pt;">n</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">g ko</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">n</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">sumen s</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">ec</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">ra</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.25pt;">y</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">u</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">ridis</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">tel</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">h di</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">l</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">tak</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">n</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">d</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">lam</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">p</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">r</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.1pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">tur</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">n</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">p</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">rund</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.1pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">n</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;">g</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">-</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">u</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">nd</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">ng</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">n,</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">s</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">p</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">rti pada</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;">
+</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">UU</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.6pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;">N</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">o</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 2.65pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">8 T</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">hun</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">1999</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">T</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">ntang U</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">UP</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">K</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.1pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">p</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">s</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">l</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">1</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">me</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">r</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">umusk</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">n s</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">b</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.1pt;">g</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">a</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">i</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;"> </span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">b</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: -0.05pt;">e</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight);">rikut:</span><span style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size); font-weight: var(--body-font-weight); letter-spacing: 0.15pt;">
+</span><b style="text-align: justify; background-color: var(--card-bg); font-size: var(--body-font-size);"><i><span style="letter-spacing:-.05pt">“</span>Kons<span style="letter-spacing:
+.1pt">u</span>men <span style="letter-spacing:-.05pt">a</span>d<span style="letter-spacing:-.05pt">a</span>lah<span style="letter-spacing:.05pt"> </span>s<span style="letter-spacing:-.05pt">e</span>t<span style="letter-spacing:.05pt">i</span><span style="letter-spacing:-.05pt">a</span>p<span style="letter-spacing:.1pt"> </span>or<span style="letter-spacing:-.1pt">a</span><span style="letter-spacing:.1pt">n</span>g
+p<span style="letter-spacing:.05pt">e</span>mak<span style="letter-spacing:
+-.05pt">a</span>i<span style="letter-spacing:.1pt"> </span>b<span style="letter-spacing:-.05pt">a</span>r<span style="letter-spacing:-.1pt">a</span><span style="letter-spacing:.1pt">n</span>g d<span style="letter-spacing:-.05pt">a</span>n<span style="letter-spacing:.1pt"> </span>/<span style="letter-spacing:.1pt"> </span><span style="letter-spacing:-.05pt">a</span>tau<span style="letter-spacing:.05pt"> </span>jasa<span style="letter-spacing:.15pt"> </span><span style="letter-spacing:-.25pt">y</span><span style="letter-spacing:-.05pt">a</span><span style="letter-spacing:.1pt">n</span>g
+te<span style="letter-spacing:-.05pt">r</span>s<span style="letter-spacing:
+-.05pt">e</span>d<span style="letter-spacing:.15pt">i</span>a<span style="letter-spacing:.05pt"> </span>d<span style="letter-spacing:-.05pt">a</span>lam
+ma<span style="letter-spacing:.1pt">s</span><span style="letter-spacing:-.25pt">y</span><span style="letter-spacing:.05pt">a</span>r<span style="letter-spacing:-.1pt">a</span><span style="letter-spacing:.1pt">k</span><span style="letter-spacing:-.05pt">a</span>t,<span style="letter-spacing:.25pt"> </span>b<span style="letter-spacing:-.05pt">a</span>ik<span style="letter-spacing:.15pt"> </span>b<span style="letter-spacing:-.05pt">a</span><span style="letter-spacing:-.1pt">g</span>i<span style="letter-spacing:.15pt"> </span>k<span style="letter-spacing:.05pt">e</span>p<span style="letter-spacing:-.05pt">e</span>nt<span style="letter-spacing:.05pt">i</span>n<span style="letter-spacing:-.1pt">g</span><span style="letter-spacing:-.05pt">a</span>n<span style="letter-spacing:.15pt"> </span>diri<span style="letter-spacing:.15pt"> </span>s<span style="letter-spacing:-.05pt">e</span>ndiri,<span style="letter-spacing:.15pt"> </span>k<span style="letter-spacing:-.05pt">e</span>lua<span style="letter-spacing:.05pt">r</span><span style="letter-spacing:-.1pt">g</span><span style="letter-spacing:-.05pt">a</span>,<span style="letter-spacing:.15pt"> </span>o<span style="letter-spacing:.05pt">r</span><span style="letter-spacing:-.05pt">a</span><span style="letter-spacing:.1pt">n</span>g lain,<span style="letter-spacing:.15pt"> </span>maupun
+makhluk hidup <span style="letter-spacing:.05pt">l</span><span style="letter-spacing:-.05pt">a</span>in dan tidak untuk dipe<span style="letter-spacing:-.05pt">r</span>d<span style="letter-spacing:.05pt">a</span><span style="letter-spacing:-.1pt">g</span><span style="letter-spacing:-.05pt">a</span><span style="letter-spacing:.1pt">n</span><span style="letter-spacing:-.1pt">g</span><span style="letter-spacing:.1pt">k</span><span style="letter-spacing:-.05pt">an”.</span></i></b><br></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><br></span></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Pada sektor jasa keuangan, yang dimaksud dengan konsumen
+adalah pihak-pihak yang menempatkan dananya dan/atau memanfaatkan pelayanan
+yang tersedia di Lembaga Jasa Keuangan. Adapun yang dimaksud dengan Lembaga
+Jasa Keuangan disebut dengan Pelaku Usaha Jasa Keuangan (PUJK) adalah ‘Bank
+Umum, Bank Perkreditan Rakyat, Perusahaan Efek, Penasihat Investasi, Bank
+Kustodian, Dana Pensiun, Perusahaan Asuransi, Perusahaan Reasuransi, Lembaga
+Pembiayaan, Perusahaan Gadai, dan Perusahaan Penjaminan, baik yang melaksanakan
+kegiatan usahanya secara konvensional maupun secara syariah.</span></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><br></span></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"> <o:p></o:p></span></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><b><span style="font-size: 12pt; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Tujuan Perlindungan Konsumen<o:p></o:p></span></b></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Pada dasarnya, perlindungan konsumen dalam sektor jasa
+keuangan bertujuan untuk dapat menciptakan suatu sistem perlindungan konsumen
+yang andal, meningkatkan pemberdayaan konsumen, dan menumbuhkan kesadaran
+kepada Pelaku Usaha Jasa Keuangan mengenai pentingnya perlindungan konsumen
+sehingga masyarakat merasa aman, serta mampu memberikan dan meningkatkan
+kepercayaan masyarakat pada sektor jasa keuangan.<o:p></o:p></span></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><b><span style="font-size: 12pt; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><br></span></b></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%"><b><span style="font-size: 12pt; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Prinsip Perlindungan Konsumen<o:p></o:p></span></b></p><p class="MsoNormal" style="margin-right:3.8pt;text-align:justify;line-height:
+150%">Berbicara mengenai Perlindungan
+Konsumen, <span style="background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Terdapat lima prinsip penting perlindungan
+konsumen yang diatur dalam POJKPKSJK. Pada lima prinsip Perlindungan Konsumen
+tersebut wajib untuk dapat ditaati oleh Pelaku Usaha Jasa keuangan (PUJK)
+dengan tujuan agar perlindungan konsumen dapat berjalan dengan efektif. Adapun
+lima prinsip perlindungan konsumen diantaranya adalah :<o:p></o:p></span></p><p class="MsoNormal" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><b>Pertama,</b><i>&nbsp;transparansi.&nbsp;</i>Prinsip ini mengharuskan PUJK untuk memberikan
+informasi secara terbuka, jelas dan bahasa yang mudah dimengerti kepada
+konsumen tentang semua produk yang dimiliki. Hal ini penting agar konsumen bisa
+memahami secara sempurna produk yang ditawarkan.<o:p></o:p></p><p class="MsoListParagraph" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><b>Kedua,</b>&nbsp;<i>perlakuan yang adil</i>.
+Prinsip ini, menekankan agar PUJK berlaku adil dan tidak diskriminatif kepada
+konsumen dengan memberikan perlakuan yang berbeda antara konsumen yang satu
+dengan yang lainnya, terutama berdasarkan pada suku, agama dan ras.<o:p></o:p></p><p class="MsoListParagraph" style="line-height:150%"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><b>Ketiga,</b>&nbsp;<i>keandalan.&nbsp;</i>Maksud
+dari ‘keandalan’ dalam prinsip ini adalah segala sesuatu yang dapat memberikan
+layanan yang akurat melalui sistem, prosedur, infrastuktur, dan sumber daya
+manusia yang andal.<o:p></o:p></p><p class="MsoListParagraph" style="line-height:150%"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><b>Keempat,</b>&nbsp;<i>kerahasiaan dan keamanan
+data/informasi konsumen</i>. Prinsip ini mengatur agar PUJK menjaga dan
+kerahasiaan dan keamanan data konsumen. PUJK hanya dibolehkan menggunakan data
+dan informasi sesuai dengan kepentingan dan tujuan yang disetujui oleh
+konsumen, kecuali ditentukan lain oleh peraturan perundang-undangan.<o:p></o:p></p><p class="MsoListParagraph" style="line-height:150%"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="margin-bottom: 0.0001pt; text-align: justify; line-height: 150%; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; vertical-align: baseline;"><b>Kelima,</b>&nbsp;<i>Penanganan&nbsp;pengaduan serta
+penyelesaian sengketa konsumen secara sederhana, cepat, dan biaya terjangkau</i>.
+Prinsip ini terkait dengan pelayanan/penyelesaian pengaduan yang dilakukan oleh
+konsumen dalam menyelesaikan permasalahan yang dihadapinya. Pelayanan pengaduan
+konsumen ini difasilitasi oleh OJK untuk mempermudah pengaduan yang
+dilakukannya. Lalu mekanisme penyelesaian sengketa melalui lembaga penyelesaian
+sengketa alterantif yang efektik juga ditawarkan kepada konsumen agar sengketa
+dapat diselesaikan secara cepat.<o:p></o:p></p><p class="MsoNormal" style="text-align: justify; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="text-align: justify; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Mengenai prosedur Pelayanan &amp; Pengaduan
+Konsumen, mengacu kepada peraturan Otoritas Jasa Keuangan pada <b>POJK No. 22 Tahun 2023</b>, Lembaga Jasa
+Keuangan yang telah terdaftar dan berizin OJK menerapkan prosedur pelayanan
+&amp; pengaduan konsumen yang dibuat berdasarkan prinsip diantaranya yakni, edukasi
+yang memadai, Keterbukaan dan transparansi informasi produk dan/atau layanan, Perlakuan
+yang adil dan perilaku bisnis yang bertanggung jawab, perlindungan
+aset, privasi, dan data konsumen,
+penanganan
+pengaduan dan penyelesaian sengketa yang efektif dan efisien, penegakan kepatuhan dan persaingan yang sehat.<o:p></o:p></p><p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><o:p>&nbsp;</o:p></p><p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><b><span style="font-size:12.0pt;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin"><br></span></b></p><p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><b><span style="font-size:12.0pt;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin">Pada dasarnya, perlindungan hukum bagi
+konsumen juga ada lho..<o:p></o:p></span></b></p><p class="MsoNormal" style="margin-bottom:0in;margin-bottom:.0001pt;text-align:
+justify;line-height:normal"><b><span style="font-size:12.0pt;mso-fareast-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:
+Calibri;mso-bidi-theme-font:minor-latin">&nbsp;</span></b></p><p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+text-align:justify;line-height:150%">Perlindungan
+terhadap hak-hak konsumen memiliki <b>tiga</b>&nbsp;<b>hak
+dasar</b>&nbsp;diantaranya yaitu :<o:p></o:p></p><ol start="1" type="1">
+ <li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     text-align:justify;line-height:150%;mso-list:l0 level1 lfo1;tab-stops:
+     list .5in">hak untuk
+     mencegah konsumen dari kerugian, baik dari kerugian personal dan kerugian
+     harta kekayaan<o:p></o:p></li>
+ <li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     text-align:justify;line-height:150%;mso-list:l0 level1 lfo1;tab-stops:
+     list .5in">hak untuk
+     memperoleh barang dan/atau jasa dengan harga wajar, dan<o:p></o:p></li>
+ <li class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+     text-align:justify;line-height:150%;mso-list:l0 level1 lfo1;tab-stops:
+     list .5in">hak untuk
+     memperoleh penyelesaian yang patut terhadap permasalahan yang dihadapi<o:p></o:p></li>
+</ol><p><br></p><p><span style="font-size: var(--body-font-size); font-weight: var(--body-font-weight); text-align: justify; background-color: var(--card-bg);">Dengan demikian, pentingnya perlindungan
+konsumen adalah suatu</span><span style="font-size: var(--body-font-size); font-weight: var(--body-font-weight); text-align: justify; background-color: var(--card-bg); background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">&nbsp;</span><span style="font-size: var(--body-font-size); font-weight: var(--body-font-weight); text-align: justify; background-color: var(--card-bg);">upaya
+perlindungan yang diberikan untuk melindungi dan memastikan hak-hak konsumen
+dalam bertransaksi atau menggunakan produk dan jasa terlaksana. </span><span style="font-size: var(--body-font-size); font-weight: var(--body-font-weight); text-align: justify; background-color: var(--card-bg); background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial;">Apabila terdapat
+pelanggaran akan hak-hak tersebut, adanya perlindungan terhadap konsumen dapat
+memberikan perlindungan penuh pada subjek hukum yang menjadi korban.</span><span style="font-size: var(--body-font-size); font-weight: var(--body-font-weight); text-align: justify; background-color: var(--card-bg);"> Maka hak konsumen harus dipenuhi oleh negara
+maupun pelaku usaha, karena pemenuhan hak tersebut akan melindungi konsumen
+dari kerugian berbagai aspek.</span><br></p>
+                                
+                            </div>
+
+                            <div class="tag-share clearfix">
+                                <div class="tag">
+                                    
+                                    <ul>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Bisnis">Bisnis</a></li>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Ekonomi">Ekonomi</a></li>
+																			<li><a href="https://lahansikam.co.id/blog/tag/Umum">Umum</a></li>
+									                                    </ul>
+                                </div>
+                            </div> <!-- end tag-share -->
+                            
+
+                            <div class="author-box">
+                                <div class="author-avatar">
+                                    <a href="#" target="_blank"><img style="max-width: 56px" src="https://lahansikam.co.id/assets/images/users"
+                                            alt></a>
+                                </div>
+                                <div class="author-content">
+                                    <a href="#" class="author-name" style="margin-bottom: 0px;">Author: Rani Amelia</a>
+                                    <p class="font-14">part of lahansikam.co.id</p>
+                                    
+                                </div>
+                            </div> <!-- end author-box -->
+
+                           
+
+                            <div class="">
+                                <div class="comments-section">
+                                <div id="disqus_thread"></div>
+								</div> <!-- end comments-section -->
+
+                                
+                            </div> <!-- end comments-area -->
+                        </div>
+                    </div>
+                    <div class="col col-lg-4 col-12 order-lg-1">
+                      <div class="blog-sidebar">
+                            
+                            <div class="widget search-widget">
+                                <form>
+                                    <div>
+                                        <input name="keyword" type="text" class="form-control" value="" placeholder="Pencarian..">
+                                        <button type="submit"><i class="ti-search"></i></button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="widget category-widget">
+                                <h3>Kategori</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?category=ekonomi">Ekonomi<span> ( 1 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=keuangan">Keuangan<span> ( 7 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Tips Usaha<span> ( 8 ) </span></a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?category=">Umum<span> ( 3 ) </span></a></li>
+                                                                    </ul>
+                            </div>
+                            <div class="widget recent-post-widget">
+                                <h3>Popular Posts</h3>
+                                <div class="posts">
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/665937ad70fdd.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">6 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1717125805/kenali-deflasi-dan-inflasi-apa-itu">Kenali Deflasi dan Inflasi: Apa..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/a00e00fd-a657-11ee-9c11-985fd348d6f9/65c30b2382f31.png" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">10 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1706589652/cara-umkm-bersaing-dengan-produk-impor">Cara UMKM Bersaing dengan Produk..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/a00e00fd-a657-11ee-9c11-985fd348d6f9/65c30b2375933.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">10 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1705929598/4-cara-tetap-semangat-berbisnis-untuk-pelaku-umkm">4 Cara Tetap Semangat Berbisnis..</a></h4>
+                                        </div>
+                                    </div>
+									 
+                                    <div class="post">
+                                        <div class="img-holder">
+                                            <img src="https://lahansikam.co.id/storage/photos/643ed37b-f7d1-46b3-8d74-306170995190/66ea334db77bb.jpg" alt>
+                                        </div>
+                                        <div class="details">
+                                            <span class="date">2 bulan yang lalu </span>
+                                            <h4><a href="https://lahansikam.co.id/blog/read/1726624767/cara-mengurus-izin-usaha-secara-online-untuk-umkm-indonesia">Cara Mengurus Izin Usaha secara..</a></h4>
+                                        </div>
+                                    </div>
+									                                </div>
+                            </div>
+                            
+                            <div class="widget tag-widget">
+                                <h3>Tags</h3>
+                                <ul>
+									 
+                                    <li><a href="https://lahansikam.co.id/blog?tag=bisnis">Bisnis</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=ekonomi">Ekonomi</a></li>
+                                     
+                                    <li><a href="https://lahansikam.co.id/blog?tag=">Umum</a></li>
+                                                                    </ul>
+                            </div>
+                            <!-- <div class="wpo-contact-widget widget">
+                                <h2>How We Can <br> Help You!</h2>
+                                <p>labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo
+                                    viverra maecenas accumsan lacus vel facilisis. </p>
+                                <a href="https://lahansikam.co.id/contact">Contact Us</a>
+                            </div> -->
+                        </div>
+                    					</div>
+                </div>
+            </div> <!-- end container -->
+        </section>
+        <!-- end wpo-blog-single-section -->
+	<script>
+	 (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://lahan-sikam.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+	</script>
+	<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		
+
+<!-- start of wpo-site-footer-section -->
+        <footer class="wpo-site-footer">
+            <div class="wpo-upper-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="logo widget-title">
+                                     <h3>Layanan Pengaduan</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> 157 (OJK)</a></li>
+                                    <li><a href="telp:"><i class="fi fi-sr-phone-call"></i> +62 721-5617 243</a></li>
+                                    <li><a href="telp:"><i class="fi-sr-circle-phone"></i> +62 811 720 2500 </a></li>
+                                    <li><a href="mail:"><i class="fi fi-sr-envelope"></i> info@lahansikam.co.id</a></li>
+                                    
+                                </ul>
+
+                            </div>
+                        </div>
+                        <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                            <div class="widget link-widget">
+                                <div class="widget-title">
+                                    <h3>Link Terkait</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="https://lahansikam.co.id/informasi/kebijakan-privasi">Kebijakan Privasi</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/keterbukaan_informasi">Tata Cara Mendanai</a></li>
+                                    <li><a href="https://lahansikam.co.id/informasi/publikasi/laporan-keuangan">Laporan Keuangan </a></li>
+                                    <li><a href="https://lahansikam.co.id/karir">Karir</a></li>
+                                    <!-- <li><a href="https://lahansikam.co.id/faq">FAQ</a></li> -->
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                            <div class="widget tag-widget">
+                                <div class="widget-title">
+                                    <h3>Head Office </h3>
+									 
+                                </div>
+                                <ul>
+                                    <li><a href="#">Jl. Ratu Dibalau No. 152 A, Tanjung Senang, Bandar Lampung, 35136</a></li>
+                                    <!-- <li><a href="#">Jam Layanan : Senin - Jumat (09.00-17.00 wib)</a></li> -->
+									<li><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.335966310422!2d105.27298067498376!3d-5.365617794613178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40c4d2db997273%3A0x36f1f2892e0548c4!2sPT.%20Lampung%20Berkah%20Finansial%20Teknologi%20Tbk!5e0!3m2!1sid!2sid!4v1710695106876!5m2!1sid!2sid" width="100%" height="120" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></li>
+                                   
+                                    
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col col-lg-2 col-md-6 col-sm-12 col-12">
+                            <div class="widget social-widget">
+                                <div class="widget-title">
+                                    <h3>Social Media</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="4"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/1.png" alt=""></i> Facebook</a>
+                                    </li>
+                                    <li><a href=""><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/2.png" alt=""></i> Twitter</a>
+                                    </li>
+                                    <li><a href="3"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/3.png" alt=""></i> Instagram</a>
+                                    </li>
+                                    <li><a href="1"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/4.png" alt=""></i> Youtube</a>
+                                    </li> 
+									<li><a href="2"><i><img src="https://lahansikam.co.id/assets/frontend/images/ft-icon/5.png" alt=""></i> LinkedIn</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!-- end container -->
+            </div>
+            <div class="wpo-lower-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col col-xs-12">
+                            <p class="copyright"> Copyright © 2023 PT. Lampung Berkah Finansial Teknologi. All Rights Reserved. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- end of wpo-site-footer-section -->
+    </div>
+    <!-- end of page-wrapper -->
+	
+	
+    <!-- All JavaScript files
+    ================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/bootstrap.bundle.min.js"></script>
+    
+	<script src="https://lahansikam.co.id/assets/frontend/js/fontawesome.js"></script>
+	<script src="https://lahansikam.co.id/assets/frontend/aos%402.3.1/dist/aos.js"></script>
+    <!-- Plugins for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/modernizr.custom.js"></script>
+    <script src="https://lahansikam.co.id/assets/frontend/js/jquery-plugin-collection.js"></script>
+    <!-- Custom script for this template -->
+    <script src="https://lahansikam.co.id/assets/frontend/js/script.js"></script>
+	<script>
+	
+	
+	$(window).on('load', function(event) {
+       setTimeout(function () {
+            $("#pre-load").fadeToggle();
+          }, 500);    
+          loadStatisticTkb();
+      //  aos
+      AOS.init();
+
+    });
+		
+	function loadStatisticTkb(){	
+	$.ajax({
+			data: {},
+			url: ServUrl+"/api_frontend/tkb",
+			crossDomain: true,
+			method: 'GET',
+			complete: function(response){ 				
+				if(response.status == 200){
+					var item = response.responseJSON.data;
+					$('.tkb_90').html(item.tkb90);
+					var html ='';
+					html	+='<b>TKB60 : '+item.tkb60+'<br>';
+					html	+='TKB30 : '+item.tkb30+'<br>';
+					html	+='TKB0 &nbsp;&nbsp;: '+item.tkb0+'</b>';
+					
+					$('#tkb_all').html('<li><h5><a href="#" data-bs-html="true" data-bs-toggle="popover" data-bs-container="body" data-bs-trigger="focus" title="TKB Lahan Sikam" data-bs-content="'+html+'">TKB90 <i class="fi-sr-comment-info small"></i></a>  : <span class="ml-2 text-success">'+item.tkb90+'</span></h5></li>')
+					var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+					var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+					  return new bootstrap.Popover(popoverTriggerEl, { html : true })
+					})
+
+				}	
+			},
+			dataType:'json'
+		})
+		
+	};
+	
+	// testimonial
+		$('.testimonial10-owlcarousel').owlCarousel({
+		  loop:true,
+		  margin:30,
+		  nav:true,
+		  dots:false,
+		  navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+		  items: 10,
+		  smartSpeed:1300,
+		  responsiveClass:true,
+		  responsive:{
+			  0:{
+				  items:1,
+				  nav:true,
+			   
+				  
+			  },
+			  600:{
+				  items:2,
+			  },
+			  1000:{
+				  items:3,
+			  }
+		  }
+		});
+		
+		if ($(".partners-slider").length) {
+        $(".partners-slider").owlCarousel({
+            autoplay: true,
+            smartSpeed: 300,
+            margin: 30,
+            loop: true,
+			nav:false,
+			navText:[" <i class='fi-sr-arrow-alt-circle-left'></i>","<i class='fi-sr-arrow-alt-circle-right'></i>"],
+            autoplayHoverPause: true,
+            dots: false,
+            responsive: {
+                0: {
+                    items: 1,
+					nav:false,
+                },
+
+                550: {
+                    items: 3
+                },
+
+                992: {
+                    items: 4
+                },
+
+                1200: {
+                    items: 5
+                }
+            }
+        });
+    }
+	</script>
+</body>
+
+
+</html>
+
+
+ 

@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <!-- CSS SAYA -->
+    <link rel="stylesheet" href="https://danakoo.id/cssLandingPage.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,600,700&display=swap" rel="stylesheet">
+    <title>Danakoo</title>
+    <link rel="shortcut icon" href="https://danakoo.id/assets/images/danakoo.png" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/logo-syariah@2x.png">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/ojk-logo-small.png">
+                    </div>
+                </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-item nav-link" href="https://danakoo.id/HomePage">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/TentangKami">Tentang Kami</a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/HubungiKamiPage">Hubungi Kami</a>
+                    
+
+            <a class="nav-item btn btn-danakoPrimary" href="https://danakoo.id/login">Masuk</a>
+            <a class="nav-item btn btn-danakoSecondary" href="https://danakoo.id/register">Daftar</a>
+        </div>
+        </div>
+        </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- CONTAINER -->
+
+    <!-- Jumbotron 1 -->
+    <div class="container-fluid container-1 bg-11 op">
+    <div class="row justify-content-center">
+        <div class="col-lg-5">
+            <div class="card card-1">
+                <div class="card-body">
+                    <h3 class="card-title text-center">SIMULASI PEMBIAYAAN</h3>
+                    <hr>
+                    <form>
+                        <div class="form-group">
+                            <label class="control-label">Total Penghasilan per Bulan</label>
+                            <input type="text" class="form-control" name="totalpenghasilan" id="totalpenghasilan" aria-describedby="nama" placeholder="Rp.">
+                        </div>
+                        <div class="form-group">
+                            <label class="control-label">Jumlah Pembiayaan</label>
+                            <input type="text" class="form-control" id="jumlahpembiayaan" name="jumlahpembiayaan" aria-describedby="jumlahpembiayaan" placeholder="Total Pembiayaan max. 10.000.000 ">
+                            <b class="invalid-feedback" id="validasipeminjaman">* Harus Diisi</b>
+                        </div>
+                        <div class="form-group">
+                            <label class="control-label">Lama Pembiayaan</label>
+                            <select name="lamapembiayaan" onchange="pilihanku()" class="form-control" id="lamapembiayaan">
+                                <option value="0">Pilih Lama Pembiayaan</option>
+                                <option value="3">3 Bulan</option>
+                                <option value="6">6 Bulan</option>
+                                <option value="9">9 Bulan</option>
+                                <option value="12">12 Bulan</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="control-label">Margin/Imbal Jasa (asumsi 12% per Tahun)</label>
+                            <input type="text" class="form-control" name="imbaljasa" id="imbaljasa" disabled>
+                        </div>
+                        <input type="hidden" class="form-control" name="angsurBulan" id="angsurBulan" disabled>
+                        <input type="hidden" class="form-control" name="imbalMargin" id="imbalMargin" disabled>
+                        <input type="hidden" class="form-control" name="totalAngsuran" id="totalAngsuran" disabled>
+                        <input type="hidden" class="form-control" name="inUjrahPendana" id="inUjrahPendana" disabled>
+                        <input type="hidden" class="form-control" name="inUjrahPenyelenggara" id="inUjrahPenyelenggara" disabled>
+                        <div class="form-group text-center">
+                            <button type="button" class="btn btn-primary btn-sm" id="hitung">Hitung</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-5 mt-3 p-4 bg-simulasi" style="background-color: #F2F3F4; border-radius: 10px;" id="hasil_simulasi">
+            <h4>Hasil Simulasi</h4>
+            <div class="form-row mt-4">
+                <div class="col">
+                    <h5 class="control-label">Total Pendapatan</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="total_pendapatan">Rp.</h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Jumlah Pembiayaan</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="jumlah_pembiayaan">Rp.</h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Ujrah Pendana</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="ujrah_pendana">Rp.</h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Ujrah Penyelenggara</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="ujrah_penyelenggara">Rp.</h5>
+                </div>
+            </div>
+            <hr>
+            <!-- <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Margin/Imbal Jasa</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="margin">Rp.</h5>
+                </div>
+            </div>
+            <hr> -->
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Ujrah/margin kewajiban pemohon(per bulan)</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="setara_dengan">-</h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Lama Pembiayaan</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="lama_pembiayaan"></h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Angsuran Perbulan</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="angsuran">Rp. 0</h5>
+                </div>
+            </div>
+            <hr>
+            <div class="form-row mt-2">
+                <div class="col">
+                    <h5 class="control-label">Total Pembiayaan</h5>
+                </div>
+                <div class="col">
+                    <h5 class="control-label" id="total_angsuran">Rp. 0</h5>
+                </div>
+            </div>
+            <hr>
+        </div>
+    </div>
+</div>
+    <!-- Akhir Jumbotron 3 -->
+
+    <!-- AKHIR CONTAINER -->
+
+    <!-- FOOTER -->
+    <a href="https://wa.me/6281288463978" class="float" target="_blank">
+        <img src="https://danakoo.id/assets/landing_page/whatsapp.png" alt="WhatsApp" class="img-whatsup">
+    </a>
+
+    <!-- <div class="elfsight-app-ac5cd5ac-9941-4115-ac30-992ae79db894"></div> -->
+
+    <footer class="page-footer font-small pt-2">
+
+        <!-- Footer Links -->
+        <div class="container text-center text-md-left">
+
+            <!-- Grid row -->
+            <div class="row">
+
+                <!-- Grid column -->
+                <div class="col-md-6 mt-md-0 mt-3 logo-footer">
+                    <img src="https://danakoo.id/landingPageAsset/logo_syariah_white.png">
+                    <!-- Content -->
+                    <div class="row mt-3">
+                        <div class="col-lg-5 logo-barcode">
+                            <img src="https://danakoo.id/assets/landing_page/qr-code.png">
+                        </div>
+                        <div class="col-lg mt-3">
+                            <p>Sovereign Plaza Lt. MF<br>
+                                Jl. TB Simatupang No. Kav. 36<br>
+                                Cilandak Barat<br>
+                                Kota Jakarta Selatan<br>
+                                DKI Jakarta, 12430</p>
+                            <p>
+                                Telp (021) 2782 9838
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Grid column -->
+
+                <hr class="clearfix w-100 d-md-none pb-3">
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">PRODUK DANAKOO</h5>
+                    <a href="https://danakoo.id/LandingPage/multi#multigunakoo">
+                        <h6>Multigunakoo</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/multi#multijasakoo">
+                        <h6>Multijasakoo</h6>
+                    </a>
+
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">TENTANG DANAKOO</h5>
+                    <a href="https://danakoo.id/TentangKami">
+                        <h6>Tentang Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/syaratketentuan">
+                        <h6>Syarat & Ketentuan</h6>
+                    </a>
+                    <a href="https://danakoo.id/DisclaimerPage">
+                        <h6>Disclaimer</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/kebijakanprivasi">
+                        <h6>Kebijakan Privasi</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">BANTUAN</h5>
+                    <a href="https://danakoo.id/HubungiKamiPage">
+                        <h6>Hubungi Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/carakerja">
+                        <h6>Cara Kerja</h6>
+                    </a>
+                    <a href="https://danakoo.id/FAQPage">
+                        <h6>FAQ</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+
+            </div>
+            <!-- Grid row -->
+
+        </div>
+        <!-- Footer Links -->
+
+        <!-- Copyright -->
+        <div class="footer-copyright text-center py-3"><span style="font-style:italic;">Powered by</span> Deva Teknologi Indonesia © 2019 <span style="font-style:italic;">Copyright </span>:
+            <a href="#">Danakoo</a>
+        </div>
+        <!-- Copyright -->
+
+    </footer>
+    <!-- Footer -->
+    <!-- AKHIR FOOTER -->
+
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+    </script>
+    <!-- <script src="https://apps.elfsight.com/p/platform.js" defer></script> -->
+    <script>
+
+    $('#hitung').click(function(){
+        
+        let hasilAngsur = document.getElementById("angsurBulan");
+        let hasilUjPen = document.getElementById("inUjrahPendana");
+        let hasilUjPeny = document.getElementById("inUjrahPenyelenggara");
+        let totalAngsuran = document.getElementById("totalAngsuran");
+        let imbalMargin = document.getElementById("imbalMargin");
+        var x = document.getElementById("lamapembiayaan").value;
+        let y = document.getElementById("totalpenghasilan").value;
+        var i = document.getElementById("jumlahpembiayaan").value;
+        let z = i.split('Rp. ').join('');
+        let z2 = z.split('.').join('');
+        let setara = x + "% perbulan";
+
+        let penyelenggara = 0.05;
+        let pendana = 0.12;
+
+        let ujrahPendana = pendana * (Number(z2)/12);
+        let ujrahPenyelenggara = penyelenggara * (Number(z2)/Number(x));
+
+        // let imbalJasa = (ujrahPendana + ujrahPenyelenggara) * z2;
+        let marginKewajiban = ujrahPendana + ujrahPenyelenggara;
+
+        let angsuran = (Number(z2)/Number(x)) + ujrahPenyelenggara +  ujrahPendana;
+        let total = angsuran * Number(x);
+        // let angsuran2 = angsuran / Number(x);
+        hasilAngsur.value = Math.ceil(angsuran);
+        hasilUjPen.value = Math.ceil(ujrahPendana);
+        hasilUjPeny.value = Math.ceil(ujrahPenyelenggara);
+        totalAngsuran.value = Math.ceil(total);
+        imbalMargin.value = Math.ceil(marginKewajiban);
+        hasilAngsur.value = formatRupiah(hasilAngsur.value, 'Rp. ');
+        totalAngsuran.value = formatRupiah(totalAngsuran.value, 'Rp. ');
+        hasilUjPen.value = formatRupiah(hasilUjPen.value, 'Rp. ');
+        hasilUjPeny.value = formatRupiah(hasilUjPeny.value, 'Rp. ');
+        imbalMargin.value = formatRupiah(imbalMargin.value, 'Rp. ');
+
+        // $('#margin').text(imbalan.value);
+        $('#total_pendapatan').text(y);
+        $('#jumlah_pembiayaan').text(i);
+        $('#lama_pembiayaan').text(x);
+        $('#angsuran').text(hasilAngsur.value);
+        $('#total_angsuran').text(totalAngsuran.value);
+        $('#ujrah_pendana').text(hasilUjPen.value);
+        $('#ujrah_penyelenggara').text(hasilUjPeny.value);
+        $('#setara_dengan').text(imbalMargin.value);
+
+    });
+
+    $('#hitung').attr('disabled','disabled');
+        
+        var rupiah = document.getElementById('totalpenghasilan');
+        let imbalan = document.getElementById('imbaljasa');
+        let jumlahpembiayaan = document.getElementById('jumlahpembiayaan');
+        var lamapembiayaan = document.getElementById("lamapembiayaan");
+
+
+        
+
+        rupiah.addEventListener('keyup', function(e) {
+            rupiah.value = formatRupiah(this.value, 'Rp. ');
+            var totalPeng = $(this).val();
+            let totalPeng2 = totalPeng.split('Rp. ').join('');
+            let totalPeng3 = totalPeng2.split('.').join('');
+            if(Number(totalPeng3) > 10000000){
+                jumlahpembiayaan.placeholder = 'Total Pembiayaan max. 10.000.000 ';
+            } else{
+            jumlahpembiayaan.placeholder = 'Total Pembiayaan max. ' + rupiah.value;
+
+            }
+
+            pilihanku();
+        });
+
+        // let range = /^[0-9]+$/; 
+        
+        jumlahpembiayaan.addEventListener('keyup', function(e) {
+            
+            jumlahpembiayaan.value = formatRupiah(this.value, 'Rp. ');
+            pilihanku();
+            
+        });
+
+        
+        lamapembiayaan.addEventListener('keyup', function(e) {
+            pilihanku();
+        });
+
+        
+
+        function pilihanku() {
+
+            var x = document.getElementById("lamapembiayaan").value;
+            let y = document.getElementById("totalpenghasilan").value;
+            var i = document.getElementById("jumlahpembiayaan").value;
+            let z = i.split('Rp. ').join('');
+            let z2 = z.split('.').join('');
+            let y1 = y.split('Rp. ').join('');
+            let y2 = y1.split('.').join('');
+
+            // if(Number(z2) > Number(y2)){
+            //     $('#jumlahpembiayaan').addClass('is-invalid');
+            //     $('#validasipeminjaman').text('* Maks. Pembiayaan '+y);
+            // } else 
+            // $('#validasipeminjaman').text('* Maks. Pembiayaan'+y);
+            if (Number(z2) < 500000){
+                $('#jumlahpembiayaan').addClass('is-invalid');
+                $('#validasipeminjaman').text('* Min. Pembiayaan Rp. 500.000');
+
+            } else if(Number(z2) > 10000000){
+                $('#jumlahpembiayaan').addClass('is-invalid');
+                $('#validasipeminjaman').text('* Maks. Pembiayaan Rp. 10.000.000');
+            } else if(Number(z2) > Number(y2)){
+                $('#jumlahpembiayaan').addClass('is-invalid');
+                $('#validasipeminjaman').text('* Maks. Pembiayaan '+y);
+            } else {
+                $('#jumlahpembiayaan').removeClass('is-invalid');
+                $('#hitung').removeAttr('disabled');
+                let penyelenggara = 0.05;
+                let pendana = 0.12;
+                let ujrahPendana = pendana * (Number(z2)/12);
+                let ujrahPenyelenggara = penyelenggara * (Number(z2)/Number(x));
+                let hasil =  (ujrahPendana + ujrahPenyelenggara) * Number(x);
+                imbalan.value = Math.round(hasil);
+                imbalan.value = formatRupiah(imbalan.value, 'Rp. ');
+
+            }
+
+            
+
+            // let a = Number(z2) / Number(x);
+            // let imbal = 0.015 * x;
+            // let imbal2 = 0.01 * x;
+            
+        }
+
+        /* Fungsi formatRupiah */
+        function formatRupiah(angka, prefix) {
+            var number_string = angka.replace(/[^,\d]/g, '').toString(),
+                split = number_string.split(','),
+                sisa = split[0].length % 3,
+                rupiah = split[0].substr(0, sisa),
+                ribuan = split[0].substr(sisa).match(/\d{3}/gi);
+
+            // tambahkan titik jika yang di input sudah menjadi angka ribuan
+            if (ribuan) {
+                separator = sisa ? '.' : '';
+                rupiah += separator + ribuan.join('.');
+            }
+
+            rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
+            return prefix == undefined ? rupiah : (rupiah ? 'Rp. ' + rupiah : '');
+        }
+
+    function setImbaldanUjrah() {
+        let ujrah = 0;
+        let imbal = 0;
+
+        var ajaxUjrah = $.ajax({
+            method: 'POST',
+            url: baseUrlApi + 'ujrah',
+            beforeSend: function(xhr) {
+                xhr.setRequestHeader('Authorization', 'Bearer ' + accessToken);
+            },
+            data: {
+                profit: profit,
+                pembiayaan: $('#jumlahpengajuanpembiayaan').val(),
+            },
+            success: function(data) {
+                ujrah = data;
+
+                $('#ujrahpenyelenggara').val(data);
+            },
+            error: function(data) {
+                console.log('ERROR CHECK CODE : ', data);
+            }
+        })
+
+        var ajaxImbal = $.ajax({
+            method: 'POST',
+            url: baseUrlApi + 'imbal',
+            beforeSend: function(xhr) {
+                xhr.setRequestHeader('Authorization', 'Bearer ' + accessToken);
+            },
+            data: {
+                tenor: $('#jangkaWaktu').val(),
+                pembiayaan: $('#jumlahpengajuanpembiayaan').val(),
+            },
+            success: function(data) {
+                imbal = data;
+
+                $('#marginjasa').val(data);
+            },
+            error: function(data) {
+                console.log('ERROR CHECK CODE : ', data);
+            }
+        });
+
+        ajaxUjrah.done(function() {
+            ajaxImbal.done(function() {
+                let jumlahPengajuan = parseInt($('#jumlahpengajuanpembiayaan').val());
+                let jumlahTenor = parseInt($('#jangkaWaktu').val());
+                let jumlahImbal = parseInt($('#marginjasa').val());
+                let jumlahUjrah = parseInt($('#ujrahpenyelenggara').val());
+
+                let angsuranBulanan = (jumlahPengajuan + jumlahImbal + jumlahUjrah) / jumlahTenor;
+                let totalPengembalian = jumlahPengajuan + jumlahImbal + jumlahUjrah;
+
+                if (!isNaN(totalPengembalian)) {
+                    $('#totalpengembalian').val(totalPengembalian);
+                }
+
+                if (!isNaN(angsuranBulanan)) {
+                    $('#angsuranperbulan').val(angsuranBulanan);
+                }
+
+                $('#setara').text(jumlahTenor);
+            });
+        });
+
+        
+    }
+</script>
+</body>
+
+</html>

@@ -1,0 +1,299 @@
+<!doctype html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-gb"> <![endif]-->
+<!--[if IE 7]>	<html class="no-js ie7 oldie" lang="en-gb"> <![endif]-->
+<!--[if IE 8]>	<html class="no-js ie8 oldie" lang="en-gb"> <![endif]-->
+<!--[if IE 9]>	<html class="no-js ie9 oldie" lang="en-gb"> <![endif]-->
+<!--[if gt IE 9]><!--> <html class="no-js" lang="en-gb"> <!--<![endif]-->
+<head>
+	<script data-ad-client="ca-pub-2118909226175967" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<meta charset="utf-8">
+<base href="https://www.indonesia-investments.com/" />
+<meta name="author" content="Indonesia Investments" />
+<meta name="web_author" content="Insyde Webdesign" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Dynamic Credit, a Netherlands-based innovative asset management and direct lending firm, is set to become a new player in Indonesia&#039;s mortgage industry. Through local subsidiary Dynamic Credit Asia it will sell mortgages to Indonesian consumers using funds from local institutional investors. Tonko Gast, CEO at Dynamic Credit, said Indonesia&#039;s rapidly growing middle class leads to a rising pool of retirement and insurance funds. However, the availability of fixed-income investments are limited in Southeast Asia&#039;s largest economy." />
+<meta name="msapplication-TileColor" content="#fff" />
+<meta name="msapplication-TileImage" content="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/mstile-144x144.png" />
+<meta name="msapplication-config" content="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/browserconfig.xml" />
+<link rel="alternate" type="application/rss+xml" href="https://www.indonesia-investments.com?r=rss/headline" />
+<link rel="shortcut icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/favicon.ico" />
+<link sizes="57x57" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-57x57.png" />
+<link sizes="114x114" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-114x114.png" />
+<link sizes="72x72" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-72x72.png" />
+<link sizes="144x144" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-144x144.png" />
+<link sizes="60x60" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-60x60.png" />
+<link sizes="120x120" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-120x120.png" />
+<link sizes="76x76" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-76x76.png" />
+<link sizes="152x152" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-152x152.png" />
+<link sizes="180x180" rel="apple-touch-icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/apple-touch-icon-180x180.png" />
+<link type="image/png" sizes="192x192" rel="icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/favicon-192x192.png" />
+<link type="image/png" sizes="160x160" rel="icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/favicon-160x160.png" />
+<link type="image/png" sizes="96x96" rel="icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/favicon-96x96.png" />
+<link type="image/png" sizes="32x32" rel="icon" href="https://cdn2.indonesia-investments.com/724b4cfa/images/favicons/favicon-32x32.png" />
+<link hreflang="x-default" rel="alternate" href="https://www.indonesia-investments.com/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822?" />
+<link hreflang="en-gb" rel="alternate" href="https://www.indonesia-investments.com/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822?" />
+<link hreflang="id" rel="alternate" href="https://www.indonesia-investments.com/id/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822?" />
+<link rel="stylesheet" type="text/css" href="https://cdn2.indonesia-investments.com/78889ccd/jui/css/base/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="https://cdn2.indonesia-investments.com/724b4cfa/css/styles.css" />
+<script type="text/javascript" src="https://cdn2.indonesia-investments.com/724b4cfa/script/headscripts.min.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+var addthis_config = {'add':{'original_referer':'http\x3A\x2F\x2Fwww.insyde.nl'},'pubid':'xa\x2D4e16ea327e174c51','services_exclude':'print,email','data_ga_property':'UA\x2D24161179\x2D1','data_ga_social':true};
+/*]]>*/
+</script>
+<title>Dynamic Credit Set to Enter Indonesia&#039;s Mortgage Market | Indonesia Investments</title>
+<script type="text/javascript">
+/*<![CDATA[*/
+	(function(i,s,o,g,r,a,m){
+		i['GoogleAnalyticsObject']=r;
+		i[r]=i[r] || function(){
+			(i[r].q=i[r].q||[]).push(arguments)
+		}, i[r].l=1*new Date();
+		a=s.createElement(o), m=s.getElementsByTagName(o)[0];
+		a.async=1;
+		a.src=g;
+		m.parentNode.insertBefore(a,m)
+	})
+	(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+		
+	ga('create', 'UA-24161179-1', 'www.indonesia-investments.com');
+	ga('require', 'displayfeatures');		ga('set', 'anonymizeIp', true);	ga('send', 'pageview');
+		
+/*]]>*/
+</script></head>
+
+<body class="page-news page_content en">	<div class="off-canvas-wrap" data-offcanvas>
+		<div class="inner-wrap">
+			<div class="contain-to-grid top-bar-container fixed">
+				<div id="top-pre-scroll" class="top-pre-scroll">
+					<div class="row" id="pre-scroll-search-form">
+						<div class="column medium-6">
+							<a class="logo" href="https://www.indonesia-investments.com">
+								<img src="https://cdn2.indonesia-investments.com/724b4cfa/images/logo_text_white.png" alt="Indonesia-investments" />
+							</a>
+						</div>
+						<div class="column medium-6 langswitch-horizontal">
+							<ul class="list-unstyled right">
+								<li class="has-dropdown"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#"><span class="flag_en ir">English</span></a><ul class="dropdown level1"><li>
+					<a href="https://www.indonesia-investments.com/id/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822"><span class="flag_id ir">Bahasa Indonesia</span></a>
+				</li></ul></li>							</ul>
+							<form class="search pre-scroll right" action="https://www.indonesia-investments.com/search/item155" method="get">
+							    <fieldset>
+							        <div class="row collapse">
+							            <div class="column searchfield">
+							                <input placeholder="Search" type="search" name="searchstring" value="">
+							            </div>	
+							            <div class="column buttons">
+							                <button class="button small" type="submit" name="yt0" value="">
+							                	<span class="icon-search"></span>
+							                </button>
+							            </div>
+							        </div>
+							    </fieldset>
+							</form>
+						</div>
+					</div>
+				</div>
+				<nav id="fulltopnav" class="top-bar hide-for-medium-down" data-topbar role="navigation">
+					<ul class="title-area">
+						<li class="name">
+							<span>
+								<a class="logo" href="https://www.indonesia-investments.com">
+									<img id="toplogo" class="logo-white-150" src="https://cdn2.indonesia-investments.com/724b4cfa/images/logo_white.png" alt="Indonesia-investments" />
+								</a>
+							</span>
+						</li>
+					</ul>
+					<div class="top-bar-section user-nav-horizontal right hide-for-dense">
+						<ul class="list-inline">
+																</ul>
+					</div>
+					<div class="top-bar-section hide-for-medium-down">
+						<ul class="right nav-utility show-for-dense-only">
+							<li class="has-dropdown"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#"><span class="flag_en ir">English</span></a><ul class="dropdown level1"><li>
+					<a href="https://www.indonesia-investments.com/id/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822"><span class="flag_id ir">Bahasa Indonesia</span></a>
+				</li></ul></li>							<li class="has-dropdown">
+								<a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#" data-dropdown="dropdown-search-form"><span class="icon-search"></span></a>
+							</li>
+							<li class="has-dropdown">
+								<a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#"><span class="icon-user"></span></a>
+								<ul class="dropdown">						
+																				</ul>
+							</li>
+						</ul>
+						<ul class="left"><li class="has-dropdown home"><a href="https://www.indonesia-investments.com">Home</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/introduction/item365">Introduction</a></li></ul></li><li class="open has-dropdown news"><a href="https://www.indonesia-investments.com/news/item4">News</a><ul class="dropdown level1"><li class="open"><a href="https://www.indonesia-investments.com/news/todays-headlines/item26">Today&#039;s Headlines</a></li><li><a href="https://www.indonesia-investments.com/news/news-columns/item25">News Columns</a></li><li><a href="https://www.indonesia-investments.com/news/breaking-news/item2353">News Flash Indonesia</a></li><li><a href="https://www.indonesia-investments.com/news/trade-expos-exhibitions/item6055">Trade Expos &amp; Exhibitions</a></li></ul></li><li class="has-dropdown projects"><a href="https://www.indonesia-investments.com/energy/item5">Energy</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/energy/electricity-grid-infrastructure/item9771">Electricity &amp; Grid Infrastructure</a></li><li><a href="https://www.indonesia-investments.com/energy/fossil-fuels/item9802">Fossil Fuels</a></li></ul></li><li class="has-dropdown finance"><a href="https://www.indonesia-investments.com/finance/item6">Finance</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/finance/financial-columns/item10">Financial Columns</a></li><li><a href="https://www.indonesia-investments.com/finance/indonesia-stock-exchange/item168">Indonesia Stock Exchange </a></li><li><a href="https://www.indonesia-investments.com/finance/stocks-bonds/item13">Stocks &amp; Bonds</a></li><li><a href="https://www.indonesia-investments.com/finance/tax-system/item277">Tax System</a></li><li><a href="https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16">Macroeconomic Indicators</a></li></ul></li><li class="has-dropdown business"><a href="https://www.indonesia-investments.com/business/item7">Business</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/business/business-columns/item83">Business Columns</a></li><li><a href="https://www.indonesia-investments.com/business/indonesian-companies/item74">Indonesian Companies</a></li><li><a href="https://www.indonesia-investments.com/business/commodities/item75">Commodities</a></li><li><a href="https://www.indonesia-investments.com/business/industries-sectors/item6046">Industries &amp; Sectors</a></li><li><a href="https://www.indonesia-investments.com/business/risks/item76">Risks</a></li><li><a href="https://www.indonesia-investments.com/business/foreign-investment/item5738">Foreign Investment</a></li><li><a href="https://www.indonesia-investments.com/business/working-living/item77">Working &amp; Living</a></li><li><a href="https://www.indonesia-investments.com/business/business-platform/item262">Business Platform</a></li></ul></li><li class="has-dropdown culture"><a href="https://www.indonesia-investments.com/culture/item8">Culture</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/culture/culture-columns/item85">Culture Columns</a></li><li><a href="https://www.indonesia-investments.com/culture/politics/item65">Politics</a></li><li><a href="https://www.indonesia-investments.com/culture/economy/item177">Economy</a></li><li><a href="https://www.indonesia-investments.com/culture/religion/item69">Religion</a></li><li><a href="https://www.indonesia-investments.com/culture/population/item67">Population</a></li></ul></li><li class="has-dropdown aboutus"><a href="https://www.indonesia-investments.com/about-us/item9">About Us</a><ul class="dropdown level1"><li><a href="https://www.indonesia-investments.com/about-us/who-we-are/item113">Who We Are</a></li><li><a href="https://www.indonesia-investments.com/about-us/writers-team/item23">Writers&#039; Team</a></li><li><a href="https://www.indonesia-investments.com/about-us/contact/item28">Contact</a></li><li><a href="https://www.indonesia-investments.com/about-us/join-us/item347">Join Us</a></li><li><a href="https://www.indonesia-investments.com/about-us/our-services/item8658">Our Services</a></li></ul></li></ul>					</div>
+				</nav>
+				
+				<div id="dropdown-search-form" class="mega f-dropdown dropdown-search-form" data-dropdown-content>
+					<form class="search" action="https://www.indonesia-investments.com/search/item155" method="get">
+					    <fieldset>
+					        <div class="row collapse">
+					            <div class="column searchfield">
+					                <input placeholder="Search" type="search" name="searchstring" value="">
+					            </div>
+					            <div class="column buttons">
+					                <input class="button small" type="submit" name="yt0" value="Search">          
+					             </div>
+					        </div>
+					    </fieldset>
+					</form>
+				</div>
+			</div>
+			
+			
+
+
+			<nav class="tab-bar hide-for-large-up">
+				<section class="left">
+					<a class="logo" href="https://www.indonesia-investments.com">
+						<img class="logo-white-150" src="https://cdn2.indonesia-investments.com/724b4cfa/images/logo_white.png" alt="Indonesia-investments" />
+					</a>
+				</section>
+
+				<section class="right-small search">
+					<a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#" data-dropdown="dropdown-search-form"><span class="icon-search"></span></a>
+				</section>
+				<section class="right-small">
+					<a class="right-off-canvas-toggle menu-icon" href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#"><span></span></a>
+				</section>
+			</nav>
+			
+			<aside class="right-off-canvas-menu" aria-hidden="true" tabindex="-1"><ul class="off-canvas-list"><li class="has-submenu home"><a href="https://www.indonesia-investments.com">Home</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="home"><a href="https://www.indonesia-investments.com">Home</a></li><li><a href="https://www.indonesia-investments.com/introduction/item365">Introduction</a></li></ul></li><li class="open has-submenu news"><a href="https://www.indonesia-investments.com/news/item4">News</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="open news"><a href="https://www.indonesia-investments.com/news/item4">News</a></li><li class="open"><a href="https://www.indonesia-investments.com/news/todays-headlines/item26">Today&#039;s Headlines</a></li><li><a href="https://www.indonesia-investments.com/news/news-columns/item25">News Columns</a></li><li><a href="https://www.indonesia-investments.com/news/breaking-news/item2353">News Flash Indonesia</a></li><li><a href="https://www.indonesia-investments.com/news/trade-expos-exhibitions/item6055">Trade Expos &amp; Exhibitions</a></li></ul></li><li class="has-submenu projects"><a href="https://www.indonesia-investments.com/energy/item5">Energy</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="projects"><a href="https://www.indonesia-investments.com/energy/item5">Energy</a></li><li><a href="https://www.indonesia-investments.com/energy/electricity-grid-infrastructure/item9771">Electricity &amp; Grid Infrastructure</a></li><li><a href="https://www.indonesia-investments.com/energy/fossil-fuels/item9802">Fossil Fuels</a></li></ul></li><li class="has-submenu finance"><a href="https://www.indonesia-investments.com/finance/item6">Finance</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="finance"><a href="https://www.indonesia-investments.com/finance/item6">Finance</a></li><li><a href="https://www.indonesia-investments.com/finance/financial-columns/item10">Financial Columns</a></li><li><a href="https://www.indonesia-investments.com/finance/indonesia-stock-exchange/item168">Indonesia Stock Exchange </a></li><li><a href="https://www.indonesia-investments.com/finance/stocks-bonds/item13">Stocks &amp; Bonds</a></li><li><a href="https://www.indonesia-investments.com/finance/tax-system/item277">Tax System</a></li><li><a href="https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16">Macroeconomic Indicators</a></li></ul></li><li class="has-submenu business"><a href="https://www.indonesia-investments.com/business/item7">Business</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="business"><a href="https://www.indonesia-investments.com/business/item7">Business</a></li><li><a href="https://www.indonesia-investments.com/business/business-columns/item83">Business Columns</a></li><li><a href="https://www.indonesia-investments.com/business/indonesian-companies/item74">Indonesian Companies</a></li><li><a href="https://www.indonesia-investments.com/business/commodities/item75">Commodities</a></li><li><a href="https://www.indonesia-investments.com/business/industries-sectors/item6046">Industries &amp; Sectors</a></li><li><a href="https://www.indonesia-investments.com/business/risks/item76">Risks</a></li><li><a href="https://www.indonesia-investments.com/business/foreign-investment/item5738">Foreign Investment</a></li><li><a href="https://www.indonesia-investments.com/business/working-living/item77">Working &amp; Living</a></li><li><a href="https://www.indonesia-investments.com/business/business-platform/item262">Business Platform</a></li></ul></li><li class="has-submenu culture"><a href="https://www.indonesia-investments.com/culture/item8">Culture</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="culture"><a href="https://www.indonesia-investments.com/culture/item8">Culture</a></li><li><a href="https://www.indonesia-investments.com/culture/culture-columns/item85">Culture Columns</a></li><li><a href="https://www.indonesia-investments.com/culture/politics/item65">Politics</a></li><li><a href="https://www.indonesia-investments.com/culture/economy/item177">Economy</a></li><li><a href="https://www.indonesia-investments.com/culture/religion/item69">Religion</a></li><li><a href="https://www.indonesia-investments.com/culture/population/item67">Population</a></li></ul></li><li class="has-submenu aboutus"><a href="https://www.indonesia-investments.com/about-us/item9">About Us</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li class="aboutus"><a href="https://www.indonesia-investments.com/about-us/item9">About Us</a></li><li><a href="https://www.indonesia-investments.com/about-us/who-we-are/item113">Who We Are</a></li><li><a href="https://www.indonesia-investments.com/about-us/writers-team/item23">Writers&#039; Team</a></li><li><a href="https://www.indonesia-investments.com/about-us/contact/item28">Contact</a></li><li><a href="https://www.indonesia-investments.com/about-us/join-us/item347">Join Us</a></li><li><a href="https://www.indonesia-investments.com/about-us/our-services/item8658">Our Services</a></li></ul></li></ul><ul class="off-canvas-list"><li class="has-submenu"><label>Language</label><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#"><span class="flag_en ir"></span> Select language</a><ul class="right-submenu"><li class="back"><a href="/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#">Back</a></li><li>
+					<a href="https://www.indonesia-investments.com/id/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822"><span class="flag_id ir"></span> Bahasa Indonesia</a>
+				</li></ul></li>			</ul>			</aside>
+			<div class="maincontainer">
+				<section id="maintop" class="main-section" itemscope itemtype="http://schema.org/NewsArticle">	
+					<div id="scrollingText" class="ticker">
+			<div class="scrollWrapper">
+				<ul class="scrollableArea"><li><p>&nbsp;&nbsp;</p></li><li><p>&nbsp;&nbsp;</p></li><li><p><span style="color: #ffffff;">26 December 2026 (closed)</span></p></li><li><p><a href="https://www.indonesia-investments.com/finance/indonesia-stock-exchange/item168">Jakarta Composite Index (5,189.21)</a><span style="color: #ff0000;"><strong>&nbsp;<span style="color: #00ff00;">&nbsp;+2.75</span></strong><span style="color: #00ff00;"><strong>&nbsp; +0.05%</strong></span></span></p></li><li><p><a href="https://www.indonesia-investments.com/news/todays-headlines/bye-bye-economic-recession-great-rebound-for-indonesia-in-q2-2021/item9436">GDP Growth Q3-2026&nbsp;<strong><span style="color: #00ff00;">5.47%</span></strong>&nbsp;(y/y)</a></p></li><li><p><a href="https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16">Inflation November 2026 <span style="color: #00ff00;"><strong>+3.01%</strong></span> (y/y)</a></p></li><li><p><a href="https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16">Central Bank BI Rate December 2026 6.25%</a></p></li></ul>
+			</div>
+
+		</div>					<div class="pageheader background-darken large" data-interchange="[https://cdn.indonesia-investments.com/images/headeroverrides/small/Property-Real-Estate-Development-Indonesia-Investments.jpg, (default)], [https://cdn.indonesia-investments.com/images/headeroverrides/medium/Property-Real-Estate-Development-Indonesia-Investments.jpg, (medium)], [https://cdn.indonesia-investments.com/images/headeroverrides/Property-Real-Estate-Development-Indonesia-Investments.jpg, (large)]">
+	<div class="crumb-container hide-for-small-only">
+		<div class="row">
+			<div class="column"><nav class="crumbpath"><ul class="crumbpath"><li class="first" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://www.indonesia-investments.com"><span itemprop="title">Home</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://www.indonesia-investments.com/news/item4"><span itemprop="title">News</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://www.indonesia-investments.com/news/todays-headlines/item26"><span itemprop="title">Today&#039;s Headlines</span></a></li><li class="last hier" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a itemprop="url" href="https://www.indonesia-investments.com/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822"><span itemprop="title">Dynamic Credit Set to Enter Indonesia&#039;s Mortgage Market</span></a></li></ul></nav>			</div>
+		</div>			
+	</div>	
+	
+	<div class="row">
+		<div class="column">
+			<header>
+								<h1 itemprop="headline">Dynamic Credit Set to Enter Indonesia&#039;s Mortgage Market</h1>
+							</header><footer class="article-meta clearfix medium-9">
+						<span itemprop="author" itemscope itemtype="http://schema.org/Organization">
+		<meta itemprop="name" content="Indonesia Investments"/>
+		<link itemprop="image" href="https://cdn.indonesia-investments.com/images/customavatars/Logo-Indonesia-Investments.jpg" />
+	</span>
+	
+	<span itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+		<meta itemprop="name" content="Indonesia Investments"/>
+		<link itemprop="image" href="https://cdn.indonesia-investments.com/images/customavatars/Logo-Indonesia-Investments.jpg" />
+	</span>
+	
+	<div class="meta-inner">
+		<div class="left">
+			<time datetime="2018-06-04T06:20:00+01:00" itemprop="datePublished">04 June 2018</time>&nbsp;|&nbsp; 
+		</div>
+				<div class="left article-tags">
+				<ul class="inline-list">
+	<li><a href="https://www.indonesia-investments.com/tag/item31?tag=7455">Dynamic Credit Asia</a></li><li><a href="https://www.indonesia-investments.com/tag/item31?tag=7454">Dynamic Credit</a></li><li><a href="https://www.indonesia-investments.com/tag/item31?tag=3854">Mortgages</a></li><li><a href="https://www.indonesia-investments.com/tag/item31?tag=1520">Credit</a></li><li><a href="https://www.indonesia-investments.com/tag/item31?tag=63">Property</a></li>				</ul>
+			</div>		
+		</div>
+				</footer><div class="intro medium-9">
+					<p><a href="https://dynamiccredit.com/" rel="noopener noreferrer" target="_blank">Dynamic Credit</a>, a Netherlands-based innovative asset management and direct lending firm, is set to become a new player in Indonesia's mortgage industry. Through local subsidiary Dynamic Credit Asia it will sell mortgages to Indonesian consumers using funds from local institutional investors. Tonko Gast, CEO at Dynamic Credit, said Indonesia's rapidly growing middle class leads to a rising pool of retirement and insurance funds. However, the availability of fixed-income investments are limited in Southeast Asia's largest economy.</p>				</div></div>
+	</div>
+</div>
+<main>				
+	<div class="row">
+		<div class="column medium-8 contentcontainer">
+			<div class="inner padded-md">
+<p>Using the experience it obtained in the Netherlands (where it has invested more than &euro;10 billion worth of Dutch retirement and insurance funds in mortgages), Dynamic Credit will now tap this potential in Indonesia where it is eager to offer more affordable credit to the Indonesian consumer.</p>
+<p>Indonesia is home to more than <a href="https://www.indonesia-investments.com/culture/population/item67">260 million people</a>. Considering Indonesia is experiencing structurally high economic growth at a pace of around 5 percent year-on-year, the middle class is expanding rapidly. Meanwhile, retirement and insurance companies' premium income is rising sharply accordingly. Gast said this year Indonesian retirement and insurance companies can expect to collect a total of &euro;20 billion worth of premium income.</p>
+<p>However, there is limited availability of domestic investment opportunities for these retirement and insurance companies. For example, there are only around 20 domestic companies that regularly sell corporate bonds. Meanwhile, Indonesian retirement and insurance companies are not investing much in offshore investment instruments. Thus, between 10-30 percent of these companies' premium income goes to deposit accounts at local banks where they can only enjoy a 5-6 percent return.</p>
+<p><img alt="" src="https://cdn.indonesia-investments.com/images/Property-Indonesia-Real-Estate-Indonesia-Investments-Houses-Buying-a-house-in-indonesia-Purchase.jpg" width="625" height="343" /></p>
+<p>Currently, Dynamic Credit is running a (pilot) trial experiment in Indonesia. However, this trial involves personal loans, not mortgages. For example, the disbursement of a loan to finance medical costs or a loan related to the renovation of a house.</p>
+<p>After the pilot projects have finished, Dynamic Credit plans to expand significantly in Indonesia, with a particular focus on penetrating the nation's mortgage market. Gast said consumers will be able obtain a mortgage at Dynamic Credit with 20-40 percent lower monthly costs compared to a mortgage that is obtained from a local bank.</p>
+<p>But whereas in the Netherlands consumers tend to meet obligations related to mortgage payments (and therefore it is an attractive investment instrument for investors), such compliance is less common in Indonesia. Therefore, (at least in the first phase) Dynamic Credit will work together with employers when selling mortgages to consumers. The employer will withhold the specific amount from a paycheck to reduce chances of default or identity fraud.</p>
+<p>Based on information from Indonesia's Financial Services Authority (OJK), Dynamic Credit Asia was granted a <a href="https://www.ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/OJK-Certifies-Dynamic-Credit-Asia-as-Registered-IT-Based-Money-Lending-Services-Provider.aspx" rel="noopener noreferrer" target="_blank">certificate of registration</a> as an information technology-based money lending services provider on 3 August 2017. Founded in 2003, Dynamic Credit has offices in New York City, Amsterdam and Jakarta.</p>					<div class="share">
+						<h3>Share this column</h3>
+						<div class="addthis_toolbox addthis_default_style"><a class="addthis_button_preferred_1"></a><a class="addthis_button_preferred_2"></a><a class="addthis_button_preferred_3"></a><a class="addthis_button_preferred_4"></a><a class="addthis_button_compact"></a><a class="addthis_counter addthis_bubble_style"></a><a class="addthis_button_print"></a></div>					</div>
+					<p class="backlink">
+		<a href="https://www.indonesia-investments.com/news/todays-headlines/item26">
+			&lsaquo; Back to Today&#039;s Headlines		</a>
+	</p>
+<section class="reacties"><h2>Discuss</h2><p class="signinlink">Please <a href="https://www.indonesia-investments.com?from=8822">sign in</a> or <a href="https://www.indonesia-investments.com/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822">subscribe</a> to comment on this column</p></section>			
+				<div class="totop"><a href="https://www.indonesia-investments.com/news/todays-headlines/dynamic-credit-set-to-enter-indonesia-s-mortgage-market/item8822#maintop"><span class="icon-angle-up"></span></a></div>
+			</div>
+		</div>
+		<div class="column sidebar medium-4">
+<section class="padded-md"><nav class="subnav navigation"><h2><a href="https://www.indonesia-investments.com/news/item4">News</a></h2><ul class="level1"><li class="first open hier"><a href="https://www.indonesia-investments.com/news/todays-headlines/item26">Today&#039;s Headlines</a></li><li><a href="https://www.indonesia-investments.com/news/news-columns/item25">News Columns</a></li><li><a href="https://www.indonesia-investments.com/news/breaking-news/item2353">News Flash Indonesia</a></li><li class="last"><a href="https://www.indonesia-investments.com/news/trade-expos-exhibitions/item6055">Trade Expos &amp; Exhibitions</a></li></ul></nav></section><section class="related padded-md">
+				<h2>Related Pages</h2>
+				<ul class="linklist list-unstyled"><li>
+						<a href="https://www.indonesia-investments.com/business/indonesian-companies/hanson-international/item5709">Hanson International</a><span class="date">Company</span>
+					</li><li>
+						<a href="https://www.indonesia-investments.com/business/indonesian-companies/cowell-development/item484">Cowell Development </a><span class="date">Company</span>
+					</li><li>
+						<a href="https://www.indonesia-investments.com/business/indonesian-companies/total-bangun-persada/item426">Total Bangun Persada</a><span class="date">Company</span>
+					</li><li>
+						<a href="https://www.indonesia-investments.com/business/indonesian-companies/agung-podomoro-land/item218">Agung Podomoro Land</a><span class="date">Company</span>
+					</li><li>
+						<a href="https://www.indonesia-investments.com/business/indonesian-companies/maha-properti-indonesia/item10035">Maha Properti Indonesia</a><span class="date">Company</span>
+					</li></ul>
+			</section><section class="padded-md todaysheadlines"><h2><a href="https://www.indonesia-investments.com/news/todays-headlines/item26">Latest Reports</a></h2><ul class="linklist list-unstyled"><li><a href="https://www.indonesia-investments.com/news/todays-headlines/indonesia-projected-to-be-the-world-s-12th-biggest-economy-by-2041/item10074">Indonesia Projected to Be the World&#039;s 12th Biggest Economy by 2041</a><span class="date"><time datetime="2026-12-26T11:44:00+01:00">26 December 2026</time></span></li><li><a href="https://www.indonesia-investments.com/news/todays-headlines/palm-oil-market-outlook-record-cpo-targets-meet-rising-indonesian-stocks/item10071">Indonesia&#039;s Palm Oil Outlook for 2027: Tighter Supply, B50 Demand &amp; Export Headwinds</a><span class="date"><time datetime="2026-12-25T10:10:00+01:00">25 December 2026</time></span></li><li><a href="https://www.indonesia-investments.com/news/todays-headlines/indonesia-s-bond-yields-hit-decade-high-why-short-to-medium-term-sbns-look-attractive-in-2027/item10069">Indonesia’s Bond Yields Hit Decade High: Why Short- to Medium-Term SBNs Look Attractive in 2027</a><span class="date"><time datetime="2026-12-24T04:12:00+01:00">24 December 2026</time></span></li><li><a href="https://www.indonesia-investments.com/news/todays-headlines/us-imposes-100-tariff-on-anthracite-coal-imports-what-it-means-for-indonesia/item10066">US Imposes 100% Tariff on Anthracite Coal Imports: What It Means for Indonesia</a><span class="date"><time datetime="2026-12-23T04:00:00+01:00">23 December 2026</time></span></li><li><a href="https://www.indonesia-investments.com/news/todays-headlines/six-indonesian-companies-set-to-delist-from-idx-amid-new-15-free-float-rule/item10065">Six Indonesian Companies Set to Delist from IDX Amid New 15% Free Float Rule</a><span class="date"><time datetime="2026-12-22T10:50:00+01:00">22 December 2026</time></span></li></ul></section>		</div>
+	</div>
+</main>
+
+<footer class="pagefooter"><section class="site-overview">
+			<div class="row padded"><div class="column news medium-4">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/news/item4">News</a></strong>
+			<ul class="list-unstyled linklist"><li><a href="https://www.indonesia-investments.com/news/todays-headlines/item26">Today&#039;s Headlines</a></li><li><a href="https://www.indonesia-investments.com/news/news-columns/item25">News Columns</a></li><li><a href="https://www.indonesia-investments.com/news/breaking-news/item2353">News Flash Indonesia</a></li><li><a href="https://www.indonesia-investments.com/news/trade-expos-exhibitions/item6055">Trade Expos &amp; Exhibitions</a></li></ul>
+		</div><div class="column projects medium-4">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/energy/item5">Energy</a></strong>
+			<ul class="list-unstyled linklist"><li><a href="https://www.indonesia-investments.com/energy/electricity-grid-infrastructure/item9771">Electricity &amp; Grid Infrastructure</a></li><li><a href="https://www.indonesia-investments.com/energy/fossil-fuels/item9802">Fossil Fuels</a></li></ul>
+		</div><div class="column finance medium-4">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/finance/item6">Finance</a></strong>
+			<ul class="list-unstyled linklist"><li><a href="https://www.indonesia-investments.com/finance/financial-columns/item10">Financial Columns</a></li><li><a href="https://www.indonesia-investments.com/finance/indonesia-stock-exchange/item168">Indonesia Stock Exchange </a></li><li><a href="https://www.indonesia-investments.com/finance/stocks-bonds/item13">Stocks &amp; Bonds</a></li><li><a href="https://www.indonesia-investments.com/finance/tax-system/item277">Tax System</a></li><li><a href="https://www.indonesia-investments.com/finance/macroeconomic-indicators/item16">Macroeconomic Indicators</a></li></ul>
+		</div><div class="column business medium-4">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/business/item7">Business</a></strong>
+			<ul class="list-unstyled linklist"><li><a href="https://www.indonesia-investments.com/business/business-columns/item83">Business Columns</a></li><li><a href="https://www.indonesia-investments.com/business/indonesian-companies/item74">Indonesian Companies</a></li><li><a href="https://www.indonesia-investments.com/business/commodities/item75">Commodities</a></li><li><a href="https://www.indonesia-investments.com/business/industries-sectors/item6046">Industries &amp; Sectors</a></li><li><a href="https://www.indonesia-investments.com/business/risks/item76">Risks</a></li><li><a href="https://www.indonesia-investments.com/business/foreign-investment/item5738">Foreign Investment</a></li><li><a href="https://www.indonesia-investments.com/business/working-living/item77">Working &amp; Living</a></li><li><a href="https://www.indonesia-investments.com/business/business-platform/item262">Business Platform</a></li></ul>
+		</div><div class="column culture medium-4">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/culture/item8">Culture</a></strong>
+			<ul class="list-unstyled linklist"><li><a href="https://www.indonesia-investments.com/culture/culture-columns/item85">Culture Columns</a></li><li><a href="https://www.indonesia-investments.com/culture/politics/item65">Politics</a></li><li><a href="https://www.indonesia-investments.com/culture/economy/item177">Economy</a></li><li><a href="https://www.indonesia-investments.com/culture/religion/item69">Religion</a></li><li><a href="https://www.indonesia-investments.com/culture/population/item67">Population</a></li></ul>
+		</div>			</div>
+		</section>
+		<section>
+			<div class="row border-top-light padded"><div class="column aboutus medium-5 large-6">
+			<strong class="heading-h2"><a href="https://www.indonesia-investments.com/about-us/item9">Indonesia Investments</a></strong>
+			<ul class="inline-list"><li><a href="https://www.indonesia-investments.com/about-us/who-we-are/item113">Who We Are</a></li><li><a href="https://www.indonesia-investments.com/about-us/writers-team/item23">Writers&#039; Team</a></li><li><a href="https://www.indonesia-investments.com/about-us/contact/item28">Contact</a></li><li><a href="https://www.indonesia-investments.com/about-us/join-us/item347">Join Us</a></li><li><a href="https://www.indonesia-investments.com/about-us/our-services/item8658">Our Services</a></li></ul>
+		</div><div class="column medium-3">
+			<strong class="heading-h2">Connect with us</strong>
+			<ul class="inline-list list-social"><li><a href="https://www.facebook.com/IndonesiaInvestments"><span class="ir icon-facebook">Facebook</span></a></li><li><a href="https://twitter.com/indonesiainves1"><span class="ir icon-twitter">Twitter</span></a></li><li><a href="https://plus.google.com/+Indonesia-investments/"><span class="ir icon-googleplus">Google+</span></a></li></ul>
+		</div><div class="column medium-3 right newsletter">
+			<a href="https://www.indonesia-investments.com"><strong class="heading-h2">Newsletter</strong> <img src="https://cdn2.indonesia-investments.com/724b4cfa/images/logo_white_24.png" /></a>		</div>			</div>
+		</section>
+		<section class="subfooter">
+			<div class="row">
+				<div class="column"><ul class="inline-list"><li><a href="mailto:info@indonesia-investments.com">info@indonesia-investments.com</a></li><li><a href="https://www.indonesia-investments.com/privacy-and-security/item20">Privacy and Security</a></li><li><a href="https://www.indonesia-investments.com/sitemap/item21">Sitemap</a></li><li><a href="https://www.indonesia-investments.com/terms-of-use/item22">Terms of Use</a></li><li><a href="https://www.indonesia-investments.com/disclaimer/item19">Disclaimer</a></li><li>Copyright © Van der Schaar Investments B.V. Delft The Netherlands</li></ul></div>
+			</div></section></footer>				</section>	
+			</div>
+			<a class="exit-off-canvas hide-for-large-up"></a>
+		</div>
+	</div>
+<script type="text/javascript" src="https://cdn2.indonesia-investments.com/3dbaf15b/LAB.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+window.onload=function() {window.loaded=true;}; $LAB.script({'src':'https\x3A\x2F\x2Fajax.googleapis.com\x2Fajax\x2Flibs\x2Fjquery\x2F1.8.3\x2Fjquery.min.js','alt':'https\x3A\x2F\x2Fcdn2.indonesia\x2Dinvestments.com\x2F78889ccd\x2Fjquery.min.js'}).wait(function() { jQuery(window).on('load',function() {
+$(window).unbind('load'); window.loaded = true;
+}); }).script({'src':'https\x3A\x2F\x2Fajax.googleapis.com\x2Fajax\x2Flibs\x2Fjqueryui\x2F1.9.2\x2Fjquery\x2Dui.min.js','alt':'https\x3A\x2F\x2Fcdn2.indonesia\x2Dinvestments.com\x2F78889ccd\x2Fjui\x2Fjs\x2Fjquery\x2Dui.min.js'}).wait().script('//s7.addthis.com/js/300/addthis_widget.js#async=1').script('https://cdn2.indonesia-investments.com/c67b1390/analytics.js').script('https://cdn2.indonesia-investments.com/724b4cfa/script/bower.min.js').script('https://cdn2.indonesia-investments.com/724b4cfa/script/script.min.js').wait(function() { 
+
+addthis.init();
+;if (window.loaded) { $(window).load();}jQuery(function($) {
+$("#scrollingText .scrollableArea").webTicker({'speed':20,'startEmpty':false}); $(".scrollWrapper").css("visibility", "visible");
+});
+ });
+/*]]>*/
+</script>
+</body>
+</html>
+
+

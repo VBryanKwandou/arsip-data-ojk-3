@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id" >
+  <head>
+    <title>Sahabat Mikro - Fintech P2P Lending Indonesia - Sahabat Mikro</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <script src="https://samir.co.id/assets/frontend/js/jquery.min.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,600,700" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/animate.css">
+    
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/magnific-popup.css">
+
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/aos.css">
+
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/ionicons.min.css">
+
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/jquery.timepicker.css">
+
+    
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/flaticon.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/icomoon.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/style.css?{{\Carbon\Carbon::now()->timestamp}}">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/fonts/arista/stylesheet.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/fonts/calibri/styles.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/custom.css">
+    <link rel="stylesheet" href="https://samir.co.id/assets/frontend/css/vertical-timeline.css">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="https://samir.co.id/assets/frontend/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://samir.co.id/assets/frontend/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://samir.co.id/assets/frontend/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://samir.co.id/assets/frontend/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://samir.co.id/assets/frontend/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://samir.co.id/assets/frontend/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://samir.co.id/assets/frontend/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://samir.co.id/assets/frontend/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://samir.co.id/assets/frontend/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="https://samir.co.id/assets/frontend/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://samir.co.id/assets/frontend/favicon/samir-favicon.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://samir.co.id/assets/frontend/favicon/samir-favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://samir.co.id/assets/frontend/favicon/samir-favicon.png">
+    <link rel="manifest" href="https://samir.co.id/assets/frontend/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="https://samir.co.id/assets/frontend/favicon/samir-favicon.png">
+    <meta name="theme-color" content="#ffffff">
+
+
+
+  
+  
+  <!--@yield('css')
+    <script>
+        window.Laravel = {!! json_encode([
+            'csrfToken' => csrf_token(),
+        ]) !!};
+    </script> -->
+  </head>  
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar" style="background: #fff !important;top: 0;">
+      <div class="container">
+        <a class="navbar-brand" href="https://samir.co.id/"><img src="https://samir.co.id/assets/frontend/images/Logo-Fix-Smaller.png" style="width: 100px;margin-left: 10px;"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="oi oi-menu"></span> Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="ftco-nav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a href="https://samir.co.id/Awal" class="nav-link">Beranda</a></li>
+            <li class="nav-item"><a href="https://samir.co.id/Awal/tentang_kami" class="nav-link">Tentang Kami</a></li>
+            <li class="nav-item"><a href="https://samir.co.id/Awal/pendanaan" class="nav-link">Pendanaan</a></li>
+            <li class="nav-item"><a href="https://samir.co.id/Awal/peminjaman" class="nav-link">Peminjaman</a></li>
+            <!--{{-- <li class="nav-item"><a href="{{ URL('gallery') }}" class="nav-link">Galeri</a></li> --}}
+            {{-- <li class="nav-item"><a href="{{ URL('bantuan') }}" class="nav-link">Bantuan</a></li> --}}-->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="javascript:avoid(0);" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                aria-haspopup="true" aria-expanded="false">
+                Bantuan
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                <li><a class="nav-dropdown-item" href="https://samir.co.id/Awal/faq">Faq</a></li>
+                <li><a class="nav-dropdown-item" href="https://samir.co.id/Awal/hubungi_kami">Hubungi Kami</a></li>
+              </ul>
+            </li>
+                <!--li class="nav-item"><a href="https://samir.co.id/login" class="nav-link">Masuk</a></li-->
+          <!--li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle btn btn-primary px-4 py-1" href="javascript:avoid(0);" id="navbarDropdownMenuLink" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              Masuk
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+              <li><a class="nav-dropdown-item" href="https://samir.co.id/login">Pemberi Pinjaman</a></li>
+              <li><a class="nav-dropdown-item" href="https://samir.co.id/login_borrower">Penerima Pinjaman</a></li>
+            </ul>
+          </li-->
+
+          <li class="nav-item"><a href="https://samir.co.id/Awal/login" class="btn btn-primary px-4 py-1">Masuk</a></li>
+          <li class="nav-item"><a href="https://samir.co.id/Awal/daftar" class="btn btn-primary px-4 py-1">Daftar</a></li>
+                  
+      <!--li class="nav-item hidden-xs hidden-sm"><span class="nav-link" style="color:#4c4c4c;">TKB90 : <span class="hasil_tkb">0</span>%</span></li-->
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- END nav -->
+
+            <!--section class="ftco-section ftco-services header-img" style="padding: 7em 0;">
+      <div class="container-wrap">
+          <img class="img-responsive img-full" src="https://samir.co.id/assets/frontend/images/mask-group-1.png">
+          <div class="left-heading-text">
+            <h2 class="text-logo-biru">Mengenai Kami</h2>
+          </div>
+      </div>
+    </section-->
+
+    <section class="ftco-section ftco-services" style="margin-top: 80px">
+      <div class="container">
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-3 d-flex align-self-stretch ftco-animate">
+            <div class="media block-6 services d-block text-center">
+              <div class="d-flex justify-content-center">
+                <img src="https://samir.co.id/assets/frontend/images/business-team-working-office-worker-concept_53876-23476.png" style="width: 100%;height: 100%;">
+              </div>
+            </div>      
+          </div>
+          <div class="col-md-9 ftco-animate">
+                <h1 class="orange nunito" style="font-weight: bold">Sahabat Mikro Fokus Kepada Peminjaman Uang Kepada Karyawan dan UMKM</h1>
+                <!--div style="border: 1.5px dashed #d4cfcf;margin-bottom: 0.5rem;"></div-->
+                <p class="nunito" style="font-size: 16px">Sahabat Mikro adalah perusahaan fintek peer-to-peer lending yang terdaftar dan diawasi oleh OJK yang fokus untuk memberi perhatian pada karyawan yang berpenghasilan UMR dan UMKM yang membutuhkan modal untuk pengembangan usaha.</p>
+
+                <p class="nunito" style="font-size: 16px">Tidak jarang dan tidak sedikit kasus dimana karyawan dengan penghasilan UMR perlu kebutuhan finansial yang mendesak ataupun terencana. Dan juga tak jarang pelaku UMKM membutuhkan 
+                modal yang tak sedikit untuk melanjutkan usahanya. </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section ftco-services">
+      <div class="container-wrap">
+        <div class="row d-flex no-gutters">
+          
+          <div class="col-md-6 text-center" style="background-color: #FFFFFF;">
+            <div class="services-wrap">
+              <div class="heading-section mb-5 ftco-animate fadeInUp ftco-animated">
+                <h2 class="mb-2 mt-5 nunito" style="font-size: 50px;" align="left"><img src="https://samir.co.id/assets/frontend/images/new/Icon material-remove-red-eye.png" class="img-fluid img desk-only" style="margin-right: 20px"><strong>Visi</strong></h2>
+                <span class="subheading nunito" align="left">Menjadi perusahaan fintech yang bisa memberi pengaruh kepada perekonomian dan kesejahteraan masyarakat.</span>
+              </div>
+              <div class="heading-section mb-5 ftco-animate fadeInUp ftco-animated">
+                <h2 class="mb-2  nunito" style="font-size: 50px;" align="left"><img src="https://samir.co.id/assets/frontend/images/new/Icon feather-target.png" class="img-fluid img desk-only" style="margin-right: 20px"><strong>Misi</strong></h2>
+                <span class="subheading" align="left">Meningkatkan kesejahteraan Masyarakat <br> Memudahkan masyarakat untuk mengakses dunia keuangan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 text-center" style="background-color: #ED5C26;">
+            <div class="">
+              <div class="mb-6 ftco-animate fadeInUp ftco-animated">
+                <h2 class="mb-2 nunito putih" style="font-size: 50px;" align="left"><img src="https://samir.co.id/assets/frontend/images/new/noun_Core_1298353.png" class="img-fluid img desk-only"><strong>Core Value</strong></h2>
+                <div class="col-md-12">
+                  <div style="margin-left: 80px" align="left">
+                    <span class="col-md-6 putih nunito"><img src="https://samir.co.id/assets/frontend/images/new/Icon awesome-user-tie.png" class="img-fluid img desk-only" style="margin-right: 20px">Profesional</span>
+                    <span style="margin-left: 40px" class="col-md-6 putih nunito"><img src="https://samir.co.id/assets/frontend/images/new/noun_decision tree_-3.png" class="img-fluid img desk-only" style="margin-right: 20px">Creative</span>
+                  </div>
+                  <div style="margin-left: 80px" align="left">
+                    <span class="col-md-6 putih nunito"><img src="https://samir.co.id/assets/frontend/images/new/noun_decision tree_1601142.png" class="img-fluid img desk-only" style="margin-right: 20px">Elaborate</span>
+                    <span style="margin-left: 40px" class="col-md-6 putih nunito"><img src="https://samir.co.id/assets/frontend/images/new/noun_decision tree_-2.png" class="img-fluid img desk-only" style="margin-right: 20px">Ecellence</span>
+                  </div>
+                  <div style="margin-left: 80px" align="left">
+                    <span class="col-md-6 putih nunito" align="left"><img src="https://samir.co.id/assets/frontend/images/new/noun_decision tree_-1.png" class="img-fluid img desk-only" style="margin-right: 20px">Aggressive</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section" style="margin-top: 40px">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-12 text-center heading-section ftco-animate fadeInUp ftco-animated">
+            <h2 class="mb-3">Tim Sahabat Mikro</h2>
+            <span class="subheading"> Sahabat Mikro didirikan oleh tim dari berbagai latar belakang dan pengalaman di bidang bisnis dan keuangan.</span>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/ade.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">Ade Hari Wijayanto</h3>
+                <span class="position nunito">Komisaris</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/asep.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">Asep Darmawan</h3>
+                <span class="position nunito">Direktur Utama</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/adryan.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">Adryan Aryo Pradipto</h3>
+                <span class="position nunito">Direktur</span>
+              </div>
+            </div>
+          </div>
+      </div>
+
+      <div class="row justify-content-center">
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/fahmi.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">M Fahmi Nuraeza </h3>
+                <span class="position nunito">Admin Verifikator</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/fitri.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">Fitria Arnita</h3>
+                <span class="position nunito">Finance</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-sm-4 ftco-animate fadeInUp ftco-animated">
+            <div class="staff">
+              <div class="img mb-4" style="background-image: url(https://samir.co.id/assets/frontend/images/new/deni.png);"></div>
+              <div class="info text-center">
+                <h3 class="nunito">Deni Kustian</h3>
+                <span class="position nunito">Branch Manager</span>
+              </div>
+            </div>
+          </div>
+      </div>
+
+    </section>
+
+
+   
+<footer class="ftco-footer calibri">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">PT. Sahabat Mikro Fintek</h2>
+              <p class="mb0 orange nunito">The Icon Business Park Blok L/6</p>
+              <p class="mb0 orange nunito">Jl. Raya Cisauk-Lapan</p>
+              <p class="mb0 orange nunito">Kec. Cisauk, Kel. Sampora</p>
+              <p class="mb0 orange nunito">Tangerang, Banten 15345</p>
+              <p class="mb0 orange nunito">support@samir.co.id</p>
+            </div>
+            <!--ul class="ftco-footer-social list-unstyled float-md-left float-lft ">
+              <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+              <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+              <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+            </ul-->
+          </div>
+          <div class="col-md-3">
+            <div class="ftco-footer-widget mb-4 ml-md-5">
+              <h2 class="ftco-heading-2">Gabung Sahabat Mikro</h2>
+              <ul class="list-unstyled">
+                <li><a href="#" class="py-2 d-block">Berikan Pinjaman</a></li>
+                <li><a href="#" class="py-2 d-block">Ajukan Pinjaman</a></li>
+                <li><a href="#" class="py-2 d-block">Kerja Sahabat Mikro</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="ftco-footer-widget mb-4 ml-md-5">
+              <h2 class="ftco-heading-2">Mengenai Kami</h2>
+              <ul class="list-unstyled">
+                <li><a href="https://samir.co.id/awal/tentang-kami" class="py-2 d-block">Profile</a></li>
+                <li><a href="https://samir.co.id/awal/faq" class="py-2 d-block">FAQ</a></li>
+                <li><a href="https://samir.co.id/awal/syaratketentuan" class="py-2 d-block">Syarat dan Ketentuan</a></li>
+                <li><a href="https://samir.co.id/awal/kebijakanprivasi') }}" class="py-2 d-block">Kebijakan Privasi</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="ftco-footer-widget mb-4">
+              <img src="https://samir.co.id/assets/frontend/images/Logo-Fix-Smaller.png" class="mb-3" style="width: 187px;">
+              <img src="https://samir.co.id/assets/frontend/images/logo_ojk.png" class="mb-3" style="width: 187px;">
+              <p class="calibri gray">S-76/NB.213/2019</p>
+              <img src="https://samir.co.id/assets/frontend/images/logo_afpi.png" class="mb-3" style="width: 187px;">
+              <p class="calibri gray">0147/REG/AFPI/2019</p>
+              <p class="calibri gray">Copyright © 2019 Sahabat Mikro</p>
+            </div>
+          </div>
+        </div>
+        <!-- <div class="row">
+          <div class="col-md-12">
+            <p style="float: right;" class="calibri white">Copyright © 2018 Sahabat Mikro</p>
+          </div>
+        </div> -->
+      </div>
+
+      <div style="width: 80%; border: 1.5px dashed #FFFFFF;margin-bottom: 0.5rem; margin-left: auto; margin-right: auto"></div>
+
+      <section class="ftco-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 ftco-animate">
+            <div class="blog-entry">
+              <div class="text py-4">
+                <h3 class="heading">
+                  Perhatian
+                </h3>
+                <ol class="ol-tos">
+                  <li>
+                    <p>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+                  </li>
+                  <li>
+                    <p>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</p>
+                  </li>
+                  <li>
+                    <p>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p>
+                  </li>
+                  <li>
+                    <p>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</p>
+                  </li>
+                  <li>
+                    <p>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</p>
+                  </li>
+                  <li>
+                    <p>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p>
+                  </li>
+                  <li>
+                    <p>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</p>
+                  </li>
+                  <li>
+                    <p>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </footer>
+    
+  
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen pre"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#0ACEB9"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#02A1B2"/></svg></div>
+
+  
+  
+  <script src="https://samir.co.id/assets/frontend/js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/popper.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/bootstrap.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/jquery.easing.1.3.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/jquery.waypoints.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/jquery.stellar.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/owl.carousel.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/jquery.magnific-popup.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/aos.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/jquery.animateNumber.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/bootstrap-datepicker.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/scrollax.min.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/main.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/vertical-timeline.js"></script>
+
+
+  <script src="https://samir.co.id/assets/frontend/js/notiflix-aio-2.1.2new.js"></script>
+  <script src="https://samir.co.id/assets/frontend/js/notiflix-aio-2.1.2.min.js"></script>
+  <script>
+    $(document).ready(function() {
+      $("#myCarousel").on("slide.bs.carousel", function(e) {
+        var $e = $(e.relatedTarget);
+        var idx = $e.index();
+        var itemsPerSlide = 4;
+        var totalItems = $(".carousel-item").length;
+
+        if (idx >= totalItems - (itemsPerSlide - 1)) {
+          var it = itemsPerSlide - (totalItems - idx);
+          for (var i = 0; i < it; i++) {
+            // append slides to end
+            if (e.direction == "left") {
+              $(".carousel-item")
+                .eq(i)
+                .appendTo(".carousel-inner");
+            } else {
+              $(".carousel-item")
+                .eq(0)
+                .appendTo($(this).find(".carousel-inner"));
+            }
+          }
+        }
+      });
+
+
+            $.ajax({
+                url: "https://samir.co.id/awal/hitung_tkb",
+                type: 'POST',
+                data: {},
+                dataType: "json",
+                success: function(response){ 
+                    //console.log("Outstanding "+response.length);
+                    var total_90 = 0;
+                    var tkb = 0;
+                    for (var i = 0; i < response.length; i++) {
+                      if (response[i].jml_telat > 90) {total_90++;};      
+                    };
+                    //console.log("diatas 90 "+total_90);
+                    tkb = 100-(total_90/response.length);
+                    //console.log(tkb);
+                    $('.hasil_tkb').text(tkb+" %");
+                }
+            });
+
+
+            /*$.ajax({
+                url: "https://samir.co.id/awal/hitung_tkb",
+                type: 'POST',
+                data: {},
+                dataType: "json",
+                success: function(response){ 
+                    console.log("Outstanding "+response.length);
+                    var total_90 = 0;
+                    var tkb = 0;
+                    for (var i = 0; i < response.length; i++) {
+                      if (response[i].jml_telat > 90) {total_90++;};      
+                    };
+                    console.log("diatas 90 "+total_90);
+                    tkb = 100-(total_90/response.length);
+                    console.log(tkb);
+                    $('.hasil_tkb').text(tkb+" %");
+                }
+            });*/
+
+
+            /*$.ajax({
+                url: "https://samir.co.id/awal/hitung_transaksi_dari_awal",
+                type: 'POST',
+                data: {},
+                dataType: "json",
+                success: function(response){ 
+                    console.log("Outstanding "+response.length);
+                    var nilai = response[0].total;
+                    console.log(nilai);
+                    $('.transaksi-semua').text(formatUang(nilai));
+                }
+            });*/
+    });
+
+   
+
+  </script>
+   <!-- @yield('js') -->
+  </body>
+</html>

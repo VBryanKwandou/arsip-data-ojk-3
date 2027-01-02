@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html><head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/dist/output.css">
+	<title>Syarat dan Ketentuan</title>
+    <link rel="stylesheet" href="syarat_dan_ketentuan.css">
+</head>
+
+<body>
+    <div class="containers">
+		<h1 class="h2 font-customBold">Syarat dan Ketentuan</h1>
+		<p class="last-update">Terakhir diperbarui pada Januari 2026</p>
+		<h3 class="font-customBold">PENGANTAR</h3>
+		<p class="font-customRegular mt-2 mb-5"><b>PT PENDANAAN TEKNOLOGI NUSA</b> (<b>“KTA KILAT”</b> atau <b>“Kami”</b>), suatu perseroan yang bergerak dalam Layanan Pendanaan Bersama Berbasis Teknologi (“<b>LPBBTI</b>”), yang berkomitmen untuk memberikan transparansi penuh dan kami ingin memastikan bahwa pengguna (“<b>Anda</b>”) kami memiliki akses ke semua informasi penting untuk membuat keputusan Pendanaan yang paling bertanggung jawab guna memenuhi kebutuhan masing-masing pengguna.</p>
+		<p class="font-customRegular mt-2 mb-5">Kami menerbitkan syarat dan ketentuan umum dan perubahan-perubahannya ("<b>Syarat dan Ketentuan</b>") agar semua orang dapat melihatnya pada setiap saat. Dengan menggunakan aplikasi Kami atau mengajukan suatu produk atau jasa KTA KILAT, Anda menyetujui Syarat dan Ketentuan yang ditetapkan di bawah ini. Syarat dan Ketentuan ini merupakan suatu perikatan hukum antara Anda dan KTA KILAT yang mencakup semua aspek penggunaan aplikasi KTA KILAT, termasuk penggunaan aplikasi seluler dan fiturnya, dan, sepanjang tidak bertentangan oleh syarat dan kondisi dari setiap perjanjian dengan Anda yang akan datang, dari setiap Layanan yang kami sediakan untuk Anda.</p>
+		
+		<h3 class="font-customBold">PEMBERITAHUAN</h3>
+        <p class="font-customRegular mt-2 mb-5">BACALAH SYARAT DAN KETENTUAN DENGAN SEKSAMA. DENGAN MENGAKSES ATAU MENGGUNAKAN SITUS WEB <a href="https://www.pendanaan.com/" style="color: #4f77fc;">"WWW.PENDANAAN.COM"</a> DAN/ATAU APLIKASI KTA KILAT MELALUI ANDROID ATAU IOS BESERTA FITURNYA, ANDA SETUJU UNTUK TERIKAT OLEH SELURUH MAUPUN SEBAGIAN DARI SYARAT DAN KETENTUAN DI BAWAH INI.</p>
+
+        <h3 class="font-customBold">I. DEFINISI</h3>
+        <p class="font-customRegular mt-2 mb-5">Setiap kata atau istilah yang digunakan dalam Syarat dan Ketentuan ini memiliki pengertian sebagaimana dibawah ini, kecuali ditentukan secara lain menurut undang-undang:</p>
+        <div class="list">
+			<p class="font-customRegular">1.</p>
+			<p class="list-number font-customRegular"><b>KTA KILAT</b> adalah badan hukum Indonesia yang bergerak sebagai Penyelenggara LPBBTI yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan ("<b>OJK</b>").</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">2.</p>
+			<p class="list-number font-customRegular"><b>Penyelenggara LPBBTI atau Penyelenggara</b> berdasarkan Peraturan OJK Nomor 40 Tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi (“<b>POJK 40/2024</b>”), adalah penyelenggara layanan jasa keuangan untuk mempertemukan Pemberi Dana dan Penerima Dana dalam melakukan Pendanaan konvensional menggunakan sistem teknologi informasi.</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">3.</p>
+			<p class="list-number font-customRegular"><b>Layanan</b> adalah layanan jasa keuangan berupa penyediaan Platform dan setiap produk oleh KTA KILAT untuk melaksanakan kegiatan LPBBTI.</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">4.</p>
+			<p class="list-number font-customRegular"><b>Lender atau Pemberi Dana</b> adalah perorangan dan/atau badan hukum yang baik berasal dari dan/atau luar wilayah Indonesia yang memberikan Pendanaan kepada Penerima Dana melalui KTA KILAT.</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">5.</p>
+			<p class="list-number font-customRegular"><b>Borrower atau Penerima Dana</b> adalah orang perseorangan warga negara Indonesia yang mengajukan Pendanaan melalui Platform.</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">6.</p>
+			<p class="list-number font-customRegular"><b>Platform</b> adalah sistem elektronik yang dimiliki dan dikelola oleh KTA KILAT yang berfungsi untuk mendukung kegiatan LPBBTI baik berupa situs Web maupun Aplikasi.</p>
+		</div>
+        <div class="list">
+			<p class="font-customRegular">7.</p>
+			<p class="list-number font-customRegular"><b>Pendanaan</b> adalah penyaluran dana melalui KTA KILAT dari Pemberi Dana kepada Penerima Dana dengan ketentuan dan jangka waktu yang telah ditetapkan.</p>
+		</div>
+        <div class="list">
+			<p class="font-customRegular">8.</p>
+			<p class="list-number font-customRegular"><b>Anda atau Pengguna</b> adalah semua orang yang mengakses dan menggunakan Layanan yang disediakan oleh KTA KILAT termasuk namun tidak terbatas pada Pemberi Dana dan Penerima Dana.</p>
+		</div>
+        <div class="list">
+			<p class="font-customRegular">9.</p>
+			<p class="list-number font-customRegular"><b>Hak Kekayaan Intelektual</b> adalah hak-hak secara hukum yang meliputi merek KTA KILAT dan turunannya, Hak Cipta dan Kekayaan Intelektual lainnya milik PT Pendanaan Teknologi Nusa yang memiliki perlindungan hukum dari Pemerintah yang akan diatur lebih lanjut dalam Syarat dan Ketentuan ini.</p>
+		</div>
+        <div class="list">
+			<p class="font-customRegular">10.</p>
+			<p class="list-number font-customRegular"><b>Data Pribadi</b> adalah setiap materi dan informasi berdasarkan Undang-Undang Nomor 27 Tahun 2022 tentang Perlindungan Data Pribadi (“<b>UU PDP</b>”) yang Anda berikan, unggah, publikasikan, kirimkan, tampilkan pada Platform KTA KILAT.</p>
+		</div>
+		<div class="list">
+			<p class="font-customRegular">11.</p>
+			<p class="list-number font-customRegular"><b class="italic-text">Politically Exposed Person</b> atau <b>PEP</b> sebagaimana didefinisikan dalam Peraturan OJK Nomor 8 Tahun 2023 tentang Penerapan Anti Pencucian Uang, Pencegahan Pendanaan Terorisme, dan Pencegahan Pendanaan Proliferasi Senjata Pemusnah Massal (“<b>POJK 8/2023</b>”), adalah orang yang diberi kewenangan untuk melakukan fungsi penting (<i>prominent function</i>), yang tidak dimaksudkan untuk tingkatan menengah atau tingkatan lebih rendah yang meliputi:</p>
+		</div>
+
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">a.</p>
+			<p class="list-number font-customRegular">PEP asing merupakan orang yang diberi kewenangan untuk melakukan fungsi penting <i>(prominent function)</i> oleh negara lain (asing), seperti kepala negara atau pemerintahan, politisi senior, pejabat pemerintah senior, pejabat militer atau pejabat di bidang penegakan hukum, eksekutif senior pada perusahaan yang dimiliki oleh negara, pejabat penting dalam partai politik;</p>
+		</div>
+
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">b.</p>
+			<p class="list-number font-customRegular">PEP domestik merupakan orang yang diberi kewenangan untuk melakukan fungsi penting <i>(prominent function)</i> oleh negara, seperti kepala negara atau pemerintahan, politisi senior, pejabat pemerintah senior, pejabat militer atau pejabat di bidang penegakan hukum, eksekutif senior pada perusahaan yang dimiliki oleh negara, pejabat penting dalam partai politik; dan</p>
+		</div>
+
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">c.</p>
+			<p class="list-number font-customRegular">Orang yang diberi kewenangan untuk melakukan fungsi penting <i>(prominent function)</i> oleh organisasi internasional, seperti senior manajer yang meliputi namun tidak terbatas pada direktur, deputi direktur, dan anggota dewan atau fungsi yang setara.</p>
+		</div>
+
+        <br>
+        <br>
+		<span class="cookies font-customBold"><b>II. KECAKAPAN PENGGUNA</b></span>
+		<p class="font-customRegular mt-2 mb-5">Layanan yang ditawarkan melalui aplikasi KTA KILAT tidak tersedia untuk individu di bawah usia 18 tahun, dan/atau individu yang berdasarkan hukum yang berlaku dianggap sebagai Individu yang belum/tidak cakap untuk melakukan suatu perbuatan hukum, termasuk namun tidak terbatas pada mengikatkan diri pada Syarat dan Ketentuan ini, dan/atau individu yang bukan warga negara Indonesia, baik dengan visa ataupun status lainnya. DENGAN MENEKAN TOMBOL APAPUN ATAU DENGAN MENGAKSES, BROWSING, ATAU MENGGUNAKAN SITUS WEB DAN/ATAU APLIKASI KTA KILAT, ANDA MENYATAKAN DAN MENJAMIN KEPADA KAMI BAHWA ANDA BERUSIA MINIMAL 18 TAHUN KEATAS DAN/ATAU CAKAP UNTUK MELAKUKAN SUATU PERBUATAN HUKUM BERDASARKAN HUKUM REPUBLIK INDONESIA. KTA KILAT, telah berkomitmen untuk melindungi privasi pengguna yang mengunjungi situs dan aplikasi kami serta mengakses layanan yang tersedia di dalamnya.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>III. TANGGUNG JAWAB PENGGUNA</b></span>
+
+		<p class="font-customRegular mt-2">Bagian tertentu dari situs web dan aplikasi KTA KILAT hanya dapat diakses secara khusus bagi pemegang akun yang telah terdaftar. Untuk mengakses bagian tersebut, Anda perlu memasukkan <i>username</i> dan <i>password</i> yang telah Anda buat. Anda mengakui bahwa penggunaan <i>username</i> dan <i>password</i> adalah bentuk keamanan yang memadai. Anda bertanggung jawab secara pribadi untuk:</p>
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">1.</p>
+			<p class="list-number font-customRegular">Otorisasi, pemantauan, pengendalian akses, dan penjagaan kerahasiaan <i>username</i> dan <i>password</i> Anda;</p>
+		</div>
+
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">2.</p>
+			<p class="list-number font-customRegular">Tidak mengizinkan orang lain menggunakan <i>username</i> atau <i>password</i>;</p>
+		</div>
+
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">3.</p>
+			<p class="list-number font-customRegular">Biaya atau kerusakan yang mungkin timbul akibat kelalaian Anda dalam menjaga kerahasiaan <i>username</i> dan <i>password</i>; dan</p>
+		</div>
+		
+		<div class="list-dot">
+			<p class="font-customRegular dot-bull">4.</p>
+			<p class="list-number font-customRegular">Segera menginformasikan kepada KTA KILAT secara tertulis tentang kebutuhan untuk menonaktifkan <i>username</i> karena alasan keamanan atau masalah lainnya.</p>
+		</div>
+		<br>
+
+		<p class="font-customRegular mb-5">KTA KILAT tidak bertanggung jawab atas segala kerusakan yang terkait dengan pencurian <i>username</i> atau <i>password</i> yang terjadi diluar kesalahan KTA KILAT, pengungkapan <i>username</i> atau <i>password</i>, atau otorisasi Anda yang memungkinkan orang atau badan lain mengakses dan menggunakan KTA KILAT dengan <i>username</i> anda. Anda harus segera memberitahukan KTA KILAT tentang setiap penggunaan yang tidak sah dari <i>username</i> atau <i>password</i> dan pelanggaran kerahasiaan. Anda bertanggung jawab secara pribadi atas segala kerusakan yang terjadi akibat penggunaan <i>username</i> Anda di KTA KILAT, apabila kerusakan tersebut tidak dapat dibuktikan sebagai kesalahan dari KTA KILAT.</p>
+		<p class="font-customRegular mb-5">Sehubungan dengan verifikasi identitas untuk tujuan verifikasi kesesuaian identitas Pengguna, Data Pribadi Anda berupa data demografi dan/atau biometrik akan diperiksa kesesuaiannya, oleh PT Indonesia Digital Identity ("<b>VIDA</b>") sebagai mitra kami, dengan data yang tercatat pada sistem instansi pemerintahan yang berhak mengeluarkan identitas tersebut. Apabila Data Pribadi Anda terverifikasi kesesuaiannya, maka VIDA sebagai Penyelenggara Sertifikasi Elektronik tersertifikasi oleh Kementerian Komunikasi dan Digital, akan menerbitkan sertifikat elektronik sebagai bukti bahwa Data Pribadi Anda telah diverifikasi dan sesuai dengan data yang tercatat pada sistem instansi yang berhak mengeluarkan identitas tersebut. Anda akan menggunakan sertifikat elektronik tersebut untuk membubuhkan tanda tangan digital untuk menandatangani dokumen Perjanjian Pendanaan. Oleh karenanya, Anda menjamin keakuratan Data Pribadi yang Anda sediakan dan setuju atas pemrosesan Data Pribadi Anda tersebut untuk tujuan penerbitan sertifikat elektronik serta Layanan lain yang melekat pada sertifikat elektronik yang dilakukan oleh VIDA termasuk tanda tangan digital tersebut.</p>
+		<p class="font-customRegular mb-5">Untuk memenuhi ketentuan terkait Bea Meterai, Perjanjian Pendanaan antara Anda dan KTA KILAT yang dibuat melalui Aplikasi dapat memerlukan Meterai Elektronik. Jika berlaku, Kami akan melakukan pengadaan dan pembubuhan Meterai Elektronik pada Perjanjian Pendanaan melalui penyedia Meterai Elektronik. Anda memahami bahwa Meterai Elektronik adalah bukti pelunasan Bea Meterai (bukan tanda tangan elektronik) dan menyetujui pemrosesan data dan/atau identitas yang diperlukan untuk pembubuhan Meterai Elektronik serta pencatatan audit.</p>
+
+		<p class="font-customRegular mb-5">
+			Anda telah membaca, memahami, dan setuju untuk terikat pada syarat dan ketentuan Layanan Penyelenggara Sertifikasi Elektronik yang terdapat pada Perjanjian Kepemilikan Sertifikat Elektronik
+			(<a href="https://dl.vida.id/VIDA-Subscriber_Agreement.pdf" style="color: #4f77fc;">Subscriber Agreement</a>),
+			Kebijakan Privasi PSrE
+			(<a href="https://dl.vida.id/VIDA-Privacy_Policy_for_Digital_Certificate.pdf" style="color: #4f77fc;">CA Privacy Policy</a>),
+			serta Pernyataan Penyelenggaraan Sertifikasi Elektronik
+			(<a href="https://dl.vida.id/VIDA-CPS.pdf" style="color: #4f77fc;">Certification Practice Statement</a>)
+			VIDA yang dapat diakses melalui
+			<a href="https://www.repo.vida.id/" style="color: #4f77fc;">https://repo.vida.id</a>.
+		</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>IV. PERSETUJUAN KORESPONDENSI</b></span>
+		<p class="font-customRegular mt-2 mb-5">Dengan mengirimkan informasi kontak Anda kepada kami, Anda secara tegas telah setuju untuk dihubungi oleh kami melalui telepon, email, atau surat pos, meskipun Anda telah menggunakan fitur blokir dari lembaga lain. Sehubungan dengan pendanaan Anda, kami mungkin perlu atau ingin menghubungi Anda dari waktu ke waktu sehubungan dengan akun Anda atau pendanaan yang Anda telah mulai atau menyelesaikan proses aplikasi. Dengan mendaftar untuk akun KTA KILAT atau mengakses website dan/atau aplikasi kami untuk setiap pendanaan atau Layanan, Anda setuju untuk dihubungi oleh kami melalui pemberitahuan tertulis, email, pesan teks, atau telepon, dan dalam hal panggilan telepon tersebut, Anda menyetujui penggunaan rekaman/pesan suara buatan dan/atau perangkat panggilan otomatis, ke setiap nomor telepon yang terkait dengan akun KTA KILAT Anda, termasuk nomor telepon seluler yang dapat mengakibatkan biaya kepada Anda, atau ke alamat email atau surat yang kami miliki untuk Anda dalam catatan kami atau dari database publik dan nonpublik lainnya yang kami secara sah dapat mengakses.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>V. PERLINDUNGAN DATA PRIBADI</b></span>
+		<p class="font-customRegular mt-2 mb-5">KTA KILAT dengan persetujuan dari masing-masing Pengguna berhak mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan Data Pribadi Pengguna ("<b>Pemanfaatan Data</b>") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun perangkat lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan. Ketentuan ini tunduk pada aturan hukum yang berlaku, UU PDP, dan setiap turunan dan perubahannya.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>VI. HAK KEKAYAAN INTELEKTUAL</b></span>
+		<p class="font-customRegular mt-2 mb-5">Website dan aplikasi KTA KILAT, konten, semua bahan yang dapat diunduh, dan semua kekayaan intelektual yang berkaitan dengan atau terkandung di situs dan aplikasi kami (termasuk namun tidak terbatas pada hak cipta, paten, hak basis data, grafis, desain, teks, logo, merek dagang, dan merek Layanan) dimiliki oleh KTA KILAT atau pihak ketiga; semua hak, kepemilikan, dan kepentingan di dalamnya akan tetap menjadi milik KTA KILAT dan/atau pemilik pihak ketiga, sesuai ketentuan hukum yang berlaku. Semua konten dilindungi oleh hak cipta, paten, dan undang-undang kekayaan intelektual serta persaingan tidak sehat lainnya. Anda berwenang untuk melihat dan menyimpan salinan dari halaman situs dan aplikasi untuk penggunaan pribadi nonkomersial. Anda juga dapat melihat dan membuat salinan dokumen yang relevan, halaman, gambar, atau materi lainnya di situs dan aplikasi jika dimaksudkan untuk melakukan bisnis dengan KTA KILAT. Anda setuju bahwa Anda tidak akan merekreasi, menduplikasi, mempublikasikan, memodifikasi, membuat karya turunan dari, mencari celah keamanan, berpartisipasi dalam transfer, atau dengan cara apapun mendistribusikan atau mengeksploitasi situs ini, ataupun bagian dari situs dan aplikasi KTA KILAT, untuk publikasi atau penggunaan komersial tanpa persetujuan tertulis dari KTA KILAT. Selain itu, Anda setuju bahwa Anda (i) tidak akan menghapus atau mengubah penulis, merek dagang, atau pemberitahuan kepemilikan lainnya atau legenda yang ditampilkan di Situs dan Aplikasi ini (atau halaman yang dicetak dihasilkan dari Situs dan Aplikasi ini), dan (ii) tidak akan membuat modifikasi atas setiap dokumen yang diperoleh dari Situs dan Aplikasi ini selain terkait dengan menyelesaikan informasi yang diperlukan untuk bertransaksi bisnis dengan KTA KILAT.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>VII. PENGGUNAAN INFORMASI DAN MATERIAL</b></span>
+		<p class="font-customRegular mt-2 mb-5">Informasi dan bahan-bahan yang terkandung dalam halaman-halaman ini, seperti namun tidak terbatas pada syarat, kondisi, dan deskripsi yang muncul, dapat berubah sewaktu-waktu. Penyalahgunaan website, aplikasi, dan sistem KTA KILAT termasuk, namun tidak terbatas pada, penyalahgunaan informasi yang diposting di sebuah aplikasi sangat dilarang. Tidak semua Layanan tersedia di semua area secara geografis. Anda yang memenuhi persyaratan untuk Layanan tertentu tunduk pada keputusan akhir oleh KTA KILAT dan/atau afiliasinya.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>VIII. TIDAK ADA JAMINAN</b></span>
+		<p class="font-customRegular mt-2 mb-5">Informasi dan materi terdapat dalam situs dan aplikasi ini, termasuk teks, gambar, link, atau objek lain yang disediakan "sebagaimana adanya", atau "sebagaimana tersedia". KTA KILAT tidak menjamin akurasi, kecukupan, atau kelengkapan informasi dari materi pada website/aplikasi ini, dan dengan tegas menolak kewajiban bertanggung jawab untuk kesalahan atau kelalaian Pengguna. Tidak ada jaminan apapun, tersirat, tertulis, atau menurut undang-undang termasuk namun tidak terbatas pada jaminan non-pelanggaran hak pihak ketiga, title, diperdagangkan, kesesuaian untuk tujuan tertentu, dan kebebasan dari virus komputer, diberikan bersama informasi dan materi pada website/aplikasi ini.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>IX. PEMBATASAN TANGGUNG JAWAB</b></span>
+		<p class="font-customRegular mt-2 mb-5">KTA KILAT tidak akan bertanggung jawab dalam hal kerusakan, termasuk tidak terbatas pada kerusakan yang bersifat langsung atau tidak langsung, khusus, insidental, atau akibat, kerugian atau biaya yang timbul sehubungan dengan situs dan aplikasi ini atau situs terkait atau kerusakaan yang terjadi karena penggunaan atau ketidakmampuan untuk menggunakan oleh pengguna, atau berhubungan dengan kegagalan kinerja, error, kelalaian, gangguan, cacat, penundaan pengoperasian atau transmisi, virus komputer atau kegagalan sambungan atau sistem, meskipun KTA KILAT atau perwakilan kami telah diberitahu tentang kemungkinan kerusakan, kerugian, atau biaya tersebut.</p>
+		
+        <br>
+		<span class="cookies font-customBold"><b>X. KEPATUHAN</b></span>
+		<p class="font-customRegular mt-2 mb-5">Semua informasi yang disampaikan kepada KTA KILAT melalui situs dan aplikasi ini akan dianggap dan tetap menjadi milik KTA KILAT, dan KTA KILAT bebas untuk menggunakan, untuk tujuan apapun, ide, konsep, pengetahuan, atau teknik yang terdapat dalam informasi pengunjung aplikasi. KTA KILAT tidak dikenakan kewajiban kerahasiaan mengenai informasi yang disampaikan kecuali sebagaimana secara tegas disetujui secara tertulis oleh KTA KILAT atau seperti yang secara khusus diperlukan oleh hukum.</p>
+		<p class="font-customRegular mt-2 mb-5">Pengguna dengan ini menyatakan bahwa pada saat mengajukan Pendanaan pada platform KTA KILAT, dirinya tidak termasuk sebagai kategori Politically Exposed Person atau PEP sebagaimana yang dimaksud dalam Syarat &amp; Ketentuan ini dan/atau POJK 8/2023 berikut perubahannya dari waktu ke waktu.</p>
+		<p class="font-customRegular mt-2 mb-5">Penerima Dana wajib memberitahukan kepada KTA KILAT dari waktu ke waktu jika ia berubah status menjadi PEP atau menjadi anggota keluarga atau pihak yang terkait (close associates) dari PEP sebagaimana yang dimaksud dalam Syarat &amp; Ketentuan ini dan/atau POJK 8/2023 berikut perubahannya dari waktu ke waktu.</p>
+		<p class="font-customRegular mt-2 mb-5">KTA KILAT berhak meminta pengembalian atas Pendanaan secara penuh (terbatas pada Pendanaan pokok, tidak termasuk bunga dan/atau denda keterlambatan) jika Penerima Dana berubah status menjadi PEP atau menjadi anggota keluarga atau pihak yang terkait (close associates) dari PEP sebagaimana yang dimaksud dalam Syarat &amp; Ketentuan ini dan/atau POJK 8/2023 berikut perubahannya dari waktu ke waktu.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>XI. KETERSEDIAAN</b></span>
+		<p class="font-customRegular mt-2 mb-5">Situs dan aplikasi ini tidak dimaksudkan untuk didistribusikan, atau digunakan oleh, setiap orang atau badan dalam yurisdiksi atau negara di mana distribusi atau penggunaan atas situs dan aplikasi akan menyebabkan pertentangan dengan hukum atau peraturan setempat.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>XII. KETENTUAN TAMBAHAN</b></span>
+		<p class="font-customRegular mt-2 mb-5">Pada bagian tertentu atau halaman dari situs dan aplikasi ini dapat berisi syarat dan ketentuan tambahan. Dalam hal terjadinya sengketa, syarat dan ketentuan tambahan akan mengatur untuk bagian-bagian atau halaman tertentu. KTA KILAT bekerja keras untuk menawarkan produk dan jasa yang bermanfaat dan dapat diandalkan; namun, KTA KILAT tidak menyediakan, mendukung, atau menjamin ini tidak terafiliasi produk pihak ketiga, jasa, atau informasi, juga tidak menjamin akurasi mereka. KTA KILAT tidak bertanggung jawab atas kegagalan pihak ketiga sehubungan dengan pengiklanan, Layanan, dan informasi produk.</p>
+
+		<br>	
+		<span class="cookies font-customBold"><b>XIII. HUKUM YANG BERLAKU</b></span>
+		<p class="font-customRegular mt-2 mb-5">Syarat dan ketentuan ini ditentukan dan diterjemahkan sesuai dengan peraturan pemerintah Republik Indonesia. Pihak-pihak dengan ini tunduk kepada yurisdiksi Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan (LAPS SJK) dan non-eksklusif dari Pengadilan Negeri Tangerang. Perjanjian ini dapat berlaku di pengadilan manapun di setiap yurisdiksi yang kompeten seperti yang kami dapat tentukan sewaktu-waktu.</p>
+
+        <br>
+		<span class="cookies font-customBold"><b>XIV. DISCLAIMER RISIKO</b></span>
+		<p class="font-customRegular mt-2 mb-5">LPBBTI merupakan kesepakatan perdata antara Pemberi Dana dan Penerima Dana yang tertuang dalam Perjanjian Pendanaan, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+            <br>
+            <br>
+            Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga, instansi, maupun otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+            <br>
+			</p><div class="list-dot">
+				<p class="font-customRegular dot-bull">1.</p>
+				<p class="list-number font-customRegular">Pemberi Dana yang belum memiliki pengetahuan dan pengalaman Pendanaan disarankan untuk tidak menggunakan layanan ini.</p>
+			</div>
+			<div class="list-dot">
+				<p class="font-customRegular dot-bull">2.</p>
+				<p class="list-number font-customRegular">Penerima Dana harus mempertimbangkan tingkat bunga Pendanaan dan biaya lainnya sesuai dengan kemampuan masing-masing dalam melunasi Pendanaan.</p>
+			</div>
+			<div class="list-dot">
+				<p class="font-customRegular dot-bull">3.</p>
+				<p class="list-number font-customRegular">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p>
+			</div>
+			<div class="list-dot">
+				<p class="font-customRegular dot-bull">4.</p>
+				<p class="list-number font-customRegular">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana.</p>
+			</div>
+			<br>
+            <p>Pemerintah, dalam hal ini OJK, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik karena kesengajaan atau kelalaian pengguna, terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara KTA Kilat dengan Pemberi Dana dan/atau Penerima Dana.</p>
+            <p>Setiap transaksi dan kegiatan Pendanaan atau pelaksanaan kesepakatan mengenai Pendanaan antara atau yang melibatkan KTA Kilat, Pemberi Dana, dan/atau Penerima Dana wajib dilakukan melalui <i>escrow account</i> dan <i>virtual account</i> sebagaimana diwajibkan berdasarkan POJK 40/2024. Pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh KTA Kilat sehingga KTA Kilat wajib menanggung ganti rugi yang diderita oleh masing-masing pengguna sebagai akibat langsung dari pelanggaran hukum tersebut tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+        <p></p>
+	</div>
+
+</body></html>

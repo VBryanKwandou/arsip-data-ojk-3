@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="csrf-token" content="z0Tbj4NGByVlFXBOrQxo9qT2Pet9LrT3ceq6X6Vs">
+    <meta name="yandex-verification" content="09a325fd21fbfbce" />
+    <title>Hubungi Kami - ArgaPro</title>
+<meta name="description" content="ArgaPro adalah platform fintech layanan jasa keuangan berbentuk peer-to-peer (P2P) lending yang menghubungkan para pendana, pelaku usaha mikro dan mitra pemasok dalam proses pembiayaan rantai pasok (supply chain financing)">
+<meta name="keywords" content="argapro, ArgaPro, Fintech, peer-to-peer, P2P, peer-to-peer lending">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="author" href="https://www.linkedin.com/company/argaproindonesia">
+<link rel="publisher" href="https://www.linkedin.com/company/argaproindonesia">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hubungi Kami">
+<meta property="og:description" content="ArgaPro adalah platform fintech layanan jasa keuangan berbentuk peer-to-peer (P2P) lending yang menghubungkan para pendana, pelaku usaha mikro dan mitra pemasok dalam proses pembiayaan rantai pasok (supply chain financing)">
+<meta property="og:site_name" content="ArgaPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@argaproid">
+<meta name="twitter:title" content="Hubungi Kami">
+<meta name="twitter:description" content="ArgaPro adalah platform fintech layanan jasa keuangan berbentuk peer-to-peer (P2P) lending yang menghubungkan para pendana, pelaku usaha mikro dan mitra pemasok dalam proses pembiayaan rantai pasok (supply chain financing)">
+    <link rel="shortcut icon" href="https://argapro.id/frontend/img/argapro/favicon.png" type="image/x-icon">
+    <link rel="icon" href="https://argapro.id/frontend/img/argapro/favicon.png" type="image/x-icon">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap core CSS -->
+    <link href="https://argapro.id/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Material Design Bootstrap -->
+    <link href="https://argapro.id/frontend/css/mdb.min.css" rel="stylesheet">
+    <!-- Your custom styles (optional) -->
+    <link href="https://argapro.id/frontend/css/style.min.css" rel="stylesheet">
+
+    
+  </head>
+
+  <body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar pt-2">
+      <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand" href="/">
+          <img src="https://argapro.id/frontend/img/argapro/Logo-01.png" style="width: 150px;" alt="ArgaPro" title="ArgaPro">
+        </a>
+
+        <div class="ml-auto d-xl-none">
+          <span class="tkb blog-menu float-right"><b class="tkb90 blog-menu" style="">TKB90</b> <a data-toggle="modal" data-target="#infoTKB"><i class="fa fa-info-circle"></i></a> </br><p class="blog-menu-percent">100%</p></span>
+        </div>
+
+        <!-- Collapse -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon blog-icon"></span>
+        </button>
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+          <!-- Left -->
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link blog-detail" href="/mitras">MITRA PEMASOK ARGAPRO
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link blog-detail" href="/news">BLOG & BERITA</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link blog-detail" href="/about">TENTANG KAMI</a>
+            </li>
+            <li class="nav-item">
+              <a data-toggle="modal" data-target="#subscribe" class="d-inline-flex pl-4 pr-4 nav-link border border-light ml-2" style="background-color: #f3f5f5;color:#168893;font-weight: bold;opacity: 0.95;border-radius: 26.5px;font-size: 14px;font-style: normal;">
+                MASUK
+              </a>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="ml-auto d-none d-xl-block">
+          <span class="tkb blog-menu float-right"><b class="tkb90 blog-menu" style="">TKB90</b> <a data-toggle="modal" data-target="#infoTKB"><i class="fa fa-info-circle"></i></a> </br><p class="blog-menu-percent">100%</p></span>
+        </div>
+
+      </div>
+
+    </nav>
+    <!-- Navbar -->
+
+    <!--Main layout-->
+    <main>
+      <div class="container">
+
+        
+  <section class="pt-5 mt-5 mb-5">
+
+    <!-- Main heading -->
+    <h2 class="about-us-text text-left pt-5">Hubungi Kami</h2>
+
+
+    <!--Grid row-->
+    <div class="row">
+
+        <div class="col-8 pt-3 mb-2">
+            <p class="footer-text-hubkami">
+                Jika anda memiliki pertanyaan, silahkan mengacu ke laman <a href="/question">Pertanyaan Umum</a> kami, atau silahkan mengisi form dibawah:
+            </p>
+
+            <form id="formHubKami" method="POST" action="https://argapro.id/hubungi-kami-send">
+                <input type="hidden" name="_token" value="z0Tbj4NGByVlFXBOrQxo9qT2Pet9LrT3ceq6X6Vs">
+                <input type="text" class="form-control mb-4" name="name" placeholder="Nama Lengkap" required oninvalid="this.setCustomValidity('Nama Lengkap harus diisi!')" oninput="setCustomValidity('')">
+
+                <input type="tel" pattern="[0-9]{10,}" minlength="10" class="form-control mb-4" name="phone" placeholder="Nomor Telepon/Telepon Seluler" oninvalid="this.setCustomValidity('Nomor Telepon/Telepon Seluler harus diisi! Minimal 10 karakter dan harus berisikan nomor')" oninput="setCustomValidity('')"  required>
+
+                <input type="email" class="form-control mb-4" name="email" placeholder="Alamat Surel" oninvalid="this.setCustomValidity('Alamat Surel harus diisi! Isi dengan format Alamat Surel yang benar!')" oninput="setCustomValidity('')" required>
+
+                <input type="text" class="form-control mb-4" name="judul" placeholder="Judul Pertanyaan" oninvalid="this.setCustomValidity('Judul Pertanyaan harus diisi!')" oninput="setCustomValidity('')" required>
+
+                <textarea rows="5" class="form-control mb-4" name="pertanyaan" placeholder="Pertanyaan" oninvalid="this.setCustomValidity('Pertanyaan harus diisi!')" oninput="setCustomValidity('')" required></textarea>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" name="buletinsurel" value="yes" class="custom-control-input" id="defaultChecked2">
+                    <label class="custom-control-label" for="defaultChecked2">Berlangganan Buletin Surel</label>
+                  </div>
+                <div id="signup_id" style="display: none;"></div>
+                <button id="hub-kami" type="submit" class="btn btn-lg waves-effect waves-light" style="background-color: #168893;color:#ffff;font-size:14px; margin-top: 26px;opacity: 0.95;border-radius: 26.5px;font-style: normal;">
+                    Kirim Pesan
+                </button>
+
+            </form>
+            
+        </div>
+        <div class="col-4 pt-3">
+            <p class="footer-text-hubkami">ArgaPro</p>
+            <p class="footer-text-hubkami">PT Arga Berkah Sejahtera</p>
+            <p class="footer-text-hubkami">Gran Rubina Business Park 16F Jakarta, Indonesia</p>
+
+            <p class="footer-text-hubkami">Telepon: <a href="tel:02125981196"> (021) 2598 1196</a></p>
+            <p class="footer-text-hubkami">WhatsApp Chat: <a href="tel:081298229212"> 0812 9822 9212</a></p>
+            <p class="footer-text-hubkami">Surel: <a href="mailto:cs@argapro.id"> cs@argapro.id</a></p>
+            <p class="footer-text-hubkami">Senin - Jumat</p>
+            <p class="footer-text-hubkami">09.00 - 17.00 WIB</p>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.33362144885!2d106.83130441427257!3d-6.219662595497601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3d2e324a513%3A0x80c40bd9ebfb16dc!2sArgapro.id%20-%20PT%20Arga%20Berkah%20Sejahtera!5e0!3m2!1sen!2sid!4v1572863652404!5m2!1sen!2sid" width="75%" height="120px" frameborder="0" style="border:0; border-radius:20px;margin-right:60px;" allowfullscreen=""></iframe>
+        </div>
+
+    </div>
+    <!--Grid row-->
+
+  </section>
+
+        <!--Section-->
+        <section class="section-last pt-5 wow fadeIn">
+          <!-- Container -->
+          <h3 class="text-center mb-4 kebaikan-tagline">#AlirkanKebaikan</h3>
+          <div class="d-flex justify-content-center align-items-center">
+           <a data-toggle="modal" data-target="#subscribe" class="btn btn-lg text-center mb-5" style="background-color: #168893;color:#ffff;font-weight: bold;opacity: 0.95;border-radius: 26.5px;font-size: 18px;font-style: normal;">Ikuti perkembangan kami</a>
+          </div>
+          <img src="https://argapro.id/frontend/img/argapro/IllustrationIbu.png" class="img-fluid pt-5 ibu-ibu wow fadeIn">
+
+        </section>
+        <!--Section-->
+
+
+        <!--Footer-->
+        <footer class="page-footer green-footer section-last text-center font-small">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-3 text-left pt-5">
+                <img class="pb-5" src="https://argapro.id/frontend/img/argapro/Logo.png" style="width: 150px;" alt="ArgaPro" title="ArgaPro">
+                <a href="/syarat-ketentuan"><p class="footer-sk">Syarat & Ketentuan</p></a>
+                <a href="/kebijakan-privasi"><p class="footer-sk">Kebijakan Privasi</p></a>
+                <a href="/ekyc-argapro"><p class="footer-sk">E-KYC ArgaPro</p></a>
+                <a href="/anti-money-laundry"><p class="footer-sk">Anti Pencucian Uang</p></a>
+                <a href="/hubungi-kami"><p class="footer-sk">Hubungi Kami</p></a>
+                <a href="/prosedur-layanan-pengaduan"><p class="footer-sk">Prosedur Layanan Pengaduan</p></a>
+                <a href="/kalender-kegiatan"><p class="footer-sk">Kalender Kegiatan</p></a>
+                <a href="/publikasi-penanganan-pengaduan"><p class="footer-sk">Publikasi Penanganan Pengaduan</p></a>
+              </div>
+              <div class="col-md-3 pt-5">
+                <h3 class="socilamedia text-left mb-5">Media Sosial:</h3>
+
+                <div class="text-left">
+                    <a target="_blank" href="https://www.linkedin.com/company/argaproindonesia">
+                      <img src="https://argapro.id/frontend/img/argapro/ln.png" class="mr-4 mr-md-4 pt-lg-0 img-sosmed" style="width: 39px; height: 39px; margin-top:8px;" alt="ArgaPro" title="ArgaPro">
+                    </a>
+                    <a target="_blank" href="https://www.facebook.com/argaproindonesia">
+                      <img src="https://argapro.id/frontend/img/argapro/fb.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 25px; height: 39px; margin-top:8px;" alt="ArgaPro" title="ArgaPro">
+                    </a>
+                    <a target="_blank" href="https://instagram.com/argapro.id?igshid=1k9ve5013iibs">
+                      <img src="https://argapro.id/frontend/img/argapro/ig.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 37.9px; height: 39px; margin-top:8px;" alt="ArgaPro" title="ArgaPro">
+                    </a>
+                    <br>
+                    <a target="_blank" href="https://twitter.com/argaproid">
+                      <img src="https://argapro.id/frontend/img/argapro/tw.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 45px; height: 39px; margin-top:20px;" alt="ArgaPro" title="ArgaPro">
+                    </a>
+                    <a target="_blank" href="https://www.youtube.com/channel/UC9_Olh5Fh17DAlL_J62KI6w">
+                      <img src="https://argapro.id/frontend/img/argapro/yt.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 50px; height: 39px; margin-top:20px;" alt="ArgaPro" title="ArgaPro">
+                    </a>
+                </div>
+              </div>
+              <div class="col-md-3 pt-5">
+                <h4 class="socilamedia text-left mb-5">Telah Terdaftar dan Diawasi oleh</h4>
+
+                <img src="https://argapro.id/frontend/img/argapro/ojk-logo2.png" style="width: 170px;object-fit: contain;margin-top:-66px;" class="float-left mr-3" alt="ArgaPro">
+                
+              </div>
+              <div class="col-md-3 pt-5">
+                <h4 class="socilamedia text-left mb-5">Anggota terdaftar dari</h4>
+                
+
+                <img src="https://argapro.id/frontend/img/argapro/afpi-logo.png" style="width: 280px;object-fit: contain;margin-top:-1px;" class="float-left mr-3" alt="ArgaPro">
+
+              </div>
+            </div>
+
+            <div class="row pt-5">
+              <div class="col-md-12">
+                <p class="text-footer2 text-left">Hak Cipta PT Arga Berkah Sejahtera © 2019</p>
+                <p class="text-footer2 pt-4 text-left">PERHATIAN:</p>
+                <ol class="text-footer2 pt-3 pb-5 text-justify">
+                  <li>Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (“LPMUBTI”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                  <li>Risiko pendanaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.</li>
+                  <li>Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                  <li class="justify">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk ponsel pintar atau telepon seluler), perangkat keras maupun lunak, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                  <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                  <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                  <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                  <li class="justify">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman
+                    (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                  <li class="justify">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima
+                    Pinjaman wajib dilakukan melalui rekening escrow dan rekening virtual sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam
+                    Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga
+                    Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang
+                    menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+        </footer>
+        <!--/.Footer-->
+
+        <!--Modal: Login with Avatar Form-->
+        <div class="modal fade" id="subscribe" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog cascading-modal modal-avatar modal-md" role="document">
+            <!--Content-->
+            <div class="modal-content">
+            <!--Header-->
+            <div class="modal-header">
+                <img src="https://argapro.id/frontend/img/argapro/Email1.png" alt="avatar" class="rounded-circle img-responsive">
+            </div>
+
+            <!--Body-->
+            <div class="modal-body text-center mb-1">
+                <h2 class="mt-1 mb-2">Berlangganan Buletin Surel ArgaPro</h2>
+                <p class="text-justify">Untuk mengikuti setiap perkembangan dan menerima info terbaru dari ArgaPro, silahkan mengisi data diri anda di kolom di bawah:</p>
+                <form class="text-center" id="formSubscribe" method="POST" action="https://argapro.id/subscribe">
+                    <input type="hidden" name="_token" value="z0Tbj4NGByVlFXBOrQxo9qT2Pet9LrT3ceq6X6Vs">
+                    <div class="form-row mb-4">
+                        <div class="col">
+                            <!-- First name -->
+                            <input type="text" name="first_name" id="defaultRegisterFormFirstName" class="form-control" placeholder="Nama depan" required oninvalid="this.setCustomValidity('Nama Depan harus diisi!')" oninput="setCustomValidity('')">
+                        </div>
+                        <div class="col">
+                            <!-- Last name -->
+                            <input type="text" name="last_name" id="defaultRegisterFormLastName" class="form-control" placeholder="Nama belakang" required oninvalid="this.setCustomValidity('Nama Belakang harus diisi!')" oninput="setCustomValidity('')">
+                        </div>
+                    </div>
+
+                    <!-- E-mail -->
+                    <input type="email" name="email"  id="defaultRegisterFormEmail" class="form-control mb-4" placeholder="Alamat Surel" required oninvalid="this.setCustomValidity('Alamat Surel harus diisi! Isi dengan format Alamat Surel yang benar!')" oninput="setCustomValidity('')">
+                    <div id="contact_us_id" style="display: none;"></div>
+                    <div class="text-center mt-4 mb-3">
+                        <button type="submit" id="kirimSubscriber" class="btn btn-cyan mt-1">Kirim <i class="fa fa-envelope-open-o  ml-1"></i></button>
+                    </div>
+                    <a data-dismiss="modal" style="font-size:10px;">Tutup</button>
+                </form>
+                
+            </div>
+
+            </div>
+            <!--/.Content-->
+        </div>
+        </div>
+
+      </div>
+    </main>
+    <!-- Central Modal Small -->
+    <div class="modal fade" id="infoTKB" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+    aria-hidden="true">
+
+    <!-- Change class .modal-md to change the size of the modal -->
+    <div class="modal-dialog modal-md" role="document">
+
+
+        <div class="modal-content">
+        <div class="modal-header">
+            <h4 class="modal-title w-100" id="myModalLabel">Tingkat Keberhasilan 90</h4>
+            <a class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </a>
+        </div>
+        <div class="modal-body" style="font-size: 13px;">
+            <div class="text-center mb-3">
+                <img src="https://argapro.id/frontend/img/argapro/logo-ojk-header.png" style="height:70px;">
+            </div>
+            <p>
+                Dalam rangka menjalankan prinsip transparansi sesuai dengan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pembiayaan Berbasis Teknologi Informasi, Penyelenggara Layanan Pembiayaan Berbasis Teknologi Informasi wajib mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan antara Penerima Pendanaan dengan Pemberi Pendanaan dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”).
+            </p>
+            <p>
+                Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+            </p>
+            <p class="text-center font-weight-bold">
+                TKB90 = 100% - TWP90
+            </p>
+            <p>
+                    TWP90 ditentukan menggunakan rumus perhitungan:
+            </p>
+            <table style="width: 100%; max-width: 100%;">
+                <tbody>
+                <tr>
+                    <td class="font-weight-bold" rowspan="2">TWP90 = </td>
+                    <td class="text-center font-weight-bold">Saldo piutang pendanaan macet di atas 90 hari</td>
+                    <td class="font-weight-bold" rowspan="2"> &nbsp; x 100%</td>
+                </tr>
+                <tr>
+                    <td class="text-center font-weight-bold" style="border-top: 1px solid #000;">Saldo piutang keseluruhan</td>
+                </tr>
+                </tbody>
+            </table>
+            <p class="mt-3">
+                Semakin tinggi persentase TKB90 yang dimiliki oleh Penyelenggara, maka semakin baik pula Penyelenggara dalam menjalankan Layanan Pendanaan Berbasis Teknologi Informasi.
+            </p>
+            <p class="mt-3">
+                TKB90 adalah ukuran tingkat keberhasilan penyelenggara tekfin LPMUBTI dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari sejak tanggal jatuh tempo.
+            </p>
+
+            <p class="mt-3">
+                TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera dalam perjanjian sampai dengan 90 hari sejak tanggal jatuh tempo.
+            </p>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Central Modal Small -->
+
+    <!-- SCRIPTS -->
+    <!-- JQuery -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/jquery-3.3.1.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/bootstrap.min.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/mdb.min.js"></script>
+
+        <script type="text/javascript">
+      new WOW().init();
+
+      $('#formSubscribe').submit(function(){
+        if (!$("#formSubscribe input:invalid").length) {
+            $('#kirimSubscriber').replaceWith( '<button type="submit" class="btn btn-cyan mt-1" disabled>Mengirim <i class="fa fa-spinner fa-spin  ml-1"></i></button>');
+        }
+    });
+
+    $('#formHubKami').submit(function(){
+        if (!$("#formHubKami input:invalid").length) {
+            $('#hub-kami').replaceWith( '<button id="hub-kami" type="submit" class="btn btn-lg waves-effect waves-light" style="background-color: #168893;color:#ffff;font-size:14px; margin-top: 26px;opacity: 0.95;border-radius: 26.5px;font-style: normal;" disabled>Mengirim Pesan <i class="fa fa-spinner fa-spin  ml-1"></i></button>');
+        }
+    });
+
+    </script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-146489965-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-146489965-1');
+	</script>
+        <script src="https://argapro.id/vendor/sweetalert/sweetalert.all.js"></script>
+        <script>
+                                            var clientsignup_id;
+                                                             var clientcontact_us_id;
+                         
+        function onloadCallback() {
+                                                            if (document.getElementById('signup_id')) {
+                            clientsignup_id = grecaptcha.render('signup_id', {
+                            'sitekey': '6LeJX8YUAAAAAL-SdYyyaR63U1ZMO4QtdyApn6xT',
+                             'badge': 'inline',                             'size': 'invisible',
+                            'hl': 'en'
+                        });
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(clientsignup_id, {
+                                action: 'signup'
+                            });
+                        });
+                    }
+                                                                if (document.getElementById('contact_us_id')) {
+                            clientcontact_us_id = grecaptcha.render('contact_us_id', {
+                            'sitekey': '6LeJX8YUAAAAAL-SdYyyaR63U1ZMO4QtdyApn6xT',
+                             'badge': 'inline',                             'size': 'invisible',
+                            'hl': 'en'
+                        });
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(clientcontact_us_id, {
+                                action: 'contact_us'
+                            });
+                        });
+                    }
+                                }
+    </script>
+    <script id='gReCaptchaScript' src="https://www.google.com/recaptcha/api.js?render=explicit&onload=onloadCallback"
+            defer
+            async></script>
+
+<script>
+    function refreshReCaptchaV3(fieldId,action){
+        grecaptcha.reset(window['client'+fieldId]);
+        grecaptcha.ready(function () {
+            grecaptcha.execute(window['client'+fieldId], {
+                action: action
+            });
+        });
+    }
+
+    function getReCaptchaV3Response(fieldId){
+        return grecaptcha.getResponse(window['client'+fieldId])
+    }
+</script>
+
+
+  </body>
+
+</html>

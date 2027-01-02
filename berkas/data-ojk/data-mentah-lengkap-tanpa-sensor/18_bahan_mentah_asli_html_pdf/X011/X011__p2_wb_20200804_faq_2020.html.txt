@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <!-- CSS SAYA -->
+    <link rel="stylesheet" href="https://danakoo.id/cssLandingPage.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,600,700&display=swap" rel="stylesheet">
+    <title>Danakoo</title>
+    <link rel="shortcut icon" href="https://danakoo.id/assets/images/danakoo.png" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/logo-syariah@2x.png">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/ojk-logo-small.png">
+                    </div>
+                </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-item nav-link" href="https://danakoo.id/HomePage">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/TentangKami">Tentang Kami</a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/HubungiKamiPage">Hubungi Kami</a>
+                    
+
+            <a class="nav-item btn btn-danakoPrimary" href="https://danakoo.id/login">Masuk</a>
+            <a class="nav-item btn btn-danakoSecondary" href="https://danakoo.id/register">Daftar</a>
+        </div>
+        </div>
+        </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- CONTAINER -->
+
+    <!-- Jumbotron 1 -->
+    <div class="container op">
+    <div class="jumbotron bg-6">
+        <!-- <div class="container bg-6-1"> -->
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card warna-2">
+                        <div class="card-body">
+                            <h3 class="card-title">Pertanyaan yang sering diajukan</h3>
+                            <div class="isi">
+                                <div id="accordionExample1">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                        <hr size="50px"/>
+                                            <div class="p-faq" data-toggle="collapse" data-target="#tanya1">
+                                                Apa itu Peer-to- Peer Lending (P2PL)? 
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="tanya1" class="collapse ml-2 mb-2" data-parent="#accordionExample1">
+                                        Peer-to- Peer Lending (P2PL) adalah platform yang mempertemukan pihak 
+                                        yang memerlukan pembiayaan dengan pihak yang ingin mendanai melalui online marketplace
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                        <hr size="50px" />
+                                        <div class="p-faq" data-toggle="collapse" data-target="#tanya2">
+                                            Apakah P2PL mempunyai dasar legal untuk beroperasi di Indonesia? 
+                                        </div>
+                                        </div>
+                                    </div>
+                                    <div id="tanya2" class="collapse ml-2 mb-2" data-parent="#accordionExample1">
+                                        Operasional P2PL di Indonesia diatur oleh Peraturan Otoritas Jasa Keuangan (POJK) 
+                                        JK.-1/2016 tahun 2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                        <hr size="50px" />
+                                        <div class="p-faq" data-toggle="collapse" data-target="#tanya3">
+                                            Apa itu Danakoo? 
+                                        </div>
+                                        </div>
+                                    </div>
+                                    <div id="tanya3" class="collapse ml-2 mb-2" data-parent="#accordionExample1">
+                                        Danakoo adalah platform peer-to- peer lending (P2PL) sebagai marketplace yang 
+                                        mempertemukan pihak yang membutuhkan pembiayaan dengan para investor yang akan 
+                                        berinvestasi melalui website danakoo.id.
+                                        <br>Danakoo terdaftar di Otoritas Jasa Keuangan.
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                        <hr size="50px" />
+                                        <div class="p-faq" data-toggle="collapse" data-target="#tanya4">
+                                            Apakah data pribadi dan data keuangan saya terjamin? 
+                                        </div>
+                                        </div>
+                                    </div>
+                                    <div id="tanya4" class="collapse ml-2 mb-2" data-parent="#accordionExample1">
+                                        Danakoo akan menyimpan informasi pribadi dan keuangan anda secara aman 
+                                        yang dilindungi sistem proteksi fisik dan elektronik serta kebijakan manajemen 
+                                        untuk menghindari akses dan/atau penggunaan yang tidak sah. Informasi ke pihak ketiga 
+                                        hanya akan diberikan apabila Anda menyetujuinya dan/atau atas perintah otoritas yang sah.
+                                        <br>Sistem Teknologi Informasi Danakoo sudah teregistrasi di Kementerian Komunikasi dan Informasi
+                                    </div>
+                                    <hr size="50px" />
+                                </div>
+                                <div id="tanya4" class="collapse ml-2 mb-2" data-parent="#accordionExample1">
+                                    Danakoo akan menyimpan informasi pribadi dan keuangan anda secara aman
+                                    yang dilindungi sistem proteksi fisik dan elektronik serta kebijakan manajemen
+                                    untuk menghindari akses dan/atau penggunaan yang tidak sah. Informasi ke pihak ketiga
+                                    hanya akan diberikan apabila Anda menyetujuinya dan/atau atas perintah otoritas yang sah.
+                                    <br>Sistem Teknologi Informasi Danakoo sudah teregistrasi di Kementerian Komunikasi dan Informasi
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg">
+                </div>
+            </div>
+        <!-- </div> -->
+    </div>
+
+    <div class="jumbotron bg-7">
+            <div class="row">
+            <div class="col-lg">
+            </div>
+                <div class="col-lg-8">
+                    <div class="card warna-2">
+                        <div class="card-body">
+                            <h3 class="card-title">Pertanyaan seputar pembiayaan</h3>
+                            <div class="isi">
+                                
+                                <div class="accordion" id="accordionExample">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <hr size="50px" />
+                                            <div class="p-faq" data-toggle="collapse" data-target="#penbiayaan1" aria-expanded="true">
+                                                Siapa yang bisa mendapatkan pembiayaan? 
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="penbiayaan1" class="collapse " aria-labelledby="headingOne" data-parent="#accordionExample">
+                                        Siapapun dapat mengajukan pembiayaan di Danakoo. Namun Anda akan memiliki scoring yang lebih baik, 
+                                    apabila perusahaan tempat Anda bekerja telah bekerjasama dengan Danakoo sebagai Mitra.
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <hr size="50px" />
+                                            <div class="p-faq" data-toggle="collapse" data-target="#penbiayaan2" aria-expanded="true">
+                                            Bagaimana cara mengajukan pembiayaan karyawan? 
+                                        </div>
+                                        </div>
+                                    </div>
+                                    <div id="penbiayaan2" class="collapse " aria-labelledby="headingOne" data-parent="#accordionExample">
+                                        Anda bisa mendaftar di website danakoo.id dengan mengklik “Pembiayaan” di website danakoo.id 
+                                        dan melakukan registrasi dengan mengisi data pribadi Anda. 
+                                        Atau Anda bisa login melalui account Google atau Facebook.
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <hr size="50px" />
+                                            <div class="p-faq" data-toggle="collapse" data-target="#penbiayaan3" aria-expanded="true">
+                                            Berapa jumlah pembiayaan yang bisa diperoleh? 
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="penbiayaan3" class="collapse " aria-labelledby="headingOne" data-parent="#accordionExample">
+                                        Danakoo akan memberikan pembiayaan minimal Rp 500 ribu 
+                                        sampai dengan Rp 50 juta untuk setiap pemohon
+                                    </div>
+                                    <hr size="50px" />
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+    </div>
+
+    <div class="jumbotron bg-7-2">
+        <div class="row">
+            <div class="col-lg">
+            </div>
+            <div class="col-lg-8">
+                <div class="card warna-2">
+                    <div class="card-body">
+                        <h3 class="card-title">Pertanyaan seputar pendanaan</h3>
+                        <div class="isi">
+                            <div class="accordion" id="accordionExample2">
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <hr size="50px" />
+                                        <div class="p-faq" data-toggle="collapse" data-target="#pendanaan1" aria-expanded="true">
+                                            Siapa yang bisa berinvestasi menjadi Pendana?
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="pendanaan1" class="collapse " aria-labelledby="headingOne" data-parent="#accordionExample2">
+                                    Pribadi yang berstatus WNI untuk dirinya sendiri atau mewakili institusi yang berbadan hukum Indonesia dapat menjadi Pendana. 
+                                    Sebelum berinvestasi, pastikan bahwa investasi ini sesuai dengan profil risiko, 
+                                    tujuan finansial dan sumber finansial yang Anda miliki.
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <hr size="50px" />
+                                        <div class="p-faq" data-toggle="collapse" data-target="#pendanaan2" aria-expanded="true">
+                                            Bagaimana cara menjadi Pendana di Danakoo?
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="pendanaan2" class="collapse " aria-labelledby="headingOne" data-parent="#accordionExample2">
+                                    Anda bisa menjadi Pendana di Danakoo dengan mengklik “Pendanaan” di website danakoo.id 
+                                    dan melakukan registrasi dengan mengisi data pribadi Anda. 
+                                    Atau Anda bisa login melalui account Google atau Facebook.
+                                </div>
+                                <hr size="50px" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Akhir Jumbotron 3 -->
+
+    <!-- AKHIR CONTAINER -->
+
+    <!-- FOOTER -->
+    <a href="https://wa.me/6281288463978" class="float" target="_blank">
+        <img src="https://danakoo.id/assets/landing_page/whatsapp.png" alt="WhatsApp" class="img-whatsup">
+    </a>
+
+    <!-- <div class="elfsight-app-ac5cd5ac-9941-4115-ac30-992ae79db894"></div> -->
+
+    <footer class="page-footer font-small pt-2">
+
+        <!-- Footer Links -->
+        <div class="container text-center text-md-left">
+
+            <!-- Grid row -->
+            <div class="row">
+
+                <!-- Grid column -->
+                <div class="col-md-6 mt-md-0 mt-3 logo-footer">
+                    <img src="https://danakoo.id/landingPageAsset/logo_syariah_white.png">
+                    <!-- Content -->
+                    <div class="row mt-3">
+                        <div class="col-lg-5 logo-barcode">
+                            <img src="https://danakoo.id/assets/landing_page/qr-code.png">
+                        </div>
+                        <div class="col-lg mt-3">
+                            <p>Sovereign Plaza Lt. MF<br>
+                                Jl. TB Simatupang No. Kav. 36<br>
+                                Cilandak Barat<br>
+                                Kota Jakarta Selatan<br>
+                                DKI Jakarta, 12430</p>
+                            <p>
+                                Telp (021) 2782 9838
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Grid column -->
+
+                <hr class="clearfix w-100 d-md-none pb-3">
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">PRODUK DANAKOO</h5>
+                    <a href="https://danakoo.id/LandingPage/multi#multigunakoo">
+                        <h6>Multigunakoo</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/multi#multijasakoo">
+                        <h6>Multijasakoo</h6>
+                    </a>
+
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">TENTANG DANAKOO</h5>
+                    <a href="https://danakoo.id/TentangKami">
+                        <h6>Tentang Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/syaratketentuan">
+                        <h6>Syarat & Ketentuan</h6>
+                    </a>
+                    <a href="https://danakoo.id/DisclaimerPage">
+                        <h6>Disclaimer</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/kebijakanprivasi">
+                        <h6>Kebijakan Privasi</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">BANTUAN</h5>
+                    <a href="https://danakoo.id/HubungiKamiPage">
+                        <h6>Hubungi Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/carakerja">
+                        <h6>Cara Kerja</h6>
+                    </a>
+                    <a href="https://danakoo.id/FAQPage">
+                        <h6>FAQ</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+
+            </div>
+            <!-- Grid row -->
+
+        </div>
+        <!-- Footer Links -->
+
+        <!-- Copyright -->
+        <div class="footer-copyright text-center py-3"><span style="font-style:italic;">Powered by</span> Deva Teknologi Indonesia © 2019 <span style="font-style:italic;">Copyright </span>:
+            <a href="#">Danakoo</a>
+        </div>
+        <!-- Copyright -->
+
+    </footer>
+    <!-- Footer -->
+    <!-- AKHIR FOOTER -->
+
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+    </script>
+    <!-- <script src="https://apps.elfsight.com/p/platform.js" defer></script> -->
+    </body>
+
+</html>

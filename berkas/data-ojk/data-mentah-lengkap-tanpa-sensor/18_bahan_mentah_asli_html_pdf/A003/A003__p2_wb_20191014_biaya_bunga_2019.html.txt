@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Pintek: Biaya Kuliah, Sekolah, Kursus Bisa Dicicil</title>
+<meta name="csrf-token" content="KiDtDLEXfOft9foCNEQy7zTB3Bx3RC004A1ZjCyJ">
+
+<!-- Import CSS -->
+<link rel="stylesheet" href="https://pintek.id/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="https://pintek.id/css/bootstrap-datepicker.css"/>
+<link rel="stylesheet" href="https://pintek.id/font-awesome/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://pintek.id/css/style.css"/>
+<link rel="stylesheet" href="https://pintek.id/css/mobile-style.css"/>
+<link rel="stylesheet" href="https://pintek.id/css/static.css"/>
+<link rel="stylesheet" href="https://pintek.id/slick/slick.css"/>
+<link rel="stylesheet" href="https://pintek.id/slick/slick-theme.css"/>
+<link rel="stylesheet" href="https://pintek.id/css/rangeslider.css"/>
+<link rel="stylesheet" href="https://pintek.id/jquery-ui/jquery-ui.min.css"/>
+
+<!-- Import Javascript -->
+<script type="text/javascript" src="https://pintek.id/js/jquery-3.4.1.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/jquery-ui/jquery-ui.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/typehead.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/popper.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/slick/slick.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/main.js"></script>
+<!-- <script type="text/javascript" src="https://pintek.id/js/application.js"></script> -->
+<!-- <script type="text/javascript" src="https://pintek.id/js/registrant.js"></script> -->
+<script type="text/javascript" src="https://pintek.id/js/instafeed.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/jquery.validate.min.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/additional-method.js"></script>
+<script src="https://pintek.id/font-awesome/js/23c38e010d.js"></script>
+<script type="text/javascript" src="https://pintek.id/js/rangeslider.min.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-136538665-1"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-136538665-1');
+</script>    </head>
+    <body>
+        <section id="pintek-platform">
+            <div id="pintek-platform-container" class="container">
+                <!-- Top Nav Menu -->
+                <div class="row" id="topbar-nav" >
+	<div class="col-lg-10 col-lg-offset-1 col-md-10 col-md-offset-1 col-xs-12 col-sm-12">
+	    <div class="row">
+			<div class="col-lg-7 col-md-7 col-sm-10">
+				<div class="row">
+					<div class="col-lg-2 col-xs-5 col-sm-5 pintek-ojk-navbar">
+						<a href="/"><img src="https://pintek.id/images/pintek-logo-navbar.png" alt="Pintek Logo"></a>
+					</div>
+					<div class="col-lg-2 col-xs-6 col-sm-6 pintek-ojk-navbar" id="ojk-logo">
+						<img src="https://pintek.id/images/ojk-logo-navbar.png" alt="OJK Logo">	
+					</div>
+				</div>
+			</div>
+
+			<!-- Navbar for Desktop -->
+			<div class="col-lg-5 col-md-5 col-sm-2 visible-lg">
+				<div class="row">
+					<!-- Conditional When User Logged In -->
+										<!-- Daftar Button -->
+					<div class="col-lg-2 col-md-2 col-lg-offset-1">
+						<button class="btn btn-navbar pintek-black anchor text-16" id="btn-signup" data-toggle="modal" data-target="#step1" data-backdrop="static" onclick="gtag('event','click', { 'event_category':'RegisterTry', 'event_action' : 'Daftar', 'event_label' : 'Header - Daftar'})">Daftar</button>
+					</div>
+					<!-- Masuk Button -->
+					<div class="col-lg-2 col-md-2">
+						<button class="btn btn-navbar pintek-black anchor text-16" data-toggle="modal" data-target="#modal-signin" data-backdrop="static" onclick="gtag('event','click', { 'event_category':'LoginTry', 'event_action' : 'Masuk', 'event_label' : 'Header - Masuk'});">Masuk</button>
+					</div>
+					
+					<!-- Phone Call Button -->
+					<div class="col-lg-4 col-md-4">
+						<button class="btn bg-dusk-blue white text-16 padding-left-10" style="width:100%">
+							<i class="fas fa-phone-volume white text-16 left-8 rotate"></i>
+							021 - 50271168
+						</button>
+					</div>
+
+					<!-- TKB Text -->
+					<div class="col-lg-3 col-md-3 pintek-black" id="tkb">
+						<span class="text-12">TKB90: 98.9%</span>
+					</div>
+				</div>
+			</div>
+			
+			<!-- Sidebar for Mobile -->
+			<div class="visible-sm">
+				<div class="row">
+					<div class="col-sm-2">
+						<a href="#" class="btn btn-sm text-55 pintek-black" id="hamburger-menu" style="width:100%;"><i class="fas fa-bars"></i></a>
+					</div>
+				</div>
+				<div class="row" id="hamburger-menu-contents" style="display:none;">
+					 
+						<div class="col-sm-12 mobile-side-menu">
+							<a class="anchor menu btn-navbar pintek-black btn text-30" style="width:100%;" id="btn-signup" data-toggle="modal" data-target="#step1" data-backdrop="static" onclick="gtag('event', 'Page', 'Click', 'Top Menu Daftar', '');">Daftar</a>
+						</div>
+						<div class="col-sm-12 mobile-side-menu">
+							<a class="btn menu btn-navbar pintek-black text-30" style="width:100%;" data-toggle="modal" data-target="#modal-signin" data-backdrop="static" onclick="gtag('event', 'Page', 'Click', 'Top Menu Masuk', '');">Masuk</a>
+						</div>
+										<div class="col-sm-12 mobile-side-menu">
+						<div class="text-20 menu text-center">TKB90: 98.9%</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+                <!-- Contents --> 
+                <br /><br /><br /><br /><br />
+
+<div class="row">
+    <div class="col-lg-12 col-xs-10 col-sm-10 ">
+        <h2 class="text-center">Bunga dan Biaya</h2>
+        <br/>
+        <div class="container">
+            <ol>
+                <li>
+                    <p class="text-16">Suku Bunga:</p>
+                    <p class="text-16">Suku  bunga  yang  diberikan  oleh  Pintek  adalah  mulai  dari  0  -  1,5%  flat  per  bulan  dari  pokok pinjaman.</p> 
+                </li>
+                <li>
+                    <p class="text-16">Biaya Platform:</p>
+                    <p class="text-16">Pintek  akan  mengenakan  biaya  platform  sebesar  0  -  3%  dari  pokok  pinjaman  untuk  setiap  kali pencairan</p> 
+                </li>
+                <li>
+                    <p class="text-16">Biaya Administrasi:</p>
+                    <p class="text-16">Pintek tidak akan mengenai biaya administrasi melebihi Rp 100.000 dan biaya administrasi hanya akan dikenakan kepada Anda untuk setiap kali pencairan.</p> 
+                </li>
+                <li>
+                    <p class="text-16">Denda Keterlambatan:</p>
+                    <p class="text-16">Tenang saja, Pintek tidak akan mengenakan denda keterlambatan hingga seminggu pertama sejak tanggal jatuh tempo. Tetapi apabila Anda terlambat melebihi satu minggu pertama, maka Pintek akan  mengenakan  denda  keterlambatan  sebesar  4%,  dan  0,5%  per  hari  seterusnya.  Anda  tidak perlu khawatir karena, denda keterlambatan yang Pintek kenakan tidak bunga berbunga.</p> 
+                </li>
+                <li>
+                    <p class="text-16">Pembayaran Dipercepat:</p>
+                    <p class="text-16">Apabila  Anda  bermaksud  untuk  melakukan  pembayaran  seluruh  Pinjaman  secara  dipercepat, Pintek   mempersilakan.   Tidak   hanya   bebas   dari   Penalti,   Pintek   justru   akan   memberikan kompensasi  kepada  Anda  dengan  pemotongan  sebesar  25%  dari  sisa  bunga,  atau  dengan  kata lain, Anda hanya perlu membayar pinjaman berserta dengan 75% dari bunga untuk sisa pinjaman.</p> 
+                </li>
+                <li>
+                    <p class="text-16">Ringkasan Pengenaan Bunga dan Biaya:</p>
+                    <p class="text-16">Berdasarkan  pada  rincian  bunga  dan  biaya  diatas,  dapat  disimpulkan  bahwa  penetapan  bunga oleh Pintek sangatlah jauh dari acuan arahan industri yakni 0,8% per hari. Selain itu, seluruh biaya yang akan dikenakan juga tidak akan melebihi 100% dari pokok pinjaman.</p> 
+                </li>
+            </ol>
+        </div>
+    </div>
+</div>
+<br/><br/> 
+
+                                
+                <!-- Footer --> 
+                <div class="row pintek-border pintek-footer">
+	<div class="col-lg-10 col-lg-offset-1 col-sm-12 col-xs-12">
+		<div class="col-lg-8 col-sm-12">
+			<div class="visible-xs visible-sm">
+				<div class="row">
+					<div class="col-sm-6 col-sm-offset-2">
+						<img src="https://pintek.id/images/ojk-license.png" style="width: 100%;">
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-sm-6 col-sm-offset-2">
+						<a href="https://afpi.or.id/profilemember/Pintek"><img src="https://afpi.or.id/assets/secure/verifiedbyafpi.png" style="width: 100%;"></a>
+					</div>
+				</div>
+				<br/><br/><br/><br/>
+			</div>
+			<div class="row">
+				<div class="col-lg-2 col-sm-3">
+			      <img src="https://pintek.id/images/pintek-logo.png" style="width: 100%;">
+		        </div>
+		    </div>
+		    <br/>
+		    <div class="row">
+		    	<div class="col-lg-3 col-sm-12">
+		    		<p class="text-20">Kantor Operasional:</p>
+		    	</div>
+		    </div>
+			<div class="row">
+				<div class="col-lg-8">
+					<div class="divider"></div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-24 bold">PT. Pinduit Teknologi Indonesia</p>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-16 light-grey">Gedung Ling Brother Gallery | JL. Suryopranoto No. 67A, Petojo Selatan, Jakarta Pusat - 10160</p>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-24 bold">Layanan Pengaduan Konsumen</p>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-16 light-grey">
+						<span id="phone-no"> <i class="fas fa-phone-volume rotate text-16"></i> 021-50271168 </span> &nbsp;&nbsp;
+						<span id="email"> <i class="far fa-envelope text-16 light-grey"></i> customercare@pintek.id </span>&nbsp;&nbsp;
+						<a href="https://pintek.id/hubungi-kami" class="light-grey"> <i class="fas fa-file-alt text-16"></i> Hubungi Kami </a>
+					</p>
+				</div>
+			</div>
+			<br/>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-16">Jam Operasional</p>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-8">
+					<div class="divider"></div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-16 light-grey">Senin - Jumat 09.00 - 18.00</p>
+				</div>
+			</div>
+			<br/><br/>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/tentang-kami" class="text-24 bold">Tentang Kami</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+				<a href="https://pintek.id/aktivitas" class="text-24 bold">Aktvitas</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/disclaimer-risiko" class="text-24 bold">Disclaimer Resiko</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/terms-conditions" class="text-24 bold">Syarat & Ketentuan</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/privacy-policy" class="text-24 bold">Kebijakan Privasi</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/faq" class="text-24 bold">FAQ</a>
+				</div>
+			</div>
+			<div class="row">
+				<div class="visible-sm pintek-anchor col-sm-12">
+					<a href="https://pintek.id/ketentuan-tandatangan-digital" class="text-24 bold">Ketentuan Tanda Tangan Digital</a>
+				</div>
+			</div>
+			<br/>
+			<div class="visible-xs visible-sm">
+				<div class="row">
+					<div class="col-sm-12">
+						<p class="text-16 pintek-black">Ikuti Media Sosial Kami</p>
+					</div>
+				</div>
+				<br/>
+				<div class="row">
+					<div class="col-sm-6">
+						<div class="row">
+							<div class="col-sm-3">
+								<a href="https://www.instagram.com/pintek.id/" target="_blank">
+									<img src="https://pintek.id/images/social-media/instagram.png">
+								</a>
+							</div>
+							<div class="col-sm-3">
+								<a href="https://www.facebook.com/pintek.id/" target="_blank">
+									<img src="https://pintek.id/images/social-media/facebook.png">
+								</a>
+							</div>
+							<div class="col-sm-3">
+								<a href="https://www.linkedin.com/company/pintek" target="_blank">
+									<img src="https://pintek.id/images/social-media/linkedin.png">
+								</a>
+							</div>
+							<div class="col-sm-3">
+								<a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA/videos" target="_blank">
+									<img src="https://pintek.id/images/social-media/youtube.png">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-lg-4 visible-lg">
+			<div class="col-lg-6 col-sm-12">
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/tentang-kami" class="text-16">Tentang Kami</a>
+				</div>
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/aktivitas" class="text-16">Aktivitas</a>
+				</div>
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/disclaimer-risiko" class="text-16">Disclaimer Resiko</a>
+				</div>
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/terms-conditions" class="text-16">Syarat & Ketentuan</a>
+				</div>
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/privacy-policy" class="text-16">Kebijakan Privasi</a>
+				</div>
+				<div class="row pintek-anchor">
+					<a href="https://pintek.id/faq" class="text-16">FAQ</a>
+				</div>
+				<div class="row pintek-anchor">
+				<a href="https://pintek.id/ketentuan-tandatangan-digital" class="text-16">Ketentuan Tanda Tangan Digital</a>
+				</div>
+				<br/><br/>
+				<div class="row">
+					<p class="text-16 pintek-black">Ikuti Media Sosial Kami</p>
+				</div>
+				<div class="row">
+					<div class="social-media-icon">
+						<a href="https://www.instagram.com/pintek.id/" target="_blank">
+							<img src="https://pintek.id/images/social-media/instagram.png">
+						</a>
+					</div>
+					<div class="social-media-icon">
+						<a href="https://www.facebook.com/pintek.id/" target="_blank">
+							<img src="https://pintek.id/images/social-media/facebook.png">
+						</a>
+					</div>
+					<div class="social-media-icon">
+						<a href="https://www.linkedin.com/company/pintek" target="_blank">
+							<img src="https://pintek.id/images/social-media/linkedin.png">
+						</a>
+					</div>
+					<div class="social-media-icon">
+						<a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA/videos" target="_blank">
+							<img src="https://pintek.id/images/social-media/youtube.png">
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-6">
+				<div class="row">
+					<img src="https://pintek.id/images/ojk-license.png" style="width: 100%;">
+				</div>
+				<div class="row">
+					<a href="https://afpi.or.id/profilemember/Pintek"><img src="https://afpi.or.id/assets/secure/verifiedbyafpi.png" style="width: 100%;"></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>            </div>
+        </section>
+
+        <div class="modal fade" tabindex="-1" role="dialog" id="modal-notification">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header">
+			<span class="text-24"> Pemberitahuan </span>
+			<button type="button" class="close pintek-black" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<p class="text-16 text-center" id="notification_message"></p>
+		</div>
+		<div class="modal-footer">
+			<div class="col-lg-12">
+				<div class="row">
+					<div class="pull-right">
+						<button class="btn btn-lg pintek-bg-blue white" onclick="$('#modal-notification').modal('hide');location.reload();">Kembali</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="step1">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" id="modal-header">
+			<button type="button" class="close white" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<div class="row">
+				<div id="signup-step-1">
+					<form class="cmxform" id="form-step1" method="POST" action="">
+												<div class="col-lg-12">
+							<div class="row">
+								<div class="modal-contents modal-title text-30 text-center"><b>Daftar</b></div>
+							</div>
+							<div class="row modal-contents" id="email-container">
+								<label class="col-lg-6 text-16">Email</label>
+								<div class="col-lg-12">
+									<input type="text" id="user_email" class="pintek-textfield form-control text-16" name="user_email" placeholder="Masukkan Email"/>
+									<label class="error" for="user_email" id="user_email_label_error"></label>
+								</div>
+							</div>
+							<div class="row modal-contents">
+								<div class="col-lg-12">
+									<button class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white" onclick="gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Daftar', 'event_label' : 'DaftarPop - Daftar'});Registrant.submit('step1', 'step2','form-step1', this);return false;">Daftar</button>
+								</div>
+							</div>
+							<div class="row modal-contents">
+								<div class="col-lg-12">
+									<div class="col-lg-4"><hr style="margin-bottom: 0; margin-top: 10px;" /></div>
+									<div class="col-lg-4 text-16 light-grey">Atau daftar dengan</div>
+									<div class="col-lg-4"><hr style="margin-bottom: 0; margin-top: 10px;"/></div>
+								</div>
+							</div>
+							<div class="row modal-contents">
+								<div class="col-lg-12">
+									<a href="https://pintek.id/registrant/google?p=signup" class="btn nopadding" onclick="gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Daftar', 'event_label' : 'DaftarPop - Google'});">
+										<img src="https://pintek.id/images/btn-signup-google.png" style="width: 100%;" />
+									</a>
+								</div>
+							</div>
+							<div class="row modal-contents">
+								<div class="col-lg-12 text-center">
+									<span class="text-16">Sudah punya aku Pintek? <a class="pintek-blue" href="#" onclick="gtag('event','click', { 'event_category':'LoginTry', 'event_action' : 'Masuk', 'event_label' : 'DaftarPop - Masuk'});show_modal_signin('step1');return false;">Masuk</a></span>
+								</div>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="step2">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" id="modal-header">
+			<button type="button" class="close white" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<form class="cmxform" id="form-step2" method="POST" action="">
+				<input type="hidden" name="email">
+				<div class="row">
+					<div class="col-lg-12">
+						<div class="row">
+							<div class="modal-contents modal-title text-30 text-center"><b>Daftar dengan Email</b></div>
+						</div>
+						<div class="row modal-contents">
+							<label class="col-lg-6 text-16">Nama Lengkap</label>
+							<div class="col-lg-12">
+								<input type="text" class="pintek-textfield form-control text-16" name="fullname" placeholder="Masukkan Nama Lengkap"/>
+								<label for="fullname" class="error"></label>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<label class="col-lg-6 text-16">Nomor Telepon</label>
+							<div class="col-lg-12">
+								<input type="text" class="pintek-textfield form-control text-16" name="phone_no" placeholder="Contoh: 0812xxxxxxxx"/>
+								<label class="error" for="phone_no" id="phone_no_label"></label>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<div class="row">
+									<div class="col-lg-6">
+										<label class="text-16">Kata Sandi</label>
+									</div>
+									<div class="col-lg-6">
+										<span class="pull-right text-16 light-grey">Minimum 6 Karakter</span>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-12">
+								<input type="password" class="pintek-textfield form-control text-16" name="password" minlength="6" placeholder="Masukkan Kata Sandi Anda"/>
+								<label class="error" for="password"></label>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<button class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white"  onclick=" gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Daftar', 'event_label' : 'DaftarEmailPop - Daftar'});Registrant.submit('step2', 'step3','form-step2', this);return false;">Daftar</button>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="text-center text-16">
+								Dengan mendaftar, saya setuju <a href="https://pintek.id/terms-conditions" class="pintek-blue">Syarat & Ketentuan</a> and <a href="https://pintek.id/privacy-policy" class="pintek-blue">Kebijakan Privasi</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="step3">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" style="border: none;">
+			<button type="button" class="close pintek-black" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<form class="cmxform" id="form-step3" method="POST" action="">
+				<input type="hidden" name="registrant_id" id="registrant_id">
+				<input type="hidden" name="registrant_email" id="registrant_email">
+				<div class="row">
+					<div class="col-lg-12">
+						<div class="row">
+							<div class="modal-contents modal-title text-30 text-center"><b>Masukkan Kode Verifikasi</b></div>
+						</div>
+						<div class="row">
+							<div class="modal-contents modal-title text-16 text-center">Kode verifikasi dikirim melalui email ke <span id="email_txt"></span></div>
+						</div>
+						<div class="row">
+							<div class="col-lg-12">
+								<div class="alert alert-success" id="success_message" style="display: none;"></div>
+							</div>
+							<div class="col-lg-12">
+								<div class="alert alert-danger" id="error_message" style="display: none;"></div>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<input type="text" id="otp_1" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+								<input type="text" id="otp_2" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+								<input type="text" id="otp_3" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+								<input type="text" id="otp_4" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+								<input type="text" id="otp_5" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+								<input type="text" id="otp_6" class="form-control display-inline otp-text-field text-16" name="otp_input[]" placeholder="-" minlength="1" maxlength="1">
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<button class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white"  onclick="gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Kirim', 'event_label' : 'OTP Kirim'});Registrant.submit('step3', 'modal-success-register','form-step3', this) ;return false;">Kirim</button>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="text-center text-16">
+								<p id="opt_text"> Harap tunggu <span id="otp_countdown"> 90 </span> detik sebelum mencoba mengirim ulang Kode </p> <br/>
+								<a href="#" onclick="gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Ulang', 'event_label' : 'OTP Kirim Ulang'});resend_code();return false;">Kirim Ulang</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+	</div>
+</div>
+
+
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-success-register">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" style="border:none;">
+			<a type="button" href="https://pintek.id/dashboard" class="close pintek-black" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</a>
+		</div>
+		<div class="modal-body">
+			<div class="row">
+				<div class="col-lg-8 col-lg-offset-2">
+					<div class="row modal-contents text-center">
+						<img src="https://pintek.id/images/modal-success-image.png" style="width: 100%;">
+					</div>
+
+					<div class="row modal-contents text-center">
+						<span class="text-40 pintek-black">Selamat!</span>
+					</div>
+
+					<div class="row modal-contents text-center" id="success-text">
+						<span class="text-30 pintek-black">Akun Anda berhasil dibuat</span>
+					</div>
+
+					<div class="row modal-contents text-center" id="success-text">
+						<div class="col-lg-12">
+							<a class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white" href="https://pintek.id/dashboard" onclick="gtag('event','click', { 'event_category':'RegisterEmail', 'event_action' : 'Ok', 'event_label' : 'Daftar Sukses'});">Ok</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-signin">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" id="modal-header">
+			<button type="button" class="close white" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<div class="row">
+				<form class="cmxform" id="form-signin" method="POST" action="">
+					<div class="col-lg-12">
+						<div class="row">
+							<div class="modal-contents modal-title text-30 text-center"><b>Masuk</b></div>
+						</div>
+						<div class="row">
+							<div class="col-lg-12">
+								<div class="alert alert-danger" id="login_error_message" style="display: none;"></div>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<label class="col-lg-6 text-16">Email</label>
+							<div class="col-lg-12">
+								<input type="text" class="pintek-textfield form-control text-16" id="login_email" name="login_email" placeholder="Masukkan Email"/>
+								<label class="error" id="label_email_login" for="login_email"></label>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<label class="col-lg-6 text-16">Kata Sandi</label>
+							<div class="col-lg-12">
+								<input type="password" class="pintek-textfield form-control text-16" id="login_password" name="login_password" placeholder="Masukkan Kata Sandi Anda"/>
+								<label class="error" for="login_password"></label>
+								<input type="hidden" id="status-see-password" value="0" />
+								<div class="btn btn-default" id="btn-see-password" onclick="see_password();">
+									<img src="https://pintek.id/images/see-password.png">
+								</div>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<div class="row">
+									<div class="col-lg-6 col-lg-offset-6">
+										<a href="https://pintek.id/forgot-password" class="text-16 pull-right pintek-blue">Lupa Kata Sandi?</a>
+									</div>
+								</div>
+								
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<button class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white" onclick="gtag('event','click', { 'event_category':'Login', 'event_action' : 'Masuk Pintek', 'event_label' : 'LoginPop - Masuk Pintek'});do_login(this); return false;">
+									<span id="main_text">Masuk Pintek</span>
+									<span id="loading_text" style="display: none;">Sedang diprose. Mohon ditunggu...</span>
+								</button>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<div class="col-lg-4"><hr style="margin-bottom: 0; margin-top: 10px;" /></div>
+								<div class="col-lg-4 text-16 light-grey">Atau masuk dengan</div>
+								<div class="col-lg-4"><hr style="margin-bottom: 0; margin-top: 10px;"/></div>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12">
+								<a href="https://pintek.id/registrant/google?p=signin" class="btn nopadding" onclick="gtag('event','click', { 'event_category':'Login', 'event_action' : 'Masuk Pintek', 'event_label' : 'LoginPop - Masuk Google'});">
+									<img src="https://pintek.id/images/btn-signup-google.png" style="width: 100%;" />
+								</a>
+							</div>
+						</div>
+						<div class="row modal-contents">
+							<div class="col-lg-12 text-center">
+								<span class="text-16">Tidak punya aku Pintek? <a class="pintek-blue" href="#" onclick="gtag('event','click', { 'event_category':'RegisterTry', 'event_action' : 'Daftar', 'event_label' : 'LoginPop - Daftar'});get_signup_modal();return false;">Daftar</a></span>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-success-login">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-body">
+			<div class="row">
+				<div class="col-lg-12">
+					<div class="row modal-contents text-center">
+						<img src="https://pintek.id/images/success-icon.png" id="success-icon">
+					</div>
+
+					<div class="row modal-contents text-center">
+						<span class="text-30 pintek-black">Selamat!</span>
+					</div>
+
+					<div class="row modal-contents text-center" id="success-text">
+						<span class="text-16 pintek-black">Anda berhasil masuk ke akun Anda</span>
+					</div>
+
+					<div class="row modal-contents text-center" id="success-text">
+						<div class="col-lg-12">
+							<a class="btn btn-lg pintek-button pintek-bg-blue text-center text-16 white" href="https://pintek.id/dashboard" onclick="gtag('event','click', { 'event_category':'Login', 'event_action' : 'Ok', 'event_label' : 'LoginSukses'});">Ok</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-calendar">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" style="border: none;">
+			<button type="button" class="close light-grey" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-24">Masukkan Tanggal</p>
+					<br/>
+					<div class="row">
+						<form class="cmxform" id="form-calendar">
+							<div class="col-md-4">
+								<div class="row modal-contents" id="email-container">
+									<label class="col-lg-6 text-16">Tanggal</label>
+									<div class="col-lg-12">
+										<input type="text" class="form-control pintek-textfield text-16" id="calendar_day" name="calendar_day" placeholder="Masukkan Tanggal">
+										<label class="error" for="calendar_day" id="calendar_day_label_error"></label>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="row modal-contents" id="email-container">
+									<label class="col-lg-6 text-16">Bulan</label>
+									<div class="col-lg-12">
+										<select class="form-control pintek-select" id="calendar_month" name="calendar_month">
+					    					<option value="">Pilih Bulan</option>
+					    					<option value="01">Januari</option>
+					    					<option value="02">Februari</option>
+					    					<option value="03">Maret</option>
+					    					<option value="04">April</option>
+					    					<option value="05">Mei</option>
+					    					<option value="06">Juni</option>
+					    					<option value="07">Juli</option>
+					    					<option value="08">Agustus</option>
+					    					<option value="09">September</option>
+					    					<option value="10">Oktober</option>
+					    					<option value="11">November</option>
+					    					<option value="12">Desember</option>
+					    				</select>
+				    					<label class="error" for="calendar_month" id="calendar_month_label_error"></label>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4">
+								<div class="row modal-contents" id="email-container">
+									<label class="col-lg-6 text-16">Tahun</label>
+									<div class="col-lg-12">
+										<input type="text" class="form-control pintek-textfield text-16" id="calendar_year" name="calendar_year" placeholder="Masukkan Tahun">
+										<label class="error" for="calendar_year" id="calendar_year_label_error"></label>
+									</div>
+								</div>
+							</div>
+							<input type="hidden" id="calendar_destination">
+						</form>
+					</div>
+					<br/><br/>
+					<div class="row">
+						<div class="col-lg-6">
+							<button class="btn btn-lg border-blue pintek-blue" style="width: 100%;" onclick="$('#modal-calendar').modal('hide')">Batal</button>
+						</div>
+						<div class="col-lg-6">
+							<button class="btn btn-lg pintek-bg-blue white" style="width: 100%;" onclick="set_date();">Simpan</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-loan-detail">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<div class="modal-header" style="border: none;">
+			<button type="button" class="close light-grey" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+		</div>
+		<div class="modal-body">
+			<div class="row">
+				<p class="text-30 text-center">Detail Pinjaman Anda</p>
+			</div>
+			<br/>
+			<div class="row">
+				<div class="col-lg-12">
+					<form class="comxform" id="form-submit-application" method="post">
+						<input type="hidden" id="start_paid_on" name="start_paid_on"/>
+						<input type="hidden" id="max_paid_on" name="max_paid_on"/>
+						<input type="hidden" id="down_payment_percentage_summary" name="down_payment_percentage_summary"/>
+						<input type="hidden" id="summary_institution_id" name="institution_id"/>
+						<input type="hidden" id="summary_branch_id" name="branch_id"/>
+						<input type="hidden" id="summary_mdr" name="mdr"/>
+						<input type="hidden" id="summary_grace_period" name="grace_period"/>
+						<div class="col-lg-6">
+							<div class="row border-bottom padding-bottom">
+								<div class="col-lg-9">
+									<span class="text-30">Total Biaya</span> <br/>
+									<span class="text-24 bold" id="txt_total_repayment"></span>
+									<input type="hidden" id="total_repayment" name="total_repayment">
+								</div>
+								<div class="col-lg-3">
+									<img class="pull-right" id="btn_change_loan_amount" src="https://pintek.id/images/btn-ubah.png" style="width: 80%;cursor:pointer;" onclick="$('#modal-loan-detail').modal('hide'); return false;">
+								</div>
+								<br/>
+								<div class="col-lg-9">
+									<span class="text-16">Pokok Pinjaman</span> <br/>
+								</div>
+								<div class="col-lg-3">
+									<span class="pull-right text-16" id="txt_loan_principal"></span>
+									<input type="hidden" id="loan_principal" name="loan_principal"/>
+								</div>
+								<br/>
+								<div class="col-lg-9">
+									<span class="text-16">Total Bunga</span> <br/>
+								</div>
+								<div class="col-lg-3">
+									<span class="pull-right text-16" id="txt_total_interest_fee"></span>
+									<input type="hidden" id="total_interest_fee" name="total_interest_fee"/>
+								</div>
+								<div class="col-lg-9">
+									<span class="text-16">Biaya Admin</span> <br/>
+								</div>
+								<div class="col-lg-3">
+									<span class="pull-right txt_admin_fee text-16" id="txt_admin_fee"></span>
+									<input type="hidden" id="admin_fee" name="admin_fee"/>
+								</div>
+							</div>
+							<br/>
+							<div class="row border-bottom padding-bottom-2 padding-top-2">
+								<div class="col-lg-12">
+									<div class="row">
+										<div class="col-lg-9">
+											<span class="text-16">Nama Program</span> <br/>
+										</div>
+										<div class="col-lg-3">
+											<span class="text-16 bold pull-right" id="txt_ld_insititution_program"></span>
+											<input type="hidden" name="ld_insititution_program">
+										</div>
+									</div>
+									<br/><br/>
+									<div class="row">
+										<div class="col-lg-9">
+											<span class="text-16">Lokasi Institusi</span>
+										</div>
+										<div class="col-lg-3">
+											<span class="text-16 pull-right" id="txt_ld_insititution_branch"></span>
+											<input type="hidden" name="ld_insititution_branch">
+										</div>
+									</div>
+								</div>
+							</div>
+							<br/>
+							<div class="row border-bottom padding-bottom-2 padding-top-2">
+								<div class="col-lg-9">
+									<span class="text-16">Harga Program</span>
+								</div>
+								<div class="col-lg-3">
+									<span class="text-16 pull-right" id="txt_ld_program_fee"></span>
+									<input type="hidden" name="ld_program_fee">
+								</div>
+								<br/>
+							</div>
+							<br/>
+							<div class="row border-bottom padding-bottom-2 padding-top-2">
+								<div class="col-lg-9">
+									<span class="text-16">Periode Pinjaman</span>
+								</div>
+								<div class="col-lg-3">
+									<span class="text-16 pull-right" id="txt_ld_loan_tenor"></span>
+									<input type="hidden" name="ld_loan_tenor">
+								</div>
+								<br/>
+							</div>
+							<br/><br/>
+							<div class="row padding-bottom-2 padding-top-2">
+								<div class="pintek-border pintek-box border-radius-4" style="padding: 3%;">
+									<div class="row">
+										<div class="col-lg-6">
+											<span class="text-20">Pembayaran Pertama</span><br/>
+											<span class="text-20" id="down_payment_due_date"></span> <br/>
+											<div class="text-12 light-grey">(Termasuk Biaya Admin <span class="txt_admin_fee text-12"> </span>)</div>
+										</div>
+										<div class="col-lg-6">
+											<span class="text-24 bold pull-right pintek-black" id="txt_down_payment_summary"></span>
+											<input type="hidden" id="down_payment_summary" name="down_payment_summary"/>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-lg-12">
+											<span class="text-12">Tanggal jatuh tempo cicilan perbulan diperkirakan dari tanggal pembayaran pertama diterima. Tanggal jatuh tempo yang sebenarnya akan mengikuti setelah Anda melakukan konfirmasi pembayaran pertama</span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-5 col-lg-offset-1">
+							<div id="installment_informations_container"></div>
+							<br/>
+							<div class="row">
+								<div class="col-lg-12">
+									<span class="text-20">Masukkan nomor referensi (jika ada) </span>
+									<input type="hidden" id="reference_code_id" name="reference_code_id"/>
+									<input type="text" class="form-control pintek-textfield" id="reference_code" name="reference_code"/>
+									<span id="reference_exist_status"></span>
+								</div>
+							</div>
+							<br/>
+							<div class="row">
+								<div class="col-lg-12">
+									<button class="btn btn-lg pintek-bg-blue white text-16 pintek-button" id="btn_submit_application" style="width: 100%;" onclick="submit_application();return false;gtag('event','click', { 'event_category':'Apply', 'event_action' : 'Ajukan Dana Pinjaman', 'event_label' : 'Tombol Ajukan Dana Pinjaman'});">Ajukan Dana Pinjaman</button>
+								</div>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-upload">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+		<form id="form-upload-file" enctype="multipart/form-data">
+			<input type="hidden" name="document_upload_applicant_id" id="document_upload_applicant_id"/>
+			<input type="hidden" id="flag"/>
+			<div class="modal-header" style="border:none;">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+			</div>
+			<div class="modal-body">
+				<div class="row">
+					<div class="form-group">
+						<div class="col-lg-12">
+							<label class="form-label text-24 document_name"></label>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="form-group">
+						<div class="col-lg-12">
+							<div class="col-lg-12 pintek-box pintek-border border-radius-4" style="padding:4%;">
+								<div class="col-lg-8">
+									<p class="text-16">Unggah <span class="document_name"></span></p>
+									<p class="light-grey text-12">* .pdf, .jpg, .png, Maks. 2Mb</p>
+									<p id="file_name"></p>
+									<img id="image_preview" alt="" style="display:none;width:80%;"/> 
+									<label for="file_upload" class="error"></label>
+								</div>
+								<div class="col-lg-4">
+									<input type="file" class="file_upload" id="file_upload" name="file_upload" style="width:100%" onchange="preview_image();"/>
+									<button class="btn btn-lg pintek-bg-light-blue pintek-blue" style="width:100%;">
+										Pilih File
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="modal-footer">
+					<div class="row">
+						<div class="col-lg-8 col-lg-offset-4 nopadding">
+							<div class="row">
+								<div class="col-lg-6">
+									<button class="btn btn-lg btn-default text-16" style="width:100%;" onclick="$('#modal-upload').modal('hide');return false;">Batal</button>
+								</div>
+								<div class="col-lg-6">
+									<button class="btn btn-lg text-16 pintek-bg-blue white" style="width:100%;" onclick="upload_file();return false;">Simpan</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</form>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-success-apply">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document" style="width:50%;">
+		<div class="modal-body">
+			<div class="row">
+				<div class="col-lg-12">
+					<div class="col-lg-6">
+						<p class="text-40 pintek-black">Sukses!</p>
+						<p class="text-30 pintek-black" id="success-type"></p> 
+						<br/><br/><br/><br/><br/><br/><br/>
+						<p class="text-20" id="success-details"></p>
+					</div>
+					<div class="col-lg-6">
+						<div class="row"><img src="https://pintek.id/images/illustration-selamat.png" style="width:100%;"/></div>
+						<br/><br/><br/><br/>
+						<div class="row">
+							<a class="btn btn-lg pintek-bg-blue white" style="width:100%;" id="btn_check_status" onclick="gtag('event','click', { 'event_category':'Apply', 'event_action' : 'Sukses Apply', 'event_label' : 'Cek Status Pengajuan'});">Cek Status Pengajuan Anda Disini </a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-cancel-application">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document" style="padding: 1% 2% 1% 2%;">
+		<div class="modal-body">
+			<form class="cmxform" id="form-cancel-application">
+				<input type="hidden" name="loan_app_id" id="cancel_loan_app_id"/>
+				<div class="row margin-bottom-4">
+					<div class="col-lg-12 text-center">
+						<img src="https://pintek.id/images/warning-icon.png"  style="width:20%"/>
+					</div>
+				</div>
+				<div class="row margin-bottom-4">
+					<div class="col-lg-12 text-center text-30">Anda yakin untuk membatalkan proses pinjaman ini?</div>
+				</div>
+				<div class="row">
+					<div class="col-lg-12">
+						<div class="alert alert-danger" id="cancel_error_message" style="display: none;"></div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-lg-12">
+						<label class="form-label text-16">Alasan Anda</label>
+						<div class="custom-select pintek-border border-radius-4">
+							<select class="form-control pintek-select" id="reject_reason" name="reject_reason" onchange="change_reject_reason();">
+								<option value="">Pilih Alasan Anda</option>
+								<option value="1">Memutuskan untuk membayar lunas</option>
+								<option value="2">Tidak jadi belajar di institusi yang dituju</option>
+								<option value="3">Ingin mengganti institusi yang dituju</option>
+								<option value="4">Jumlah tenor yang diinginkan tidak tersedia</option>
+								<option value="5">Hanya mencoba saja</option>
+								<option value="6">Alasan lainnya</option>
+							</select>
+						</div>
+						<label class="error" for="reject_reason"></label>
+						<br/>
+						<div id="another_reason_container" style="display:none;">
+							<div class="row">
+								<div class="col-lg-8">
+									<input type="text" class="form-control pintek-textfield" name="another_reason" id="another_reason" placeholder="Masukkan Alasan Anda"/>
+								</div>
+								<div class="col-lg-4">
+									<button id="btn_add_another_reason" class="no-border btn-lg pintek-blue text-16" onclick="add_another_reason(); return false;" style="width:100%;">
+										<i class="fas fa-plus"></i> Tambah
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+		<div class="modal-footer">
+			<div class="row">
+				<div class="col-lg-6">
+					<button class="btn btn-lg border-blue pintek-border pintek-blue" onclick="$('#modal-cancel-application').modal('hide'); return false;" style="width:100%;">Tidak Jadi</button>
+				</div>
+				<div class="col-lg-6">
+					<button class="btn btn-lg pintek-bg-blue white" id="btn_confirm_reject" style="width:100%;" onclick="confirm_cancel();return false;">Batalkan</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-success-cancel">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+	<div class="modal-body">
+			<div class="row">
+				<div class="col-lg-12">
+					<p class="text-40 pintek-black">Sukses!</p>
+					<p class="text-30 pintek-black">Dana pinjaman Anda berhasil dibatalkan.</p> 
+					<br/><br/>
+					<p class="text-20">Untuk pertanyaan atau keluhan silakan menghubungi 021-30060799 (Jam Operasional Senin s/d Jumat, 09.00-18.00).</p>
+				</div>
+			</div>
+		</div>
+		<div class="modal-footer">
+			<div class="row">
+				<div class="col-lg-12">
+					<div class="col-lg-6 col-lg-offset-6">
+						<button class="btn btn-lg pintek-bg-blue white" onclick="location.reload();">Kembali</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-cannot-update">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+	<div class="modal-body">
+			<div class="row margin-bottom-4">
+				<div class="col-lg-12 text-center">
+					<img src="https://pintek.id/images/warning-icon.png" style="width:20%"/>
+				</div>
+			</div>
+			<div class="row margin-bottom-4">
+				<div class="col-lg-12 text-center">
+					<label class="text-20">Perhatian</label>
+				</div>
+			</div>
+			<div class="row margin-bottom-4">
+				<div class="col-lg-12">
+					<p class="text-16 text-center">
+						Pada proses ini Anda tidak dapat mengubah data. Silahkan kirim email permintaan ubah data ke <strong>info@pintek.id</strong>. Terima kasih.
+					</p>
+				</div>
+			</div>
+		</div>
+		<div class="modal-footer">
+			<div class="row">
+				<div class="col-lg-12">
+					<button class="btn btn-lg pintek-bg-blue white" onclick="location.reload();" style="width:100%;">Ok</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" tabindex="-1" role="dialog" id="modal-edit-account">
+	<div class="modal-dialog pintek-border pintek-box border-radius-4" role="document">
+	<div class="modal-header" style="border: none;">
+		<button type="button" class="close light-grey" data-dismiss="modal" aria-label="Close" style="opacity: 1; font-weight: normal;">X</button>
+	</div>
+	<div class="modal-body">
+		<div class="row">
+			<div class="col-lg-12">
+				<div class="alert alert-success" id="success_message" style="display: none;"></div>
+			</div>
+			<div class="col-lg-12">
+				<div class="alert alert-danger" id="error_message" style="display: none;"></div>
+			</div>
+			<div class="col-lg-12 text-center">
+				<span class="text-30 bold">Ubah Detail Akun</span>
+			</div>
+			<div class="col-lg-12">
+				<form class="cmxform" id="form-update-account">
+					<input type="hidden" id="update_registrant_id" name="registrant_id"/>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Nama Lengkap</label>
+							<div class="col-lg-12">
+								<input type="text" class="form-control pintek-textfield" id="update_registrant_name" name="registrant_name" />
+								<label class="error" for="registrant_name"></label>
+							</div>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Email</label>
+							<div class="col-lg-12">
+								<input type="text" class="form-control pintek-textfield" id="update_registrant_email" name="registrant_email" readonly="readonly"/>
+								<label class="error" for="registrant_email"></label>
+							</div>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Nomor Telepon</label>
+							<div class="col-lg-12">
+								<input type="text" class="form-control pintek-textfield" id="update_registrant_phone" name="registrant_phone" maxlength="15" />
+								<label class="error" for="registrant_name"></label>
+							</div>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Kata Sandi Saat Ini</label>
+							<div class="col-lg-12">
+								<input type="password" class="form-control pintek-textfield" id="update_registrant_password" name="registrant_password" readonly="readonly" />
+								<label class="error" for="registrant_password"></label>
+							</div>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Kata Sandi Saat Baru</label>
+							<div class="col-lg-12">
+								<input type="password" class="form-control pintek-textfield" id="update_registrant_new_password" name="registrant_new_password"/>
+								<label class="error" for="registrant_new_password"></label>
+							</div>
+						</div>
+					</div>
+					<div class="form-group">
+						<div class="row">
+							<label class="control-label col-lg-12">Ulangi Kata Sandi Saat Baru</label>
+							<div class="col-lg-12">
+								<input type="password" class="form-control pintek-textfield" id="update_registrant_confirm_new_password" name="registrant_confirm_new_password"/>
+								<label class="error" for="registrant_confirm_new_password"></label>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	<div class="modal-footer">
+		<div class="row">
+			<div class="col-lg-6">
+				<button class="btn btn-lg border-blue pintek-blue" onclick="$('#modal-edit-account').modal('hide')" style="width:100%;" id="btn_cancel_update">Batal</a>
+			</div>
+			<div class="col-lg-6">
+				<button class="btn btn-lg pintek-bg-blue white" onclick="confirm_update_account(); return false;" style="width:100%;" id="btn_confirm_update">Konfirmasi</a>
+			</div>
+		</div>
+	</div>
+</div>    </body>
+</html>

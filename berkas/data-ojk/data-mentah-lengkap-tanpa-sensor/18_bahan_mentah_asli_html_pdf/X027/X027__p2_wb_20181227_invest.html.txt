@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saya Modalin</title>
+    <!-- for-mobile-apps -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="Saya Modalin" />
+    <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+    function hideURLbar(){ window.scrollTo(0,1); } </script>
+    <!-- //for-mobile-apps -->
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="css/main.css" rel="stylesheet" type="text/css" media="all" />
+    <!-- js -->
+    <script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+    <script type="text/javascript" src="js/index-scoll.js"></script>
+    <!-- //js -->
+
+</head>
+<body>
+<header class="header">
+    <div class="container header-wrap">
+        <div class="col-md-2 col-xs-12"><a href="index.html"><img src="images/logo.jpg" alt="Saya Modalin" width="250" height="80"></a></div>
+        <div class="col-md-10 hidden-xs hidden-sm">
+            <ul class="pull-right">
+                <li><a href="index.html">Halaman Utama</a></li>
+                <li><a href="borrow.html">Pinjaman</a></li>
+                <li><a href="invest.html" class="active-menu">Pendanaan Modal</a></li>
+                <li><a href="aboutus.html">Tentang Kami</a></li>
+                <li><a href="helpcenter.html">Pusat Bantuan</a></li>
+                <li><img src="images/top-phone.png" alt="02122513048">02122513048</li>
+            </ul>
+        </div>
+    </div>
+</header>
+<div class="banner banner-invest">
+    <div class="container">
+        <div class="product-info">
+            <div class="product-title">Info Produk</div>
+            <div class="product-desc">
+                Sistem kami melalui standart risk control yang tinggi, menyaring user pinjaman yang paling berkualitas, anda bebas memilih pelanggan yang ingin dipinjamkan, dan meminjamkan dana kepada pelanggan. saat peminjam telah membayar pinjaman akan dihitungkan bunga dan dana pokok
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container advantage invest-desc">
+    <div class="col-md-12 advantage-title">
+        Mengapa memilih kami?
+    </div>
+    <div class="col-md-4">
+        <img src="images/invesst-1.png" alt="Pinjaman Cepat">
+        <div class="advantage-desc">Profit yang stabil dengan persentase bunga tahunan sebesar 20%</div>
+    </div>
+    <div class="col-md-4">
+        <img src="images/invesst-2.png" alt="Pinjaman Cepat">
+        <div class="advantage-desc">Risk control peminjam buruk kurang dari 1%</div>
+    </div>
+    <div class="col-md-4">
+        <img src="images/invesst-3.png" alt="Pinjaman Cepat">
+        <div class="advantage-desc">Periode yang pas , menciptakan keuntungan yang cepat</div>
+    </div>
+</div>
+<div class="how-loan-wrap hidden-xs">
+    <div class="container">
+        <div class="how-loan-title">Proses Pendanaan</div>
+        <div class="invest-process">
+            <img src="images/invest-process.png" alt="">
+        </div>
+    </div>
+</div>
+<div class="container faq-wrap">
+    <div class="faq-title">Syarat Untuk Mendanai</div>
+    <div class="invest-terms">
+        <img src="images/invest-terms.png" alt="">
+    </div>
+</div>
+
+<footer class="bottom">
+    <div class="container">
+        <div class="col-md-4 col-sm-4">
+            <div class="sitelink">
+                <ul>
+                    <li><a href="protocol-borrow.html">Perincian informasi pinjaman</a></li>
+                    <li><a href="protocol-invest.html">Standar penagihan</a></li>
+                    <!-- <li><a href="protocol-riskdisclaimer.html">Pernyataan tanggung jawab risiko</a></li> -->
+                    <li><a href="protocol-privacy.html">Kebijakan privasi</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="bottom-title">Download Saya Modalin</div>
+            <div class="bottom-googleplay">
+                <img src="images/Googleplay.png" alt="google paly" style="cursor:pointer;">
+            </div>
+            <div class="bottom-download">Anda dapat langsung menikmati produk kami <br />dengan mengunduh aplikasi kami.</div>
+        </div>
+        <div class="col-md-4 col-sm-4 bottom-right">
+            <div class="bottom-title">Hotline Layanan Pelanggan</div>
+            <div class="bottom-phone"><img src="images/bottom-phone.png" alt="02122513048">02122513048</div>
+            <div class="bottom-sevice">Senin sampai Jumat dari jam 09:30 sampai jam 18:30</div>
+            <div class="bottom-links">
+                <a href="" target="_blank"><img src="images/Facebook.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/t.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/ins.png" alt=""></a>
+            </div>
+        </div>
+        <div class="col-md-12 col-sm-12 bottom-copyright">Copyright © 2018 Saya Modalin All rights reserved</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,366 @@
+	<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:url" content="https://avantee.co.id/syarat-ketentuan" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Avantee" />
+	<meta property="og:title" content="Syarat & Ketentuan Pinjaman & Investasi | Avantee" />
+	<meta property="og:description" content="" />
+	<meta property="og:image" content="https://avantee.co.id/assets/images/logo.png" />
+	<meta name="Description" CONTENT="">
+	<meta name="Keywords " CONTENT="avantee, avantee.co.id, p2p, lending, pinjaman, bunga, menguntungkan, proses, cepat, investasi, peminjam, investor, borrower, jakarta, indonesia, ukm, bisnis, terpercaya, diandalkan, pendanaan">
+	<meta name="google-site-verification" content="m0Cnu3h6cOym-69vHBXYiDgAPM_KZQT-EsZX2trW5a8" />
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#2E9947">
+	<!-- Windows Phone -->
+	<meta name="msapplication-navbutton-color" content="#2E9947">
+	<!-- iOS Safari -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="#2E9947">
+	<link rel='stylesheet' id='avantee-fonts-css'  href='https://fonts.googleapis.com/css?family=Nunito+Sans:400,400i,700' type='text/css' media='all' />
+	<title>Syarat & Ketentuan Pinjaman & Investasi | Avantee</title>
+	<link rel="shortcut icon" type="image/x-icon" href="https://avantee.co.id/assets/images/icon.png?v=1" />
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/avantee/css/avantee-icons.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/newfonts/iconsfont/css/iconsfont.css" rel="stylesheet" />
+	<link href="https://avantee.co.id/assets/plugins/sweetalert2/css/sweetalert2.min.css" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/plugins/icheck/css/green.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+	<link href="https://avantee.co.id/assets/style/avtstyle.css?v=201908180433th" rel="stylesheet">
+	<link href="https://avantee.co.id/assets/style/avtavantee.css?v=201908180433th" rel="stylesheet">
+	<script type="text/javascript">var baseurl = 'https://avantee.co.id/';</script>
+	<script type='application/ld+json'>
+	{
+		"@context" : "http://schema.org",
+		"@type" : "Organization",
+		"name" : "Avantee",
+		"url" : "https://avantee.co.id",
+		"logo": "https://avantee.co.id/assets/images/logo.png",
+		"contactPoint": [{
+			"@type": "ContactPoint",
+			"telephone": "+6221 5738288",
+			"contactType": "customer service"
+		}]
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+		"@context": "http://schema.org",
+		"@type": "Person",
+		"name": "Avantee",
+		"url": "https://avantee.co.id/",
+		"sameAs": [
+			"https://www.facebook.com/avantee.id",
+			"https://www.linkedin.com/company/avantee-p2p-indonesia",
+			"https://www.instagram.com/avantee.id"
+		]
+	}
+	</script>
+	<noscript>
+		<style>
+			body * {
+				display: none;
+			}
+			h1 {
+				display: block;
+				text-align: center;
+			}
+			</style>
+			<h1>JavaScript is not enabled, please check your browser settings.</h1>
+	</noscript>
+</head>
+<body class="page-site-index homepage">
+	<div id="preloader">
+		<div class="load-img">
+			<img src="https://avantee.co.id/assets/images/logo-loading.png">
+		</div>
+		<div class="preloader--bounce">
+			<span class="line line-1"></span>
+			<span class="line line-2"></span>
+			<span class="line line-3"></span>
+			<span class="line line-4"></span>
+			<span class="line line-5"></span>
+			<span class="line line-6"></span>
+			<span class="line line-7"></span>
+			<span class="line line-8"></span>
+			<div class="load">Loading</div>
+		</div>
+	</div>
+
+	<div id="page-site-index" class="header-wrapper hfeed site clearfix">
+		<header id="masthead header" role="banner" class="header-section">
+			<a href="#main-menu-slide" class="btn-navbar-wrapper">
+				<div class="btn-navbar">
+					<span class="bar"></span>
+					<span class="bar"></span>
+					<span class="bar"></span>
+				</div>
+			</a>
+			<div class="container">
+				<div class="row">
+					<section class="logo col-lg-3 col-md-12 col-xs-12">
+						<a href="https://avantee.co.id/" rel="Avantee">
+							<img src="https://avantee.co.id/assets/images/logo.png" title="Avantee"/>
+						</a>
+					</section>
+					<section id="nav-container" class="navbar col-lg-6"><nav id="nav" class="top-menu"><ul class="menu"><li><a href="https://avantee.co.id/investasi">Pendanaan</a></li><li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li><li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li><li><a href="https://avantee.co.id/informasi">Informasi</a></li></ul></nav></section><section class="quick-links col-lg-3 col-md-12 col-xs-12"><a class="btn btn-medium btn-green empty white avt-mr10" href="https://avantee.co.id/login">Masuk</a><a class="btn btn-medium btn-blue empty white" href="https://avantee.co.id/register">Daftar</a></section>				</div>
+			</div>
+		</header>
+	</div>
+	
+	<div class="wrapper avt-mb0">
+<style type="text/css">
+.about-content p {
+	text-align: justify;
+}
+
+.about-content ol {
+	padding: 0 0 0 20px	;
+	margin-left: 0px;
+}
+
+.about-content li {
+	padding-left: 10px;
+	font-weight: bold;
+	padding-bottom: 10px;
+}
+
+.about-content li p,
+.about-content li > ol li {
+	font-weight: normal;
+	text-align: justify;
+	padding-bottom: 5px;
+}
+</style>
+<section class="page-content avt-ptb70" ui-jp="dashboard">
+	<div class="container">
+		<div class="row">
+			<article class="col-md-12 col-xs-12">
+				<section class="triggerAnimation animated" data-animate="fadeInLeft" style="">
+					<h3>Syarat & Ketentuan Umum</h3>
+				</section>
+			</article>
+
+			<article class="col-md-12 col-xs-12">
+				<div class="about-content" style="padding-top: 20px;">
+					<section class="heading-centered triggerAnimation animated" data-animate="bounceIn" style="">
+						<h4><b>HARAP MEMBACA SYARAT DAN KETENTUAN INI SECARA SEKSAMA</b></h4>
+					</section>
+					<section class="heading-centered triggerAnimation animated" data-animate="fadeInUp" style="">
+						<p>Dengan mengakses Situs Webs ini Anda setuju untuk terikat pada segala syarat dan ketentuan yang berhubungan dengan Situs Web ini dan materi apapun yang terkandung di dalamnya. <b><i>Avantee</i></b> memiliki hak untuk mengganti syarat dan ketentuan pada poin-point tertentu pada syarat dan ketentuan ini (apabila perlu) tanpa kewajiban untuk melakukan pemberitahuan terlebih dahulu.</p>
+						<p>Apabila Anda melanjutkan penggunaan dan akses pada Situs Web ini, Anda dianggap telah menerima dan menyetujui segala persyarat ini dan perubahan yang dilakukan. Apabila Anda tidak setuju dengan syarat dan ketentuan ini, silahkan meninggalkan Situs Web ini segera.</p>
+						<ol type="A">
+							<li>
+								<b>PENERAPAN PERSYARATAN</b>
+								<ol type="1">
+									<li>
+										Persyaratan ini berlaku untuk setiap penggunaan Situs Web dan dengan mengakses dan menggunakan Situs Web maka :
+										<ul>
+											<li>Anda setuju terhadap persyaratan ini; dan</li>
+											<li>Ketika Anda mengakses dan menggunakan Situs Web ini untuk dan atas nama orang lain atau perusahaan (“pihak lain”), Anda telah mengkonfirmasi bahwa Anda berwenang untuk mewakili dan pada kenyataannya juga telah menyetujui persyaratan ini atas nama pihak lain yang Anda wakilkan tersebut. Pihak lain yang Anda wakilkan juga menjadi terikat untuk setuju pada persyaratan ini.</li>
+										</ul>
+									</li>
+									<li>Jika Anda tidak menyetujui Persyaratan ini, atau Anda tidak berwenang mengakses dan menggunakan Situs Web ini, dan Anda harus segera berhenti mengakses Situs Web ini.</li>
+								</ol>
+							</li>
+							<li>
+								<b>PERUBAHAN ATAS PERSYARATAN</b>
+								<p><b><i>Avantee</i></b> dapat mengubah Persyaratan ini setiap saat dengan memperbaruinya di Situs Web. Kecuali dinyatakan lain, setiap perubahan akan segera berlaku dan Anda bertanggung jawab untuk memastikan bahwa Anda mengetahui segala perubahan dan/atau atas adanya persyaratan terbaru tersebut.</p>
+								<p>Dengan terus mengakses dan menggunakan Situs Web, Anda setuju untuk terikat dengan Persyaratan yang telah diubah di Situs Web.</p>
+							</li>
+							<li>
+								<b>KEAKURATAN DATA</b>
+								<ol type="1">
+									<li>Anda setuju bahwa dengan mengakses Situs Web dan menggunakan layanan, Anda menjamin keaslian dan keakuratan data yang Anda berikan di Situs Web. Data yang Anda berikan benar, akurat, lengkap, terbaru dan tidak menyesatkan.</li>
+									<li>
+										Anda setuju untuk :
+										<ul>
+											<li>Memberikan update dan informasikan kepada <b><i>Avantee</i></b> tentang perubahan apapun pada data dan/informasi Anda, segera setelah terjadi perubahan tersebut.</li>
+											<li>Memberikan ijin kepada <b><i>Avantee</i></b> untuk mengakses informasi yang diberikan dalam rangka pengecekan dan melakukan proses pengajuan kredit.</li>
+											<li>Menyimpan kata sandi dan data pribadi Anda dengan aman dan selalu menjaga kerahasiaanya.</li>
+											<li>Jika Anda bertindak untuk organisasi, asosiasi atau perusahaan, Anda bertanggung jawab penuh atas penggunaan layanan, termasuk namun tidak terbatas untuk melakukan hal-hal seperti yang tercantum dalam huruf a dan huruf b di atas.</li>
+										</ul>
+									</li>
+									<li>Jika <b><i>Avantee</i></b> mengetahui, baik secara langsung maupun di masa mendatang, bahwa data atau informasi yang Anda berikan kepada <b><i>Avantee</i></b> salah, diduga salah dan / atau tidak akurat, maka <b><i>Avantee</i></b> berhak memblokir akses Anda ke Situs Web. Anda akan bertanggung jawab atas segala kerusakan yang timbul atau akan timbul, baik material atau tidak penting, karena ketidakakuratan yang Anda berikan.</li>
+								</ol>
+							</li>
+							<li>
+								<b>PERSETUJUAN PENGGUNAAN TRANSAKSI ELEKTRONIK</b>
+								<ol type="1">
+									<li>Dengan menggunakan dan mengakses Situs Web sebagai pengguna, Anda memahami dan menyetujui bahwa segala bentuk komunikasi dari <b><i>Avantee</i></b> kepada Anda terkait dengan layanan melalui Situs Web  akan diberikan secara elektronik baik melalui email atau dipublikasikan di Situs Web.</li>
+									<li>Anda setuju untuk menerima semua dokumen, notifikasi dan kesepakatan yang timbul secara elektronik dari penggunaan Situs Web dan layanan Anda, termasuk layanan sebagai Kreditor dan Debitur. Semua persetujuan Anda atas dokumen, notifikasi dan persetujuan yang timbul secara elektronik dari penggunaan Situs Web dan layanan disediakan dengan cara mendaftar secara elektronik.</li>
+									<li>Perjanjian apa pun yang Anda berikan secara elektronik melalui Situs Web sepenuhnya bertanggung jawab dan mengikat Anda sebagai pengguna layanan, baik hak dan kewajiban yang timbul dari perjanjian atau ketentuan dan persyaratan umum ini.</li>
+								</ol>
+							</li>
+							<li>
+								<b>KEWAJIBAN PENGGUNA WEB</b>
+								<ol type="1">
+									<li>Anda harus memberikan informasi yang benar, terkini dan lengkap dalam hubungan Anda dengan <b><i>Avantee</i></b> (termasuk saat membuat akun), dan harus segera memperbarui informasi tersebut sesuai kebutuhan sehingga informasinya tetap benar, terkini dan lengkap.</li>
+									<li>Jika Anda diberikan User ID dan atau data apapun dari <b><i>Avantee</i></b>, Anda Harus menjaga User ID dan data lain tersebut tetap aman, tidak mengizinkan orang lain untuk menggunakan User ID Anda, termasuk tidak mengungkapkan atau memberikannya kepada orang lain dan segera memberita jika Anda mengetahui adanya pengungkapan atau penggunaan User ID Anda yang tidak sah.</li>
+									<li>Anda tidak boleh bertindak dengan cara apapun, atau menggunakan atau mengenalkan apapun (virus, worm, trojan horse, timebomb, keystroke logger, spyware atau fitur sejenis lainnya) yang dengan cara apapun berbahya, atau mungkin berbahaya bagi Situs Web dan/atau berupaya merusak atau mengganggu Situs Web.</li>
+									<li>Kecuali dengan persetujuan <b><i>Avantee</i></b>, akses terhadap Situs Web hanya boleh dilakukan melalui browser web standard dan bukan dengan metode lain (seperti scraping, deep-linking, harvesting, data mining, penggunaan robot atau spider, automation, atau pengumpulan data, ekstraksi atau metode pemantauan yang serupa).</li>
+									<li>Anda harus terlebih dahulu mendapatkan izin tertulis dari <b><i>Avantee</i></b> untuk membuat link ke Situs Web <b><i>Avantee</i></b>.</li>
+									<li>Anda mengganti kerugian <b><i>Avantee</i></b> terhadap semua kerugian yang <b><i>Avantee</i></b> derita atau alami sebagai akibat langsung atau tidak langsung dari kegagalan Anda untuk mematuhi Persyaratan ini, termasuk adanya kegagalan orang yang mengakses dan menggunakan Situs <b><i>Avantee</i></b> dengan menggunakan User ID Anda.</li>
+								</ol>
+							</li>
+							<li>
+								<b>HAK CIPTA</b>
+								<ol type="1">
+									<li><b><i>Avantee</i></b> (dan pemberi lisensi <b><i>Avantee</i></b>) memiliki semua hak kepemilikan dan hak atas kekayaan intelektual pada Situs Web (termasuk namun tidak terbatas pada semua informasi, data, teks, grafik, karya seni, foto, logo, ikon, rekaman suara, video dan tampilan dan nuansa), dan sistem pendukung.</li>
+									<li>Kecuali dengan persetujuan tertulis dari <b><i>Avantee</i></b>, hak atas kekayaan intelektual pada Situs Web tidak dapat diduplikasikan, ditransmisikan, dipajang, didistribusikan (untuk kompensasi atau sejenisnya), diubah atau disimpan untuk dengan cara dan tujuan apapun.</li>
+								</ol>
+							</li>
+							<li>
+								<b>PEMBEBASAN TANGGUNG JAWAB AVANTEE</b>
+								<ol type="1">
+									<li>Anda mengakses dan menggunakan Situs Web dengan risiko Anda sendiri.</li>
+									<li>Informasi yang terdapat pada Situs Web ini disediakan “apa adanya”. <b><i>Avantee</i></b> tidak memberikan jaminan terhadap tingkat akurasi pada materi yang tersedia, baik secara langsung maupun tidak langsung.</li>
+									<li><b><i>Avantee</i></b> tidak dapat dan tidak menjamin tingkat akurasi, keabsahan, kecocokan atau kesempurnaan dari informasi atau data yang tersedia untuk Anda untuk tujuan apapun di dalam Situs Web ini.</li>
+									<li><b><i>Avantee</i></b> tidak akan bertanggung jawab pada setiap kerugian atau kerusakan yang dapat muncul dari terjadinya intersepsi oleh pihak ketiga terhadap informasi yang tersedia kepada Anda melalui Web Situs ini.</li>
+									<li>Tidak satupun dari <b><i>Avantee</i></b> termasuk juga afiliasinya, direktur, petugas, pekerja atau perwakilannya akan menanggung atau bertanggung jawab terhadap segala jenis kerugian atau kerusakan yang Anda lakukan atau alami dalam kondisi terjadinya kegagalan atau interupsi pada Situs Web ini, atau yang berakibat pada tindakan atau kelalaian dari pihak lainnya sehingga mempengaruhi akses Anda, ketidakmampuan untuk mengakses, atau untuk menggunakan Situs Web ini atau materi yang terdapat di dalamnya.</li>
+									<li>
+										Sejauh diizinkan oleh undang-undang, <b><i>Avantee</i></b> dan pemberi lisensi <b><i>Avantee</i></b> tidak bertanggung jawab atau bertanggung jawab kepada Anda atau orang lain atas kerugian sehubungan dengan keadaan:
+										<ul>
+											<li>Situs Web tidak tersedia (seluruhnya atau sebagian) atau tampilannya menjadi lambat.</li>
+											<li>Ada kesalahan dalam, atau kelalaian dari, informasi apapun yang tersedia melalui Situs Web.</li>
+											<li>Paparan virus atau bentuk gangguan lainnya yang dapat merusak sistem komputer Anda atau menyebabkan Anda terkena penipuan saat mengakses atau menggunakan Situs Web. Untuk menghindari keraguan, Anda bertanggung jawab untuk memastikan proses dimana Anda mengakses dan menggunakan Situs Web melindungi Anda dari hal ini.</li>
+											<li>Situs manapun yang terhubung dari Situs Web Tautan di Situs Web ini ke situs lain tidak menyiratkan pengesahan, persetujuan atau rekomendasi dari, atau tanggung jawab atas situs-situs tersebut atau isinya.</li>
+										</ul>
+									</li>
+									<li>Informasi yang tersedia di dalam Situs Web ini hanya bertujuan untuk memberikan informasi. Sehingga Situs Web tidak dapat dianggap sebagai penawaran atau permintaan, atau dianggap sebagai rekomendasi untuk membeli, menjual atau juga mencapai kesepakatan dengan pemberian pinjaman apapun. Anda sangat disarankan untuk mendapatkan saran independen dalam memberikan pinjaman, finansial, legal dan pajak sebelum melanjutkan dengan pemberian pinjaman apapun. Tidak ada hal yang terdapat di dalam Situs Web ini yang bersifat atau ditafsirkan sebagai saran arahan dan rekomendasi untuk melakukan pemberian pinjaman.</li>
+								</ol>
+							</li>
+							<li>
+								<b>KEBIJAKAN PRIVASI DAN KONTEN PENGGUNA</b>
+								<ol type="1">
+									<li>
+										<b><i>Avantee</i></b> menghormati perlindungan atas privasi Anda. <b><i>Avantee</i></b> tidak mengumpulkan informasi pribadi tentang Anda kecuali Anda secara khusus dan dengan sengaja memilih untuk memberikan informasi tersebut kepada <b><i>Avantee</i></b> berupa:
+										<ul>
+											<li>Data pribadi yang Anda berikan kepada <b><i>Avantee</i></b>.</li>
+											<li>Setiap data yang dibutuhkan untuk mengakses akun Anda sebagai Pengguna, termasuk namun tidak terbatas pada Alamat IP, e-mail, nomor telpon  dan hal lain saat  Anda mengunjungi dan mengakses Situs Web.</li>
+										</ul>
+									</li>
+									<li>Anda bertanggung jawab penuh atas semua materi dan informasi yang Anda berikan, unggah, publikasikan, dan tampilkan di Situs Web serta semua materi dan informasi yang Anda kirim atau berikan kepada Pengguna lain.</li>
+									<li>Anda memahami dan menyetujui bahwa <b><i>Avantee</i></b> memiliki hak, namun tidak berkewajiban, untuk meninjau dan menghapus semua isi Pengguna atas kebijakannya sendiri (tanpa pemberitahuan), termasuk namun tidak terbatas pada, konten Pengguna atas pertimbangan <b><i>Avantee</i></b> yang diklasifikasikan sebagai pelanggaran terhadap persyaratan dan ketentuan umum ini, bertentangan dengan hukum dan peraturan yang berlaku, atau dapat melanggar atau membahayakan hak dan keamanan Pengguna lain.</li>
+									<li>Dengan menggunakan Situs Web ini, Anda memberi hak kepada <b><i>Avantee</i></b> untuk menggunakan, menyalin, menampilkan, memformat ulang, dan mendistribusikan Konten Pengguna untuk tujuan lain (pemasaran dan / atau promosi) atau hal lain yang terkait dengan Situs Web. Anda berhak mencabut konten Pengguna Anda kapan saja dan jika Anda mencabut Konten Pengguna Anda dari Situs Web, setiap hak yang Anda berikan kepada <b><i>Avantee</i></b> sebagaimana dinyatakan di atas akan tetap berlaku.</li>
+								</ol>
+							</li>
+							<li>
+								<b>PENGHAPUSAN AKUN</b>
+								<ol type="1">
+									<li>Anda setuju bahwa jika terjadi pelanggaran yang Anda lakukan terhadap ketentuan dalam persyaratan dan ketentuan ini atau dengan undang-undang yang berlaku, <b><i>Avantee</i></b> dapat secara sepihak dan tanpa pemberitahuan sebelumnya menghapus Akun Anda di Situs Web, membatasi akses Anda ke Situs Web  dan menghentikan Layanan untuk Anda. Anda setuju bahwa setiap kehilangan materi atau materi yang timbul dari penghentian Akun Anda dan / atau pembatasan akses terhadap hal-hal seperti yang disebutkan di atas adalah tanggung jawab Anda sepenuhnya.</li>
+									<li>Anda setuju untuk melepaskan, membebaskan, dan membebaskan <b><i>Avantee</i></b>, afiliasi, pemegang saham, direktur, komisaris, karyawan, subkontraktor, pemasok, agen dari dan atas segala dan segala kewajiban, klaim, kerugian, kerusakan, termasuk biaya konsultan hukum, yang timbul dari pelanggaran terhadap persyaratan dan ketentuan umum ini dan persyaratan lain yang ditetapkan oleh <b><i>Avantee</i></b>.</li>
+								</ol>
+							</li>
+						</ol>
+					</section>
+				</div>
+			</article>
+		</div>
+	</div>
+</section>
+		<footer class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-12">
+						<div class="footer-section">
+							<div class="row row-footer">
+								<div class="col-md-9 col-xs-12">
+									<ul class="footer-menu" style="font-size: 14px;">
+										<li><a href="https://avantee.co.id/hubungi-kami">Hubungi Kami</a></li>
+										<li><a href="https://avantee.co.id/faq">FAQ</a></li>
+										<li><a href="https://avantee.co.id/syarat-ketentuan">Syarat & Ketentuan</a></li>
+																				<li><a href="https://avantee.co.id/karir">Karir</a></li>
+									</ul>
+									<p style="font-size: 14px;">&copy; 2018 Avantee All rights reserved</p>
+									<div class="row">
+										<div class="col-md-10">
+											<ul class="footer-social">
+												<li>
+													<a href="https://www.facebook.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.linkedin.com/company/avantee-p2p-indonesia" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+												<li>
+													<a href="https://www.instagram.com/avantee.id" target="_blank">
+														<span class="fa-stack">
+															<i class="fa fa-square fa-stack-2x"></i>
+															<i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+														</span>
+													</a>
+												</li>
+											</ul>
+
+										</div>
+									</div>
+								</div>
+								<div class="col-md-3 col-xs-12">
+									<p>PT Grha Dana Bersama <br>ANZ Tower Lt 16 <br>Jl Jend. Sudirman Kav 33A <br>Jakarta 10220</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		 <a href="#" class="scroll-up">Scroll</a>
+	</div>
+	<div class="modal fade" id="myModal" tabindex="-1" role="dialog"></div>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/df-number-format/2.1.6/jquery.number.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/stellar.js/0.6.2/jquery.stellar.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.19.4/moment-with-locales.min.js"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.14/moment-timezone-with-data-2012-2022.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+	<script src="https://avantee.co.id/assets/plugins/sweetalert2/js/sweetalert2.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/iCheck/1.0.1/icheck.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-throttle-debounce/1.1/jquery.ba-throttle-debounce.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/hideShowPassword.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/nicescroll.min.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/plugins.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/config.lazyload.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/ui-load.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/avantee.js"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/scripts.js?v=043311"></script>
+	<script src="https://avantee.co.id/assets/javascripts/plugins/include.js"></script>
+	<div id="main-menu-slide" class="side-mobilemenu">
+		<div class="mm-inner">
+			<ul class="menu">
+				<li><a href="https://avantee.co.id/investasi">Pendanaan</a></li>
+				<li><a href="https://avantee.co.id/pinjaman">Peminjaman</a></li>
+				<li><a href="https://avantee.co.id/tentang-kami">Tentang Kami</a></li>
+				<li><a href="https://avantee.co.id/informasi">Informasi</a></li>
+			</ul>
+		</div>
+	</div>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-117413906-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-117413906-1');
+	</script>
+</body>
+</html>

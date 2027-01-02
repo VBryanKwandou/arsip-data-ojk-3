@@ -1,0 +1,448 @@
+<!DOCTYPE html><html lang="id"><head>
+		<meta charset="UTF-8">
+		<link rel="icon" type="image/svg+xml" href="/favico.svg">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Kebijakan Privasi - KlikA2C</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Geist:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+		<script src="/liveness-sdk/builder.js"></script>
+		<script type="module" crossorigin="" src="/assets/index-C5mkn8SP.js"></script>
+	<link rel="modulepreload" as="script" crossorigin="" href="/assets/bootstrap-0Lrgbhpa.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/routes-WikN0R9P.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/LandingPages--jeLVBNA.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/purify.es-CNqF_6DN.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/index-C5mkn8SP.js"><link rel="stylesheet" crossorigin="" href="/assets/LandingPages-BbNIz2kv.css"><meta name="description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."><meta property="og:title" content="Kebijakan Privasi - KlikA2C"><meta property="og:description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."></head>
+
+	<body>
+		<div id="root"><div class="landing-site"><a href="#landing-main" class="lp-skip">Lewati ke konten</a><header class="lp-header"><div class="lp-container lp-header-inner"><a aria-label="KlikA2C Beranda" href="/" data-discover="true"><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-primary.png"></a><button class="lp-menu-toggle" aria-label="Menu navigasi" aria-expanded="false" aria-controls="landing-navigation">Menu ☰</button><nav id="landing-navigation" aria-label="Navigasi utama" class=""><a href="/lender" data-discover="true">Pemberi Pinjaman</a><a href="/borrower" data-discover="true">Penerima Pinjaman</a><a href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/hubungi-kami" data-discover="true">Hubungi Kami</a><a class="lp-auth-button" href="/auth/login">Masuk / Daftar</a></nav><div class="lp-tkb" role="region" aria-label="Indikator TKP" aria-busy="false"><span class="lp-tkb-label">Lancar</span><strong>89,44%</strong><div class="lp-tkb-dots"><button aria-label="Tampilkan Lancar" aria-pressed="true"></button><button aria-label="Tampilkan Dalam Perhatian Khusus" aria-pressed="false"></button><button aria-label="Tampilkan Kurang Lancar" aria-pressed="false"></button><button aria-label="Tampilkan Diragukan" aria-pressed="false"></button><button aria-label="Tampilkan Macet" aria-pressed="false"></button></div></div></div></header><main id="landing-main" tabindex="-1"><article class="lp-container lp-legal"><nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/" data-discover="true">Beranda</a><span aria-hidden="true">/</span><span aria-current="page">Kebijakan Privasi</span></nav><h1>Kebijakan Privasi</h1><button class="lp-text-button lp-no-print">Cetak / simpan PDF</button><div class="">
+  <div>
+    <h5>A. Ketentuan Umum</h5>
+    <ul>
+      <li>
+        <strong>KlikA2C</strong> adalah perusahaan berbentuk badan hukum Indonesia
+        yang telah memperoleh izin usaha dari Otoritas Jasa Keuangan dan berada
+        di bawah pengawasan Otoritas Jasa Keuangan sebagai Penyelenggara Layanan
+        Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI), yang menyediakan,
+        mengelola, dan mengoperasikan layanan pendanaan untuk mempertemukan
+        Pemberi Dana dengan Penerima Dana melalui Sistem Elektronik, sebagaimana
+        diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 40 Tahun 2024 tentang
+        Layanan Pendanaan Bersama Berbasis Teknologi Informasi
+        ("<strong>POJK 40/2024</strong>").
+      </li>
+      <li>
+        Layanan Pendanaan Bersama Berbasis Teknologi Informasi
+        ("<strong>Layanan</strong>") adalah layanan jasa keuangan untuk
+        mempertemukan pemberi pinjaman dengan penerima pinjaman dalam rangka
+        penyediaan fasilitas pinjaman&nbsp; dalam mata uang rupiah secara
+        langsung melalui sistem elektronik dengan menggunakan jaringan internet.
+      </li>
+      <li>
+        Layanan ini disediakan KlikA2C sesuai dengan kebijakan, aturan ataupun
+        prosedur internalnya yang dapat berubah dari waktu ke waktu sesuai
+        diskresinya ("<strong>Layanan KlikA2C</strong>").
+      </li>
+      <li>
+        Layanan ini disediakan dan diberikan KlikA2C melalui Platform KlikA2C.
+      </li>
+      <li>
+        Platform KlikA2C adalah (a) portal web dan atau versi mobile dari portal
+        web yang dibuat, dimiliki dan dioperasikan oleh KlikA2C yang saat ini
+        terletak di dan dapat di akses pada URL berikut: www.KlikA2C.com dan
+        ataupun www.KlikA2C.co.id berikut perubahan URL tersebut dari waktu ke
+        waktu; dan/atau (b) aplikasi mobile dari www.KlikA2C.com dan
+        www.KlikA2C.co.id yang dibuat, dimiliki dan dioperasikan oleh KlikA2C,
+        termasuk iOS dan android berikut perubahannya dari waktu ke waktu.
+      </li>
+      <li>
+        Kebijakan Privasi ini berlaku mengikat, dianggap telah dibaca, dipahami
+        dan disetujui oleh seluruh pengunjung Platform KlikA2C, khususnya
+        Pengguna Pasal 1 angka 29 Peraturan Otoritas Jasa Keuangan Nomor 40 Tahun
+        2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi
+        ("<strong>POJK 40/2024</strong>") yaitu
+        Pemberi Pinjaman dan Penerima Pinjaman yang menggunakan Layanan KlikA2C
+        atau memanfaatkan Platform KlikA2C (selanjutnya seluruhnya disebut
+        sebagai "<strong>Anda</strong>").
+      </li>
+      <li>
+        “<strong>Tim Layanan Konsumen</strong>” adalah tim internal
+        KlikA2C yang bertugas melayani para Pengguna Platform KlikA2C sehubungan
+        dengan manajemen Data Pribadi Pengguna.
+      </li>
+    </ul>
+    <h5>B. Ketentuan Khusus</h5>
+    <ul>
+      <li>
+        <h5>1. Ruang Lingkup</h5>
+        <ul>
+          <li>
+            KlikA2C berkomitmen untuk mengupayakan perlindungan kerahasiaan Data
+            Pribadi Anda sesuai dengan ketentuan dalam Kebijakan Privasi ini dan
+            tidak menggunakan Data Pribadi tersebut untuk tujuan apa pun selain
+            untuk pemberian fasilitas Pinjaman dan pelaksanaan kegiatan usaha
+            KlikA2C, operasional maupun pemberian jasa dan layanan KlikA2C atau
+            pengoperasian Platform KlikA2C sesuai dengan ketentuan Kebijakan
+            Privasi ini, namun dengan ketentuan bahwa hal-hal di atas tidak
+            berlaku untuk Data Pribadi yang:
+            <ul>
+              <li>
+                suatu pihak dapat memperlihatkan bahwa pihak tersebut secara sah
+                telah memiliki Data Pribadi tersebut sebelum pengungkapannya
+                oleh pihak tersebut dan tidak diperoleh dari Pihak yang
+                Mengungkapkan atau pihak lain yang terikat kewajiban untuk
+                menjaga kerahasiaan informasi yang diperoleh dari Pihak yang
+                Mengungkapkan;
+              </li>
+              <li>
+                Data Pribadi tersebut umumnya diketahui publik dan waktu itu
+                belum diketahui melalui setiap pelanggaran Hukum yang berlaku;
+              </li>
+              <li>
+                merupakan atau secara sah menjadi informasi yang diketahui umum,
+                bukan karena pelanggaran oleh Pihak yang Menerima atau
+                Perwakilannya;
+              </li>
+              <li>
+                Data Pribadi tersebut selanjutnya diperoleh secara sah oleh
+                pihak tersebut tanpa larangan kerahasiaan dari sumber-sumber
+                lain;
+              </li>
+              <li>
+                Data Pribadi tersebut disyaratkan untuk diungkapkan oleh
+                perintah pengadilan, putusan pengadilan, putusan arbiter,
+                institusi pemerintah, pejabat pemerintah atau menurut Hukum yang
+                berlaku; dan/atau
+              </li>
+              <li>
+                Data Pribadi yang dapat dibuktikan secara tertulis telah
+                dikembangkan sendiri oleh pihak yang menerima tanpa menggunakan
+                Informasi Rahasia yang diungkapkan oleh pihak yang
+                mengungkapkan.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Ruang Lingkup atau cakupan definisi Data Pribadi meliputi segala
+            data, keterangan, informasi dan dokumen pengunjung, Pengguna
+            dan/atau pihak terkait Pengguna (keluarga, rekan, karyawan,
+            perusahaan, direktur, pegawai atau kuasanya, kuasa atau wali,
+            pemilik, pemberi dana utama, partner, penyedia jasa bagi Pengguna,
+            penjamin, penyedia jaminan lainnya, dan pihak-pihak lain yang
+            terkait), pola atau kebiasaan Anda dalam penggunaan Platform
+            KlikA2C, profil risiko, portfolio pemberian pinjaman, sejarah
+            pencarian atau penggunaan layanan serta sejarah transaksi yang Anda
+            lakukan di Platform KlikA2C, dan informasi terkait pola atau
+            kebiasaan lainnya termasuk data, informasi dan dokumen terkait atau
+            turunannya yang berhubungan dengan penggunaan dan/atau pengaksesan
+            Platform KlikA2C oleh Anda yang termasuk namun tidak terbatas pada
+            Data Pribadi yang:
+            <ul>
+              <li>
+                dipersyaratkan atau diperoleh KlikA2C dari Pengguna atau
+                diserahkan, disingkapkan, diunduh atau diajukan Pengguna melalui
+                Platform KlikA2C atau sumber daya KlikA2C;
+              </li>
+              <li>
+                diperoleh dan/atau didapatkan dari pihak ketiga dengan
+                persetujuan dari Anda;
+              </li>
+              <li>
+                dikumpulkan oleh KlikA2C ketika Anda berpartisipasi dalam acara
+                yang diselenggarakan oleh KlikA2C, seperti perayaan, seminar,
+                workshop, program kontes atau penghargaan serta acara lainnya,
+                yang dapat termasuk segala dokumentasi berupa foto, rekaman
+                video dan/atau suara Anda;
+              </li>
+              <li>
+                diperoleh atau diakses secara sah oleh KlikA2C berdasarkan
+                kebijakan dan prosedur internal KlikA2C terkait Layanan KlikA2C
+                selama Anda masih terikat pada Kebijakan Privasi ini; dan/atau
+              </li>
+              <li>
+                wajib diserahkan atau telah diberikan oleh Anda secara menurut
+                ketentuan Perjanjian Berlangganan dan/atau Perjanjian Pinjaman
+                atau secara sukarela dari waktu ke waktu.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li>
+        <h5>2. Tujuan</h5>
+        <p>
+          KlikA2C berhak meminta, memperoleh, mengumpulkan, mengolah, menyimpan,
+          dan menggunakan Data Pribadi Anda dalam rangka atau terkait dengan
+          upaya atau tujuan:
+        </p>
+        <ul>
+          <li>Mengelola akurasi informasi yang Anda berikan;</li>
+          <li>
+            Asesmen, analisis, verifikasi, validasi atau pemeriksaan terhadap
+            (i) permohonan atau aplikasi perolehan pinjaman; (ii) proses atau
+            permohonan pendaftaran sebagai Pemberi Pinjaman; dan/atau (iii)
+            profil Anda;
+          </li>
+          <li>
+            Pemenuhan hak dan kewajiban KlikA2C berdasarkan ketentuan hukum dan
+            peraturan perundang-undangan, Perjanjian Berlangganan dan/atau
+            Perjanjian Pinjaman;
+          </li>
+          <li>
+            Pelaksanaan dan pengawasan atas pelaksanaan Perjanjian Berlangganan
+            dan/atau Perjanjian Pinjaman;
+          </li>
+          <li>
+            Pelaksanaan kegiatan usaha dan operasional KlikA2C dari waktu ke
+            waktu dengan iktikad baik;
+          </li>
+          <li>
+            Survey, riset, evaluasi dan/atau pengembangan produk atau layanan
+            oleh KlikA2C atau pihak terkait yang berkepentingan;
+          </li>
+          <li>
+            Mempelajari perilaku pengunjung dan Pengguna Layanan Pinjam Meminjam
+            Uang Berbasis Teknologi Informasi; dan
+          </li>
+          <li>
+            Penegakan hukum dan kepatuhan KlikA2C terhadap ketentuan hukum dan
+            peraturan perundang-undangan.
+          </li>
+        </ul>
+        <p>
+          Tujuan-tujuan di atas tetap menjadi landasan bagi KlikA2C untuk
+          menyimpan, mengolah dan menggunakan Data Pribadi Anda yang
+          diatur&nbsp; pada Kebijakan Privasi ini, dan untuk menggunakannya,
+          menyerahkannya atau menyingkapkannya dengan iktikad baik kepada:
+        </p>
+        <ul>
+          <li>
+            AFPI/FDC, bank, biro penilai kredit, agen, mitra, atau penyedia jasa penunjang
+            lainnya, termasuk namun tidak terbatas pada jasa perbankan,
+            penagihan, pengiriman dana, administrasi, surat menyurat,
+            telekomunikasi, pusat telepon, proses bisnis, perjalanan, visa,
+            manajemen pengetahuan, sumber daya manusia, proses data, teknologi
+            informasi, komputer, pembayaran, pengumpulan hutang, pengecekan
+            referensi kredit, atau keamanan atau jasa lain yang berkepentingan
+            selama terikat pada suatu tanggung jawab kerahasiaan atas Data
+            Pribadi Anda;
+          </li>
+          <li>
+            Individu dan/atau entitas yang merupakan pihak ketiga lainnya yang
+            terkait atau merupakan bagian dari KlikA2C dan berada dalam tanggung
+            jawab kerahasiaan atas Data Pribadi Anda untuk tujuan tertentu;
+          </li>
+          <li>
+            Individu dan/atau entitas, termasuk namun tidak terbatas pada
+            Otoritas Jasa Keuangan, pengadilan, kejaksaan, kepolisian, institusi
+            pemerintah lainnya baik atas inisiatif KlikA2C atau sebagaimana
+            diwajibkan oleh ketentuan hukum dan peraturan perundang-undangan,
+            arahan, instruksi atau kebijakan institusi pemerintah atau pejabat
+            pemerintah;
+          </li>
+          <li>
+            Setiap pihak atau calon pengalihan dari KlikA2C atau pemindahan dari
+            KlikA2C dalam hubungannya dengan Penerima Pinjaman, atau seluruh
+            maupun sebagian aset atau bisnis KlikA2C; dan/atau
+          </li>
+          <li>
+            pihak-pihak yang memberikan atau mengajukan untuk memberikan jaminan
+            atau jaminan pihak ketiga untuk menjamin atau menjaga kewajiban
+            Penerima Pinjaman.
+          </li>
+        </ul>
+      </li>
+      <li>
+        <h5>3. Cara Perolehan, Pengumpulan dan Penyimpanan Data Pribadi</h5>
+        <p>
+          KlikA2C berhak memperoleh, mengumpulkan dan menyimpan Data Pribadi
+          (secara terenkripsi) dari dan/atau melalui Platform KlikA2C, telepon,
+          diperoleh dari alat, sistem atau sumber daya KlikA2C, dari pihak
+          ketiga berdasarkan persetujuan Anda (termasuk namun tidak terbatas
+          pada lembaga atau biro pemeringkat kredit), afiliasi atau pihak
+          terkait maupun perwakilan KlikA2C, maupun diakses KlikA2C atau
+          diajukan oleh Anda melalui atau diperoleh dari sistem, perangkat keras
+          (hardware), perangkat lunak (software) atau peralatan (devices) yang
+          KlikA2C atau Anda gunakan atau terlibat dalam pemanfaatan Layanan
+          KlikA2C atau Platform KlikA2C.
+        </p>
+        Penyimpanan Data Pribadi oleh KlikA2C adalah selama paling singkat 5
+        (lima) tahun sesuai ketentuan 15 ayat (3) Peraturan Menteri Komunikasi
+        dan Informatika Nomor 20 Tahun 2016 tentang Perlindungan Data Pribadi
+        Dalam Sistem Elektronik. KlikA2C akan melakukan penyimpanan ini sesuai
+        kebijakan atau diskresinya, baik melalui sistem KlikA2C atau sistem,
+        server atau database pihak lain atau penyedia jasa pihak ketiga lain
+        yang bekerjasama dengan KlikA2C ("Penunjukan Pihak Ketiga Untuk
+        Penyimpanan Data Pribadi") dengan tetap mengutamakan kerahasiaan atas
+        Data Pribadi Anda
+      </li>
+      <li>
+        <h5>4. Pernyataaan dan Jaminan</h5>
+        <ul>
+          <li>
+            Anda dengan ini menyatakan dan menjamin bahwa segala informasi serta
+            Data Pribadi yang diungkapkan dan diserahkan kepada KlikA2C adalah
+            benar dan akurat.
+          </li>
+          <li>
+            Anda dengan ini menyatakan dan menjamin bahwa Anda telah mendapatkan
+            segala persetujuan yang dibutuhkan dari pihak terkait sebagaimana
+            disebutkan dalam nomor 1 huruf b pada Kebijakan Privasi ini, dalam
+            hal Anda mengungkapkan, menyerahkan informasi maupun Data Pribadi
+            milik pihak terkait tersebut untuk tujuan pemanfaatan Layanan
+            KlikA2C, sehingga KlikA2C dapat memperoleh, mengumpulkan, mengolah,
+            menyimpan, dan menggunakan Data Pribadi tersebut untuk Tujuan
+            sebagaimana dijabarkan dalam Pasal 2 Kebijakan Privasi ini.&nbsp;
+          </li>
+        </ul>
+      </li>
+      <li>
+        <h5>5. Batasan dan Ganti Rugi</h5>
+        <p>
+          KlikA2C berkomitmen untuk tidak memperjual-belikan Data Pribadi Anda
+          kepada pihak manapun, dan termasuk mengupayakan sewajarnya bahwa
+          setiap karyawannya tidak terlibat dalam kegiatan jual beli Data
+          Pribadi Anda kepada siapapun. Namun KlikA2C tidak bertanggung jawab
+          atas kerugian dalam wujud apapun atau resiko kerugian yang Anda alami
+          atau Anda maupun pihak manapun akibat atau terkait dengan Data Pribadi
+          tersebut meliputi kegagalan atas perlindungan kerahasiaan Data
+          Pribadi, penyerahan, akses, perolehan, pengolahan, penyimpanan atau
+          penggunaannya maupun pengalihannya, termasuk sengketa, investigasi,
+          audit, penegakan hukum dan proses penyelidikan apapun, yang tidak
+          terbukti disebabkan atau melibatkan KlikA2C maupun karyawan,
+          perwakilan, kuasa, afiliasi atau pihak terkait KlikA2C lainnya
+          ("<strong>Kerugian dan Masalah Hukum</strong>"). Demi kejelasan,
+          kepastian hukum dan transparansi:
+        </p>
+        <ul>
+          <li>
+            KlikA2C tidak akan memberi ganti rugi, meresponi dan tidak dapat
+            dilibatkan, berikut karyawan, anak perusahaan, afiliasi atau
+            perwakilannya, atas setiap klaim, tuntutan, permintaan atau
+            pernyataan apapun yang timbul dari atau terkait Kerugian dan Masalah
+            Hukum yang diajukan tanpa menyertakan perhitungan pasti yang telah
+            dikuantifisir, akurat dan dapat dipertanggungjawabkan atas kerugian
+            riil dan langsung (factual and direct damage) yang Anda alami,
+            berikut bukti yang dapat diterima di oleh pengadilan atau institusi
+            yudisial terkait mengenai kesalahan atau kelalaian KlikA2C
+            berdasarkan Pasal 1865 dan 1866 Kitab Undang-Undang Hukum Perdata,
+            Pasal 164 Het Herziene Indonesisch Reglement dan Pasal 5 ayat 1
+            Undang-Undang Nomor 11 Tahun 2008 tentang sebagaimana diubah dengan
+            Undang - Undang Nomor 19 Tahun 2016 tentang Informasi dan Transaksi
+            Elektronik;
+          </li>
+          <li>
+            KlikA2C tidak bertanggung jawab atas akurasi (kecuali Data Pribadi
+            yang telah terverifikasi oleh KlikA2C sesuai kebijakannya),
+            keabsahan, legalitas dan kelengkapan Data Pribadi Anda dan tidak
+            diwajibkan untuk memberitahu Anda atau pihak manapun perihal
+            tersebut kecuali diwajibkan secara hukum; dan
+          </li>
+          <li>
+            KlikA2C tidak bertanggung jawab atas pelanggaran hukum Anda atau hak
+            pihak ketiga manapun akibat atau terkait perolehan atau pemberian
+            Data Pribadi. Dalam hal terdapat Penunjukan Pihak Ketiga Untuk
+            Penyimpanan Data Pribadi, maka Anda tidak dapat menuntut, meminta
+            ganti rugi atau manfaat apapun dari KlikA2C maupun karyawan, kuasa,
+            perwakilan, afiliasi atau pihak terkait KlikA2C dalam hal terjadi
+            pelanggaran kerahasiaan atau kegagalan perlindungan rahasia Data
+            Pribadi atau Kerugian dan Masalah Hukum yang melibatkan, disebabkan
+            atau dilakukan pihak ketiga penyimpan Data Pribadi yang
+            bersangkutan. Namun demikian, KlikA2C tetap akan berupaya sewajarnya
+            untuk memberitahu Anda perihal pelanggaran kerahasiaan tersebut
+            ketika KlikA2C mengetahuinya dari pihak ketiga tersebut.
+          </li>
+        </ul>
+      </li>
+      <li>
+        <h5>
+          6. Hak Pengguna Untuk Merubah, Menambah, Memperbaharui dan/atau
+          Menghapus Data Pribadi
+        </h5>
+        <ul>
+          <li>
+            Untuk memastikan akurasi, keterbaruan dan penggunaan Data Pribadi
+            Anda, maka Pengguna dapat mengajukan permohonan kepada KlikA2C untuk
+            tujuan perubahan, penambahan, pembaruan dan penghapusan Data Pribadi
+            yang sebelumnya telah diperoleh atau diajukan pada KlikA2C.
+          </li>
+          <li>
+            Penghapusan Data Pribadi oleh KlikA2C akan dilakukan dalam hal
+            Pengguna melakukan penarikan persetujuan atas pemrosesan Data
+            Pribadi yang dimilikinya dan/atau dalam hal Pengguna meminta KlikA2C
+            untuk menghapus Data Pribadi terkait, dengan tetap tunduk pada
+            peraturan perundang - undangan yang berlaku.
+          </li>
+          <li>
+            Perubahan, penambahan, pembaharuan dan penghapusan Data Pribadi
+            sebagaimana dimaksud huruf a diatas akan ditindaklanjuti sesuai
+            dengan prosedur internal KlikA2C yang tahapannya adalah sebagai
+            berikut:
+            <ul>
+              <li>
+                Permohonan perubahan, penambahan, pembaharuan dan/atau
+                penghapusan Data Pribadi oleh Pengguna wajib disampaikan melalui
+                telepon, surat elektronik (e-mail) dan/atau live chat kepada
+                KlikA2C melalui Tim Layanan Konsumen;
+              </li>
+              <li>
+                Tim Layanan Konsumen melakukan verifikasi atas permohonan
+                tersebut dalam kurun waktu yang tidak melebihi 3 (tiga) hari
+                kerja setelah diterimanya permohonan perubahan, penambahan,
+                pembaharuan dan/atau penghapusan;
+              </li>
+              <li>
+                Tim Layanan Konsumen memberikan informasi kepada Pengguna atas
+                disetujui atau tidak disetujuinya permohonan setelah
+                dilakukannya verifikasi;
+              </li>
+              <li>
+                KlikA2C melakukan perubahan, penambahan, pembaharuan atau
+                penghapusan Data Pribadi yang diminta dalam jangka waktu yang
+                tidak melebihi 3 (tiga) hari kerja setelah Tim Layanan Konsumen
+                menyampaikan kepada Pengguna bahwa permohonan untuk perubahan,
+                penambahan, pembaharuan atau penghapusan telah disetujui; dan
+              </li>
+              <li>
+                Tim Layanan Konsumen akan menyampaikan kepada Pengguna terkait
+                perubahan, penambahan, pembaharuan, atau penghapusan Data
+                Pribadi yang telah dilakukan.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Dalam hal Data Pribadi yang diberikan kepada KlikA2C merupakan Data
+            Pribadi milik anak di bawah umur (yaitu berusia dibawah 18 tahun),
+            maka orang tua atau wali anak tersebut dapat meminta penghapusan
+            Data Pribadi yang dimaksud dengan mengirimkan permohonan kepada
+            KlikA2C dengan mengikuti tata cara sebagaimana disebutkan dalam
+            huruf c
+          </li>
+        </ul>
+      </li>
+      <li>
+        <h5>7. Perubahan Kebijakan Privasi</h5>
+        KlikA2C dapat melakukan perubahan atau pembaruan atas Kebijakan Privasi
+        pada halaman ini dari waktu ke waktu dan apabila diperlukan perubahan
+        atau pembaruan tersebut akan diberitahukan melalui email dan/atau
+        melalui cara lainnya kepada Pengguna. Anda disarankan untuk membaca
+        dengan cermat, teliti, dan seksama serta memeriksa setiap
+        ketentuan-ketentuan yang diatur dalam Kebijakan Privasi ini dari waktu
+        ke waktu untuk mengetahui setiap perubahan yang dibuat dalam Kebijakan
+        Privasi ini.
+      </li>
+    </ul>
+    <p>Pembaruan Terakhir: [5 Maret 2020]</p>
+  </div>
+</div></article></main><footer class="lp-footer"><div class="lp-container"><div class="lp-footer-grid"><div><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-white.png"><p>PT Aman Cermat Cepat</p><p>Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Jakarta 10220 – Indonesia</p><a href="mailto:support@klika2c.com">support@klika2c.com</a></div><nav aria-label="Informasi"><a href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/cara-bayar" data-discover="true">Cara Bayar</a><a href="/hubungi-kami" data-discover="true">Bantuan</a><a href="/wbs" data-discover="true">Whistleblowing</a><a href="/landing-assets/documents/RIPLAY.pdf">RIPLAY</a></nav><nav aria-label="Kebijakan"><a href="/syarat-ketentuan" data-discover="true">Syarat dan Ketentuan</a><a href="/kebijakan-privasi" data-discover="true">Kebijakan Privasi</a><button>Pengumuman &amp; risiko</button></nav></div><p class="lp-copyright">Copyright KlikA2C 2026</p></div></footer><a class="lp-whatsapp" href="https://wa.me/628113035555" target="_blank" rel="noopener noreferrer" aria-label="Hubungi CS KlikA2C melalui WhatsApp"><img alt="" src="/landing-assets/images/whatsapp-new.png"></a><dialog id="lp-disclaimer" class="lp-dialog" aria-labelledby="lp-disclaimer-title"><img alt="" width="64" src="/landing-assets/images/warning-icon.png"><h2 id="lp-disclaimer-title">Pengumuman</h2><div class=""><p>
+                  KlikA2C adalah penyelenggara layan pendanaan bersama berbasis teknologi yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan ("OJK") berdasarkan surat izin usaha Nomor KEP-87/D.05/2019 pada tanggal 30 September 2019.
+                  <br>
+                  Hati - hati terhadap akun atau aplikasi palsu yang memakai nama Klika2c atau menawarkan fasilitas pinjaman atas nama KlikA2C. KlikA2C tidak bertanggung jawab baik secara langsung maupun tidak langsung atas kerugian atau dampak yang ditimbulkan baik materi maupun non materi terkait setiap tindakan penipuan, pencatutan nama atau sebagai akibat dari transaksi yang dilakukan.
+                  <br>
+                  Cek kebenaran informasi yang kamu terima melalui kontak resmi kami :
+                  <br>
+                  </p><ul>
+                    <li>Nomor Telpon: +62811303555 / +6281585630323</li>
+                    <li>Email : support@klika2c.com</li>
+                  </ul>
+                <p></p>
+                <p class="font-weight-bold text-center">"HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERHUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI"</p></div><button class="lp-button">Saya mengerti</button></dialog></div></div>
+	<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c1cf7148909c50',t:'MTc5NzYzNTEwNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c1cf7148909c50',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+
+</body></html>

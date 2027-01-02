@@ -1,0 +1,1353 @@
+<html lang="en" data-ng-app="website" style="--wm-toolbar-height: 309px;"><head><style type="text/css">@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style><script async="" src="https://www.google-analytics.com/analytics.js"></script><script src="https://web-static.archive.org/_static/js/athena.js" type="text/javascript"></script>
+<script type="text/javascript">window.addEventListener('DOMContentLoaded',function(){var v=archive_analytics.values;v.service='wb';v.server_name='wwwb-app267.us.archive.org';v.server_ms=472;archive_analytics.send_pageview({});});</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://www.pendanaan.com/index.htm","20210619123609","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1624106169");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3">
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv">
+<!-- End Wayback Rewrite JS Include -->
+
+
+		<meta charset="utf-8">
+		<title>Home 2 | KTA KILAT</title>
+		<link rel="icon" href="https://www.pendanaan.com/mt-content/uploads/2017/09/pendanaan_59aa96dfc76f6.png-_build=1504713864" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/pendanaan_59aa96dfc76f6.png?_build=1504713864" type="image/png">
+
+		<link rel="canonical" href="index.htm" tppabs="http://www.pendanaan.com/">
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<link rel="stylesheet" href="https://www.pendanaan.com/mt-includes/css/assets.min.css" tppabs="http://www.pendanaan.com/mt-includes/css/assets.min.css?_build=1504713864">
+		<link rel="stylesheet" href="https://www.pendanaan.com/mt-content/themes/mt-0648/css/styles.css" tppabs="http://www.pendanaan.com/mt-content/themes/mt-0648/css/styles.css?_build=1504713863">
+		<style>
+			@import url(https://fonts.googleapis.com/css?family=Merriweather:300,300italic,regular,italic,700,700italic,900,900italic|Montserrat:regular,700|PT+Sans:regular,italic,700,700italic&subset=cyrillic,latin,cyrillic-ext,latin-ext);
+		</style>
+		<link rel="stylesheet" href="https://www.pendanaan.com/mt-content/assets/styles.css" tppabs="http://www.pendanaan.com/mt-content/assets/styles.css?_build=1521717596" id="moto-website-style">
+		<link rel="stylesheet" href="https://www.pendanaan.com/mt-content/assets/index.css">
+		<style>
+			.tkb {
+				font-size: 14px;
+				margin-left: 16px;
+				display: flex;
+				flex-direction: row;
+				justify-content: left;
+				align-items: flex-end;
+			}
+			.moto-widget-image .moto-widget-image-picture.manager-img {
+				width: 135px;
+				max-width: 135px;
+			}
+			.moto-text_system_6 {
+				font-size: 20px;
+			}
+		</style>
+
+		<script type="text/javascript" data-cfasync="false">
+			(function(i, s, o, g, r, a, m) {
+				i['GoogleAnalyticsObject'] = r;
+				i[r] = i[r] || function() {
+					(i[r].q = i[r].q || []).push(arguments)
+				}, i[r].l = 1 * new Date();
+				a = s.createElement(o),
+					m = s.getElementsByTagName(o)[0];
+				a.async = 1;
+				a.src = g;
+				m.parentNode.insertBefore(a, m)
+			})(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+			ga('create', 'UA-98786164-1', 'auto');
+			ga('send', 'pageview');
+		</script>
+
+	</head>
+
+	<body class="moto-background"><!-- BEGIN WAYBACK TOOLBAR INSERT -->
+<script>__wm.rw(0);</script>
+<div id="wm-ipp-base" lang="en" style="display: block; direction: ltr; height: 309px;" toolbar-mode="auto">
+</div><div id="wm-ipp-print">The Wayback Machine - https://www.pendanaan.com/index.htm</div>
+<script type="text/javascript">//<![CDATA[
+__wm.bt(775,27,25,2,"web","https://www.pendanaan.com/index.htm","20210619123609",1996,"https://web-static.archive.org/_static/",["https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3","https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv"], false);
+  __wm.rw(1);
+//]]></script>
+<!-- END WAYBACK TOOLBAR INSERT -->
+ 
+
+		<div class="page">
+
+			<header id="section-header" class="header moto-section" data-widget="section" data-container="section">
+				<div class="moto-widget moto-widget-container moto-container_header_59c34c6b0a069" data-widget="container" data-container="container" data-css-name="moto-container_header_59c34c6b0a069" data-draggable-disabled="">
+					<div class="moto-widget moto-widget-row moto-bg-color_custom4 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="" data-draggable-disabled="">
+
+						<div class="container-fluid">
+							<div class="row" data-container="container">
+								
+								<div class="moto-widget moto-widget-row__column moto-cell col-sm-2 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+									<div class="moto-widget moto-widget-container moto-container_header_59c34c6b0a627" data-widget="container" data-container="container" data-css-name="moto-container_header_59c34c6b0a627">
+
+										<div data-widget-id="wid__image__5ad6e252b53ad" class="moto-widget moto-widget-image moto-preset-default moto-align-center moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto " data-widget="image" style="display: flex;">
+											<div class="moto-widget-image-link">
+												<img data-src="mt-content/uploads/2017/08/01.pendanaan_logo_59a3c6fd5ad44.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/01.pendanaan_logo_59a3c6fd5ad44.png" class="moto-widget-image-picture lazyloaded" data-id="300" title="" alt="" draggable="false" src="mt-content/uploads/2017/08/01.pendanaan_logo_59a3c6fd5ad44.png">
+											</div>
+											<div class="tkb">
+												<span style="color: #ee6023;">TKB90=94%</span>
+											</div>
+										</div>
+									</div>
+
+								</div>
+
+								<div class="mobile-css moto-widget moto-widget-row__column moto-cell col-sm-8 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+
+									<div class="moto-widget moto-widget-row__column moto-cell col-sm-10 col-xs-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+										<div class="moto-widget moto-widget-container moto-container_header_59c34c6b0a95a" data-widget="container" data-container="container" data-css-name="moto-container_header_59c34c6b0a95a">
+
+											<div data-widget-id="wid__spacer__5ad6e252b573f" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="spacer" data-preset="default" data-spacing="aaaa" data-visible-on="mobile-v">
+												<div class="moto-widget-spacer-block" style="height:10px"></div>
+											</div>
+											<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="">
+
+												<div class="container-fluid">
+													<div class="row" data-container="container">
+
+														<div class="moto-widget moto-widget-row__column moto-cell col-sm-12 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+															<div data-widget-id="wid__menu__5ad6e252b62d6" class="moto-widget moto-widget-menu moto-preset-default moto-align-center moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-preset="default" data-widget="menu">
+																<a href="#" class="moto-widget-menu-toggle-btn"><i class="moto-widget-menu-toggle-btn-icon fa fa-bars"></i></a>
+																<ul class="moto-widget-menu-list moto-widget-menu-list_horizontal">
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#about" tppabs="http://www.pendanaan.com/#about" data-action="page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">TENTANG KAMI</a>
+																	</li>
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#advantages" tppabs="http://www.pendanaan.com/#advantages" data-action="page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">KEUNTUNGAN</a>
+																	</li>
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#repay" tppabs="http://www.pendanaan.com/#repay" data-action="page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">PEMBAYARAN</a>
+																	</li>
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#FAQ" tppabs="http://www.pendanaan.com/#FAQ" data-action="home_page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">F.A.Q</a>
+																	</li>
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#report" tppabs="http://www.pendanaan.com/#report" data-action="page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">LAPORAN</a>
+																	</li>
+																	<li class="moto-widget-menu-item" style="margin-left: 40px;">
+																		<a href="index.htm#contacts" tppabs="http://www.pendanaan.com/#contacts" data-action="page" class="moto-widget-menu-link moto-widget-menu-link-level-1 moto-widget-menu-link-active moto-link">HUBUNGI KAMI</a>
+																	</li>
+																</ul>
+															</div>
+
+														</div>
+
+													</div>
+												</div>
+											</div>
+										</div>
+
+									</div>
+									<div class="moto-widget moto-widget-row__column moto-cell col-sm-2 col-xs-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+											<div class="moto-widget moto-widget-row moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-zero moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="zaza" style="" data-draggable-disabled="">
+
+												<div class="container-fluid">
+													<div class="row mobile-css" data-container="container">
+
+														<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+															<div data-widget-id="wid__image__5ad6e252b7531" class="moto-widget moto-widget-image moto-preset-default moto-align-right moto-align-center_mobile-v moto-align-center_mobile-h moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																<a class="moto-widget-image-link moto-link" href="en/index.htm" tppabs="http://www.pendanaan.com/en/" data-action="page">
+																	<img data-src="mt-content/uploads/2017/09/4b7f0c0ec2633afc83bfdae6375fdb87.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/4b7f0c0ec2633afc83bfdae6375fdb87.png" class="moto-widget-image-picture lazyloaded" data-id="377" title="" alt="" draggable="false" src="mt-content/uploads/2017/09/4b7f0c0ec2633afc83bfdae6375fdb87.png">
+																</a>
+															</div>
+
+														</div>
+
+														<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-zero moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="zaza">
+															<div data-widget-id="wid__image__5ad6e252b78a9" class="moto-widget moto-widget-image moto-preset-default moto-align-left moto-align-center_mobile-v moto-align-center_mobile-h moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																<a class="moto-widget-image-link moto-link" href="index.htm" tppabs="http://www.pendanaan.com/" data-action="page">
+																	<img data-src="mt-content/uploads/2017/09/indonesia_640_59c34546a3c85.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/indonesia_640_59c34546a3c85.png" class="moto-widget-image-picture lazyloaded" data-id="378" title="" alt="" draggable="false" src="mt-content/uploads/2017/09/indonesia_640_59c34546a3c85.png">
+																</a>
+															</div>
+
+														</div>
+
+													</div>
+												</div>
+											</div>
+
+									</div>
+								</div>
+
+								<div class="moto-widget moto-widget-row__column moto-cell col-sm-2 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+									<div data-widget-id="wid__image__5ad6e252b7c1e" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+										<div class="moto-widget-image-link">
+											<img data-src="mt-content/uploads/2017/09/screen-shot-2017-09-21-at-10.40.19-am_59c33990a547d.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/screen-shot-2017-09-21-at-10.40.19-am_59c33990a547d.png" class="moto-widget-image-picture lazyloaded" data-id="373" title="" alt="" draggable="false" src="mt-content/uploads/2017/09/screen-shot-2017-09-21-at-10.40.19-am_59c33990a547d.png">
+										</div>
+									</div>
+
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</header>
+
+			<section id="section-content" class="content page-9 moto-section" data-widget="section" data-container="section">
+				<div class="moto-widget moto-widget-block moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="block" data-spacing="aaaa" style="">
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-container moto-container_content_59c270e8ce850" data-widget="container" data-container="container" data-css-name="moto-container_content_59c270e8ce850">
+									<div class="moto-widget moto-widget-container moto-container_content_59c270e8d0ac0" data-widget="container" data-container="container" data-css-name="moto-container_content_59c270e8d0ac0">
+										<div data-widget-id="wid__spacer__5ad6e252b851e" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto moto-visible-on_desktop" data-widget="spacer" data-preset="default" data-spacing="lala" data-visible-on="desktop">
+											<div class="small-b-btn">
+												<p>Klik tombol dibawah untuk pengajuan dengan jumlah pinjaman mulai dari 50 juta sampai 2 miliar rupiah</p>
+												<a href="./static/loan.html">Ajukan Pinjaman</a>
+											</div>
+											<div class="moto-widget-spacer-block" style="height:0px"></div>
+										</div>
+										<div class="moto-widget moto-widget-row row-fixed moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-widget="row" data-spacing="mala">
+											<div class="container-fluid">
+												<div class="row" data-container="container">
+													<div class="moto-cell col-sm-7 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+														<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+															<div class="moto-widget-text-content moto-widget-text-editable">
+																<p class="moto-text_system_3">Potongan biaya layanan&nbsp;hingga 30% untuk pinjaman berikutnya&nbsp;</p>
+																<p class="moto-text_system_3"><span style="color:#fff0e5;"><span style="font-size:18px;">Sahabat Finansial Anda Sepanjang Masa</span></span>
+																</p>
+																<p class="moto-text_276"><br></p>
+															</div>
+														</div>
+														<div class="moto-widget moto-widget-row row-gutter-0 moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa">
+															<div class="container-fluid">
+																<div class="row" data-container="container">
+																	<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column" style="">
+																		<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aaaa" data-animation="">
+																			<div class="moto-widget-text-content moto-widget-text-editable">
+																				<p class="moto-text_system_9"><strong><span class="moto-color5_5" style="font-size:21px">UNDUH DAN BORROW SEKARANG！</span></strong></p>
+																			</div>
+																		</div>
+																		<div data-widget-id="wid__image__5ad6e252b8613" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																			<!-- <a class="moto-widget-image-link moto-link" href="javascript:if(confirm('https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en  \n\n�ļ���δ�� Teleport Pro ȡ�أ���Ϊ ��һ��ַʹ����δ֧�ֵ�Э�� (���磬gopher)��  \n\n��Ҫ�ӷ������ϴ�����'))window.location='https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en'" tppabs="https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en" target="_blank" data-action="url">
+																				<img data-src="mt-content/uploads/2017/09/en_badge_web_generic.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/en_badge_web_generic.png" class="moto-widget-image-picture lazyload" data-id="362" title="" alt="" draggable="false">
+																			</a>
+																			<a class="moto-widget-image-link moto-link" href="">
+																				<img data-src="mt-content/uploads/2018/11/company_logo.png" class="moto-widget-image-picture lazyload" title="" alt="" style="margin-left: 40px;width: 62px; height: 62px;">
+																			</a> -->
+																			<a class="moto-widget-image-link moto-link" href="https://www.pendanaan.com/download-app/website/com.ktakilat.loan/KTAKilat.apk">
+																				<img data-src="mt-content/uploads/2019/08/Asset 1xxxhdpi.png" class="moto-widget-image-picture lazyloaded" title="" alt="" style="margin-top:3px;width:380px;" src="mt-content/uploads/2019/08/Asset 1xxxhdpi.png">
+																			</a>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+														<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="">
+
+															<div class="container-fluid">
+																<div class="row" data-container="container">
+
+																	<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+																		<div data-widget-id="wid__spacer__5ad6e252b8816" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="spacer" data-preset="default" data-spacing="aaaa" data-visible-on="mobile-v">
+																			<div class="moto-widget-spacer-block" style="height:30px"></div>
+																		</div>
+																		<div data-widget-id="wid__image__5ad6e252b88f1" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																			<div class="moto-widget-image-link">
+																				<img data-src="mt-content/uploads/2017/09/ojk-banner3x_59c4715629e8f.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/ojk-banner3x_59c4715629e8f.png" class="moto-widget-image-picture lazyloaded" data-id="382" title="" alt="" draggable="false" src="mt-content/uploads/2017/09/ojk-banner3x_59c4715629e8f.png">
+																			</div>
+																		</div>
+
+																	</div>
+
+																	<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+																		<div class="moto-widget moto-widget-container moto-container_content_59c270e8d0e8a" data-widget="container" data-container="container" data-css-name="moto-container_content_59c270e8d0e8a">
+
+																		</div>
+
+																	</div>
+
+																</div>
+															</div>
+															<div class="containter-fluid">
+																<div class="row" data-container="container">
+																	<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/AFPI Logo1.png" style="width:250px;height:70px;margin:30px 0 0 60px;" alt="">
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="moto-cell col-sm-5 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column"></div>
+												</div>
+											</div>
+										</div>
+										<div data-widget-id="wid__spacer__5ad6e252b8a05" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto moto-visible-on_desktop" data-widget="spacer" data-preset="default" data-spacing="lama" data-visible-on="desktop">
+											<div class="moto-widget-spacer-block" style="height:0px"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="" data-draggable-disabled="">
+
+					<div class="container-fluid">
+						<div class="row" data-container="container">
+
+							<div class="moto-widget moto-widget-row__column moto-cell col-sm-12 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+								<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-zero moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="laza" data-draggable-disabled="" style="padding-top:50px">
+									<div class="moto-widget-text-content moto-widget-text-editable">
+										<p class="moto-text_system_6" style="text-align: center;"><span class="moto-color_custom5">Menggunakan tenor pinjaman 30 hari sebagai contoh</span></p>
+									</div>
+								</div>
+
+							</div>
+
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-spacing="lasa" data-widget="block" style="padding-top:50px" data-draggable-disabled="">
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa" data-draggable-disabled="">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-6 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column" style="">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="zama" data-draggable-disabled="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_8" style="text-align: center;">Nilai Pinjaman Terendah</p>
+														<p class="moto-text_system_8" style="text-align: center;"><br></p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">a) nilai uang yang diterima Penerima Pinjaman: </span><span class="moto-color_custom5"><strong><span style="font-size: 16px;">Rp 500,000</span></strong>
+																</span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">b) nilai uang yang harus dikembalikan: </span><strong><span class="moto-color_custom5"><span style="font-size: 16px;"> Rp 620,000</span></span></strong></font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">c) total cost: </span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>Rp 120,000</strong></span></span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">d) persentase total cost per hari: </span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>0.80%</strong></span></span>
+															</font>
+														</p>
+														<!-- <p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">Biaya Proses Data dan Penilaian Reisko&nbsp;</span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>Rp 9,917/satu kali</strong></span></span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;"><br></p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#4e7d91" face="Montserrat, sans-serif"><span style="font-size: 16px;"><b>Biaya layanan hanya 0.14%/hari untuk pelanggan setia&nbsp;</b></span></font>
+														</p>
+														<p class="moto-text_system_8"><br></p> -->
+													</div>
+												</div>
+											</div>
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="zama" data-animation="" data-draggable-disabled="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_8" style="text-align: center;">Nilai Pinjaman Tertinggi</p>
+														<p class="moto-text_system_8" style="text-align: center;"><br></p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">a) nialn uang yang diterima Penerima Pinjaman: </span><span class="moto-color_custom5"><strong><span style="font-size: 16px;">Rp 5,000,000</span></strong>
+																</span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">b) nilai uang yang harus dikembalikan: </span><strong><span class="moto-color_custom5"><span style="font-size: 16px;"> Rp 5,825,000</span></span></strong></font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">c) total cost: </span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>Rp 825,000</strong></span></span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">d) persentase total cost per har: </span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>0.55%</strong></span></span>
+															</font>
+														</p>
+														<!-- <p class="moto-text_system_8" style="text-align: center;">
+															<font color="#818387" face="Montserrat, sans-serif"><span style="font-size: 16px;">Biaya Proses Data dan Penilaian Reisko&nbsp;</span><span class="moto-color_custom5"><span style="font-size: 16px;"><strong>Rp 42,500/satu kali</strong></span></span>
+															</font>
+														</p>
+														<p class="moto-text_system_8" style="text-align: center;"><br></p>
+														<p class="moto-text_system_8" style="text-align: center;">
+															<font color="#4e7d91" face="Montserrat, sans-serif"><span style="font-size: 16px;"><b>Biaya layanan hanya 0.14%/hari untuk pelanggan setia&nbsp;</b></span></font>
+														</p>
+														<font color="#4e7d91" face="Montserrat, sans-serif"><span style="font-size: 16px;"><b></b></span></font> -->
+													</div>
+												</div>
+
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-widget-id="wid__divider_horizontal__5ad6e252b8d3b" class="moto-widget moto-widget-divider moto-preset-default moto-align-left moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="divider_horizontal" data-divider-type="horizontal" data-preset="default" data-width="100" data-animation="" data-spacing="saaa">
+									<hr class="moto-widget-divider-line" style="width:100%">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="companyinfo" class="moto-widget moto-widget-block row-fixed moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto">
+					<div class="company-left">
+						<div class="company-left-head">
+							<p>Informasi Perusahaan</p>
+						</div>
+						<div class="company-left-content">
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/ic_pusat_sertiflkasi_pressed.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">TKB90.94%</div>
+								</div>
+							</div>
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/money_bag_loan.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">4,594 Billion</div>
+									<div class="item-right-up">Total Akumulasi Pinjaman Sejak Berdiri</div>
+								</div>
+							</div>
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/money_bag_loan.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">444 Billion</div>
+									<div class="item-right-up">Total Akumulasi Pinjaman Sepanjang Tahun Berjalan</div>
+								</div>
+							</div>
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/money_bag_loan.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">142 Billion</div>
+									<div class="item-right-up">Total Outstanding Pinjaman</div>
+								</div>
+							</div>
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/ic_tentang_kami_pressed.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">817 K</div>
+									<div class="item-right-up">Jumlah Akumulasi Borrower</div>
+								</div>
+							</div>
+							<div class="company-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/ic_tentang_kami_pressed.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-down">551 K</div>
+									<div class="item-right-up">Jumlah Borrower Aktif</div>
+								</div>
+							</div>
+							<div class="company-item last-item">
+								<img src="https://www.pendanaan.com/mt-content/uploads/2019/07/ic_layanan_online_pressed.png" alt="">
+								<div class="company-item-right">
+									<div class="item-right-up">CS Number:<p>021-50201919</p></div>
+									<div class="item-right-up">Email:<p>customer@pendanaan.com</p></div>
+									<div class="item-right-up">Facebook:<p>pendanaan</p></div>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+					<div class="company-right">
+						<div class="company-left-head">
+							<p>Kalender Kegiatan</p>
+						</div>
+						<div class="company-right-content">
+							<table>
+								<thead>
+									<tr><td>No.</td>
+									<td>Tanggal</td>
+									<td>Nama Kegiatan</td>
+									<td>Tempat</td>
+								</tr></thead>
+								<tbody><tr>
+									<td>1</td>
+									<td>10-Jan-20</td>
+									<td>BNI Annual Risk Training : "Pelatihan Sinergi Fintech P2P Lending dan Bank"</td>
+									<td>Lombok</td>
+								</tr>
+								<tr>
+									<td>2</td>
+									<td>27-Feb-20 s.d 28-Feb-20</td>
+									<td>FINEAST 2020 Kupang : Membangun Ekonomi Digital Di Indonesia Timur</td>
+									<td>Kupang</td>
+								</tr>
+								<tr>
+									<td>3</td>
+									<td>11 Juni 2020</td>
+									<td>Penandatanganan Kerja Sama bersama Ditjen Dukcapil Kemendagri dan 13 Institusi</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>4</td>
+									<td>22 Juni 2020</td>
+									<td>Webinar bersama Menko Maritim dan idEA (Asosiasi E-commerce Indonesia)</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>5</td>
+									<td>17 Juli 2020</td>
+									<td>Virtual Focus Group Discussion (FGD) : Regulatory Technology (RegTech) &amp; Supervisory Technology (SupTech) untuk Meningkatkan Kualitas Ekosistem Keuangan Digital di Indonesia oleh Otoritas Jasa Keuangan (OJK)</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>6</td>
+									<td>24 Agustus 2020</td>
+									<td>OJK Virtual Innovation Day 2020 : Accelerating Economic Recovery through Financial Technology Innovation oleh Otoritas Jasa Keuangan (OJK)</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>7</td>
+									<td>10 September 2020</td>
+									<td>TaxTalk - e-Bupot Implementasi dan Tantangannya oleh pbTaxand</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>8</td>
+									<td>29-30 September 2020</td>
+									<td>Partisipasi CEO dalam Musyawarah Nasional (MUNAS) AFPI, dimana CEO diminta dan terpilih menjadi Dewan Pengawas AFPI</td>
+									<td>Zoom Meeting</td>
+								</tr>
+								<tr>
+									<td>9</td>
+									<td>24 &amp; 29 September 2020</td>
+									<td>Sosialisasi Sitem Informasi Pelaporan Terintegrasi (SILARAS) Fintech Lending oleh Otoritas Jasa Keuangan (OJK)</td>
+									<td>Zoom Meeting</td>
+								</tr>
+							</tbody></table>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="block" data-spacing="laaa" style="background-color:#ffffff;">
+
+					<a class="moto-anchor" name="about"></a>
+
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="">
+
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+
+												<div data-widget-id="wid__image__5ad6e252b8e53" class="moto-widget moto-widget-image moto-preset-default moto-align-center moto-align-center_mobile-h moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto " data-widget="image">
+													<div class="moto-widget-image-link">
+														<img data-src="mt-content/uploads/2017/08/company-profile2_14x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/company-profile2_14x-100.jpg" class="moto-widget-image-picture lazyload" data-id="338" title="" alt="" draggable="false">
+													</div>
+												</div>
+
+											</div>
+
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;">TENTANG KAMI</p>
+														<p class="moto-text_system_8"><br></p>
+													</div>
+												</div>
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aaaa" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p style="text-align: center;"><span class="moto-color3_4">Kami memulai platform layanan pinjaman finansial berbasis teknologi kami di Indonesia sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited, sebuah perseroan terbatas yang didirikan di Hong Kong.</span></p>
+														<p style="text-align: center;"><span class="moto-color3_4"><br></span></p>
+														<p style="text-align: center;"><span class="moto-color3_4">Kami bertujuan untuk meluncurkan inovasi mobile untuk lebih banyak layanan keuangan bagi orang-orang yang tidak mendapatkan layanan perbankan. Teknologi kami memungkinkan peminjam yang memenuhi syarat untuk mengakses kredit digital terjangkau dan fleksibel melalui perangkat mobile.</span></p>
+														<p style="text-align: center;"><span class="moto-color3_4"><br></span></p>
+														<p style="text-align: center;"><span class="moto-color3_4">Kami dikhususkan untuk menjadi platform fintech pinjaman terkemuka di Indonesia yang menghubungkan investor dan kebutuhan pinjaman individu. Platform online kami otomatis menjadi aspek utama operasional kami dan memungkinkan kami untuk secara efisien menyetujui aplikasi peminjam yang memenuhi syarat dan melaksanakan transaksi pinjaman. Dengan memanfaatkan pengalaman luas dari tim manajemen kami, hal ini memberikan solusi efektif untuk menangani permintaan individu peminjam yang sebagian besar belum terlayani perbankan di Indonesia. Peminjam kami berasal dari berbagai saluran, termasuk sumber online, seperti internet, jaringan sosial dan aplikasi mobile kami, serta sumber offline, seperti jaringan penjualan dari percakapan oleh peminjam yang ada.</span></p>
+													</div>
+												</div>
+
+											</div>
+
+										</div>
+									</div>
+								</div>
+
+								<div data-widget-id="wid__spacer__5ad6e252b8f7e" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto " data-widget="spacer" data-preset="default" data-spacing="mama" data-visible-on="mobile-v">
+									<div class="moto-widget-spacer-block" style="height:0px"></div>
+								</div>
+
+								<div data-widget-id="wid__divider_horizontal__5ad6e252b905a" class="moto-widget moto-widget-divider moto-preset-default moto-align-left moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="divider_horizontal" data-divider-type="horizontal" data-preset="default" data-width="100" data-animation="" data-spacing="saaa">
+									<hr class="moto-widget-divider-line" style="width:100%">
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa" style="">
+
+					<div class="container-fluid">
+						<div class="row" data-container="container">
+
+							<div class="moto-widget moto-widget-row__column moto-cell col-sm-12 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" style="" data-widget="row.column" data-container="container" data-spacing="aaaa">
+								<div style="height: 377px;" data-widget-id="wid__slider__5ad81261b3dfd" class="moto-widget moto-widget-slider moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="slider" data-preset="default">
+									<div class="bx-wrapper" style="max-width: 100%;"><div class="bx-viewport" aria-live="polite" style="width: 100%; overflow: hidden; position: relative; height: 905px;"><ul class="moto-widget-slider-list" data-moto-slider-options="{&quot;itemsCount&quot;:3,&quot;slideshowEnabled&quot;:true,&quot;slideshowDelay&quot;:3,&quot;slideshowAnimationType&quot;:&quot;horizontal&quot;,&quot;showNextPrev&quot;:false,&quot;showPaginationDots&quot;:true,&quot;showSlideCaptions&quot;:true}" style="width: 3215%; position: relative; transition-duration: 0s; transform: translate3d(-1292px, 0px, 0px);"><li style="height: 905px; float: left; list-style: none; position: relative; width: 1252px;" class="bx-clone" aria-hidden="true"><img src="https://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-33x.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-33x.png" alt="smaller slider x3 3@3x.png">
+										</li>
+										<li style="height: 905px; float: left; list-style: none; position: relative; width: 1252px;" aria-hidden="false"><img src="https://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x33x.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x33x.png" alt="smaller slider x3@3x.png">
+										</li>
+										<li aria-hidden="true" style="height: 905px; float: left; list-style: none; position: relative; width: 1252px;"><img src="https://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-23x.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-23x.png" alt="smaller slider x3 2@3x.png">
+										</li>
+										<li style="height: 905px; float: left; list-style: none; position: relative; width: 1252px;" aria-hidden="true"><img src="https://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-33x.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x3-33x.png" alt="smaller slider x3 3@3x.png">
+										</li>
+									<li style="height: 905px; float: left; list-style: none; position: relative; width: 1252px;" class="bx-clone" aria-hidden="true"><img src="https://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x33x.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/09/smaller-slider-x33x.png" alt="smaller slider x3@3x.png">
+										</li></ul></div><div class="bx-controls bx-has-pager"><div class="bx-pager bx-default-pager"><div class="bx-pager-item"><a href="" data-slide-index="0" class="bx-pager-link active">1</a></div><div class="bx-pager-item"><a href="" data-slide-index="1" class="bx-pager-link">2</a></div><div class="bx-pager-item"><a href="" data-slide-index="2" class="bx-pager-link">3</a></div></div></div></div>
+								</div>
+
+							</div>
+
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-spacing="lama" data-widget="block" style="">
+					<a class="moto-anchor" name="advantages"></a>
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa" data-grid-type="sm">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;">Keunggulan Kami</p>
+														<p class="moto-text_system_8"><br></p>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-row moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa" data-grid-type="sm">
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div data-widget-id="wid__image__5ad6e252b95fa" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/benifit-1.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/benifit-1.png" class="moto-widget-image-picture lazyload" data-id="303" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+																			</div>
+																			<div class="moto-cell col-xs-9 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Pinjaman Cepat</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">15 menit untuk mengajukan, 2 – 48 jam untuk disetujui</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div data-widget-id="wid__image__5ad6e252b971f" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-small " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/phones4x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/phones4x-100.jpg" class="moto-widget-image-picture lazyload" data-id="339" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+																			</div>
+																			<div class="moto-cell col-xs-9 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div data-spacing="aama" class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Semua pengajuan dari ponsel</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Semua pengajuan dari ponsel, anda tidak perlu untuk mempersiapkan dokumen dalam bentuk kertas</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div data-widget-id="wid__image__5ad6e252b9831" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/job4x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/job4x-100.jpg" class="moto-widget-image-picture lazyload" data-id="340" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+																			</div>
+																			<div class="moto-cell col-xs-9 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div data-spacing="aama" class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Potongan biaya hingga 30% untuk pinjaman berikutnya&nbsp;</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Setelah peminjaman pertama, nikmati diskon biaya layanan 30%</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-row moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="maaa">
+
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+
+															<div class="moto-widget moto-widget-row__column moto-cell col-sm-4" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="xs" data-widget="row" data-spacing="aaaa">
+
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-3" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div data-widget-id="wid__image__5ad6e252b993f" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/guaratee4x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/guaratee4x-100.jpg" class="moto-widget-image-picture lazyload" data-id="341" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+
+																			</div>
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-9" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama" data-animation="">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Tanpa jaminan</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Anda tidak perlu mempersiapkan jaminan seperti rumah, motor, atau gadget anda</p>
+																					</div>
+																				</div>
+																			</div>
+
+																		</div>
+																	</div>
+																</div>
+
+															</div>
+
+															<div class="moto-widget moto-widget-row__column moto-cell col-sm-4" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="xs" data-widget="row" data-spacing="aaaa">
+
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-3" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div data-widget-id="wid__image__5ad6e252b9a4c" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-small " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/benifit-3.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/benifit-3.png" class="moto-widget-image-picture lazyload" data-id="304" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+																			</div>
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-9" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama" data-animation="">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Privasi anda terjaga dengan aman</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Seluruh informasi yang anda isi hanya akan digunakan untuk verifikasi pinjaman, kami tidak akan memberikan informasi anda pada pihak ketiga</p>
+																					</div>
+																				</div>
+																			</div>
+
+																		</div>
+																	</div>
+																</div>
+
+															</div>
+
+															<div class="moto-widget moto-widget-row__column moto-cell col-sm-4" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="xs" data-widget="row" data-spacing="aaaa">
+
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-3" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div data-widget-id="wid__image__5ad6e252b9b61" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																					<div class="moto-widget-image-link">
+																						<img data-src="mt-content/uploads/2017/08/payback4x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/payback4x-100.jpg" class="moto-widget-image-picture lazyload" data-id="342" title="" alt="" draggable="false">
+																					</div>
+																				</div>
+
+																			</div>
+
+																			<div class="moto-widget moto-widget-row__column moto-cell col-xs-9" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aala" data-animation="">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<p class="moto-text_system_6">Mudah untuk membayar</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Anda dapat melakukan pembayaran dengan mudah melalui ATM, Internet Banking, Mobile Banking atau Minimarket. Santai dan nikmati kenyamanan finansial Anda</p>
+																					</div>
+																				</div>
+
+																			</div>
+
+																		</div>
+																	</div>
+																</div>
+
+															</div>
+
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-spacing="aaaa" data-widget="block">
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-container moto-container_content_59c270e8d1242" data-widget="container" data-container="container" data-css-name="moto-container_content_59c270e8d1242">
+									<div data-grid-type="sm" class="moto-widget moto-widget-row row-fixed" data-widget="row">
+										<div class="container-fluid">
+											<div class="row" data-container="container">
+												<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column" data-bgcolor-class="">
+													<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-large moto-spacing-right-large moto-spacing-bottom-auto moto-spacing-left-large" data-widget="text" data-preset="default" data-spacing="llal">
+														<div class="moto-widget-text-content moto-widget-text-editable">
+															<p class="moto-text_system_4" style="text-align: center;"><span class="moto-color5_5"></span><span class="moto-color4_5">Misi kami adalah meluncurkan Inovasi&nbsp;Layanan Keuangan Mobile Terbaik kepada lebih banyak orang yang belum terjangkau layanan perbankan di Indonesia</span><span class="moto-color5_5"></span></p>
+															<p><br></p>
+															<p><br></p>
+														</div>
+													</div>
+													<div data-widget-id="wid__button__5ad6e252b9ef7" class="moto-widget moto-widget-button moto-preset-default moto-align-center moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto " data-widget="button">
+														<a href="https://www.pendanaan.com/download-app/website/com.ktakilat.loan/KTAKilat.apk" target="_blank" data-action="url" class="moto-widget-button-link moto-size-medium moto-link"><span class="fa moto-widget-theme-icon"></span> <span class="moto-widget-button-label">DOWNLOAD APLIKASI</span></a>
+														<!-- <a href="https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en" tppabs="https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en" target="_blank" data-action="url" class="moto-widget-button-link moto-size-medium moto-link"><span class="fa moto-widget-theme-icon"></span> <span class="moto-widget-button-label">DOWNLOAD APLIKASI</span></a> -->
+													</div>
+													<div data-widget-id="wid__spacer__5ad6e252ba024" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="spacer" data-preset="default" data-spacing="laaa" data-visible-on="mobile-v">
+														<div class="moto-widget-spacer-block" style="height:0px"></div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-spacing="lama" data-widget="block" style="background-color:#ffffff;">
+					<a class="moto-anchor" name="repay"></a>
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="zama">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;"><span style="color:#28596e;"></span>Pembayaran hanya dengan mudah​​​​​​​<span style="color:#28596e;"></span></p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-widget-id="wid__image__5ad6e252ba107" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto " data-widget="image">
+									<div class="moto-widget-image-link">
+										<img data-src="mt-content/uploads/2017/08/screen-shot-2017-08-30-at-2.25.29-pm.png" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/screen-shot-2017-08-30-at-2.25.29-pm.png" class="moto-widget-image-picture lazyload" data-id="330" title="" alt="" draggable="false">
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block moto-spacing-top-zero moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-spacing="zaaa" data-widget="block" data-draggable-disabled="">
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-container moto-background-fixed moto-container_content_59c270e8d1661" data-widget="container" data-container="container" data-css-name="moto-container_content_59c270e8d1661" data-draggable-disabled="">
+									<div class="moto-widget moto-widget-row row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-widget="row" data-spacing="lala" data-draggable-disabled="">
+										<div class="container-fluid">
+											<div class="row" data-container="container">
+												<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+													<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa" data-draggable-disabled="">
+														<div class="moto-widget-text-content moto-widget-text-editable">
+															<p style="text-align: center;" class="moto-text_system_5">Potongan biaya layanan&nbsp;hingga 30% untuk pinjaman berikutnya</p>
+															<p style="text-align: center;" class="moto-text_system_8"><br></p>
+														</div>
+													</div>
+													<div data-widget-id="wid__button__5ad6e252ba229" class="moto-widget moto-widget-button moto-preset-default moto-align-center moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="button">
+														<a href="https://www.pendanaan.com/download-app/website/com.ktakilat.loan/KTAKilat.apk" target="_blank" data-action="url" class="moto-widget-button-link moto-size-medium moto-link"><span class="fa moto-widget-theme-icon"></span> <span class="moto-widget-button-label">DOWNLOAD APLIKASI</span></a>
+														<!-- <a href="https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en" tppabs="https://play.google.com/store/apps/details?id=com.ktakilat.loan&hl=en" target="_blank" data-action="url" class="moto-widget-button-link moto-size-medium moto-link"><span class="fa moto-widget-theme-icon"></span> <span class="moto-widget-button-label">DOWNLOAD APLIKASI</span></a> -->
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-spacing="lala" data-widget="block" style="background-color:#fffefe;">
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;">Apa yang pelanggan katakan tentang kami</p>
+														<p class="moto-text_system_8" style="text-align: center;"><br></p>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-row moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa">
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+															<div class="moto-cell col-sm-2 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column"></div>
+															<div class="moto-cell col-sm-8 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-small moto-spacing-bottom-small moto-spacing-left-small" data-widget="text" data-preset="default" data-spacing="asss">
+																	<div class="moto-widget-text-content moto-widget-text-editable">
+																		<p style="text-align: center;" class="moto-text_system_13"><span class="moto-color2_3">“ </span>Aplikasi yang sangat membantu. Terimakasih atas semua respon dan kerjasamanya. Untuk penilaiannya saya sangat puas dengan semua layanan dan info-infonya<span class="moto-color2_3">. ” &nbsp;</span></p>
+																		<p style="text-align: center;" class="moto-text_system_13"><span class="moto-color2_3">-- Zidni Alfarezel, Jakarta</span></p>
+																	</div>
+																</div>
+																<div data-widget-id="wid__image__5ad6e252ba33c" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																	<div class="moto-widget-image-link">
+																		<img data-src="mt-content/uploads/2017/08/feedback2x-100.jpg" tppabs="http://www.pendanaan.com/mt-content/uploads/2017/08/feedback2x-100.jpg" class="moto-widget-image-picture lazyload" data-id="318" title="" alt="" draggable="false">
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-2 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column"></div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-spacing="lama" data-widget="block" style="">
+					<a class="moto-anchor" name="advantages"></a>
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa" data-grid-type="sm">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;">Manajemen</p>
+														<p class="moto-text_system_8"><br></p>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-row moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa" data-grid-type="sm">
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+                                            <div style="display: flex; flex-direction: row; justify-content: left; align-items: center;">
+																							<div class="moto-widget-image-link">
+																								<div data-widget-id="wid__image__5ad6e252b95fa" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																									<img data-src="/static/images/manager/dino.png" class="moto-widget-image-picture lazyload manager-img" data-id="303" title="" alt="" draggable="false">
+																								</div>
+																							</div>
+																							<div>
+																								<p class="moto-text_system_6" style="margin-left: 10px; font-weight: 700;">Dino Rari Purantara Aldaka</p>
+																								<p class="moto-text_system_6" style="margin-left: 10px;">Direktur Utama</p>
+																							</div>
+																						</div>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Dino memulai karir profesionalnya di dunia perbankan pada tahun 1995 ketika ia bergabung dalam program Management Trainee Bank Universal.  Ketika krisis Ekonomi melanda Indonesia pada tahun 1998, Dino berpindah ke industri Asuransi dan terus membawa pengalamannya di dunia perbankan.</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Kini, Dino telah memiliki lebih dari 20 tahun pengalaman dari beragam industri, mulai dari perbankan, asuransi, produk konsumen, otomotif dan akhirnya karir.com.  Posisi terakhir Dino adalah CEO dari karir.com, portal tenaga kerja pertama di Indonesia.</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<div style="display: flex; flex-direction: row; justify-content: left; align-items: center;">
+																							<div class="moto-widget-image-link">
+																								<div data-widget-id="wid__image__5ad6e252b95fa" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																									<img data-src="/static/images/manager/haodai.png" class="moto-widget-image-picture lazyload manager-img" data-id="303" title="" alt="" draggable="false">
+																								</div>
+																							</div>
+																							<div>
+																								<p class="moto-text_system_6" style="margin-left: 10px; font-weight: 700;">Jasmine</p>
+																								<p class="moto-text_system_6" style="margin-left: 10px;">Direktur</p>
+																							</div>
+																						</div>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Jasmine, lulus dari Universitas Fudan – China dan George Washington University – Amerika Serikat dengan gelar Master, adalah seorang praktisi modal ventura di bidang teknologi finansial (Fintech VC Practitioner) di China sebelum membangun Pendanaan. Beliau berpartisipasi dalam banyak investasi Fintech Start-Up dan Pengumpulan Dana, termasuk tetapi tidak terbatas pada Shouji Dai, sebuah pinjaman dana skala kecil online tanpa agunan, Hanxin, an sebuah portal pembayaran online; Bai cai che dai, sebuah pinjaman P2P yang berfokus pada mobil bekas dengan agunan, dan lain sebagainya</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Jasmine juga bekerja di Amerika Serikat sejak 2010-2012 sebagai konsultan bagi banyak Bank Komersil Amerika Serikat dan perusahaan internet raksasa di China pada 2009. Memadukan dan menggabungkan pengetahuan di kedua bidang industry tersebut dan membawa dana dari China adalah kemampuan utamanya</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-4 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div data-grid-type="xs" class="moto-widget moto-widget-row" data-widget="row">
+																	<div class="container-fluid">
+																		<div class="row" data-container="container">
+																			<div class="moto-cell col-xs-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																				<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-medium moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aama">
+																					<div class="moto-widget-text-content moto-widget-text-editable">
+																						<div style="display: flex; flex-direction: row; justify-content: left; align-items: center;">
+																							<div class="moto-widget-image-link">
+																								<div data-widget-id="wid__image__5ad6e252b95fa" class="moto-widget moto-widget-image moto-preset-default  moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto " data-widget="image">
+																									<img data-src="/static/images/manager/luhur.png" class="moto-widget-image-picture lazyload manager-img" data-id="303" title="" alt="" draggable="false">
+																								</div>
+																							</div>
+																							<div>
+																								<p class="moto-text_system_6" style="margin-left: 10px; font-weight: 700;">Luhur Budiyarso</p>
+																								<p class="moto-text_system_6" style="margin-left: 10px;">Komisaris Independen</p>
+																							</div>
+																						</div>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Luhur adalah seorang professional di industri Perbankan dan Keuangan di Indonesia dengan pengalaman lebih dari 20 tahun bekerja di berbagai perusahaan keuangan dan perbankan. Posisi terakhir Luhur adalah Executive Vice President untuk Inkubasi Bisnis dari PT. Bank Tabungan Pensiunan Nasional (BTPN).  Produk digital JENIUS dan BTPN Wow adalah 2 produk yang menjadi tanggung jawab Luhur ketika menjabat di BTPN.</p>
+																						<p><br></p>
+																						<p class="moto-text_system_10">Sebelumnya, Luhur pernah bekerja di Bank Permata sebaga Vice President, Asuransi Astra dan Bank Universal.  Luhurmemiliki sertifikasi manajemen risiko level 1 dan 2, dan juga lulusan Insititut Pertanian Bogor pada tahun 1993.</p>
+																					</div>
+																				</div>
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="moto-widget moto-widget-block row-fixed moto-bg-color4_2 moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-widget="block" data-spacing="lala" style="">
+					<a class="moto-anchor" name="FAQ"></a>
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="aaaa">
+									<a class="moto-anchor" name="f.a.q."></a>
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_4" style="text-align: center;">F.A.Q</p>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-row moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa">
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+															<div class="moto-cell col-sm-6 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+																	<div class="moto-widget-text-content moto-widget-text-editable">
+																		<p class="moto-text_system_6">
+																			<font color="#3b3a3a">Berapa lama untuk proses persetujuan?</font>
+																		</p>
+																		<p><br></p>
+																		<p class="moto-text_system_10">Hanya membutuhkan waktu anda 15 menit untuk mengisi informasi yang diperlukan. Setelah anda mengirimkan pengajuan, akan membutuhkan waktu 2 - 48 jam untuk sistem dalam verifikasi aplikasi anda. Jika sistem kami menyetujui pengajuan pinjaman anda, dana akan ditransfer ke rekening bank anda kurang dari 2 hari. Catatan : Pada akhir pekan anda akan membutuhkan waktu lebih panjang</p>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-6 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+																	<div class="moto-widget-text-content moto-widget-text-editable">
+																		<p class="moto-text_system_6"><span class="moto-color2_3">Apakah saya butuh menyediakan jaminan</span></p>
+																		<p><br></p>
+																		<p class="moto-text_system_10">Anda tidak perlu mempersiapkan jaminan seperti emas, kendaraan bermotor atau rumah. Di KTA KILAT anda hanya perlu mengunggah foto&nbsp;KTP, BPJS/NPWP, Slip Gaji/bukti transaksi bank</p>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+												<div data-widget-id="wid__spacer__5ad6e252ba450" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto moto-visible-on_tablet" data-widget="spacer" data-preset="default" data-spacing="maaa" data-visible-on="tablet">
+													<div class="moto-widget-spacer-block" style="height:0px"></div>
+												</div>
+												<div class="moto-widget moto-widget-row" data-widget="row">
+													<div class="container-fluid">
+														<div class="row" data-container="container">
+															<div class="moto-cell col-sm-6 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+																	<div class="moto-widget-text-content moto-widget-text-editable">
+																		<p class="moto-text_system_6">
+																			<font color="#3b3a3a">Apakah informasi saya akan tersebar?</font>
+																		</p>
+																		<p class="moto-text_system_10"><br></p>
+																		<p class="moto-text_system_10">Kami menjamin informasi anda hanya akan digunakan untuk verifikasi pinjaman. Kami tidak akan memberikan informasi anda ke pihak ketiga manapun.</p>
+																	</div>
+																</div>
+															</div>
+															<div class="moto-cell col-sm-6 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+																<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+																	<div class="moto-widget-text-content moto-widget-text-editable">
+																		<p class="moto-text_system_6">
+																			<font color="#3b3a3a">Siapa yang dapat mengajukan pinjaman?</font>
+																		</p>
+																		<p class="moto-text_system_6"><br></p>
+																		<p class="moto-text_system_10">Seseorang diantara umur 18 - 50 tahun yang memiliki pekerjaan tetap dan nomor telepon yang aktif digunakan</p>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div data-widget-id="wid__spacer__5ad6e252ba521" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto moto-visible-on_tablet" data-widget="spacer" data-preset="default" data-spacing="maaa" data-visible-on="tablet">
+									<div class="moto-widget-spacer-block" style="height:0px"></div>
+								</div>
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa">
+
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_6">
+															<font color="#3b3a3a">Bagaimana saya membayar kembali pinjaman?&nbsp;</font>
+														</p>
+														<p class="moto-text_system_6"><br></p>
+														<p class="moto-text_system_10">Kami sediakan beberapa cara untuk melakukan pembayaran. Melalui : E-Banking / Mobile Banking / ATM / Minimarket Alfa Group</p>
+														<p class="moto-text_system_10"><br></p>
+														<p class="moto-text_system_10">1. Login / masuk melalui aplikasi, carilah nomor yang anda perlu untuk pengembalian<br></p>
+														<p class="moto-text_system_10"><br></p>
+														<p class="moto-text_system_10">2. Klik tombol [Saya akan membayar], gunakan&nbsp;pilihan [Bank] untuk pembayaran. Anda akan mendapatkan kode&nbsp;Virtual Account code dan langkah pembayaran</p>
+														<p class="moto-text_system_10"><br></p>
+														<p class="moto-text_system_10">3. Jika anda akan mengembalikan melalui&nbsp;minimarket Alfa Group, pilih [Minimarket] dan dapatkan kode pembayaran melalui&nbsp;Virtual Account anda, dan tunjukkan pada asisten toko</p>
+													</div>
+												</div>
+											</div>
+
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_6">
+															<font color="#3b3a3a">Apakah itu skor kredit? Bagaimana cara meningkatkannya?</font>
+														</p>
+														<p class="moto-text_system_6"><br></p>
+														<p class="moto-text_system_10">Skor kredit anda adalah kalkulasi komprehensif dan canggih dengan sistem, bergantung pada rekaman pembayaran, informasi yang anda sediakan, berapa lama anda menggunakan KTA KILAT, dan informasi pribadi lainnya yang anda sediakan. Semakin tinggi skor kredit, semakin mudah aplikasi anda akan di setujui.</p>
+														<p class="moto-text_system_10"><br></p>
+														<p class="moto-text_system_10">Perlakuan kredit macet apapun di&nbsp;KTA KILAT akan memiliki pengaruh pada pinjaman / kendaraan / cicilan dan gadai rumah / pengajuan kartu kredit. Kami mendukung anda untuk membangun rekaman kredit yang baik sehingga anda dapat menikmati layanan finansial lainnya di masa depan.</p>
+													</div>
+												</div>
+											</div>
+
+										</div>
+									</div>
+								</div>
+								<div data-widget-id="wid__spacer__5ad6e252ba60b" class="moto-widget moto-widget-spacer moto-preset-default moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto moto-visible-on_tablet" data-widget="spacer" data-preset="default" data-spacing="maaa" data-visible-on="tablet">
+									<div class="moto-widget-spacer-block" style="height:0px"></div>
+								</div>
+								<div class="moto-widget moto-widget-row moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-grid-type="sm" data-widget="row" data-spacing="aaaa">
+
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_6">
+															<font color="#3b3a3a">Berapa lama saya dapat meminjam dari KTA KILAT?</font>
+														</p>
+														<p class="moto-text_system_6"><br></p>
+														<p class="moto-text_system_10">Tidak ada batasan berapa kali anda dapat meminjam. Anda hanya perlu untuk membayarkan pinjaman sebelumnya tepat waktu kemudian anda dapat meminjam kembali</p>
+													</div>
+												</div>
+											</div>
+
+											<div class="moto-widget moto-widget-row__column moto-cell col-sm-6" data-widget="row.column" data-bgcolor-class="" data-container="container">
+
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa" data-animation="">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_6"><span class="moto-color2_1">Tidak dapat mengunggah&nbsp;E-KTP / BPJS / screenshots atau&nbsp;foto pribadi&nbsp;/ kontak pribadi</span></p>
+														<p class="moto-text_system_6"><br></p>
+														<p class="moto-text_system_10">Pastikan bahwa anda telah memasukkan informasi yang benar dan pastikan koneksi internet anda berjalan lancar, dan memiliki sinyal yang kuat. Jika masih tidak berfungsi, silahkan kontak layanan pelanggan kami</p>
+													</div>
+												</div>
+
+											</div>
+
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block row-fixed moto-bg-color4_2 moto-spacing-top-large moto-spacing-right-auto moto-spacing-bottom-large moto-spacing-left-auto" data-widget="block" data-spacing="lala" style="">
+					<a class="moto-anchor" name="report"></a>
+					<div class="container-fluid">
+						<div id="companyinfo" style="padding: 50px 10%;font-size: 18px;">
+							<p style="color: #fff;margin-bottom: 20px;">LAPORAN TAHUNAN</p>
+							<a href="./static/pdf/LAPORAN_ TAHUNAN_2020.pdf" style="color: #6A5445;cursor: pointer;text-decoration:underline;">Laporan Keuangan yang Diaudit Tahun 2020</a>
+						</div>
+					</div>
+				</div>
+				<div class="moto-widget moto-widget-block moto-bg-color2_3 moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-spacing="aaaa" data-widget="block" style="">
+					<a class="moto-anchor" name="contacts"></a>
+					<div class="container-fluid">
+						<div class="row">
+							<div class="moto-cell col-sm-12" data-container="container">
+								<div class="moto-widget moto-widget-row row-fixed moto-spacing-top-medium moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="row" data-spacing="maaa">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">Alamat</p>
+														<p class="moto-text_276" style="text-align: center;"><span class="moto-color_custom4">Foresta Business Loft 3 Unit 30 &amp; 31, Jl. BSD Raya Utama, Kecamatan Pagedangan, Kabupaten Tangerang, Banten. Kode Pos 15331</span></p>
+													</div>
+												</div>
+											</div>
+											<div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">Telepon</p>
+														<p class="moto-text_275" style="text-align: center;"><span style="color:#ffffff;">021-50201919</span></p>
+													</div>
+												</div>
+											</div>
+											<div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">WhatsApp</p>
+														<p class="moto-text_275" style="text-align: center;"><span style="color:#ffffff;">081210976049</span></p>
+													</div>
+												</div>
+											</div>
+											<!-- <div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">Ponsel</p>
+														<p class="moto-text_275" style="text-align: center;"><span style="color:#ffffff;">0812 8031 8309</span></p>
+													</div>
+												</div>
+											</div> -->
+											<div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">Email</p>
+														<p class="moto-text_276" style="text-align: center;"><span style="color:#ffffff;"></span><span class="moto-color_custom4">cust</span><span style="color:#ffffff;">omer@pendanaan.com</span></p>
+													</div>
+												</div>
+											</div>
+											<!-- <div class="moto-cell col-sm-3 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-auto moto-spacing-left-auto" data-widget="text" data-preset="default">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p class="moto-text_system_11" style="text-align: center;">Facebook</p>
+														<p class="moto-text_276" style="text-align: center;"><span class="moto-color5_5">pendanaan</span></p>
+													</div>
+												</div>
+											</div> -->
+										</div>
+									</div>
+								</div>
+								<div class="moto-widget moto-widget-row row-fixed moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="row" data-spacing="sasa">
+									<div class="container-fluid">
+										<div class="row" data-container="container">
+											<div class="moto-cell col-sm-12 moto-widget moto-widget-row__column" data-container="container" data-widget="row.column">
+												<div data-widget-id="wid__social_links__5ad6e252ba988" class="moto-widget moto-widget-social-links moto-preset-3 moto-align-center moto-spacing-top-small moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto " data-widget="social_links" data-preset="3">
+													<ul class="moto-widget-social-links-list">
+														<li class="moto-widget-social-links-item">
+															<a href="https://www.facebook.com/ktakilat.id/" tppabs="https://www.facebook.com/ktakilat.id/" class="moto-widget-social-links-link moto-widget-social-links-link_facebook" data-provider="facebook" target="_blank"></a>
+														</li>
+														<li class="moto-widget-social-links-item">
+															<a href="https://www.instagram.com/ktakilat.id/" tppabs="https://www.instagram.com/ktakilat.id/" class="moto-widget-social-links-link moto-widget-social-links-link_instagram" data-provider="instagram" target="_blank"></a>
+														</li>
+													</ul>
+												</div>
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable" style="text-align: center;">
+														<a href="https://www.pendanaan.com/static/pdf/Welcoming_Letter_KTA_KILAT.pdf" style="text-decoration: underline;">Welcoming Letter_KTA KILAT</a>
+														<a href="https://www.pendanaan.com/static/pdf/DISCLAIMER_RISIKO.pdf" style="text-decoration: underline; margin-left: 20px;">Disclaimer Risiko</a>
+													</div>
+												</div>
+												<div class="moto-widget moto-widget-text moto-preset-default moto-spacing-top-auto moto-spacing-right-auto moto-spacing-bottom-small moto-spacing-left-auto" data-widget="text" data-preset="default" data-spacing="aasa">
+													<div class="moto-widget-text-content moto-widget-text-editable">
+														<p style="text-align: center;" class="moto-text_system_10">2017 © PT PENDANAAN TEKNOLOGI NUSA. All Rights Reserved</p>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<footer id="section-footer" class="footer moto-section moto-sticky__bootstrapped" data-widget="section" data-container="section" data-moto-sticky="{mode:'smallHeight', direction:'bottom'}">
+		</footer><div class="moto-sticky-pseudo-element" style="display: none; height: 0px; width: 1252px;"></div>
+
+		<div data-moto-back-to-top-button="" class="moto-back-to-top-button"><a ng-click="toTop($event)" class="moto-back-to-top-button-link"><span class="moto-back-to-top-button-icon"></span></a></div>
+		<script src="https://www.pendanaan.com/mt-includes/js/website.assets.min.js-_build=1505377455" tppabs="http://www.pendanaan.com/mt-includes/js/website.assets.min.js?_build=1505377455" type="text/javascript" data-cfasync="false"></script>
+		<script type="text/javascript" data-cfasync="false">
+			var websiteConfig = websiteConfig || {};
+			websiteConfig.address = 'index.htm' /*tpa=http://www.pendanaan.com/*/ ;
+			websiteConfig.apiUrl = '/api.php';
+			websiteConfig.preferredLocale = 'en_US';
+			websiteConfig.preferredLanguage = websiteConfig.preferredLocale.substring(0, 2);
+			websiteConfig.back_to_top_button = {
+				"enabled": true,
+				"topOffset": 300,
+				"animationTime": 500
+			};
+			websiteConfig.lazy_loading = {
+				"enabled": true
+			};
+			angular.module('website.plugins', []);
+		</script>
+		<script src="https://www.pendanaan.com/mt-includes/js/website.min.js-_build=1505377455" tppabs="http://www.pendanaan.com/mt-includes/js/website.min.js?_build=1505377455" type="text/javascript" data-cfasync="false"></script>
+
+	
+
+	
+
+</body></html>

@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <title>IVOJI - Layanan Pinjam Meminjam Uang Berbasis Teknologi</title>
+    <link rel="icon" href="https://www.ivoji.id/template/img/icon.ico">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <!-- Add SEO -->
+    <meta name="description" content="Ajukan pinjaman daring cepat, terpercaya, dan resmi terdaftar OJK hanya di IVOJI. Proses mudah, bunga ringan, dan tanpa jaminan!">
+    <meta name="keywords" content="Pinjaman Daring, Kredit Cepat, P2P Lending, Pinjaman Tanpa Jaminan, IVOJI">
+    <meta name="author" content="IVOJI">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="IVOJI - Pinjaman Daring Tanpa Ribet, Cepat &amp; Terpercaya">
+    <meta property="og:description" content="Ajukan pinjaman daring cepat, aman dan terpercaya dengan bunga rendah.">
+    
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WGDNDHZR"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V15YCYX3DY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-V15YCYX3DY');
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WGDNDHZR');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Inter:slnt,wght@-10..0,100..900&amp;display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="https://www.ivoji.id/template/lib/animate/animate.min.css" rel="stylesheet">
+    <link href="https://www.ivoji.id/template/lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="https://www.ivoji.id/template/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="https://www.ivoji.id/template/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="https://www.ivoji.id/template/css/style.css" rel="stylesheet">
+    
+
+    <!-- carousel kerjasama -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+            "@type": "FinancialService",
+            "@id": "https://www.ivoji.id/#organization",
+            "name": "IVOJI",
+            "legalName": "PT Finansia Aira Teknologi",
+            "alternateName": "IVOJI P2P Lending",
+            "url": "https://www.ivoji.id",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.ivoji.id/template/img/logo-with-text.svg",
+                "format": "image/svg+xml"
+            },
+            "description": "Platform P2P Lending terpercaya di Indonesia. Berizin dan Diawasi oleh OJK (Surat Tanda Berizin KEP-73/D.05/2021).",
+            "serviceType": "P2P Lending",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "ID"
+            },
+            "memberOf": [
+                {
+                "@type": "Organization",
+                "name": "Asosiasi Fintech Pendanaan Bersama Indonesia",
+                "alternateName": "AFPI",
+                "url": "https://afpi.or.id/"
+                }
+            ],
+            "knowsAbout": [
+                "Otoritas Jasa Keuangan (OJK)",
+                "Financial Technology",
+                "P2P Lending"
+            ],
+            "sameAs": [
+                "https://play.google.com/store/apps/details?id=id.ivoji",
+                "https://apps.apple.com/id/app/ivoji/id1519599799"
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer service",
+                "email": "cs@ivoji.id",
+                "areaServed": "ID",
+                "availableLanguage": ["Indonesian", "English"]
+            },
+            "offers": {
+                "@type": "Offer",
+                "itemOffered": {
+                "@type": "FinancialProduct",
+                "name": "Pinjaman Tunai Digital IVOJI",
+                "description": "Layanan pinjaman cepat cair untuk kebutuhan konsumtif dan produktif usaha mikro.",
+                "annualPercentageRate": "36",
+                "interestRate": "36% per year",
+                "amount": {
+                    "@type": "MonetaryAmount",
+                    "currency": "IDR",
+                    "minValue": "500000",
+                    "maxValue": "4000000"
+                },
+                "loanTerm": {
+                    "@type": "QuantitativeValue",
+                    "unitCode": "DAY",
+                    "minValue": "91",
+                    "maxValue": "180"
+                }
+                }
+            }
+            },
+            {
+            "@type": "WebSite",
+            "@id": "https://www.ivoji.id/#website",
+            "url": "https://www.ivoji.id",
+            "name": "IVOJI - P2P Lending Berizin OJK",
+            "publisher": {
+                "@id": "https://www.ivoji.id/#organization"
+            },
+            "inLanguage": "id-ID"
+            }
+        ]
+        }
+    </script>
+
+    <style>
+        .tooltip-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .tooltip-container .tooltip {
+            visibility: hidden;
+            width: 250px;
+            background-color: #333;
+            color: #fff;
+            text-align: left;
+            border-radius: 5px;
+            padding: 10px;
+            position: absolute;
+            top: 130%;
+            /* Jarak di bawah tombol */
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 9999;
+            /* Pastikan tampil di atas elemen lainnya */
+
+        }
+
+        .tooltip-container .tooltip::after {
+            content: '';
+            position: absolute;
+            bottom: 100%;
+            /* Segitiga di atas tooltip */
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 5px;
+            border-style: solid;
+            border-color: transparent transparent #333 transparent;
+        }
+
+        .tooltip-container:hover .tooltip {
+            visibility: visible;
+            opacity: 1;
+        }
+
+
+        .small-text {
+            font-size: 0.875rem;
+            /* Ukuran font lebih kecil dari default */
+            line-height: 1.4;
+            /* Mengatur jarak antar baris agar lebih rapi */
+        }
+
+        .footer .footer-item .footer-btn a {
+            background: var(--bs-light);
+            color: #cc0000;
+        }
+    </style>
+        <style>
+        .stockholder-row {
+            display: flex;
+            gap: 20px;
+            /* Jarak antar kolom */
+        }
+
+        .stockholder-wrap {
+            position: relative;
+            text-align: center;
+            overflow: hidden;
+            /* Menghindari overflow */
+        }
+
+        .stockholder-img {
+            position: relative;
+            width: 100%;
+            height: 350px;
+            /* Tambahkan tinggi sekitar 10% dari nilai sebelumnya */
+            cursor: pointer;
+            overflow: hidden;
+            /* Hindari elemen keluar dari area */
+        }
+
+        .stockholder-img img {
+            width: 100%;
+            height: 100%;
+            /* Pastikan gambar memenuhi area */
+            object-fit: cover;
+            /* Gambar tetap proporsional */
+            border-radius: 10px;
+            /* Sudut melengkung */
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            /* Background overlay */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            /* Awalnya disembunyikan */
+            transition: opacity 0.3s ease-in-out;
+            /* Efek transisi */
+        }
+
+        .stockholder-img:hover .overlay {
+            opacity: 1;
+            /* Tampilkan overlay ketika hover */
+        }
+
+        .stockholder-details {
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .stockholder-title {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .socials a {
+            color: white;
+            margin: 0 5px;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .socials a:hover {
+            color: #0077b5;
+            /* Warna hover LinkedIn */
+        }
+
+        #sahamContent {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        #sahamContent.show {
+            display: flex !important;
+            opacity: 1;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGDNDHZR" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Audio sembunyikan -->
+    
+
+    <!-- Audio Element -->
+    
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar px-0 px-lg-4 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="https://www.ivoji.id" class="navbar-brand p-0">
+                    <!-- <h1 class="text-danger mb-0"><i class="fab fa-slack me-2"></i> LifeSure</h1> -->
+                    <img src="https://www.ivoji.id/template/img/logo-with-text.svg" alt="Logo" style="width: 100px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    
+                    <div style="white-space: nowrap; width: min-content !important" class="navbar-nav mx-0 mx-lg-auto">
+                        <a href="https://www.ivoji.id" class="nav-item nav-link " style="padding: 20px;">BERANDA</a>
+                        
+                        
+                        
+                        <div class="nav-item dropdown" style="padding: 20px;">
+                            <a href="#" class="nav-link" data-bs-toggle="dropdown">
+                                <span class="dropdown-toggle">TENTANG KAMI</span>
+                            </a>
+                            <div class="dropdown-menu">
+                                <a href="https://www.ivoji.id/perusahaan" class="dropdown-item">Perusahaan</a>
+                                <a href="https://www.ivoji.id/financial" class="dropdown-item">Laporan keuangan</a>
+                                
+                            </div>
+                        </div>
+                        <a href="https://www.ivoji.id/pendanaan" class="nav-item nav-link" style="padding: 20px;">PENDANAAN</a>
+                        <a href="https://www.ivoji.id/pinjaman" class="nav-item nav-link" style="padding: 20px;">RIPLAY</a>
+                        
+                        <div class="nav-item dropdown" style="padding: 20px;">
+                            <a href="#" class="nav-link" data-bs-toggle="dropdown">
+                                <span class="dropdown-toggle">BANTUAN</span>
+                            </a>
+                            <div class="dropdown-menu">
+                                <a href="https://www.ivoji.id/complaints" class="dropdown-item">Layanan Pengaduan</a>
+                                <a href="https://www.ivoji.id/whistleblowing" class="dropdown-item">Whistleblowing System</a>
+                                <a href="https://www.ivoji.id/antifraud" class="dropdown-item">Antifraud</a>
+                                <a href="https://www.ivoji.id/services" class="dropdown-item">Hapus Akun</a>
+                            </div>
+                        </div>
+                        <a href="https://www.ivoji.id/services/faq" class="nav-item nav-link" style="padding: 20px;">FAQ</a>
+                        <a href="https://www.ivoji.id/kontak" class="nav-item nav-link" style="padding: 20px;">KONTAK
+                            KAMI</a>
+                        <div class="nav-btn px-3">
+                            <!-- <button class="btn-search btn btn-danger btn-md-square rounded-circle flex-shrink-0" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search"></i></button> -->
+                            <div class="tooltip-container">
+                                <button class="btn btn-danger btn-sm rounded-pill px-4 ms-3 flex-shrink-0">Kinerja
+                                    Pendanaan</button>
+                                <div class="tooltip">
+                                    
+                                                                            Lancar : 34.83%<br>
+                                                                            Dalam Perhatian Khusus : 0.99%<br>
+                                                                            Kurang Lancar : 9.46%<br>
+                                                                            Diragukan : 31.06%<br>
+                                                                            Macet : 4.30%<br>
+                                                                        
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Modal Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Search by keyword</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center bg-danger">
+                    <div class="input-group w-75 mx-auto d-flex">
+                        <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                        <span id="search-icon-1" class="btn bg-light border nput-group-text p-3"><i class="fa fa-search"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Search End -->
+
+        <!-- Header Start -->
+    <div class="container-fluid bg-breadcrumb" style="background: url('template/img/ivo_ban.jpg'); background-position: center;">
+        <div class="container py-5" style="">
+            <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s" style="visibility: visible; animation-delay: 0.1s; animation-name: fadeInDown;">Perusahaan</h4>
+            <ol class="breadcrumb d-flex mb-0 wow fadeInDown" data-wow-delay="0.3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInDown;">
+                <li class="breadcrumb-item"><a href="https://www.ivoji.id">Beranda</a></li>
+                <li class="breadcrumb-item"><a href="#">Tentang Kami</a></li>
+                <li class="breadcrumb-item active text-white"><b>Perusahaan</b></li>
+            </ol>
+        </div>
+    </div>
+    <!-- Header End -->
+
+        <!-- Service Start -->
+    <div class="container-fluid service py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                <!-- <h4 class="text-danger">IVOJI</h4> -->
+                <h1 class="display-4 mb-4">Tentang Perusahaan</h1>
+                <p class="mb-3" style="text-align: justify;">
+                    IVOJI adalah merk dari aplikasi perusahaan peer-to-peer lending PT Finansia Aira Teknologi yang
+                    beroperasi sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi&nbsp;Informasi (LPMUBTI).
+                    Aplikasi IVOJI dapat digunakan untuk masyarakat umum sebagai platform untuk mempertemukan antara lender
+                    (pemberi pinjaman) dan borrower (penerima pinjaman) untuk transaksi pinjam meminjam di Indonesia.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    PT Finansia Aira Teknologi resmi berdiri pada tanggal 29 Januari 2019, sebagai perusahaan peyelenggara
+                    yang menyediakan, mengelola dan mengoperasikan LPMUBTI dari pihak pemberi pinjaman kepada pihak penerima
+                    pinjaman yang sumber dananya berasal dari pihak Pemberi Pinjaman.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Pada tanggal 23 Desember 2019, IVOJI telah resmi terdaftar di Direktorat Kelembagaan dan Produk IKNB
+                    (Industri Keuangan non Bank) Otoritas Jasa Keuangan ( OJK).
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Pada tanggal 19 Agustus 2021, IVOJI telah resmi memperoleh izin dari OJK sehingga pelaksanaan kegiatan
+                    usahanya diawasi secara ketat oleh OJK.
+                </p>
+                <h1 class="display-4 mb-4">Model Bisnis</h1>
+                <p class="mb-3" style="text-align: justify;">
+                    Perusahaan kami menghadirkan suatu platform teknologi digital finansial yang mempertemukan antara lender
+                    dan borrower dalam ruang lingkup yang legal, aman dan transparan. sehingga terciptanya suatu transaksi
+                    pembiayaan dan pinjam meminjam yang dapat menghasilkan keuntungan bagi lender dari hasil pinjaman yang
+                    dikelola oleh borrower.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Dalam mempertemukan kedua belah pihak didalam satu platform, diharapkan untuk terciptanya suatu
+                    transaksi pembiayaan dan pinjam meminjam yang dapat menghasilkan keuntungan bagi lender dari hasil
+                    pinjaman yang dikelola oleh borrower. Bagi masyarakat dan pelaku usaha kecil agar mempunyai pilihan
+                    akses terhadap kebutuhan finansial, dari jenis pinjaman konsumtif hingga solusi modal kerja yang didanai
+                    oleh lender ritel dan institusi.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Kami bekerja setiap harinya untuk melakukan analisa dan verifikasi data bagi setiap borrower yang
+                    melakukan pengajuan pinjaman sebelum mereka dapat dipilih untuk didanai. Proses kelayakan kredit bagi
+                    borrower telah ditentukan.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Hal-hal tersebut kami lakukan dengan penuh rasa tanggung jawab agar menghasilkan untuk selalu hasil yang
+                    terbaik, dan kami terapkan prinsip kehati-hatian dalam pelaksanaannya. Beberapa resiko yang telah
+                    terjadi akan kami ambil langkah secepatnya untuk meminimalisir resiko dan pembelajaran demi pelayanan
+                    yang terbaik.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Kami berfokus pada kebutuhan dan kepuasan pengguna platform dan layanan kami, serta berusaha untuk
+                    memberikan dampak ekonomi nyata dari keberadaan kami sehingga manfaatnya dapat dirasakan oleh masyarakat
+                    yang lebih luas.
+                </p>
+                <p class="mb-3" style="text-align: justify;">
+                    Kami juga berkesinambungan terus meningkatkan standar layanan dan penerapan standar etika tertinggi yang
+                    penting bagi kami untuk diterapkan agar perusahaan kami selalu dapat mempertahankan kepercayaan publik,
+                    dan berharap dapat melayani Anda selama bertahun-tahun yang akan datang.
+                </p>
+                <h1 class="display-4 mb-4">Direksi</h1>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.2s" style="visibility: hidden; animation-delay: 0.2s; animation-name: none;">
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.2s" style="visibility: hidden; animation-delay: 0.2s; animation-name: none;">
+                        <div class="team-item">
+                            <div class="team-img stockholder-img">
+                                <img src="template/img/Pak_Richard.jpg" class="img-fluid rounded-top w-100" alt="">
+                                <div class="overlay">
+                                    <div class="stockholder-details text-center">
+                                        <p>Warga Negara Indonesia, Pernah bekerja di beberapa posisi penting selama 20 tahun
+                                            di Perbankan Indonesia diantaranya Bank BTPN, Tbk, Bank Ganesha, BCA Syariah,
+                                            Bank UIB dan lain-lain.</p>
+                                    </div>
+                                </div>
+                                <div class="team-icon">
+                                    <a class="btn btn-danger btn-sm-square rounded-pill mb-2" href="https://www.linkedin.com/in/dwi-ratna-ayu-sr-36194016a/"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                            <div class="team-title p-4">
+                                <h5 class="mb-0">Richard R.</h5>
+                                <p class="mb-0">Direktur Utama</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.4s" style="visibility: hidden; animation-delay: 0.4s; animation-name: none;">
+                        <div class="team-item">
+                            <div class="team-img stockholder-img">
+                                <img src="template/img/profile-image-4.jpg" class="img-fluid rounded-top w-100" alt="">
+                                <div class="overlay">
+                                    <div class="stockholder-details text-center">
+                                        <p>Warga Negara Indonesia, Pernah bekerja di PT Stanford Teknologi Indonesia sebagai
+                                            Chief Commercial Officer dan beberapa posisi penting dalam beberapa perusahaan
+                                            penyedia jasa keuangan dan perusahaan layanan dan informasi. Memperoleh gelar
+                                            Master dari Universitas Indonesia pada tahun 2014.</p>
+                                    </div>
+                                </div>
+                                <div class="team-icon">
+                                    <a class="btn btn-danger btn-sm-square rounded-pill mb-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                            <div class="team-title p-4">
+                                <h5 class="mb-0">Victrin Christy Marhasak Partogi Br. Hutajulu</h5>
+                                <p class="mb-0">Direktur</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.2s" style="visibility: hidden; animation-delay: 0.2s; animation-name: none;">
+                    </div>
+                </div>
+                <br>
+                <br>
+                <h1 class="display-4 mb-4">Dewan Komisaris</h1>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.4s" style="visibility: hidden; animation-delay: 0.4s; animation-name: none;">
+                        <div class="team-item">
+                            <div class="team-img stockholder-img">
+                                <img src="template/img/hendy_wijaya.jpg" class="img-fluid rounded-top w-100" alt="">
+                                <div class="overlay">
+                                    <div class="stockholder-details text-center">
+                                        <p>Warga Negara Indonesia yang memiliki berbagai macam pengalaman dibidang
+                                            Teknologi Informasi, Skoring Kredit bahkan LPBBTI. Saat ini Beliau merupakan
+                                            Founder sekaligus salah satu direksi di PT Kecerdasan Digital Indonesia.Memiliki
+                                            Banyak sertifikasi yang mendukung terkait bidangnya. Beliau memperoleh gelar
+                                            Bachelor Degree dari Guilin University of Aerospace Technology sejak 2017.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="team-icon">
+                                    <a class="btn btn-danger btn-sm-square rounded-pill mb-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                            <div class="team-title p-4">
+                                <h5 class="mb-0">Hendy Wijaya</h5>
+                                <p class="mb-0">Komisaris</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <section class="text-center my-5">
+                    <!-- Judul yang bisa diklik -->
+                    <h1 id="toggleSaham" class="display-4 mb-4" style="cursor: pointer;">
+                        Pemegang Saham
+                    </h1>
+
+                    <!-- Kontainer kotak -->
+                    <div id="sahamContent" class="row justify-content-center g-4" style="display: none;">
+                        <!-- Kotak 1 -->
+                        <div class="col-sm-6 col-md-4 col-lg-3">
+                            <div class="counter-item bg-light border border-dark rounded-3 shadow-sm p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                                <div class="counter-counting mb-2">
+                                    <h5 class="mb-0">Battery Limited</h5>
+                                </div>
+                                <p class="mb-0">Pemegang Saham Pengendali</p>
+                            </div>
+                        </div>
+
+                        <!-- Kotak 2 -->
+                        <div class="col-sm-6 col-md-4 col-lg-3">
+                            <div class="counter-item bg-light border border-dark rounded-3 shadow-sm p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                                <div class="counter-counting mb-2">
+                                    <h5 class="mb-0">Tai Hasan Saidin Chausin</h5>
+                                </div>
+                                <p class="mb-0">Pemegang Saham</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid service bg-light py-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-xl-12 wow fadeInRight" data-wow-delay="0.2s" style="visibility: hidden; animation-delay: 0.2s; animation-name: none;">
+                    <div class="bg-light rounded p-5 h-100">
+                        <div class="row g-4 justify-content-center">
+                            <h1 class="display-4 mb-4">
+                                <center>Pengelolaan Pinjaman</center>
+                            </h1>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">301.152</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Penerima Dana Sejak Berdiri</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">46</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pemberi Dana Sejak Berdiri</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">665.552.297.808</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pendanaan Sejak Berdiri</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">71.426</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Penerima Dana Pada Tahun Berjalan</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">5</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pemberi Dana Pada Tahun Berjalan</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">133.013.675.508</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pendanaan Pada Tahun Berjalan</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">22</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Penerima Dana Aktif Berupa Posisi Akhir</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">5</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pemberi Dana Aktif Berupa Posisi Akhir</h5>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="counter-item bg-white rounded p-3 h-100">
+                                    <div class="counter-counting">
+                                        <span class="text-danger fs-2 fw-bold sub-title-pengelolaan" data-toggle="">26.515.000</span>
+                                    </div>
+                                    <h5 class="mb-0 text-dark">Total Pendanaan Aktif Berupa Posisi Akhir</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service End -->
+    <script>
+        const title = document.getElementById('toggleSaham');
+        const content = document.getElementById('sahamContent');
+
+        title.addEventListener('click', () => {
+            if (content.classList.contains('show')) {
+                content.classList.remove('show');
+                setTimeout(() => content.style.display = 'none', 400);
+            } else {
+                content.style.display = 'flex';
+                setTimeout(() => content.classList.add('show'), 10);
+            }
+        });
+    </script>
+
+    
+    
+    
+    
+    
+    
+
+
+    <!-- Team Start -->
+    
+    <!-- Team End -->
+
+    <!-- Scripts -->
+    
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer py-5 wow fadeIn" style="background-color: rgb(204, 0, 0); visibility: hidden; animation-delay: 0.2s; animation-name: none;" data-wow-delay="0.2s">
+        <div class="container py-5" style="padding-bottom: unset !important;">
+            <div class="row g-5">
+                <div class="col-xl-12">
+                    <div class="">
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-6 col-xl-3">
+                                <div class="footer-item">
+                                    <a href="index.html" class="p-0">
+                                        <h4 class="text-white">PT FINANSIA AIRA TEKNOLOGI</h4>
+                                        <!-- <img src="template/img/logo.png" alt="Logo"> -->
+                                    </a>
+                                    <p class="text-white mb-1">Adalah Penyelenggara Layanan Pendanaan Bersama Berbasis
+                                        Teknologi Informasi dengan Surat Tanda Bukti Berizin dari OJK
+                                        tanggal 19 Agustus 2021.</p>
+                                    
+                                    <p class="text-white mb-1" style="font-size: 13px">Sosial media kami:</p>
+                                    <div class="footer-btn d-flex">
+                                        <a class="btn btn-md-square rounded-circle me-3" href="https://www.facebook.com/ivoji.id/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                        <!-- <a class="btn btn-md-square rounded-circle me-3" href="#"><i class="fab fa-twitter"></i></a> -->
+                                        <a class="btn btn-md-square rounded-circle me-3" href="https://www.instagram.com/ivoji_official/" target="_blank"><i class="fab fa-instagram"></i></a>
+                                        <a class="btn btn-md-square rounded-circle me-0" href="https://www.linkedin.com/in/pt-finansia-aira-teknologi-ivoji-bb4ab8289?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-6 col-xl-3">
+                                <div class="footer-item">
+                                    <a href="index.html" class="p-0">
+                                        <h4 class="text-white">Kantor Pusat</h4>
+                                        <!-- <img src="template/img/logo.png" alt="Logo"> -->
+                                    </a>
+                                    <div class="rounded">
+                                        <iframe class="" style="height: 100px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2947495802464!2d106.83574313607213!3d-6.224812924219919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6993d671d3c0fd%3A0xc70a41a1634a6cfd!2sPT%20Finansia%20Aira%20Teknologi!5e0!3m2!1sid!2sid!4v1787906944524!5m2!1sid!2sid" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                    </div>
+                                    <p class="mb-1 text-white">Gedung WISMA STACO Lt 7, Jl. Casablanca Kav. 18, RT.004/RW. 012, Kel. Menteng Dalam, Kec. Tebet, Kota Jakarta Selatan, DKI Jakarta-12960</p>
+
+                                    
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-6 col-xl-3">
+                                <div class="footer-item">
+                                    <a href="index.html" class="p-0">
+                                        <h4 class="text-white">Hubungi Kami</h4>
+                                        <!-- <img src="template/img/logo.png" alt="Logo"> -->
+                                    </a>
+                                    <p class="text-white mb-2">Layanan Konsumen kami di: <br>
+                                        Hari Senin - Sabtu<br>
+                                        Jam 09.00 - 17.00 WIB <br>
+                                        Telp : 02130208005 <br>
+                                        E-Mail : customer@ivoji.id
+                                    </p>
+                                    
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-6 col-xl-3">
+                                <div class="footer-item">
+                                    <a href="index.html" class="p-0">
+                                        <h4 class="text-white">Lainnya</h4>
+                                        <!-- <img src="template/img/logo.png" alt="Logo"> -->
+                                    </a>
+                                    <p class="text-white mb-2">
+                                        <a href="https://www.ivoji.id/term"><u>Syarat dan ketentuan</u></a><br>
+                                        <a href="https://www.ivoji.id/policy"><u>Kebijakan Privasi</u></a><br>
+                                        
+                                        <a href="https://www.ivoji.id/complaints"><u>Layanan Pengaduan</u></a><br>
+                                        <a href="https://www.ivoji.id/PedomanKeamananInformasi/preview" target="_blank">
+                                            <u>Pedoman Keamanan Informasi</u>
+                                        </a>
+                                        
+                                    </p>
+                                </div>
+                            </div>
+                            <hr style="border: 1px solid white;">
+                            <div class="col-md-12 col-lg-12 col-xl-12 text-center">
+                                <div class="footer-item">
+                                    <h4 class="text-white mb-4">Stakeholder</h4>
+                                    <div class="footer-btn">
+                                        <div class="row g-4 justify-content-center">
+                                            <div class="col-md-2 col-lg-2 col-xl-2">
+                                                <p class="text-white mb-1">Berizin dan Diawasi</p>
+                                                <a href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/Direktori%20LPBBTI%2013%20Februari%202026.pdf" style="background-color:transparent" target="_blank"><img src="https://www.ivoji.id/template/img/leg/5.png" class="mb-3" alt="Logo" style="width: 100%;"></a>
+                                            </div>
+
+                                            <div class="col-md-2 col-lg-2 col-xl-2">
+                                                <p class="text-white mb-1">Terdaftar Di</p>
+                                                
+                                                    <img src="https://www.ivoji.id/template/img/leg/3.png" class="mb-3" alt="Logo" style="width: 46%;">
+                                            </div>
+
+                                            <div class="col-md-2 col-lg-2 col-xl-2">
+                                                <p class="text-white mb-1">Anggota Dari</p>
+                                                <a href="https://afpi.or.id/profilemember/IVOJI" style="background-color:transparent" target="_blank"><img src="https://www.ivoji.id/template/img/leg/1.png" class="mb-3" alt="Logo" style="width: 100%;"></a>
+                                            </div>
+
+                                            <div class="col-md-2 col-lg-2 col-xl-2">
+                                                <p class="text-white mb-1">Anggota Dari</p>
+                                                <img src="https://www.ivoji.id/template/img/leg/4.png" class="mb-3" alt="Logo" style="width: 100%;">
+                                            </div>
+
+                                            <div class="col-md-2 col-lg-2 col-xl-2">
+                                                <p class="text-white mb-1">Anggota Dari</p>
+                                                <img src="https://www.ivoji.id/template/img/leg/6.png" class="mb-3" alt="Logo" style="width: 70%;">
+                                            </div>
+
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kerjasama Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-4" style="max-width: 800px;">
+                <h4 class="text-danger">Bekerjasama dengan</h4>
+            </div>
+
+            <style>
+                .carousel-container {
+                    overflow: hidden;
+                    width: 100%;
+                    position: relative;
+                }
+
+                .carousel-track {
+                    display: flex;
+                    white-space: nowrap;
+                    animation: scroll 20s linear infinite;
+                }
+
+                .carousel-track .item {
+                    flex: 0 0 auto;
+                    margin: 0 15px;
+                    /* Jarak antar gambar */
+                }
+
+                .carousel-track .item img {
+                    max-height: 80px;
+                    width: auto;
+                    object-fit: contain;
+                }
+
+                @keyframes  scroll {
+                    from {
+                        transform: translateX(0);
+                    }
+
+                    to {
+                        transform: translateX(-50%);
+                    }
+                }
+            </style>
+
+            <!-- Carousel -->
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="item"><img src="template/img/tp/1.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/2.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/3.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/4.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/5.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/6.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/7.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/8.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/9.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/10.png" alt=""></div>
+
+                    <!-- Duplikasi gambar untuk looping seamless -->
+                    <div class="item"><img src="template/img/tp/1.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/2.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/3.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/4.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/5.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/6.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/7.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/8.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/9.png" alt=""></div>
+                    <div class="item"><img src="template/img/tp/10.png" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="py-4">
+        <div class="container disclaimer">
+            <h5 class="text-center"><b>Penting untuk dimengerti.</b></h5>
+            <hr>
+            <div class="row">
+                <div class="col-md-6">
+                    <ol class="small-text" start="1" style="text-align: justify;">
+                        <li>Hati-Hati, Transaksi Ini Berisiko Tinggi. Anda Dapat Saja Mengalami Kerugian Atau Kehilangan
+                            Uang. Jangan Berutang Jika Tidak Memiliki Kemampuan Membayar. Pertimbangkan Secara Bijak
+                            Sebelum Bertransaksi.</li>
+                        <li>Seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh
+                            Pemberi Dana. Penyelenggara bertanggung jawab atas kelalaian dan kesalahan yang ditimbulkan
+                            atas kesalahan Penyelenggara itu sendiri.</li>
+                        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna dapat memperoleh, mengumpulkan,
+                            mengelola, menganalisa, menyimpan, menampilkan, mengirimkan ke pihak lain yang bekerja sama
+                            dalam hal verifikasi data, membuka akses, memusnahkan dan kegiatan lain dalam definisi
+                            menggunakan data dan informasi pribadi, serta dokumen-dokumen lainnya.
+                        </li>
+                        <li>Pemberi Dana yang belum memiliki pengetahuan dan/atau pengalaman melakukan pendanaan Layanan
+                            Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI), tidak disarankan untuk menggunakan
+                            layanan ini.</li>
+                    </ol>
+                </div>
+                <div class="col-md-6">
+                    <ol class="small-text" start="5" style="text-align: justify;">
+                        <li>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas
+                            Pendanaan disesuaikan dengan kemampuan Pengguna dalam melakukan transaksi.</li>
+
+                        <li>Setiap transaksi dan kegiatan pendanaan wajib dilakukan Pengguna dengan Penyelenggara
+                            melalui escrow account dan virtual account.</li>
+                        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi
+                            Dana atau Penerima Dana.</li>
+                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap
+                            pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana.</li>
+                        <li>Pengguna wajib menjamin seluruh dokumen dan informasi yang disampaikan adalah benar, asli
+                            dan dapat dipertanggungjawabkan.</li>
+                        <li>Penyelenggara tidak bertanggung jawab atas penipuan yang mengantasnamakan PT Finansia Aira
+                            Teknologi dan/atau IVOJI, dalam hal ini sudah disampaikan terkait.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-12">
+                    <p class="alert alert-info" role="alert">
+                        PT Finansia Aira Teknologi ("IVOJI") telah berizin penuh di Otoritas Jasa Keuangan ("OJK")
+                        sebagai Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi&nbsp;Informasi.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-12 text-center text-md-start text-white">
+                    <center>PT FINANSIA AIRA TEKNOLOGI ©2025</center>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Peringatan -->
+    <style>
+        /* Container utama */
+        .warning-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #1e293b;
+            color: white;
+            padding: 15px 20px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 9999;
+            box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Ikon peringatan */
+        .warning-icon {
+            display: flex;
+            align-items: center;
+            margin-right: 15px;
+        }
+
+        .warning-icon i {
+            font-size: 30px;
+            color: #fe0000;
+        }
+
+        /* Pesan peringatan */
+        .warning-text {
+            flex: 1;
+            white-space: normal;
+            text-align: justify;
+            margin-right: 20px;
+        }
+
+        /* Container tombol */
+        .warning-buttons {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Tombol OK */
+        .warning-btn {
+            background-color: #64748b;
+            color: white;
+            border: none;
+            padding: 6px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .warning-btn:hover {
+            background-color: #475569;
+        }
+
+        /* Tombol close (X) */
+        .warning-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+
+    <!-- Peringatan -->
+    <div id="warningBanner" class="warning-banner">
+        <div class="warning-icon">
+            <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <div class="warning-text">
+            HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG.
+            JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.
+        </div>
+        <div class="warning-buttons">
+            <button class="warning-btn" onclick="permanentlyCloseWarning()">OK</button>
+            <button class="warning-close" onclick="temporarilyCloseWarning()">×</button>
+        </div>
+    </div>
+    <!-- Peringatan End-->
+
+
+    <!-- Back to Top -->
+    
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://www.ivoji.id/template/lib/wow/wow.min.js"></script>
+    <script src="https://www.ivoji.id/template/lib/easing/easing.min.js"></script>
+    <script src="https://www.ivoji.id/template/lib/waypoints/waypoints.min.js"></script>
+    <script src="https://www.ivoji.id/template/lib/counterup/counterup.min.js"></script>
+    <script src="https://www.ivoji.id/template/lib/lightbox/js/lightbox.min.js"></script>
+    <script src="https://www.ivoji.id/template/lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- container-scroller -->
+    <!-- plugins:js -->
+    <!-- inject:js -->
+    <script src="https://www.ivoji.id/template/js/off-canvas.js"></script>
+    <script src="https://www.ivoji.id/template/js/hoverable-collapse.js"></script>
+    <script src="https://www.ivoji.id/template/js/misc.js"></script>
+    <script src="https://www.ivoji.id/template/js/settings.js"></script>
+    <script src="https://www.ivoji.id/template/js/todolist.js"></script>
+    <!-- endinject -->
+    <!-- Custom js for this page -->
+    <script src="https://www.ivoji.id/template/js/chart.js"></script>
+    <!-- End custom js for this page -->
+
+
+    <!-- Template Javascript -->
+    <script src="https://www.ivoji.id/template/js/main.js"></script>
+    
+
+    <!-- Script -->
+    <script>
+        $(document).ready(function() {
+            $(".logo-carousel").owlCarousel({
+                loop: true,
+                /* Loop tanpa henti */
+                margin: 10,
+                /* Jarak antar logo */
+                autoplay: true,
+                /* Jalankan otomatis */
+                autoplayTimeout: 0,
+                /* Mulai langsung */
+                autoplaySpeed: 4000,
+                /* Kecepatan pergerakan */
+                autoplayHoverPause: false,
+                /* Tidak berhenti saat hover */
+                slideTransition: 'linear',
+                /* Transisi halus */
+                dots: false,
+                /* Hilangkan navigasi titik */
+                nav: false,
+                /* Hilangkan navigasi panah */
+                rtl: false,
+                /* Bergulir ke kanan */
+                responsive: {
+                    0: {
+                        items: 2
+                    },
+                    /* Mobile */
+                    600: {
+                        items: 4
+                    },
+                    /* Tablet */
+                    1000: {
+                        items: 6
+                    } /* Desktop */
+                }
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Cek apakah user sudah klik OK sebelumnya
+            if (sessionStorage.getItem("warningClosed") === "true") {
+                document.getElementById("warningBanner").style.display = "none";
+            }
+        });
+
+        function permanentlyCloseWarning() {
+            // Simpan status bahwa user sudah klik OK
+            sessionStorage.setItem("warningClosed", "true");
+            document.getElementById("warningBanner").style.display = "none";
+        }
+
+        function temporarilyCloseWarning() {
+            // Hanya sembunyikan sementara, tetap akan muncul saat refresh
+            document.getElementById("warningBanner").style.display = "none";
+        }
+    </script>
+
+
+
+
+<div id="lightboxOverlay" tabindex="-1" class="lightboxOverlay" style="display: none;"></div><div id="lightbox" tabindex="-1" class="lightbox" style="display: none;"><div class="lb-outerContainer"><div class="lb-container"><img class="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt=""><div class="lb-nav"><a class="lb-prev" role="button" tabindex="0" aria-label="Previous image" href=""></a><a class="lb-next" role="button" tabindex="0" aria-label="Next image" href=""></a></div><div class="lb-loader"><a class="lb-cancel" role="button" tabindex="0"></a></div></div></div><div class="lb-dataContainer"><div class="lb-data"><div class="lb-details"><span class="lb-caption"></span><span class="lb-number"></span></div><div class="lb-closeContainer"><a class="lb-close" role="button" tabindex="0"></a></div></div></div></div></body></html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+
+    <head><script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("https://maucash.id/","20191028070841","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1572246521");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+        <meta charset="UTF-8"/>
+        <title>Maucash</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0,minimal-ui">
+        <meta name="keywords" content="maucash">
+        <meta name="description" content="maucash">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <meta name="format-detection" content="telephone=no"/>
+        <meta name="format-detection" content="address=no"/>
+        <meta name="applicable-device" content="mobile">
+        <meta http-equiv="Cache-Control" content="no-transform"/>
+        <meta http-equiv="Cache-Control" content="no-siteapp"/>
+        <meta name="google-site-verification" content="svzfsoCl1gzllzp6S-9XHR2PE3I4YjfIC_ITpZTDeZY"/>
+        <link rel="shortcut icon" href="/web/20191028070841im_/https://maucash.id/img/favicon.ico">
+        <link href="/web/20191028070841cs_/https://maucash.id/css/vendor-b4ffefda66e4f0bbba8c.css" rel="stylesheet">
+        <link href="/web/20191028070841cs_/https://maucash.id/css/common-b4ffefda66e4f0bbba8c.css" rel="stylesheet">
+        <link href="/web/20191028070841cs_/https://maucash.id/css/index-b4ffefda66e4f0bbba8c.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="header clearfix">
+            <div class="container">
+                <a href="/web/20191028070841/https://maucash.id/" class="logo fl">
+                    <img class="logo1" src="/web/20191028070841im_/https://maucash.id/img/logo-00f97ada9229774c298c09ce3c9a1835.png" alt="">
+                    <img class="logo2 hide" src="/web/20191028070841im_/https://maucash.id/img/logo2-43edd57a50fa0c870367b0d5a71c6137.png" alt="">
+                </a>
+                <div class="menu fr">
+                    <a class="index" href="index.html">HOME</a>
+                    <a class="product" href="product.html">PRODUK KAMI</a>
+                    <a class="faq" href="faq.html">FAQ</a>
+                    <a class="blog" href="blog.html">BLOG</a>
+                    <a class="about" href="about.html">TENTANG KAMI</a>
+                    <a class="datadisclosure" href="datadisclosure.html">KETERBUKAAN INFO</a>
+                    <a class="bantuan" href="bantuan.html">PUSAT BANTUAN</a>
+                    <a class="tkb" href="tkb.html">TKB90 = 100%</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="index-page page">
+            <div class="slider">
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slider01">
+                            <a href="https://web.archive.org/web/20191028070841/https://play.google.com/store/apps/details?id=id.maucash.app" class="download-btn" target="_blank" style="margin-left: -400px; top: 455px">
+                                download sekarang!
+                                <img src="/web/20191028070841im_/https://maucash.id/img/download_btn2-460b1c74026d06430752f20eac9a37f3.png" alt="">
+                            </a>
+                        </div>
+                        <div class="swiper-slide slider02">
+                            <a href="https://web.archive.org/web/20191028070841/https://play.google.com/store/apps/details?id=id.maucash.app" class="download-btn" target="_blank" style="margin-left: -425px; top: 490px">
+                                download sekarang!
+                                <img src="/web/20191028070841im_/https://maucash.id/img/download_btn2-460b1c74026d06430752f20eac9a37f3.png" alt="">
+                            </a>
+                        </div>
+                        <div class="swiper-slide slider03">
+                            <a href="https://web.archive.org/web/20191028070841/https://play.google.com/store/apps/details?id=id.maucash.app" class="download-btn" target="_blank" style="margin-left: -250px; top: 465px">
+                                download sekarang!
+                                <img src="/web/20191028070841im_/https://maucash.id/img/download_btn2-460b1c74026d06430752f20eac9a37f3.png" alt="">
+                            </a>
+                        </div>
+                        <div class="swiper-slide slider04">
+                            <a href="https://web.archive.org/web/20191028070841/https://play.google.com/store/apps/details?id=id.maucash.app" class="download-btn" target="_blank" style="margin-left: -420px; top: 455px">
+                                download sekarang!
+                                <img src="/web/20191028070841im_/https://maucash.id/img/download_btn2-460b1c74026d06430752f20eac9a37f3.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button swiper-button-next"></div>
+                <div class="swiper-button swiper-button-prev"></div>
+                <div class="container">
+                    <div class="features flip-container">
+                        <div class="flipper">
+                            <img class="front" src="/web/20191028070841im_/https://maucash.id/img/features_bg-9cb9674715ba05ac0c9ed5b6ab464eca.png" alt="">
+                            <img class="back" src="/web/20191028070841im_/https://maucash.id/img/features_h_bg-a93f299f5f2f0ac1ee4421347f4b1bad.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contant"></div>
+            <div class="quote">
+                <div class="title">#sahabatmaucash berbagi cerita</div>
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slider01">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/quote01-2a26cfac132ff4edf476d75241fb3bb7.png" alt="">
+                        </div>
+                        <div class="swiper-slide slider02">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/quote02-32ff9e7af1db2fb83996c384445de096.png" alt="">
+                        </div>
+                        <div class="swiper-slide slider03">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/quote03-6a7953c809fc27a7229f59772577d163.png" alt="">
+                        </div>
+                        <div class="swiper-slide slider04">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/quote04-6af3bd01349a97b3a6ff9613421889df.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button swiper-button-next"></div>
+                <div class="swiper-button swiper-button-prev"></div>
+            </div>
+            <div class="email">
+                <div class="title">
+                    <img src="/web/20191028070841im_/https://maucash.id/img/email-title-74e3beaf73a94bbccb313e250bb63174.png" alt="">
+                </div>
+                <div class="contact_email">
+                    <input class="email_input" type="text" placeholder="masukan email Anda" maxlength="100">
+                    <span class="contact_btn"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="container clearfix">
+                <div class="footer_l fl">
+                    <div class="footer_logo">
+                        <img src="/web/20191028070841im_/https://maucash.id/img/footer_logo-ae12a19f110a5c9d93571a747ce011b8.png" alt="">
+                    </div>
+                    <div class="footer_address">
+                        Menara FIF lt 16. Jl TB Simatupang kav 15<br/>
+                        Cilandak, Kota Jakarta Selatan<br/>
+                        Daerah Ibukota Jakarta 12440
+                    </div>
+                    <div class="footer_email">
+                        <a href="https://web.archive.org/web/20191028070841/mailto:halo@maucash.id">
+                            halo@maucash.id
+                        </a>
+                    </div>
+                    <div class="footer_email2">halo maucash 1500 396</div>
+                    <div class="footer_address">Jam Operasional halo maucash<br/>Senin - Minggu: 08.00 - 21.00 WIB</div>
+                </div>
+                <div class="footer_r fr">
+                    <div class="footer_logo clearfix">
+                        <a class="item fl" href="https://web.archive.org/web/20191028070841/https://www.instagram.com/Maucash/" target="_blank">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/icon_ins-1dcc7c58b86bbd2ed146ab041c5123e0.png" height="50" alt="">
+                        </a>
+                        <a class="item fl" href="https://web.archive.org/web/20191028070841/https://www.facebook.com/MauCash-1691536000955976" target="_blank">
+                            <img src="/web/20191028070841im_/https://maucash.id/img/icon_facebook-dddb36f3c3f769afe7d74f58e5a338d7.png" height="50" alt="">
+                        </a>
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20191028070841im_/https://maucash.id/img/footer_logo3-2922d93ce3726b5402802f704aabe409.png" alt="">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20191028070841im_/https://maucash.id/img/footer_logo2-c933ef2d5e1774617b5321b6c828e44f.png" alt="">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/web/20191028070841im_/https://maucash.id/img/pic_ojk-9ab87e8607e41adccd7a2ca98d3c2c8c.png" height="80" alt="">
+                        <img src="/web/20191028070841im_/https://maucash.id/img/pic_afpi-079525d7d47c3ce08b1da61257d15333.png" height="80" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="container perhatian">
+                <div class="title">PERHATIAN</div>
+                <div class="perhatian-ols clearfix">
+                    <ol class="perhatian-ol">
+                        <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                        <li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+                        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (‘Pemanfaatan Data’) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                        <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                    </ol>
+                    <ol class="perhatian-ol" start="6">
+                        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://web.archive.org/web/20191028070841js_/https://www.googletagmanager.com/gtag/js?id=UA-120581659-3"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+            gtag('config', 'UA-120581659-3');
+
+        </script>
+        <script type="text/javascript" src="/web/20191028070841js_/https://maucash.id/js/vendor-b4ffefda66e4f0bbba8c.js"></script>
+        <script type="text/javascript" src="/web/20191028070841js_/https://maucash.id/js/common-b4ffefda66e4f0bbba8c.js"></script>
+        <script type="text/javascript" src="/web/20191028070841js_/https://maucash.id/js/index-b4ffefda66e4f0bbba8c.js"></script>
+    </body>
+
+</html>
+<!--
+     FILE ARCHIVED ON 07:08:41 Oct 28, 2019 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:40:16 Dec 18, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.393
+  exclusion.robots: 0.032
+  exclusion.robots.policy: 0.022
+  esindex: 0.01
+  cdx.remote: 5.9
+  LoadShardBlock: 400.881 (3)
+  PetaboxLoader3.datanode: 388.167 (4)
+  Locations.resolve: 87.221 (2)
+  load_resource: 125.264
+-->

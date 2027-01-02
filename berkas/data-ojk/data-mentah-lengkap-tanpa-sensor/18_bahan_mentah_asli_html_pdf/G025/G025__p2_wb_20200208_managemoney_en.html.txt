@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Invest</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="stylesheet" href="common/css/base.css">
+    <link rel="stylesheet" href="common/css/animate.min.css">
+    <link rel="stylesheet" href="css/manageMoney.css">
+</head>
+
+<body>
+    <div class="bg">
+        <div class="w">
+            <div class="head">
+                <a href="index.html" alt="" title="">
+                    <div class="logo fl">
+
+                    </div>
+                </a>
+                <ul>
+                    <li>
+                        <a href="borrow.html">Loan</a>
+                    </li>
+                    <li>
+                        <a href="manageMoney.html">Invest</a>
+                    </li>
+                    <li>
+                        <a href="problem.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a href="login.html">Log In</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="w">
+            <div class="fontImg">
+                <img src="img/font15.png" alt="">
+            </div>
+            <div class="font">
+                <p class=" animated fadeInDown">Product introduction:</p>
+                <p class=" animated fadeInDown">Only selected borrowers who meet our lending requirements could list their loans at Jayindo. Investors can
+                    review the entire loan list or detail information for each preferred application, and make final investment
+                    decisions.
+                </p>
+            </div>
+        </div>
+        <div class="nav">
+            <div class="w">
+                <ul>
+                    <li class="animated fadeInDown">
+                        <p class="title">
+                            <img src="img/font3.png" alt="">
+                        </p>
+                        <div class="navFont">
+                            <p>Download APP</p>
+                            <p>Download APP from APP Store and sign in.</p>
+                        </div>
+                        <img src="img/left.png" alt="" class="fr">
+                    </li>
+                    <li class="animated fadeInDown">
+                        <p class="title">
+                            <img src="img/font4.png" alt="">
+                        </p>
+                        <div class="navFont">
+                            <p>Browse the list of loans</p>
+                            <p>The Investors assess the loan based on the information given by the borrowers.</p>
+                        </div>
+                        <img src="img/left.png" alt="" class="fr">
+                    </li>
+                    <li class="animated fadeInDown">
+                        <p class="title">
+                            <img src="img/font5.png" alt="">
+                        </p>
+                        <div class="navFont">
+                            <p>Financing the loan offer</p>
+                            <p>The Investors determine the amount of funding on the selected loan offers.</p>
+                        </div>
+                        <img src="img/left.png" alt="" class="fr">
+                    </li>
+                    <li class="animated fadeInDown">
+                        <p class="title">
+                            <img src="img/font6.png" alt="">
+                        </p>
+                        <div class="navFont">
+                            <p>Receiving loan repayments</p>
+                            <p>The Investors receive loan repayment with interest and reinvest other loan offers.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="foot">
+            <span>Copyright © 2018 Jayindo</span>
+        </div>
+    </div>
+    <!-- <div class="nav">
+        <div class="w">
+            <ul>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font3.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Download APP</p>
+                        <p>Download APP from APP Store and sign in.</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font4.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Browse the list of loans</p>
+                        <p>The Investors assess the loan based on the information given by the borrowers</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font5.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Financing the loan offer</p>
+                        <p>The Investors determine the amount of funding on the selected loan offers.</p>
+                    </div>
+                    <img src="img/left.png" alt="" class="fr">
+                </li>
+                <li class="animated fadeInDown">
+                    <p class="title">
+                        <img src="img/font6.png" alt="">
+                    </p>
+                    <div class="navFont">
+                        <p>Receiving loan repayments</p>
+                        <p>The Investors receive loan repayment with interest and refinance other loan offers.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div> -->
+    <!-- 底部  -->
+    <!-- <div class="foot">
+        <span>Copyright © 2018 Jayindo</span>
+    </div> -->
+</body>
+
+</html>

@@ -1,0 +1,754 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Kontanku</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Kontanku project">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="include/styles/bootstrap4/bootstrap.min.css">
+<link href="include/plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link href="include/plugins/colorbox/colorbox.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+<link rel="stylesheet" type="text/css" href="include/plugins/OwlCarousel2-2.2.1/animate.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about.css">
+<link rel="stylesheet" type="text/css" href="include/styles/about_responsive.css">
+<link rel="icon" href="include/images/favicon.png" type="image/png" sizes="16x16">
+<style>
+/* top nav(header) */
+.lang_bar{
+    height: 100%;
+    margin-left:auto;
+    width:250px;
+}
+.langbtn {
+    width: 70px; 
+    height: 100%;
+    text-align: center;
+    padding-top:10px;
+}
+.langbtn a{
+    font-weight:800;
+    font-size:14px;
+    color:#f3f3f3;
+}
+.lang_pick{
+    background:#8dc641;
+}
+.lang_pick a{
+    color:black;
+}
+.mobile_lang{
+    margin-left:20px;
+}
+.lang_selected{
+    border-bottom:2px solid #039757;
+    
+}
+.lang_selected a{
+    color:#039757!important;
+}
+.top_bar{
+    background:#039757;
+}
+.main_nav li a:hover, .main_nav li.active a {
+    color: #039757;
+}
+.main_nav li.active::after {
+    background: #039757;
+}
+.menu_nav ul li a:hover{
+    color: #039757;
+}
+.hamburger:hover i {
+    color: #039757;
+}
+.header.scrolled .header_content {
+    margin-top: 40px;
+}
+/* slider */
+.home_slider_title{
+    color:#8dc641;
+}
+.home_slider_subtitle{
+    color:white;
+}
+.home_search_button{
+    background:#039757;
+}
+/* 4 step to apply */
+.course{
+    min-height:250px;
+}
+.course_title a:hover{
+    color:#039757;
+}
+/* fast easy simple */
+.milestone_counter{
+    color: #8dc641;
+}
+.counter_form_button{
+    background:#039757;
+}
+/*--- new ---*/
+.login_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white!important;
+}
+.login_topbtn:hover{
+    background:#039757;
+}
+.login_topbtn2{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #00bcd4;
+    color: white!important;
+}
+.login_topbtn2:hover{
+    background:#009688;
+}
+.account_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #2196f3;
+    color: white!important;
+}
+.account_topbtn:hover{
+    background:#00bcd4;
+}
+.logout_topbtn{
+    font-size:14px!important;
+    font-family: "Arial", Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    border-radius: 2.5px;
+    padding: 8px 15px;
+    background: #9e9e9e;
+    color: white!important;
+}
+.logout_topbtn:hover{
+    background:#666666;
+}
+.footer_contact_info a{
+    color:#CDDC39;
+}
+.footer_contact_info a:hover{
+    color:#4CAF50;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.styled-icons li {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.widget .styled-icons li a {
+    margin-bottom: 0;
+}
+/*footer*/
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons.icon-sm a {
+    font-size: 13px;
+    height: 30px;
+    line-height: 30px;
+    margin: 2px 7px 2px 0;
+    width: 30px;
+}
+.styled-icons.icon-circled a {
+    border-radius: 50%;
+}
+.styled-icons.icon-bordered a {
+    border: 1px solid #777777;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.styled-icons a {
+    font-size: 18px;
+    height: 32px;
+    line-height: 32px;
+    width: 32px;
+    float: left;
+    margin: 5px 7px 5px 0;
+    text-align: center;
+    -webkit-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+</style>
+<style>
+.blacksection{
+    background-repeat: repeat;
+    background-position: center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+.btn-secondary {
+    color: #1c3541;
+    background-color: #e7eaec;
+    border-color: #e7eaec;
+}
+label{ color:#384158; }
+.btn-block { padding: 7px; }
+.nav-pills a { color: #384158; }
+.form-control { color: #191818; }
+.faq_li{
+    padding:15px 0px 0px 0px;
+    background:#fff;
+    margin-bottom:15px;
+    border:1px solid #e5e5e5;
+}
+.faq_li_content{
+    padding:15px;
+    background:#e5e5e5;
+}
+.faq_li_title{
+    margin-bottom:15px;
+    padding:5px;
+    padding-left:15px;
+}
+.faq p{
+    color:black;
+}
+/*arrow*/
+.about i {
+  border: solid black;
+  border-width: 0 3px 3px 0;
+  display: inline-block;
+  padding: 3px;
+}
+.right {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+#faqFontColor{
+    color:black;
+}
+</style>
+</head>
+<body>
+<div class="super_container">
+	<!-- Header -->
+    <header class="header">    
+    <div class="top_bar">
+    	<div class="top_bar_container">
+    		<div class="container">
+    			<div class="row">
+    				<div class="col">
+    					<div class="top_bar_content d-flex flex-row align-items-center justify-content-start">
+    						<ul class="top_bar_contact_list">
+    							<li>
+    								<i class="fa fa-phone" aria-hidden="true"></i>
+    								<div>021-34830607</div>
+    							</li>
+    							<li> &nbsp; </li>
+    							<!--<li><span style="color:#fff;"> &nbsp; Aplikasi kontanku belum beroperasi dan masih dalam proses pendaftaran di Otoritas Jasa Keuangan.</span></li>-->
+    							<li> &nbsp; </li>
+    							<li style="position: absolute; right: 0px;"><a style="color: #fff;font-weight:bold;"><u>TKB90 = 100.00%</u></a></li>
+    						</ul>
+    					</div>
+    				</div>
+    			</div>
+    		</div>
+    	</div>				
+    </div>
+    <div class="header_container">
+    	<div class="container">
+    		<div class="row">
+    			<div class="col">
+    				<div class="header_content d-flex flex-row align-items-center justify-content-start">
+    					<div class="logo_container">
+    						<a href="index">
+    							<img src="include/images/logo_white.png" style="width:65px;height:65px;" alt="" />
+    							<img src="include/images/ojk.png" style="width:150px;height:95px;" alt="" />
+    						</a>
+    					</div>
+    					<nav class="main_nav_contaner ml-auto" id="menu-center">
+    						<ul class="main_nav">
+    							<li class=""><a href="index">Beranda</a></li>
+    							<li class=""><a href="aboutus">Tentang Kami</a></li>
+    							<li class="active"><a href="faq">FAQ</a></li>
+    							<li class=""><a href="contactus">Hubungi Kami</a></li>
+    							
+    																	<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+										<li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+									    
+                    			
+    						</ul>
+    						<!-- Hamburger -->
+    						<div class="hamburger menu_mm">
+    							<i class="fa fa-bars menu_mm" aria-hidden="true"></i>
+    						</div>
+    					</nav>
+    				</div>
+    			</div>
+    		</div>
+    	</div>
+    </div>
+</header>
+
+<!-- Menu -->
+<div class="menu d-flex flex-column align-items-end justify-content-start text-right menu_mm trans_400">
+	<div class="menu_close_container"><div class="menu_close"><div></div><div></div></div></div>
+	<nav class="menu_nav">
+		<ul class="menu_mm">
+			<li class="menu_mm"><a href="index">Beranda</a></li>
+			<li class="menu_mm"><a href="aboutus">Tentang Kami</a></li>
+			<li class="menu_mm"><a href="faq">FAQ</a></li>
+			<li class="menu_mm"><a href="contactus">Hubungi Kami</a></li>
+			<li><a href="lender_start" class="login_topbtn">Pemberi Pinjaman</a></li>
+            <li><a href="borrower_start" class="login_topbtn2">Peminjam</a></li>
+			<li class="menu_mm"><hr></hr></li>
+			<li class="menu_mm"><a style="color: #252525;">TKB90 = 100.00%</a></li>
+		</ul>
+	</nav>
+</div>	<!-- Home -->
+	<div class="home" style="background:#32312f;height:250px;margin-top:100px;">
+		<div class="breadcrumbs_container">
+			<div class="container">
+				<div class="row">
+					<div class="col">
+						<div class="section_title_container text-center" style="padding-bottom:50px;font-family: 'Roboto', sans-serif;">
+    						<p class="section_title" style="color:#4caf50;font-weight:700;font-size:36px;">QnA / FAQ </p>
+    						<p style="color:#fff;font-weight:700;font-size:20px;">Kontanku</p>
+    					</div>
+					</div>
+				</div>
+			</div>
+		</div>			
+	</div>
+	<!-- About -->
+	<div class="about">
+		<div class="container">
+		    <div class="row">
+		        <div class="col-md-12" style="color:black;text-align: justify;background:">
+		            <h3 style="color:#00bcd4;">INFORMASI UMUM</h3><hr>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent30" aria-controls="navbarSupportedContent30" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa itu P2P Lending ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent30">
+                                <p id="faqFontColor">Berangkat dari keinginan menciptakan solusi layanan pinjam meminjam uang yang mudah, cepat, dan tidak rumit, Peer-to-peer lending (P2PL) menjadi solusi untuk mewujudkan keinginan tersebut. Tanpa perantara bank maupun lembaga finansial lainnya, P2P lending adalah praktik pinjam meminjam secara online melalui sebuah media atau tempat yang disebut marketplace.</p>
+                            </div>
+		                </div>
+		            </div>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent31" aria-controls="navbarSupportedContent31" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa itu Kontanku ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent31">
+                                <p id="faqFontColor">Kontanku adalah perusahaan Financial Technology Lending Indonesia yang melayani pendanaan secara online P2P Lending dengan machine learning yang inovatif, menghubungkan Pendana dengan Peminjam dalam sebuah platform teknologi yang mutakhir. Pendana dapat mendanai mulai dari Rp 3.000.000,- dan Peminjam dapat mengajukan pinjaman sesuai dengan kebutuhan usaha.</p>
+                            </div>
+		                </div>
+		            </div>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent32" aria-controls="navbarSupportedContent32" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Cara Kerja Kontanku</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent32">
+                                <p id="faqFontColor">Kontanku  menyediakan sistem penilaian kelayakan kredit atau <em>credit risk rating sheet</em> yang komprehensif, sistem pembayaran yang mudah dengan Virtual Account, serta teknologi mutakhir yang mampu meningkatkan pengalaman penggunaan bagi pendana dan peminjam. Peminjam bisa mengajukan pinjaman untuk tujuan modal usaha, bisnis, maupun pinjaman karyawan secara online yang mana akan dipertemukan dengan Pemberi Pinjaman dalam sebuah platform online tepat setelah pengajuan pinjaman dari Peminjam disetujui oleh admin Kontanku. Di dalam platform Marketplace, Pemberi Pinjaman bisa memilih tujuan dari modal pendanaannya kemana mau dialokasikan berdasarkan tujuan peminjaman masing-masing dari Peminjam. Hal ini bertujuan untuk menyediakan informasi secara transparan kepada Pemberi Pinjaman, karena dapat memilih sendiri siapa Peminjamnya.</p>
+                        
+                            </div>
+		                </div>
+		            </div>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent33" aria-controls="navbarSupportedContent33" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana saya menghubungi kontanku?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent33">
+                                <p id="faqFontColor">Jika anda memiliki pertanyaan seputar Kontanku dalam hal cara mengajukan pinjaman atau mendanai pinjaman di Kontanku, silahkan kirim melalui email info@kontanku.id atau hubungi kami melalui telepon di 021-34832736 pada saat jam kerja, yaitu Senin - Jumat di jam 09.00 - 17.00 WIB.</p>
+                            </div>
+		                </div>
+		            </div>
+		            <div class="row">
+		                <!--
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent34" aria-controls="navbarSupportedContent34" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa maksud dari transaksi atau transfer melalui Virtual Account ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent34">
+                                <p>Virtual Account adalah nomor identifikasi pelanggan perusahaan yang dibuka oleh Bank atas permintaan perusahaan untuk selanjutnya diberikan oleh perusahaan kepada pelanggannya (perorangan maupun non perorangan) sebagai Nomor Rekening Tujuan Penerimaan (collection).</p>
+                                Kontanku bekerjasama dengan Virtual Account BNI eCollection dan InstaMoney sebagai media pembayaran yang real-time, efisien, mudah, dan aman.
+                            </div>
+		                </div> -->
+		            </div>
+		        </div>
+		        <div class="col-md-12" style="color:black;text-align: justify;background:">
+		            <h3 style="color:#00bcd4;">PEMINJAM</h3><hr>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent1" aria-controls="navbarSupportedContent1" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa itu pinjaman “Kontanku” ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent1">
+                                <p id="faqFontColor">Kontanku adalah platform layanan pinjam meminjam uang berbasis teknologi online yang bertujuan membantu pemilik usaha mikro, 
+                                kecil, dan menengah untuk mendapatkan bantuan modal guna kebutuhan usaha.</p>
+                                <p id="faqFontColor">Pinjaman Kontanku memberikan pinjaman dimulai dari Rp 3.000.000 hingga Rp 20.000.000 dengan tenor atau durasi peminjaman dari 3 (tiga) bulan, 6 (enam) bulan, 9 (sembilan) bulan, hingga 12 (dua belas) bulan. Saat ini, operasional Kontanku mencangkup wilayah Jakarta, Bogor, Depok, Tangerang, Bekasi, Bandung, Surabaya, Pekanbaru, Batam, dan Kalimantan Barat.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent2" aria-controls="navbarSupportedContent2" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa saja jenis usaha yang dapat dibiayai?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent2">
+                                <p id="faqFontColor">Jenis usaha yang kami terima mencakup berbagai jenis industri mulai dari industri peternakan, perkebunan, pengolahan, perdagangan dan sebagainya.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent3" aria-controls="navbarSupportedContent3" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apakah syarat mengajukan pinjaman di “Kontanku” ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent3">
+                                <p id="faqFontColor">Adapun beberapa syarat yang harus dilengkapi untuk mengajukan pinjaman adalah sebagai berikut :</p>
+                                <p id="faqFontColor">
+                                    <ol type="A" style="padding-left: 20px;">
+                                        <li>Perusahaan berupa PT (Perseroan Terbatas), CV (Commanditaire Vennootschap), dan Perorangan.</li>
+                                        <li>Usaha telah berjalan minimal 1 tahun</li>
+                                        <li>Berdomisili di Jabodetabek (Jakarta, Bogor, Depok, Tangerang & Bekasi), Bandung, Surabaya, Pekanbaru, Batam, dan Kalimantan Barat.</li>
+                                        <li>Pemilik usaha berusia minimal 21 s/d 60 tahun</li>
+                                        <li>Memiliki omzet bisnis yang tercatat di rekening Bank</li>
+                                    </ol>
+                                </p>
+                            </div>
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent4" aria-controls="navbarSupportedContent4" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Informasi atau dokumen apa saja yang dibutuhkan oleh pengusaha (khusus) UKM?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent4">
+                                <p id="faqFontColor">Adapun dokumen yang harus dilengkapi dari pemilik usaha untuk mengajukan pinjaman adalah sebagai berikut :</p>
+                                <p id="faqFontColor">
+                                    <ol type="A" style="padding-left: 20px;">
+                                        <li>Identitas dan dokumen pribadi peminjam</li>
+                                        <li>Legalitas perusahaan (Jika mengajukan sebagai badan usaha)</li>
+                                        <li>NPWP Pribadi/ NPWP Perusahaan</li>
+                                        <li>Laporan Keuangan minimal 1-2 tahun terakhir yang telah diaudit</li>
+                                        <li>Mutasi rekening bank 3 bulan terakhir</li>
+                                        <li>Indentitas Penjamin</li>
+                                    </ol>
+                                </p>
+                            </div> 
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent5" aria-controls="navbarSupportedContent5" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Berapa lama proses pengajuan pinjaman disetujui Kontanku?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent5">
+                                <p id="faqFontColor">Kontanku akan melakukan analisa pada pengajuan pinjaman anda paling cepat dalam waktu 2x24 jam. Apabila anda memenuhi kriteria risk profile yang kami tentukan, dana akan ditransfer segera.</p>
+                            </div>
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent6" aria-controls="navbarSupportedContent6" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apakah ada biaya pendaftaran untuk mengajukan aplikasi pinjaman di Kontanku ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent6">
+                                <p id="faqFontColor">Untuk mengajukan pinjaman, tidak dikenakan biaya sama sekali.</p>
+                            </div>
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent7" aria-controls="navbarSupportedContent7" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Berapakah biaya administrasi yang dikenakan?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent7">
+                                <p id="faqFontColor">Biaya administrasi dikenakan sebesar 5% dari jumlah pinjaman dibebankan di muka.</p>
+                            </div>
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent8" aria-controls="navbarSupportedContent8" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Berapa suku bunga pinjaman yang ditawarkan?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent8">
+                                <p id="faqFontColor">Suku Bunga yang diberikan adalah 5%</p>
+                            </div>
+		                </div><div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent9" aria-controls="navbarSupportedContent9" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa itu <em>Credit Risk Rating Sheet</em> ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent9">
+                                <p id="faqFontColor"><em>Credit Risk Rating Sheet</em> merupakan salah satu alat bantu atau sarana yang digunakan untuk melakukan identifikasi awal atas penilaian kelayakan pemberian kredit komersial dan memonitor perkembangan risiko debitur atau penerima pinjaman apabila kredit telah berjalan, sehingga penggunaan <em>tools</em> ini dapat mengelompokan (calon) debitur atau pihak penerima pinjaman ke dalam urutan klasifikasi risiko dari berisiko rendah ke berisiko tinggi, serta sekaligus merupakan salah satu bentuk implementasi Kebijakan Kredit dan Manajemen Risiko.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent10" aria-controls="navbarSupportedContent10" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana cara saya menghubungi Kontanku untuk informasi lebih lanjut?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent10">
+                                <p id="faqFontColor">Peminjam dapat menghubungi Kontanku untuk informasi lebih lanjut melalui email layanan, info.support@kontanku.id, atau menghubungi melalui telepon di 021-34832736 pada saat jam kerja, yaitu Senin - Jumat di jam 09.00 - 17.00 WIB.</p>
+                            </div>
+		                </div>
+		            </div>
+		        </div>
+		        <div class="col-md-12" style="color:black;text-align: justify;margin-top:5%;">
+		            <h3 style="color:#8BC34A;">PEMBERI PINJAMAN</h3><hr>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent11" aria-controls="navbarSupportedContent11" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana cara menjadi pemberi pinjaman ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent11">
+                                <p id="faqFontColor">Pemberi Pinjaman dapat mendaftarkan diri pada laman www.kontanku.id dengan mengisi data diri di draft yang telah tersedia. Setelah itu, akan terdapat laman yang berisi ajuan pinjaman atau marketplace yang sudah diseleksi oleh admin Kontanku.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent12" aria-controls="navbarSupportedContent12" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Siapa saja yang dapat menjadi pemberi pinjaman?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent12">
+                                <p id="faqFontColor">Perorangan atau perusahaan yang mencari alternatif investasi yang aman dan lebih tinggi hasilnya daripada deposito di Bank.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent13" aria-controls="navbarSupportedContent13" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana kontanku menilai kelayakan suatu usaha?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent13">
+                                <p id="faqFontColor">Pengajuan pinjaman dievaluasi dan disetujui berdasarkan kriteria dan pengujian yang ketat yang bertujuan untuk melindungi pihak pemberi pinjaman. Kontanku menggunakan metode  <em>Credit Risk Rating Sheet</em> dalam mengevaluasi usaha UMKM dari aspek, kepemimpinan, manajemen, industri, bidang usaha, kinerja keuangan, komposisi pembiayaan, dan koleteral (jika ada).</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent14" aria-controls="navbarSupportedContent14" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana kontanku menentukan suku bunga ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent14">
+                                <p id="faqFontColor">Suku Bunga yang diberikan ditentukan dari hasil survei dan evaluasi usaha di lapangan yang akan dituangkan serta diolah ke dalam perhitungan <em>Credit Risk Rating Sheet</em> bagi masing-masing pemilik usaha.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent15" aria-controls="navbarSupportedContent15" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Kapan Pemberi Pinjaman mendapatkan kembali dana & keuntungannya?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent15">
+                                <p id="faqFontColor">Pinjaman pokok akan diberikan sesuai jangka waktu yang ditentukan penerima dana, sedangkan angsuran pokok dan keuntungan bunga akan 
+                                dibayarkan perbulan atau secara keseluruhan diakhir jatuh tempo pinjaman.</p>
+                            </div>
+		                </div>
+		            </div>
+		        </div>
+		        <div class="col-md-12" style="color:black;text-align: justify;margin-top:5%;">
+		            <h3 style="color:#9c27b0;">VIRTUAL ACCOUNT</h3><hr>
+		            <div class="row">
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent41" aria-controls="navbarSupportedContent41" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa itu Virtual Account ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent41">
+                                <p id="faqFontColor">Virtual Account adalah nomor identifikasi pelanggan perusahaan yang dibuka oleh Bank atas permintaan perusahaan untuk selanjutnya diberikan oleh perusahaan kepada pelanggannya (perorangan maupun non perorangan) sebagai Nomor Rekening Tujuan Penerimaan (collection).</p>
+                            </div>
+		                </div>
+		                <!--
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent20" aria-controls="navbarSupportedContent20" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Platform apa saja yang menunjang Kontanku untuk transaksi melalui virtual account?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent20">
+                                <p id="faqFontColor">Kontanku menyediakan dua platform yang dapat membantu perusahaan mengelola aktivitas penerimaan dana yaitu, BNI eCollection dan Instamoney.</p>
+                            </div>
+		                </div> -->
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent21" aria-controls="navbarSupportedContent21" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana Cara Kerja Virtual Account ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent21">
+                                <p id="faqFontColor">Setelah menyelesaikan pesanan di suatu marketplace, anda akan diarahkan menuju halaman pembayaran. Untuk melakukan pembayaran, silahkan pilih “Metode Pembayaran” dengan menggunakan “Virtual Account”.</p>
+                                <p id="faqFontColor">Setelah memilih “Metode Pembayaran” dan Bank dari “Virtual Account”, anda akan mendapatkan nomor Virtual Account yang diterbitkan oleh bank yang dipilih, kemudian nomor Virtual Account ini yang akan digunakan untuk melakukan pembayaran sesuai dengan opsi pilihan pembayaran.</p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent42" aria-controls="navbarSupportedContent42" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apa Keuntungan Menggunakan Virtual Account ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent42">
+                                <p id="faqFontColor">Virtual Account memiliki keuntungan implementasi yang mudah dan cepat, sistem reporting dan rekonsiliasi yang dapat disesuaikan dengan kebutuhan usaha, serta dapat diakses secara real-time atau online (efisien, mudah, aman, dan tepat). </p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent43" aria-controls="navbarSupportedContent43" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Apakah Virtual Account Aman untuk Digunakan ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent43">
+                                <p id="faqFontColor">Kontanku bekerjasama dengan BNI eCollection dan InstaMoney dapat menjamin keamanan dalam bertransaksi karena informasi transaksi disampaikan secara langsung dari rekening bank pemilik akun serta akun Kontanku.</p>
+                            </div>
+		                </div>
+		                <!--
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent21" aria-controls="navbarSupportedContent21" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana cara kerja Virtual Account ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent21">
+                                <p id="faqFontColor">
+                                    <ol type="A" style="padding-left:20px;">
+                                        <li>Kontanku memberitahu Lender untuk melakukan pembayaran ke nomor invoice atau nomor VA yang spesifik untuk transaksi.</li>
+                                        <li>Selanjutnya, setiap nomor VA akan dihubungkan kepada Lender maupun ke dalam invoice.</li>
+                                        <li>Saat pembayaran diterima, akan ada notifikasi balik yang dikirim ke Kontanku, selanjutnya Kontanku dapat langsung mengidentifikasi Lender 
+                                        dari invoice, dimana pembayaran tersebut terjadi.</li>
+                                    </ol>
+                                </p>
+                            </div>
+		                </div> -->
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent22" aria-controls="navbarSupportedContent22" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Sebagai pemberi pinjaman bagaimanakah sistematika transfer dana pinjaman ?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent22">
+                                <p id="faqFontColor">Pemberi pinjaman dapat menggunakan 3 (tiga) cara, yaitu :</p>
+                                <p id="faqFontColor">
+                                    <ol type="A" style="padding-left:20px;">
+                                        <li>Jika pihak pemberi pinjaman memiliki “Rekening Dana Lender” khususnya BNI, maka dapat transfer langsung ke BNI eCollection.</li>
+                                        <li>Jika pihak pemberi pinjaman tidak memiliki “Rekening Dana Lender” di BNI, maka lender akan diarahkan ke bank yang terintegrasi dengan Instamoney</li>
+                                        <li>Jika pihak pemberi pinjaman tidak memiliki “Rekening Dana lender” di BNI dan di luar cakupan Instamoney, maka transfer akan diserahkan ke masing-masing lender sesuai rekening yang dimiliki.</li>
+                                    </ol>
+                                </p>
+                            </div>
+		                </div>
+		                <div class="col-md-12 faq_li" data-toggle="collapse" data-target="#navbarSupportedContent23" aria-controls="navbarSupportedContent23" aria-expanded="false" aria-label="Toggle navigation">
+		                    <div class="faq_li_title"><h6><i class="arrow right"></i> &nbsp; Bagaimana jika pihak Lender tidak segera mengirim dana pinjaman?</h6></div>
+                            <div class="collapse navbar-collapse faq_li_content" id="navbarSupportedContent23">
+                                <p id="faqFontColor">Apabila dalam 1 x 24 jam (sebelum pukul 23:59) uang tidak segera masuk ke rekening escrow milik Kontanku, maka pihak Kontanku akan membatalkan transaksi, yang kemudian data pinjaman yg diajukan akan diupload kembali ke marketplace.</p>
+                            </div>
+		                </div>
+		            </div>
+		        </div>
+		    </div>
+		</div>
+	</div>
+	<!-- Footer -->
+	<footer class="footer">
+		<!-- <div class="footer_background" style="background-image:url(images/footer_background.png)"></div> -->
+<div class="container">
+	<div class="row footer_row">
+		<div class="col">
+			<div class="footer_content">
+				<div class="row">
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_about">
+							<div class="footer_logo_container">
+								<a href="index">
+									<img src="include/images/logoword.png" style="width:250px;height:55px;" alt="" />
+								</a>
+							</div>
+							<div style="padding:15px;color:#fff;">
+							    <h5 style="color:#8bc34a;margin-bottom:2px;">PT. PAM Finansial Teknologi</h5>
+                                Jl. Batu Jajar No. 37 RT. 03 / RW. 01<br />
+                                Kebon Kelapa, Kecamatan Gambir<br />
+                                Kota Jakarta Pusat<br />
+                                Daerah Khusus Ibukota Jakarta<br />
+                                10120
+							</div>
+						
+						</div>
+					</div>
+					<div class="col-lg-3 footer_col">
+						<div class="footer_section footer_contact">
+							<div class="footer_title">Website Kami</div>
+							<hr style="border-color:#fff;">
+							<div class="footer_contact_info" style="margin-top:0px;">
+							    <div class="row" style="padding-left:20px;">
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="index">Beranda</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="aboutus">Tentang Kami</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="faq">FAQ</a></div>
+							        <div class="col-md-12" style="padding-bottom:10px;"><a href="contactus">Hubungi Kami</a></div>
+							        <!-- <div class="col-md-12" style="padding-bottom:10px;"><a href="privacy">Perseorangan</a></div> -->
+							        <!--<div class="col-md-12" style="padding-bottom:10px;"><a href="complaint_service">Layanan Pengaduan</a></div>-->
+							    </div>
+							    <!--<div class="row">    -->
+							    <!--    <div class="col-md-12">-->
+							    <!--        <table class="table">-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Utama:</b></td>-->
+           <!-- 						            <td><a href="index">https://kontanku.id/</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						        <tr>-->
+           <!-- 						            <td style="width:150px;color:#fff;"><b>Nomor Kontak:</b></td>-->
+           <!-- 						            <td><a href="">082105925487</a></td>-->
+           <!-- 						        </tr>-->
+           <!-- 						    </table>-->
+							    <!--    </div>-->
+							    <!--</div>-->
+    							
+						    </div>
+						    <hr style="border-color:#fff;">
+						</div>
+					</div>
+					<div class="col-lg-4 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div style="width: 100%">
+        						        <iframe width="100%" height="200" 
+        						        src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=Jl.%20Batu%20Jajar%2C%20RT.%2003%20%2F%20RW.%2001%2CKebon%20Kelapa%2C%20Kecamatan%20Gambir%2CKota%20Jakarta%20Pusat%2CDaerah%20Khusus%20Ibukota%20Jakarta%2C10120+(My%20Business%20Name)&amp;ie=UTF8&amp;t=&amp;z=13&amp;iwloc=B&amp;output=embed" 
+        						        frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+        						    </div>
+			                    </div>
+			                    <div class="col-md-12">
+			                        <hr style="border-color:#fff;">
+			                        <div class="row">
+			                            <div class="col-md-12">
+			                                <ul class="styled-icons icon-sm icon-bordered icon-circled clearfix mt-20" style="display: block;">
+                                              <li><a href="#" style="border-color:#4267b2;"><i class="fa fa-facebook" style="color:#4267b2;"></i></a></li>
+                                              <li><a href="#" style="border-color:#03a9f4;"><i class="fa fa-twitter" style="color:#03a9f4;"></i></a></li>
+                                              <li><a href="#" style="border-color:#9c27b0;"><i class="fa fa-instagram" style="color:#9c27b0;"></i></a></li>
+                                              <li><a href="#" style="border-color:#78c7ff;"><i class="fa fa-fa fa-linkedin" style="color:#78c7ff;"></i></a></li>
+                                            </ul>
+			                            </div>
+			                        </div>
+			                        <div class="row">
+			                            <div class="col-md-6">
+			                                Facebook: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                Linkedin: <a href="#"><u>Link</u></a>
+			                            </div>
+			                            <div class="col-md-6">
+			                                IG: <a href="#"><u>Link</u></a>
+		                                </div>
+			                        </div>
+			                    </div>
+			                </div>
+						</div>
+					</div>
+					<div class="col-lg-2 footer_col">
+			            <div class="footer_section footer_contact" style="margin-top:0px;">
+			                <div class="row">
+			                    <div class="col-md-12">
+			                        <div class="footer_title">kode QR</div><br />
+		                            <img src="qr.png" style="width:auto;height:155px;" alt="" />
+			                    </div>
+			                </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="row copyright_row">
+		<div class="col">
+			<div class="copyright d-flex flex-lg-row flex-column align-items-center justify-content-start">
+				<div class="cr_text">Copyright &copy; 2020 Kontanku, Trading All rights reserved</div>
+				<div class="ml-lg-auto cr_links">
+					<ul class="cr_list">
+												<!--<li>Total Pengunjung : 699,912</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>	</footer>
+</div>
+<script src="include/js/jquery-3.2.1.min.js"></script>
+<script src="include/styles/bootstrap4/popper.js"></script>
+<script src="include/styles/bootstrap4/bootstrap.min.js"></script>
+<script src="include/plugins/greensock/TweenMax.min.js"></script>
+<script src="include/plugins/greensock/TimelineMax.min.js"></script>
+<script src="include/plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="include/plugins/greensock/animation.gsap.min.js"></script>
+<script src="include/plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="include/plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="include/plugins/easing/easing.js"></script>
+<script src="include/plugins/parallax-js-master/parallax.min.js"></script>
+<script src="include/js/custom.js"></script>
+</body>
+</html>

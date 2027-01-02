@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+<!-- Meta Tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta name="description" content="Kotakkoin" />
+<meta name="keywords" content="Kotakkoin" />
+<meta name="author" content="Kotakkoin" />
+<!-- Page Title -->
+<title>Kotakkoin</title>
+<!-- Favicon and Touch Icons -->
+<link href="./images/favicon.png" rel="shortcut icon" type="image/png">
+<link href="./images/favicon.png" rel="apple-touch-icon">
+<link href="./images/favicon.png" rel="apple-touch-icon" sizes="72x72">
+<link href="./images/favicon.png" rel="apple-touch-icon" sizes="114x114">
+<link href="./images/favicon.png" rel="apple-touch-icon" sizes="144x144">
+<!-- Stylesheet -->
+<link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+<link href="include/css/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<link href="include/css/animate.css" rel="stylesheet" type="text/css">
+<link href="include/css/css-plugin-collections.css" rel="stylesheet"/>
+<!-- CSS | menuzord megamenu skins -->
+<link id="menuzord-menu-skins" href="include/css/menuzord-skins/menuzord-boxed.css" rel="stylesheet"/>
+<!-- CSS | Main style file -->
+<link href="include/css/style-main.css" rel="stylesheet" type="text/css">
+<!-- CSS | Preloader Styles -->
+<link href="include/css/preloader.css" rel="stylesheet" type="text/css">
+<!-- CSS | Custom Margin Padding Collection -->
+<link href="include/css/custom-bootstrap-margin-padding.css" rel="stylesheet" type="text/css">
+<!-- CSS | Responsive media queries -->
+<link href="include/css/responsive.css" rel="stylesheet" type="text/css">
+<!-- Revolution Slider 5.x CSS settings -->
+<link  href="include/js/revolution-slider/css/settings.css" rel="stylesheet" type="text/css"/>
+<link  href="include/js/revolution-slider/css/layers.css" rel="stylesheet" type="text/css"/>
+<link  href="include/js/revolution-slider/css/navigation.css" rel="stylesheet" type="text/css"/>
+<!-- external javascripts -->
+<script src="include/js/jquery-2.2.0.min.js"></script>
+<script src="include/js/jquery-ui.min.js"></script>
+<script src="include/js/bootstrap.min.js"></script>
+<!-- JS | jquery plugin collection for this theme -->
+<script src="include/js/jquery-plugin-collection.js"></script>
+<!-- Revolution Slider 5.x SCRIPTS -->
+<script src="include/js/revolution-slider/js/jquery.themepunch.tools.min.js"></script>
+<script src="include/js/revolution-slider/js/jquery.themepunch.revolution.min.js"></script>
+<style>
+/* --------------------------------------
+@Author: ThemeMascot
+@URL: http://themeforest.net/user/ThemeMascot
+
+COLOR : Yellow
+COLOR CODE: #2196f3----------------------------------------- */
+/* text-theme-color */
+.text-theme-colored {
+  color: #2196f3 !important;
+}
+/* text-hover-theme-color */
+.text-hover-theme-colored:hover {
+  color: #2196f3 !important;
+}
+/* background-theme-color */
+.bg-theme-colored {
+  background-color: #2196f3 !important;
+}
+.bg-theme-colored-lighter2 {
+  background-color: #ffb00f !important;
+}
+.bg-theme-colored-lighter3 {
+  background-color: #ffb31a !important;
+}
+.bg-theme-colored-lighter4 {
+  background-color: #ffb724 !important;
+}
+.bg-theme-colored-darker2 {
+  background-color: #f0a100 !important;
+}
+.bg-theme-colored-darker3 {
+  background-color: #e69a00 !important;
+}
+.bg-theme-colored-darker4 {
+  background-color: #db9300 !important;
+}
+/* background-color-transparent */
+.bg-theme-colored-transparent-9 {
+  background-color: rgba(255, 171, 0, 0.9);
+}
+.bg-theme-colored-transparent-8 {
+  background-color: rgba(255, 171, 0, 0.8);
+}
+.bg-theme-colored-transparent-7 {
+  background-color: rgba(255, 171, 0, 0.7);
+}
+.bg-theme-colored-transparent-6 {
+  background-color: rgba(255, 171, 0, 0.6);
+}
+.bg-theme-colored-transparent-5 {
+  background-color: rgba(255, 171, 0, 0.5);
+}
+.bg-theme-colored-transparent-4 {
+  background-color: rgba(255, 171, 0, 0.4);
+}
+.bg-theme-colored-transparent-3 {
+  background-color: rgba(255, 171, 0, 0.3);
+}
+.bg-theme-colored-transparent-2 {
+  background-color: rgba(255, 171, 0, 0.2);
+}
+.bg-theme-colored-transparent-1 {
+  background-color: rgba(255, 171, 0, 0.1);
+}
+.bg-theme-colored-transparent {
+  background-color: rgba(255, 171, 0, 0.75) !important;
+}
+/* bg-hover-theme-color */
+.bg-hover-theme-colored:hover {
+  background: #2196f3 !important;
+  border-color: #2196f3 !important;
+  color: #fff !important;
+}
+.bg-hover-theme-colored:hover h1,
+.bg-hover-theme-colored:hover h2,
+.bg-hover-theme-colored:hover h3,
+.bg-hover-theme-colored:hover h4,
+.bg-hover-theme-colored:hover h5,
+.bg-hover-theme-colored:hover h6,
+.bg-hover-theme-colored:hover p,
+.bg-hover-theme-colored:hover a,
+.bg-hover-theme-colored:hover i {
+  color: #fff !important;
+}
+/* Layer-overlay */
+.overlay-theme-colored-1:before {
+  background-color: rgba(255, 171, 0, 0.1) !important;
+}
+.overlay-theme-colored-2:before {
+  background-color: rgba(255, 171, 0, 0.2) !important;
+}
+.overlay-theme-colored-3:before {
+  background-color: rgba(255, 171, 0, 0.3) !important;
+}
+.overlay-theme-colored-4:before {
+  background-color: rgba(255, 171, 0, 0.4) !important;
+}
+.overlay-theme-colored-5:before {
+  background-color: rgba(255, 171, 0, 0.5) !important;
+}
+.overlay-theme-colored-6:before {
+  background-color: rgba(255, 171, 0, 0.6) !important;
+}
+.overlay-theme-colored-7:before {
+  background-color: rgba(255, 171, 0, 0.7) !important;
+}
+.overlay-theme-colored-8:before {
+  background-color: rgba(255, 171, 0, 0.8) !important;
+}
+.overlay-theme-colored-9:before {
+  background-color: rgba(255, 171, 0, 0.9) !important;
+}
+/* border-theme-color */
+.border-theme-colored {
+  border-color: #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 1px solid #2196f3 !important;
+}
+.border-theme-color-2px {
+  border: 2px solid #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 3px solid #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 4px solid #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 1px solid #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 1px solid #2196f3 !important;
+}
+.border-theme-color-1px {
+  border: 1px solid #2196f3 !important;
+}
+.border-top-theme-color-1px {
+  border-top: 1px solid #2196f3 !important;
+}
+.border-top-theme-color-2px {
+  border-top: 2px solid #2196f3 !important;
+}
+.border-top-theme-color-3px {
+  border-top: 3px solid #2196f3 !important;
+}
+.border-top-theme-color-4px {
+  border-top: 4px solid #2196f3 !important;
+}
+.border-top-theme-color-5px {
+  border-top: 5px solid #2196f3 !important;
+}
+.border-top-theme-color-6px {
+  border-top: 6px solid #2196f3 !important;
+}
+.border-top-theme-color-7px {
+  border-top: 7px solid #2196f3 !important;
+}
+.border-top-theme-color-8px {
+  border-top: 8px solid #2196f3 !important;
+}
+.border-top-theme-color-9px {
+  border-top: 9px solid #2196f3 !important;
+}
+.border-top-theme-color-10px {
+  border-top: 10px solid #2196f3 !important;
+}
+/*Theme Colored Red Border-bottom-color*/
+.border-bottom-theme-color-1px {
+  border-bottom: 1px solid #2196f3 !important;
+}
+.border-bottom-theme-color-2px {
+  border-bottom: 2px solid #2196f3 !important;
+}
+.border-bottom-theme-color-3px {
+  border-bottom: 3px solid #2196f3 !important;
+}
+.border-bottom-theme-color-4px {
+  border-bottom: 4px solid #2196f3 !important;
+}
+.border-bottom-theme-color-5px {
+  border-bottom: 5px solid #2196f3 !important;
+}
+.border-bottom-theme-color-6px {
+  border-bottom: 6px solid #2196f3 !important;
+}
+.border-bottom-theme-color-7px {
+  border-bottom: 7px solid #2196f3 !important;
+}
+.border-bottom-theme-color-8px {
+  border-bottom: 8px solid #2196f3 !important;
+}
+.border-bottom-theme-color-9px {
+  border-bottom: 9px solid #2196f3 !important;
+}
+.border-bottom-theme-color-10px {
+  border-bottom: 10px solid #2196f3 !important;
+}
+/*Theme Colored Red Border-left-color*/
+.border-left-theme-color-1px {
+  border-left: 1px solid #2196f3 !important;
+}
+.border-left-theme-color-2px {
+  border-left: 2px solid #2196f3 !important;
+}
+.border-left-theme-color-3px {
+  border-left: 3px solid #2196f3 !important;
+}
+.border-left-theme-color-4px {
+  border-left: 4px solid #2196f3 !important;
+}
+.border-left-theme-color-5px {
+  border-left: 5px solid #2196f3 !important;
+}
+.border-left-theme-color-6px {
+  border-left: 6px solid #2196f3 !important;
+}
+.border-left-theme-color-7px {
+  border-left: 7px solid #2196f3 !important;
+}
+.border-left-theme-color-8px {
+  border-left: 8px solid #2196f3 !important;
+}
+.border-left-theme-color-9px {
+  border-left: 9px solid #2196f3 !important;
+}
+.border-left-theme-color-10px {
+  border-left: 10px solid #2196f3 !important;
+}
+/*Theme Colored Red Border-right-color*/
+.border-right-theme-color-1px {
+  border-right: 1px solid #2196f3 !important;
+}
+.border-right-theme-color-2px {
+  border-right: 2px solid #2196f3 !important;
+}
+.border-right-theme-color-3px {
+  border-right: 3px solid #2196f3 !important;
+}
+.border-right-theme-color-4px {
+  border-right: 4px solid #2196f3 !important;
+}
+.border-right-theme-color-5px {
+  border-right: 5px solid #2196f3 !important;
+}
+.border-right-theme-color-6px {
+  border-right: 6px solid #2196f3 !important;
+}
+.border-right-theme-color-7px {
+  border-right: 7px solid #2196f3 !important;
+}
+.border-right-theme-color-8px {
+  border-right: 8px solid #2196f3 !important;
+}
+.border-right-theme-color-9px {
+  border-right: 9px solid #2196f3 !important;
+}
+.border-right-theme-color-10px {
+  border-right: 10px solid #2196f3 !important;
+}
+/* border-theme-color */
+.border-theme-colored,
+.causes .progress-item .progress-bar .percent {
+  border-color: #2196f3 !important;
+}
+/* Layeroverlay */
+.layer-overlay.overlay-red::before,
+.layer-overlay.overlay-theme-colored-deep::before,
+.post .entry-meta.meta-absolute,
+.volunteer .overlay,
+.bg-theme-colored-transparent-deep {
+  background-color: rgba(255, 171, 0, 0.9) !important;
+}
+.icon-box.box-style1.practice-style3:hover .icon-wrapper,
+.zeus .tp-bullet::after {
+  background-color: #2196f3;
+}
+.preloader-dot-loading .cssload-loading i {
+  background: #2196f3 !important;
+}
+/*
+ * background: theme-color
+ * -----------------------------------------------
+*/
+.tab-slider .nav.nav-pills a:hover,
+.tab-slider .nav.nav-pills a.active,
+.custom-nav-tabs > li > a:hover,
+.widget .tags a:hover,
+.progress-item .progress-bar,
+.small-title .title::after,
+.title-icon::before,
+.title-icon::after,
+.testimonial .item::after,
+.drop-caps.colored-square p:first-child:first-letter,
+.drop-caps.colored-rounded p:first-child:first-letter,
+.list-icon.theme-colored.square li i,
+.list-icon.theme-colored.rounded li i,
+.working-process.theme-colored a,
+.widget.dark .tags a:hover,
+.blog-posts .post .entry-content .post-date.right,
+.horizontal-tab-centered .nav-pills > li > a:hover,
+.horizontal-tab-centered .nav-pills > li.active > a,
+.horizontal-tab-centered .nav-pills > li.active > a:hover,
+.horizontal-tab-centered .nav-pills > li.active > a:focus,
+.owl-theme.dot-theme-colored .owl-controls .owl-dot span,
+.portfolio-filter a.active,
+.portfolio-filter a:hover,
+.pagination.theme-colored li.active a,
+.section-title .both-side-line::after,
+.section-title .both-side-line::before,
+.section-title .top-side-line::after,
+.section-title .left-side-line::before,
+.section-title .right-side-line::before,
+.product .tag-sale,
+.owl-theme .owl-dots .owl-dot.active span,
+.title-icon::after,
+.title-icon::before,
+.title-dots span,
+.portfolio-filter a.active,
+.portfolio-filter a:hover {
+  background: #2196f3;
+}
+.ui-state-highlight {
+  background: #2196f3 !important;
+  color: #fff !important;
+}
+/*
+ * text: theme-color
+ * -----------------------------------------------
+*/
+ul.list.theme-colored li:before,
+ul.list.theme-colored.angle-double-right li:before,
+ul.list.theme-colored.angle-right li:before,
+ul.list.theme-colored.check-circle li:before,
+ul.list.theme-colored.check li:before,
+.list-icon.theme-colored li i,
+.title-icon [class^="flaticon-"]::after,
+.title-icon [class^="flaticon-"]::before,
+.menuzord-menu > li > .megamenu .megamenu-row li:hover > a,
+.menuzord-menu > li > .megamenu .megamenu-row .post a:hover,
+.menuzord-menu > li > .megamenu .megamenu-row li:hover > a i,
+.menuzord-menu > li > .megamenu .megamenu-row .post a:hover i,
+.pricing-table .table-list li i,
+.testimonial-carousel.boxed .content::after,
+.blog-posts .post .entry-meta li i,
+.widget .twitter-feed li::after,
+.widget .address li i,
+.icon-box.box-style1.practice-style3 i,
+.attorney-carousel .content .contact-area i,
+.attorney-address li i,
+.icon-box.services-style1:hover .heading,
+.horizontal-contact-widget .widget::before,
+.horizontal-contact-widget .each-widget::before,
+.small-title i,
+.drop-caps.text-colored p:first-child:first-letter,
+.schedule-box:hover .schedule-details .title a,
+.widget.dark .nav-tabs li.active a,
+.pagination.theme-colored li a,
+.pager.theme-colored a,
+.widget .post-title a:hover,
+.volunteer .info .name a,
+.donation-form .form-group label,
+.title-icon [class^="flaticon-"]::after,
+.title-icon [class^="flaticon-"]::before {
+  color: #2196f3;
+}
+.star-rating span::before {
+  color: #2196f3 !important;
+}
+/*
+ * border: theme-color
+ * -----------------------------------------------
+*/
+.line-bottom:after,
+.icon-box.icon-rounded-bordered i,
+.widget .line-bottom:after,
+.widget .line-bottom:after,
+.pager.theme-colored a {
+  border: 1px solid #2196f3;
+}
+.border-theme-colored,
+.owl-theme .owl-dots .owl-dot span {
+  border-color: #2196f3;
+}
+.icon-box.box-style1.practice-style3:hover .icon-wrapper::after {
+  border-color: #2196f3 transparent transparent;
+}
+.opening-hours ul li {
+  border-bottom: 1px dashed #2196f3;
+}
+/* border-left-color */
+blockquote.theme-colored {
+  border-left: 3px solid #2196f3;
+}
+blockquote.bg-theme-colored {
+  border-left: 3px solid #1274c3;
+  color: #fff;
+}
+blockquote.bg-theme-colored footer {
+  color: #eeeeee;
+}
+blockquote.gray.bg-theme-colored {
+  background-color: #eeeeee !important;
+  border-left: 3px solid #2196f3;
+  color: #2196f3;
+}
+blockquote.gray.bg-theme-colored footer {
+  color: #777777;
+}
+.attorney-address li {
+  border-left: 1px solid #2196f3;
+}
+.section-title.title-border {
+  border-left: 4px solid #2196f3;
+}
+/* border-top-color */
+.member-info {
+  border-top: 3px outset #2196f3;
+}
+.cssload-tri {
+  border-top: 27px solid #2196f3;
+}
+/* border-right-color */
+.border-right-red {
+  border-right: 1px solid #2196f3;
+}
+.section-title.title-border.title-right {
+  border-right: 4px solid #2196f3;
+}
+/* border-bottom-color */
+.border-bottom {
+  border-bottom: 1px solid #2196f3;
+}
+.event {
+  border-bottom-color: #2196f3;
+}
+.cssload-tri.cssload-invert {
+  border-bottom: 27px solid #2196f3;
+}
+/* box-shadow */
+/*
+ * btn-default: theme-color
+ * -----------------------------------------------
+*/
+.btn-default.btn-theme-colored {
+  color: #2196f3;
+  background-color: #fff;
+  border-color: #2196f3;
+}
+.btn-default.btn-theme-colored:focus,
+.btn-default.btn-theme-colored.focus {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #805600;
+}
+.btn-default.btn-theme-colored:hover {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #1274c3;
+}
+.btn-default.btn-theme-colored:active,
+.btn-default.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-default.btn-theme-colored {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #1274c3;
+}
+.btn-default.btn-theme-colored:active:hover,
+.btn-default.btn-theme-colored.active:hover,
+.open > .dropdown-toggle.btn-default.btn-theme-colored:hover,
+.btn-default.btn-theme-colored:active:focus,
+.btn-default.btn-theme-colored.active:focus,
+.open > .dropdown-toggle.btn-default.btn-theme-colored:focus,
+.btn-default.btn-theme-colored:active.focus,
+.btn-default.btn-theme-colored.active.focus,
+.open > .dropdown-toggle.btn-default.btn-theme-colored.focus {
+  color: #2196f3;
+  background-color: #d4d4d4;
+  border-color: #805600;
+}
+.btn-default.btn-theme-colored:active,
+.btn-default.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-default.btn-theme-colored {
+  background-image: none;
+}
+.btn-default.btn-theme-colored.disabled:hover,
+.btn-default.btn-theme-colored[disabled]:hover,
+fieldset[disabled] .btn-default.btn-theme-colored:hover,
+.btn-default.btn-theme-colored.disabled:focus,
+.btn-default.btn-theme-colored[disabled]:focus,
+fieldset[disabled] .btn-default.btn-theme-colored:focus,
+.btn-default.btn-theme-colored.disabled.focus,
+.btn-default.btn-theme-colored[disabled].focus,
+fieldset[disabled] .btn-default.btn-theme-colored.focus {
+  background-color: #fff;
+  border-color: #2196f3;
+}
+.btn-default.btn-theme-colored .badge {
+  color: #fff;
+  background-color: #2196f3;
+}
+.btn-default.btn-theme-colored:hover,
+.btn-default.btn-theme-colored:active,
+.btn-default.btn-theme-colored:focus {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+/*
+ * btn-border
+ * -----------------------------------------------
+*/
+.btn-border.btn-theme-colored {
+  color: #2196f3;
+  background-color: #fff;
+  border-color: #2196f3;
+}
+.btn-border.btn-theme-colored:focus,
+.btn-border.btn-theme-colored.focus {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #805600;
+}
+.btn-border.btn-theme-colored:hover {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #1274c3;
+}
+.btn-border.btn-theme-colored:active,
+.btn-border.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-border.btn-theme-colored {
+  color: #2196f3;
+  background-color: #e6e6e6;
+  border-color: #1274c3;
+}
+.btn-border.btn-theme-colored:active:hover,
+.btn-border.btn-theme-colored.active:hover,
+.open > .dropdown-toggle.btn-border.btn-theme-colored:hover,
+.btn-border.btn-theme-colored:active:focus,
+.btn-border.btn-theme-colored.active:focus,
+.open > .dropdown-toggle.btn-border.btn-theme-colored:focus,
+.btn-border.btn-theme-colored:active.focus,
+.btn-border.btn-theme-colored.active.focus,
+.open > .dropdown-toggle.btn-border.btn-theme-colored.focus {
+  color: #2196f3;
+  background-color: #d4d4d4;
+  border-color: #805600;
+}
+.btn-border.btn-theme-colored:active,
+.btn-border.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-border.btn-theme-colored {
+  background-image: none;
+}
+.btn-border.btn-theme-colored.disabled:hover,
+.btn-border.btn-theme-colored[disabled]:hover,
+fieldset[disabled] .btn-border.btn-theme-colored:hover,
+.btn-border.btn-theme-colored.disabled:focus,
+.btn-border.btn-theme-colored[disabled]:focus,
+fieldset[disabled] .btn-border.btn-theme-colored:focus,
+.btn-border.btn-theme-colored.disabled.focus,
+.btn-border.btn-theme-colored[disabled].focus,
+fieldset[disabled] .btn-border.btn-theme-colored.focus {
+  background-color: #fff;
+  border-color: #2196f3;
+}
+.btn-border.btn-theme-colored .badge {
+  color: #fff;
+  background-color: #2196f3;
+}
+.btn-border.btn-theme-colored:hover,
+.btn-border.btn-theme-colored:active,
+.btn-border.btn-theme-colored:focus {
+  background-color: #1274c3;
+  border-color: #1274c3;
+  color: #fff;
+}
+/*
+ * btn-dark
+ * -----------------------------------------------
+*/
+.btn-dark.btn-theme-colored {
+  color: #fff;
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+.btn-dark.btn-theme-colored:focus,
+.btn-dark.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #805600;
+}
+.btn-dark.btn-theme-colored:hover {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #1274c3;
+}
+.btn-dark.btn-theme-colored:active,
+.btn-dark.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-dark.btn-theme-colored {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #1274c3;
+}
+.btn-dark.btn-theme-colored:active:hover,
+.btn-dark.btn-theme-colored.active:hover,
+.open > .dropdown-toggle.btn-dark.btn-theme-colored:hover,
+.btn-dark.btn-theme-colored:active:focus,
+.btn-dark.btn-theme-colored.active:focus,
+.open > .dropdown-toggle.btn-dark.btn-theme-colored:focus,
+.btn-dark.btn-theme-colored:active.focus,
+.btn-dark.btn-theme-colored.active.focus,
+.open > .dropdown-toggle.btn-dark.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #a87100;
+  border-color: #805600;
+}
+.btn-dark.btn-theme-colored:active,
+.btn-dark.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-dark.btn-theme-colored {
+  background-image: none;
+}
+.btn-dark.btn-theme-colored.disabled:hover,
+.btn-dark.btn-theme-colored[disabled]:hover,
+fieldset[disabled] .btn-dark.btn-theme-colored:hover,
+.btn-dark.btn-theme-colored.disabled:focus,
+.btn-dark.btn-theme-colored[disabled]:focus,
+fieldset[disabled] .btn-dark.btn-theme-colored:focus,
+.btn-dark.btn-theme-colored.disabled.focus,
+.btn-dark.btn-theme-colored[disabled].focus,
+fieldset[disabled] .btn-dark.btn-theme-colored.focus {
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+.btn-dark.btn-theme-colored .badge {
+  color: #2196f3;
+  background-color: #fff;
+}
+/*
+ * btn-gray
+ * -----------------------------------------------
+*/
+.btn-gray.btn-theme-colored {
+  color: #fff;
+  background-color: #ffbc33;
+  border-color: #ffbc33;
+}
+.btn-gray.btn-theme-colored:focus,
+.btn-gray.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #2196f3;
+  border-color: #b37800;
+}
+.btn-gray.btn-theme-colored:hover {
+  color: #fff;
+  background-color: #2196f3;
+  border-color: #f5a400;
+}
+.btn-gray.btn-theme-colored:active,
+.btn-gray.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-gray.btn-theme-colored {
+  color: #fff;
+  background-color: #2196f3;
+  border-color: #f5a400;
+}
+.btn-gray.btn-theme-colored:active:hover,
+.btn-gray.btn-theme-colored.active:hover,
+.open > .dropdown-toggle.btn-gray.btn-theme-colored:hover,
+.btn-gray.btn-theme-colored:active:focus,
+.btn-gray.btn-theme-colored.active:focus,
+.open > .dropdown-toggle.btn-gray.btn-theme-colored:focus,
+.btn-gray.btn-theme-colored:active.focus,
+.btn-gray.btn-theme-colored.active.focus,
+.open > .dropdown-toggle.btn-gray.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #db9300;
+  border-color: #b37800;
+}
+.btn-gray.btn-theme-colored:active,
+.btn-gray.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-gray.btn-theme-colored {
+  background-image: none;
+}
+.btn-gray.btn-theme-colored.disabled:hover,
+.btn-gray.btn-theme-colored[disabled]:hover,
+fieldset[disabled] .btn-gray.btn-theme-colored:hover,
+.btn-gray.btn-theme-colored.disabled:focus,
+.btn-gray.btn-theme-colored[disabled]:focus,
+fieldset[disabled] .btn-gray.btn-theme-colored:focus,
+.btn-gray.btn-theme-colored.disabled.focus,
+.btn-gray.btn-theme-colored[disabled].focus,
+fieldset[disabled] .btn-gray.btn-theme-colored.focus {
+  background-color: #ffbc33;
+  border-color: #ffbc33;
+}
+.btn-gray.btn-theme-colored .badge {
+  color: #ffbc33;
+  background-color: #fff;
+}
+/*
+ * btn-primary: theme-color
+ * -----------------------------------------------
+*/
+.btn-theme-colored {
+  color: #fff;
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+.btn-theme-colored:focus,
+.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #805600;
+}
+.btn-theme-colored:hover {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #1274c3;
+}
+.btn-theme-colored:active,
+.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-theme-colored {
+  color: #fff;
+  background-color: #1274c3;
+  border-color: #1274c3;
+}
+.btn-theme-colored:active:hover,
+.btn-theme-colored.active:hover,
+.open > .dropdown-toggle.btn-theme-colored:hover,
+.btn-theme-colored:active:focus,
+.btn-theme-colored.active:focus,
+.open > .dropdown-toggle.btn-theme-colored:focus,
+.btn-theme-colored:active.focus,
+.btn-theme-colored.active.focus,
+.open > .dropdown-toggle.btn-theme-colored.focus {
+  color: #fff;
+  background-color: #a87100;
+  border-color: #805600;
+}
+.btn-theme-colored:active,
+.btn-theme-colored.active,
+.open > .dropdown-toggle.btn-theme-colored {
+  background-image: none;
+}
+.btn-theme-colored.disabled:hover,
+.btn-theme-colored[disabled]:hover,
+fieldset[disabled] .btn-theme-colored:hover,
+.btn-theme-colored.disabled:focus,
+.btn-theme-colored[disabled]:focus,
+fieldset[disabled] .btn-theme-colored:focus,
+.btn-theme-colored.disabled.focus,
+.btn-theme-colored[disabled].focus,
+fieldset[disabled] .btn-theme-colored.focus {
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+.btn-theme-colored .badge {
+  color: #2196f3;
+  background-color: #fff;
+}
+/*
+ * btn-transparent
+ * -----------------------------------------------
+*/
+.btn-transparent {
+  background-color: transparent;
+  color: #fff;
+}
+.btn-transparent.btn-theme-colored {
+  background-color: transparent;
+}
+.btn-transparent.btn-dark {
+  background-color: #111111;
+  border-color: #111111;
+}
+.btn-transparent.btn-dark:hover {
+  background-color: #000000;
+  border-color: #000000;
+}
+.btn-transparent.btn-dark.btn-theme-colored {
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+.btn-transparent.btn-dark.btn-theme-colored:hover {
+  background-color: #1274c3;
+  border-color: #1274c3;
+}
+.btn-transparent.btn-border {
+  background-color: transparent;
+  border-color: #eeeeee;
+}
+.btn-transparent.btn-border:hover {
+  background-color: #eeeeee;
+  color: #000;
+}
+.btn-transparent.btn-border.btn-theme-colored {
+  background-color: transparent;
+  border-color: #2196f3;
+}
+.btn-transparent.btn-border.btn-theme-colored:hover {
+  background-color: #2196f3;
+  color: #fff;
+}
+.btn-gray.btn-transparent {
+  background-color: #d3d3d3;
+  color: #333333;
+}
+.btn-gray.btn-transparent:hover {
+  background-color: #ececec;
+  color: #1a1a1a;
+}
+.btn-gray.btn-transparent.btn-theme-colored {
+  background-color: #ffbc33;
+  color: #fff;
+}
+.btn-gray.btn-transparent.btn-theme-colored:hover {
+  background-color: #1274c3;
+  color: #e6e6e6;
+}
+.btn-hover-theme-colored:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+/*
+ * Shortcode: styled-icons Theme Colored
+ * -----------------------------------------------
+*/
+.icon-theme-colored a {
+  color: #2196f3;
+}
+.icon-theme-colored.icon-bordered a {
+  border-color: #2196f3;
+}
+.icon-theme-colored.icon-bordered a:hover {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-theme-colored.icon-dark a {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-theme-colored.icon-dark a:hover {
+  background-color: #1274c3;
+  color: #e6e6e6;
+}
+.icon-theme-colored.icon-dark.icon-bordered a {
+  border-color: #2196f3;
+  color: #2196f3;
+}
+.icon-theme-colored.icon-dark.icon-bordered a:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+.icon-theme-colored.icon-gray a {
+  color: #2196f3;
+}
+.icon-theme-colored.icon-gray a:hover {
+  color: #1274c3;
+}
+.icon-theme-colored.icon-gray.icon-bordered a {
+  color: #2196f3;
+}
+.icon-theme-colored.icon-gray.icon-bordered a:hover {
+  background-color: #eeeeee;
+  border-color: #eeeeee;
+  color: #2196f3;
+}
+.icon-theme-colored a:hover {
+  color: #1274c3;
+}
+.icon-hover-theme-colored a:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+.styled-icons.icon-hover-theme-colored a:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+/*
+ * Shortcode: Icon Boxes Theme Colored
+ * -----------------------------------------------
+*/
+.icon-box.iconbox-theme-colored .icon {
+  color: #2196f3;
+}
+.icon-box.iconbox-theme-colored .icon.icon-border-effect::after {
+  box-shadow: 0 0 0 3px #2196f3;
+}
+.icon-box.iconbox-theme-colored .icon.icon-bordered {
+  border-color: #2196f3;
+}
+.icon-box.iconbox-theme-colored .icon.icon-bordered:hover {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-gray:hover {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-gray.icon-bordered {
+  border-color: #eeeeee;
+}
+.icon-box.iconbox-theme-colored .icon.icon-gray.icon-bordered:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-dark {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-dark:hover {
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-dark.icon-bordered {
+  background-color: transparent;
+  border-color: #2196f3;
+  color: #2196f3;
+}
+.icon-box.iconbox-theme-colored .icon.icon-dark.icon-bordered:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-white {
+  background-color: #fff;
+  color: #2196f3;
+}
+.icon-box.iconbox-theme-colored .icon.icon-white:hover {
+  background-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-white.icon-bordered {
+  background-color: transparent;
+  border-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored .icon.icon-white.icon-bordered:hover {
+  background-color: #2196f3;
+  border-color: #2196f3;
+  color: #fff;
+}
+.icon-box.iconbox-theme-colored.iconbox-border {
+  border-color: #2196f3;
+}
+.menuzord.orange .menuzord-menu > li.active > a, .menuzord.orange .menuzord-menu > li:hover > a, .menuzord.orange .menuzord-menu ul.dropdown li:hover > a {
+    background: #1274c3;
+    color: #fff;
+}
+.app_desc td{ padding:5px; }
+.app_desc .fa{ color:#1274c3; }
+.social-links{
+    resize: both;
+    overflow: auto;
+}
+.social-links a{
+    text-align: center;
+	float: left;
+	width: 55px;
+	height: 55px;
+	border: 1px solid #2196f3;
+	border-radius: 100%;
+    position: relative;
+    margin-right:15px;
+} 
+.social-links a i{
+    font-size: 25px;
+    line-height: 55px;
+    color: #2196f3;
+}
+.social-links2{
+    resize: both;
+    overflow: auto;
+}
+.social-links2 a{
+    text-align: center;
+	float: left;
+	width: 55px;
+	height: 55px;
+	border: 1px solid #2196f3;
+	border-radius: 5px;
+    position: relative;
+    left:40%;
+} 
+.social-links2 a i{
+    font-size: 20px;
+    line-height: 55px;
+    color: #2196f3;
+}
+.menuzord-brand img { /* header logo */
+    max-height: 75px;
+    padding-bottom:5px;
+}
+.menuzord-brand { color:#1274c3;} /* header logo word*/
+.bg-deep {
+    background-color: #03243e !important;
+}
+input[type=checkbox], input[type=radio] {
+    height: 15px;
+}
+.modal-body{
+    text-align: justify;text-justify: inter-word;
+}
+.disclaimer_click{
+    color:#2196f3;
+}
+.disclaimer_click:hover{
+    color:#00bcd4;
+}
+/* page headtitle dark overlay */
+.layer-overlay.overlay-dark::before {
+    background-color: #234657;
+}
+.breadcrumb.white li a {
+    color: #fff;
+}
+</style><style>
+.icon-box a{
+    color:#1274c3;
+}
+.icon-box .icon.icon-bordered:hover{
+    background-color: #1274c3;
+}
+.tab_btn{
+    font-weight:600;
+}
+.nav-tabs > li.active a, .nav-tabs > li.active a:hover, .nav-tabs > li.active a:focus {
+    color: #fff;
+    background-color: #1274c3;
+}
+</style>
+</head>
+<body class="has-side-panel side-panel-right fullwidth-page side-push-panel">
+<div class="body-overlay"></div>
+<div id="side-panel" class="dark" data-bg-img="include/images/bg/bg8.jpg">
+  <div class="side-panel-wrap">
+    <div id="side-panel-trigger-close" class="side-panel-trigger"><a href="index"><i class="icon_close font-30"></i></a></div>
+    <a href="javascript:void(0)"><img alt="logo" src="./images/logo.png"><span>Kotakkoin</span></a>
+    <div class="side-panel-nav mt-30">
+      <div class="widget no-border">
+        <nav>
+          <ul class="nav nav-list">
+            <li><a href="index">Beranda</a></li>
+            <li><a href="whyus">Detail</a></li>
+            <li><a href="aboutus">Tentang Kami</a></li>
+            <li><a href="teamus">Tim Kami</a></li>
+            <li><a href="contactus">Hubungi Kami</a></li>
+            <li><a href="faq">FAQ</a></li>
+          </ul>
+        </nav>        
+      </div>
+    </div>
+    <div class="clearfix"></div>
+    <div class="side-panel-widget mt-30">
+      <div class="widget no-border">
+        <ul>
+          <li class="font-14 mb-5"> <i class="fa fa-phone text-theme-colored"></i> <a class="text-gray">+62 1456 17890</a> </li>
+          <li class="font-14 mb-5"> <i class="fa fa-envelope-o text-theme-colored"></i> <a class="text-gray">cs@kotakkoin.co.id</a> </li>
+        </ul>      
+      </div>
+      <div class="widget">
+        <ul class="styled-icons icon-dark icon-theme-colored icon-sm">
+          <li><a><i class="fa fa-google-plus"></i></a></li>
+          <li><a><i class="fa fa-facebook"></i></a></li>
+          <li><a><i class="fa fa-twitter"></i></a></li>
+        </ul>
+      </div>
+      <p>2020 Kotakkoin &copy; All Rights Reserved.</p>
+    </div>
+  </div>
+</div>
+
+<div id="wrapper" class="clearfix">
+  <!-- preloader -->
+  <div id="preloader">
+    <div id="spinner">
+      <div class="preloader-dot-loading">
+        <div class="cssload-loading"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="header-top bg-deep sm-text-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5">
+            <div class="widget no-border m-0">
+                <ul class="list-inline pull-left sm-pull-none sm-text-center mt-5">
+                    <li class="m-0 pl-10 pr-10"> <i class="fa fa-phone text-theme-colored"></i> <a class="text-white">+62 1456 17890</a> </li>
+                    <li class="m-0 pl-10 pr-10"> <i class="fa fa-envelope-o text-theme-colored"></i> <a class="text-white">cs@kotakkoin.co.id</a> </li>
+                    <li class="m-0 pl-10 pr-10"> <span style="font-size:18px;font-weight:600;color:#1274c3;">TKB90 = 100%</span> </li>
+                </ul>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <div class="widget no-border m-0">
+              <ul class="list-inline pull-right sm-pull-none sm-text-center mt-5">
+                <li class="sm-display-block mt-sm-10 mb-sm-10">
+                    				<a class="btn btn-primary btn-flat" href="lender_start">Pemberi Pinjaman</a> &nbsp;
+                    <a class="btn btn-success btn-flat" style="" href="borrower_start">Peminjam</a>
+    			    
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-nav">
+      <div class="header-nav-wrapper navbar-scrolltofixed bg-lightest">
+        <div class="container">
+          <nav id="menuzord-right" class="menuzord orange bg-lightest">
+            <a class="menuzord-brand" href="index">
+              <img src="./images/logo.png" alt="">
+              <span>Kotakkoin</span>
+            </a>
+            <div id="side-panel-trigger" class="side-panel-trigger"><a href="index-mp-layout2.html#"><i class="fa fa-bars font-24 text-gray"></i></a></div>
+            <ul class="menuzord-menu">
+              <li ><a href="index">Beranda</a></li>
+              <li ><a href="whyus">Detail</a></li>
+              <li ><a href="aboutus">Tentang Kami</a></li>
+              <li ><a href="teamus">Tim Kami</a></li>
+              <li ><a href="contactus">Hubungi Kami</a></li>
+              <li ><a href="faq">FAQ</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header><!-- Start main-content -->
+<div class="main-content">
+    
+    <!-- Section: inner-header -->
+    <section class="inner-header divider layer-overlay overlay-dark">
+      <div class="container pt-30 pb-30">
+        <!-- Section Content -->
+        <div class="section-content text-center">
+          <div class="row"> 
+            <div class="col-md-6 col-md-offset-3 text-center">
+              <h2 class="text-theme-colored font-36">Pemberi Pinjaman (Login/Register)</h2>
+              <ol class="breadcrumb text-center mt-10 white">
+                <li><a href="index">Home</a></li>
+                <li class="active">Pemberi Pinjaman</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>      
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8 col-md-offset-2">
+            <ul class="nav nav-tabs">
+              <li class="active"><a href="lender_start#login-tab" data-toggle="tab"><span class="tab_btn">Login</span></a></li>
+              <li><a href="lender_start#register-tab" data-toggle="tab"><span class="tab_btn">Register</span></a></li>
+            </ul>
+            <div class="tab-content" style="color:black;">
+              <!-- login -->
+              <div class="tab-pane fade in active p-15" id="login-tab">
+                <h4 class="mt-0 pt-5" style="color:#1274c3;"> Login</h4>
+                <p>Selamat Datang. Silakan masuk menggunakan akun Kotakkoin Anda</p>
+                <form name="login-form" class="clearfix" method="post">
+                  <div class="row">
+                    <div class="form-group col-md-12">
+                      <label for="form_username_email">E-mail <span class="text-theme-colored">*</span></label>
+                      <input id="form_username_email" name="loginemail" class="form-control" type="text" value=""/>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="form-group col-md-12">
+                      <label for="form_password">Kata Sandi <span class="text-theme-colored">*</span></label>
+                      <input id="form_password" name="loginpass" class="form-control" type="password" value=""/>
+                    </div>
+                  </div>
+                                    <div class="clear text-center pt-10">
+                    <button type="submit" name="loginBtn" class="btn btn-success btn-lg btn-block mt-15">Masuk</button>
+                    <a class="btn btn-secondary btn-lg btn-block mt-15" href="lender_forgot_password">Lupa Password?</a>
+                  </div>
+                </form>
+              </div>
+              <!-- register -->
+              <div class="tab-pane fade in p-15" id="register-tab">
+                <form name="reg-form" class="register-form" method="post">
+                    <div class="icon-box mb-0 p-0">
+                        <a class="icon icon-bordered icon-rounded icon-sm pull-left mb-0 mr-10" style="border-color:#1274c3;">
+                          <i class="pe-7s-users"></i>
+                        </a>
+                        <h4 class="pt-10 mt-0 mb-30" style="color:#1274c3;">Belum punya akun? Daftar sekarang.</h4>
+                    </div><hr>
+                    <p class="text-gray">Bergabung sebagai <span class="text-theme-colored">Pemberi Pinjaman</span>. Buat akun Anda untuk melihat daftar pinjaman yang bisa Anda danai dan dapatkan imbal hasil dari pendanaan Anda.</p>
+                    <div class="row">
+                        <div class="form-group col-md-12">
+                          <label>E-mail <span class="text-theme-colored">*</span></label>
+                          <input id="form_email" name="email" class="form-control" type="email" value="" required/>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="form-group col-md-6">
+                          <label for="form_name">Nama Anda <span class="text-theme-colored">*</span></label>
+                          <input id="form_name" name="name" class="form-control" type="text" value="" required/>
+                        </div>
+                        <div class="form-group col-md-6">
+                          <label for="form_name">Nomor Telepon <span class="text-theme-colored">*</span></label> +62
+                          <input id="form_name" name="contact" class="form-control" type="number" placeholder="81122334455" value="" required/>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="form-group col-md-6">
+                          <label for="form_choose_password">Kata Sandi <span class="text-theme-colored">*</span></label>
+                          <input id="form_choose_password" name="password" class="form-control" type="password" value="" required/>
+                        </div>
+                        <div class="form-group col-md-6">
+                          <label>Kata Sandi (Ulangi) <span class="text-theme-colored">*</span></label>
+                          <input id="form_re_enter_password" name="retypepassword"  class="form-control" type="password" value="" required/>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-1" style="float:left;">
+                            <input type="checkbox" name="disclaimer_check1" id="disclaimer_check1" class="form-control" value="1" disabled/>
+                        </div>
+                        <div class="col-md-6" style="float:left;">
+                            <label><a class="disclaimer_click" data-toggle="modal" data-target="#myModal2"><u>Lihat Disclaimer Resiko</u></a></label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <button type="button" class="btn btn-danger btn-lg btn-block mt-15" data-toggle="modal" data-target="#myModal1">Daftar Sekarang</button>
+                    </div>
+                  
+                    <!-- The Modal syarat -->
+                    <div class="modal" id="myModal1" style="z-index:9999;overflow-y: auto;">
+                      <div class="modal-dialog" style="max-width: 100%;max-height: calc(100vh - 3.5rem);">
+                        <div class="modal-content" style="max-height: calc(100vh - 3.5rem);overflow-y: auto;">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h3 class="modal-title">Syarat & Ketentuan</h3>
+                            <button type="button" class="close" data-dismiss="modal" style="margin-top: -5%;">&times;</button>
+                          </div>
+                          <!-- Modal body -->
+                          <div class="modal-body" style="overflow-y: auto;">
+                            <div class="row">
+                                <div class="col-md-12" style="color:black;padding:25px;">
+                					<p style="font-size:12px;"><b>Halaman ini berisi tentang ketentuan dan prasyarat dari penggunaan situs dan layanan kami oleh anda (“Ketentuan Penggunaan”). Ketentuan Penggunaan ini wajib anda baca secara hati-hati sebelum menggunakan situs dan layanan kami. Apabila anda tidak menyetujui Ketentuan Penggunaan ini, harap untuk tidak menggunakan Situs Web dan Layanan kami.</b></p>
+                					<p>
+                						<b>Definisi</b>
+                						<ol>
+                						<li>“Akun” adalah identitas unik yang digunakan untuk mengklasifikasikan Anda dan mencatat kegiatan Anda dalam Situs Web dan Layanan kami yang dilakukan dengan cara pendaftaran pada Situs Web Kami;</li>
+                						<li>“Anda” dengan variasi tata bahasa dan ungkapan yang serumpun, merujuk pada Peminjam, Pemberi Pinjaman atau orang lain yang menggunakan Situs Web dan Layanan terlepas dari apakah orang tersebut terdaftar dalam Situs Web atau tidak;</li>
+                						<li>“Data Pribadi” berarti informasi atau data yang dapat digunakan untuk mengidentifikasi secara langsung atau tidak langsung seorang individu yang merupakan orang perseorangan;</li>
+                						<li>“Kebijakan Privasi” mengacu pada Kebijakan Privasi di Situs Web dan Layanan ini;</li>
+                						<li>“Kami” dengan variasi tata bahasa dan ungkapan yang serumpun, merujuk pada Kotakkoin beserta kuasa yang sah dari Kotakkoin;</li>
+                						<li>“Konten” memiliki arti semua konten pada Situs Web dan/atau Layanan kami, secara keseluruhan atau setiap bagian, termasuk tetapi tidak terbatas pada desain, teks, gambar grafis, foto, gambar, citra, video, perangkat lunak, musik, suara dan file lain, peringkat Pinjaman, tarif, biaya, kuotasi, data historis, grafik, statistik, artikel, informasi kontak kami, setiap informasi lain, dan pemilihan dan pengaturannya;</li>
+                						<li>“Keadaan Memaksa” adalah sebagaimana dimaksud dalam Pasal XXIV Ketentuan Penggunaan ini;</li>
+                						<li>“Layanan” memiliki arti yang sama sebagaimana ditetapkan dalam Pasal V dibawah;</li>
+                						<li>“Pemberi Pinjaman” adalah orang perorangan atau badan hukum yang berniat untuk menjadi pendana dan memberikan pinjaman kepada Peminjam melalui Layanan kami;</li>
+                						<li>“Peminjam” adalah orang perorangan atau badan hukum yang berniat untuk mencari pinjaman sejumlah uang melalui Layanan kami;</li>
+                						<li>“Perjanjian Pinjaman” merupakan Perjanjian Pinjaman antara Kami, Peminjam dan Pemberi Pinjaman dimana Peminjam sepakat untuk meminjam dan Pemberi Pinjaman sepakat untuk member pinjaman dan Kami berperan sebagai perantara;</li>
+                						<li>“Perjanjian” merupakan keseluruhan dokumen yang terdiri dari:</li>
+                						<ul>
+                						<li>Ketentuan Penggunaan;</li>
+                						<li>Kebijakan Privasi;</li>
+                						<li>Perjanjian Pinjaman;</li>
+                						<li>Perjanjian lainnya antara Kami dengan Anda, apabila ada;</li>
+                						</ul>
+                						<li>“Situs Web” mengacu pada website http://kotakkoin.id/, termasuk semua domain dan sub-domainnya.</li>
+                						<li>“Produk” artinya produk yang tersedia untuk ditawarkan pada Situs Web.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Perubahan dari Waktu ke Waktu</b>
+                						<br /><br />Kami dapat melakukan perubahan Ketentuan Penggunaan dari waktu ke waktu. Apabila Kami melakukan perubahan Ketentuan Penggunaan, Kami akan menempatkannya pada Situs Web Kami dan menandai dalam halaman ini mengenai tanggal perubahan terakhir dari Ketentuan Penggunaan. Anda dengan ini setuju bahwa penggunaan kelanjutan dari Anda terhadap Situs Web dan Layanan Kami setelah perubahan Ketentuan Penggunaan oleh kami merupakan tanda bahwa Anda menyetujui Ketentuan Penggunaan yang baru tersebut.
+                					</p>
+                					<p>
+                						<b>Persyaratan Umur</b>
+                						<br /><br />Untuk dapat menggunakan Layanan dan Situs Web Kami, Anda harus berusia lebih dari 21 tahun. Apabila usia Anda berada berada di bawah 21 tahun, Anda dapat menggunakan Situs Web dan Layanan Kami hanya dengan keterlibatan orang tua atau wali. Anda harus mendapat persetujuan dari orang tua atau wali hukum Anda, persetujuan mereka terhadap Ketentuan Penggunaan ini dan persetujuan mereka untuk bertanggung jawab terhadap: (i) tindakan Anda; (ii) semua biaya berkaitan dengan penggunaan Layanan apapun atau pembelian Produk; dan (iii) persetujuan penuh Anda terhadap Ketentuan Penggunaan ini. Apabila Anda tidak mendapat persetujuan dari orang tua atau wali Anda, Anda harus berhenti menggunakan/mengakses Situs Web ini dan Layanannya.
+                					</p>
+                					<p>
+                						<b>Layanan Kami</b>
+                						<ol>
+                						<li>Dalam Situs Web, Kami menyediakan Layanan berupa:</li>
+                							<ul>
+                							<li>Menyediakan wadah bagi calon Peminjam untuk mencari pinjaman dan calon Pemberi Pinjaman untuk memberikan pinjaman;</li>
+                							<li>Menyediakan ruang eksklusif dan mempertemukan antara calon Peminjam dan Pemberi Pinjaman dalam Situs Web agar kerjasama pinjam meminjam dapat terlaksana;</li>
+                							<li>Menyeleksi, menganalisa dan menyetujui aplikasi pinjaman yang diajukan oleh calon Peminjam agar pemberi peminjam dapat memperoleh loan yang berkualitas;</li>
+                							<li>Menyediakan Escrow Account yang berisi dana pinjaman dari Pemberi Pinjaman kepada Peminjam untuk menjembatani hubungan antara Pemberi Pinjaman dengan Peminjam.</li>
+                							</ul>
+                						<li>Dalam menyediakan Layanan, Kami menegaskan sebagai berikut:</li>
+                							<ul>
+                							<li>Kami tidak menjamin bahwa Peminjam akan mengembalikan pinjaman kepada Pemberi Pinjaman sesuai dengan ketentuan dalam Perjanjian Pinjaman;</li>
+                							<li>Sebagai penyelenggara layanan peer-to-peer lending kami diatur dan diawasi oleh pemerintah melalui Otoritas Jasa Keuangan (OJK) sesuai Peraturan OJK (POJK) nomor 77 tahun 2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi;</li>
+                							<li>Sesuai dengan ketentuan Otoritas Jasa Keuangan (OJK), kami bertugas sebagai perantara administratif antara Pemberi Pinjaman dan Penerima Pinjaman. Dengan demikian, risiko Pinjaman atau risiko gagal bayar peminjam berada sepenuhnya di pihak Pemberi Pinjaman;</li>
+                							<li>Kami tidak memberikan segala bentuk saran pendanaan atau rekomendasi pendanaan terkait pilihan-pilihan dalam Situs Web dan Layanan ini;</li>
+                							<li>Isi, informasi dan materi yang kami berikan dalam Situs Web dan Layanan ini hanya dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran atau rekomendasi untuk membeli atau menjual pendanaan, sekuritas atau produk pasar modal atau jasa keuangan lainnya;</li>
+                							<li>Kami hanya memberikan Layanan berupa fungsi administratif saja dan tidak dapat dianggap sebagai namun tidak terbatas pada konsultan bisnis atau manajer bisnis dan Kami tidak akan memberikan saran, memiliki kewajiban lainnya untuk Layanan selain dari yang ditegaskan di Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman;</li>
+                							<li>Dana yang ditempatkan di rekening Kami tidak akan dianggap sebagai simpanan yang diselenggarakan oleh perusahaan seperti yang diatur dalam peraturan perundang-undangan tentang perbankan di Indonesia;</li>
+                							<li>Baik perusahaan Kami atau setiap Direktur, pegawai, karyawan, wakil, afiliasi-afiliasi atau agen-agennya tidak memiliki tanggung jawab terkait setiap gangguan atau masalah yang terjadi atau dianggap terjadi, yang disebabkan atau karena kekurangan dari persiapan atau publikasi dari materi dan informasi yang tercantum dalam Situs Web Kami;</li>
+                							<li>Semua informasi dan data yang didapatkan dari Situs Web Kami akan disimpan oleh Kami sesuai dengan ketentuan Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik beserta peraturan turunannya.</li>
+                							</ul>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Pernyataan dan Jaminan dari Anda</b>
+                						<br />Anda dengan tanpa syarat dan tidak dapat ditarik kembali menyatakan dan menjamin bahwa:
+                						<br /><br />
+                						<ol>
+                						<li>Anda telah membaca dan menyetujui Ketentuan Penggunaan ini dan Kebijakan Privasi Kami;</li>
+                						<li>Anda memiliki hak hukum penuh, kapasitas dan kewenangan secara hukum untuk mengakses Situs Web dan menggunakan Layanan Kami;</li>
+                						<li>Anda memiliki itikad baik dalam menggunakan Situs Web dan Layanan kami dan akan menggunakan Situs Web dan Layanan Kami untuk tujuan yang sah dan tidak bertentangan dengan peraturan perundang-undangan;</li>
+                						<li>Penggunaan Situs Web dan Layanan Kami oleh Anda tidak melanggar kewajiban-kewajiban Anda yang telah ada dan yang akan ada, termasuk namun tidak terbatas pada kewajiban yang terdapat pada perjanjian Anda dengan pihak ketiga lainnya;</li>
+                						<li>Semua informasi dan data-data yang Anda berikan atau akan berikan kepada Kami adalah akurat dan lengkap dan tidak menyesatkan. Apabila dikemudian hari terdapat perubahan data-data, maka Anda wajib untuk memberitahukan kepada Kami termasuk tetapi tidak terbatas pada informasi pribadi yang diperbolehkan untuk perubahan;</li>
+                						<li>Tidak ada materi atau informasi atau data apapun yang disampaikan melalui akun Anda atau yang diposting atau dibagikan oleh Anda melalui Situs Web, Layanan kami akan melanggar atau menyalahi hak-hak dari pihak ketiga manapun, termasuk hak privasi, hak cipta, merek dagang, publisitas atau hak-hak kepemilikan atau pribadi lainnya; atau mengandung fitnah, pencemaran nama baik atau materi yang melanggar hukum;</li>
+                						<li>Setiap pernyataan dan jaminan tersebut di atas dibuat dengan sebenar-benarnya, tanpa menyembunyikan fakta dan hal material apapun, dan dengan demikian Anda akan bertanggung jawab sepenuhnya atas kebenaran dari hal-hal yang telah dinyatakan di atas, demikian pula akan bersedia bertanggung jawab baik secara perdata maupun pidana, apabila pernyataan dan jaminan ini tidak sesuai dengan keadaan sebenarnya.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Kewajiban Anda Dalam Penggunaan Situs Web dan Layanan</b>
+                						<ol>
+                						<li>Dalam menggunakan Situs Web dan Layanan, Anda dengan ini setuju untuk:</li>
+                							<ul>
+                							<li>Menggunakan Situs Web dan Layanan sesuai dengan Ketentuan Penggunaan, Kebijakan Privasi, Perjanjian Pinjaman dan peraturan perundang-undangan yang berlaku;</li>
+                							<li>Tidak melakukan penipuan yang menyebabkan pihak yang menyediakan pinjaman kepada Anda atau pihak yang meminjam kepada Anda atau Kami dalam Perjanjian Pinjaman mengalami kerugian;</li>
+                							<li>Tidak menggunakan informasi dan data yang anda terima terkait dengan Layanan untuk tujuan selain dari yang ditentukan dalam Ketentuan Penggunaan, Kebijakan Privasi dan perjanjian penyediaan Pinjaman Anda;</li>
+                							<li>Tidak memposting materi dan data apapun yang mengandung virus, Trojan horse, worm, time-bomb, keystroke logger, spyware, adware atau kode komputer berbahaya lain atau yang serupa, file atau program yang dirancang untuk menginterupsi, mempengaruhi, merusak atau membatasi fungsionalitas setiap perangkat lunak atau perangkat keras komputer atau peralatan telekomunikasi;</li>
+                							<li>Tidak mengakses tanpa wewenang, meretas (hack), menghalangi, mengganggu, menonaktifkan, membebani dengan berlebihan atau mengganggu kerja atau tampilan yang layak dari Situs Web atau Layanan, yang termasuk tetapi tidak terbatas pada serangan penolakan layanan (denial-of-service), serangan spoof, sesi peretasan, gangguan rekayasa terbalik, pemrograman ulang, atau pemanfaatan setiap teknik framing untuk melampirkan setiap konten atau informasi kepemilikan lainnya;</li>
+                							<li>Tidak memposting informasi pribadi apapun dari pihak ketiga manapun pada Situs Web, termasuk tetapi tidak terbatas pada, alamat, nomor telepon, alamat email, nomor kartu identitas atau jaminan sosial dan nomor kartu Pinjaman;</li>
+                							<li>Tidak menggunakan konten atau informasi yang apabila diposting, dibagikan, digunakan atau diunggah melaui Situs Web dan Layanan oleh Anda akan menyebabkan dilanggarnya hak pihak ketiga lainnya;</li>
+                							<li>Tidak memposting, atau memastikan pengiriman iklan, permintaan, materi promosi, “junk mail”, “spam”, “chain letters”. “pyramid schemes” yang tidak diminta atau tidak sah atau bentuk permintaan apapun lainnya;</li>
+                							<li>Tidak menggunakan script otomatis, terlibat dalam praktek “screen scraping”, “database scraping” atau aktivitas lain dengan tujuan untuk mendapatkan persetujuan atau informasi lain dari Situs Web, Konten dan Layanan atau untuk tujuan lain tanpa seizin Kami;</li>
+                							<li>Tidak berpura-pura memiliki identitas yang bukan merupakan identitas diri Anda sebenarnya atau merepresentasikan diri Anda tidak sesuai dengan kondisi dan identitas Anda sebenarnya;</li>
+                							<li>Menggunakan koneksi internet dan perangkat-perangkat yang aman dan terpercaya sehingga keamanan dan kelancaran Situs Web dan Layanan tidak terganggu;</li>
+                							<li>Tetap mendaftar dan menggunakan 1 (satu) Akun, kecuali dengan seizin Kami terlebih dahulu;</li>
+                							<li>Tidak mengelakkan atau mencoba mengelakkan, cara pengamanan apapun dari Situs Web;</li>
+                							<li>Menjaga keamanan akun Anda, termasuk kata sandi unik, password dan keterangan unik lainnya yang identik dengan Akun anda dan tetap bertanggung jawab atas penggunaan akun oleh orang lain selain dari Anda;</li>
+                							<li>Mengizinkan pihak ketiga lainnya untuk melakukan hal yang dilarang dalam Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman.</li>
+                							</ul>
+                						<li>Kami memiliki hak untuk menonaktifkan Akun Anda setiap saat, jika menurut Kami Anda telah gagal untuk mematuhi mana saja ketetapan dari persyaratan ini.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Hubungan Kami dengan Anda</b>
+                						<ol>
+                						<li>Dalam kaitannya dengan Layanan, Kami hanyalah sebatas Pihak yang menyediakan Layanan, perantara dan Pihak yang mempertemukan Anda dengan pihak lainnya untuk melakukan pinjam meminjam uang. Kami tidak bertanggung jawab atas kerugian yang timbul terkait dengan perikatan Anda dengan pihak Peminjam atau Pemberi Pinjaman atau pihak ketiga lainnya.</li>
+                						<li>Tidak ada Ketentuan dalam Perjanjian ini akan membuat atau dianggap menciptakan hubungan kemitraan, agen atau hubungan pemberi kerja dan pekerja antara Anda dan Kami.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Hak Kami Dalam Situs Web dan Layanan</b>
+                						<ol>
+                						<li>Memantau, menyaring atau mengendalikan aktivitas apapun, konten atau material pada Situs Web dan/atau melalui Layanan. Kami secara mutlak dapat menginvestigasi pelanggaran apapun atas syarat dan kondisi terkandung disini dan dapat mengambil tindakan yang Kami anggap pantas;</li>
+                						<li>Mencegah atau membatasi akses Anda ke Situs Web dan/atau Layanan;</li>
+                						<li>Melaporkan aktivitas apapun yang Kami duga melanggar hukum yang berlaku, undang-undang atau regulasi kepada pihak berwajib dan bekerja sama dengan pihak berwajib; dan/atau</li>
+                						<li>Meminta informasi dan data apapun dari Anda terkait penggunaan Layanan dan/atau Situs Web Anda kapanpun dan menggunakan hak Kami di bawah ketentuan ini apabila Anda menolak memberikan informasi dan/atau data atau jika Anda memberikan atau jika Kami memiliki alasan yang kuat untuk mencurigai Anda memberikan informasi dan/atau data yang tidak akurat, menyesatkan atau menipu.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Hak Kekayaan Intelektual</b>
+                						<ol>
+                						<li>Hak cipta, paten, merek dagang, desain terdaftar dan semua hak atas kekayaan intelektual pada Situs Web, Layanan dan Konten, termasuk namun tidak terbatas pada hak cipta dalam gabungan dari semua Konten adalah milik dan tetap merupakan hak Kami.</li>
+                						<li>Kotakkoin, gambar grafis, logo, desain, header halaman, ikon, tulisan dan nama layanan milik Kotakkoin (secara kolektif disebut “Merek”) yang ditampilkan pada Situs Web ini adalah aset dari Kotakkoin dan semua Merek yang secara tegas dilindungi oleh Kotakkoin atau pihak ketiga yang relevan. Akses Anda pada dan/atau penggunaan Situs Web, Konten dan Layanan tidak dapat dianggap sebagai pemberian setiap lisensi atau hak untuk menggunakan merek dagang apapun yang ada pada Situs Web tanpa persetujuan tertulis terlebih dahulu dari Kami atau para pihak ketiga yang relevan.</li>
+                						<li>Anda tidak diizinkan untuk menggunakan Merek apapun tanpa persetujuan terlebih dahulu dari Kami. Kami secara agresif menggunakan hak kekayaan intelektual kami sepanjang diizinkan oleh hukum sepenuhnya. Nama Kotakkoin dan Merek lain tidak dapat digunakan dengan cara apapun, termasuk dalam setiap iklan atau publisitas, atau sebagai hyperlink tanpa izin tertulis terlebih dahulu dari Kami.</li>
+                						<li>Nama domain di mana Situs Web berada adalah milik mutlak Kami dan Anda tidak dapat menggunakan atau mengadopsi nama serupa untuk penggunaan Anda sendiri.</li>
+                						<li>Dengan ketentuan bahwa Anda berhak menggunakan Situs Web, Anda diberikan lisensi terbatas untuk mengakses dan menggunakan Situs Web dan untuk mengunduh atau mencetak salinan dari bagian manapun dari Konten semata-mata untuk penggunaan Anda pribadi sehubungan dengan penggunaan Anda atas Situs Web, Konten atau Layanan, dengan ketentuan bahwa Anda memelihara semua hak cipta atau pemberitahuan kepemilikan lengkap lainnya. Status kami (dan bahwa dari setiap kontributor yang diidentifikasi) sebagai penulis konten pada Situs Web kami harus selalu diakui. Namun, Anda tidak harus mengubah salinan kertas atau digital dari setiap materi yang Anda telah cetak atau unduh dengan cara apapun, dan Anda tidak harus menggunakan setiap ilustrasi, foto, video atau audio secara berurutan atau gambar grafis secara terpisah dari teks apapun yang menyertainya.</li>
+                						<li>Lisensi ini dapat kami batalkan, setiap saat tanpa pemberitahun atau alasan. Setiap penggunaan Situs Web atau Konten tanpa izin tertulis terlebih dahulu dari Kami, selain yang secara khusus diberikan wewenang dalam Ketentuan Penggunaan ini, sangat dilarang dan lisensi yang diberikan dalam Ketentuan Penggunaan ini harus diakhiri. Penggunaan tidak sah tersebut juga dapat melanggar hukum yang berlaku termasuk tetapi tidak terbatas, undang-undang hak cipta dan merek, dan dapat mengakibatkan diajukannya tuntutan hukum terhadap Anda.</li>
+                						<li>Jika Anda menggunakan Merek, Situs Web ini, Konten dan Layanan dengan melanggar Ketentuan Penggunaan ini, hak Anda untuk menggunakan Merek kami, Situs Web ini, Konten dan Layanan akan diberhentikan segera dan Anda harus, menurut kebijaksanaan kami, mengembalikan atau memusnahkan setiap salinan materi yang Anda telah buat.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Penggunaan Data Pribadi</b>
+                						<br /><br />Anda diwajibkan untuk membaca Kebijakan Privasi kami dalam menggunakan Situs Web dan Layanan kami yang menjelaskan penggunaan data dan kebijakan penerapan privasi kami secara detil. Harap Anda tidak mengirimkan setiap Data Pribadi atau data tanpa membaca terlebih dahulu Kebijakan Privasi Kami. Kebijakan Privasi kami merupakan satu kesatuan yang tidak terpisahkan dengan Ketentuan Penggunaan ini.
+                					</p>
+                					<p>
+                						<b>Akses ke Situs Web Kami</b>
+                						<ol>
+                						<li>Situs Web kami dapat diakses dengan tanpa biaya apapun. Kami tidak menjamin Situs Web dan Layanan kami dapat selalu tersedia dan tidak terganggu. Kami tidak bertanggungjawab apabila Situs Web dan Layanan Kami menjadi tidak dapat tersedia pada waktu dan periode tertentu.</li>
+                						<li>Anda bertanggungjawab untuk melakukan pengurusan-pengurusan yang diperlukan bagi Anda untuk dapat mengakses Situs Web dan Layanan Kami. Anda juga bertanggungjawab untuk memastikan setiap orang yang mengakses Situs Web dan Layanan Kami melalui koneksi internet Anda mengetahui Ketentuan Penggunaan ini, Kebijakan Privasi dan ketentuan lainnya dan orang tersebut sepakat untuk tunduk pada ketentuan-ketentuan tersebut.</li>
+                						<li>Situs Web dan Layanan Kami ditujukan untuk orang-orang yang berdomisili di Indonesia. Kami tidak menjamin ketersediaan konten melalui Situs Web Kami cukup dan dapat tersedia di wilayah lainnya. Kami dapat membatasi ketersediaan Situs Web dan Layanan kami untuk orang tertentu atau pada wilayah tertentu. Apabila Anda mengakses Situs Web dan Layanan Kami dari luar Indonesia, Anda dengan ini mengetahui bahwa Anda mengaksesnya dengan resiko-resiko Anda sendiri.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Virus</b>
+                						<br /><br />Kami tidak menjamin bahwa Situs Web kami bebas dari segala virus atau kerusakan. Anda bertanggung jawab untuk melakukan konfigurasi teknologi informasi, program komputer dan platform Anda sendiri dalam rangka mengakses Situs Web kami. Anda harus menggunakan perangkat lunak anti-virus milik Anda sendiri.
+                					</p>
+                					<p>
+                						<b>Penyalahgunaan Situs</b>
+                						<br /><br />Anda tidak boleh menyalahgunakan Situs Web ini dikarenakan oleh sebab apapun. Anda tidak akan melakukan atau mendukung tindak pidana, mengirimkan atau mendistribusikan virus termasuk Trojan horse, worm, logic bomb atau mengirimkan materi berbahaya lainnya pada Situs Web, teknologi berbahaya, melanggar kepercayaan atau dengan cara apapun yang bersifat ofensif atau melecehkan; memasuki setiap aspek dari Layanan; merusak data; menyebabkan gangguan terhadap pengguna lain; melanggar hak kesopanan orang lain; mengirim iklan atau materi promosi yang tidak diminta; atau mencoba untuk mempengaruhi kinerja atau fungsi dari setiap fasilitas komputer atau akses terhadap seluruh Situs Web. Setiap pelanggaran ketentuan ini merupakan tindak pidana di bawah Undang-Undang Nomor 11 Tahun 2008 tentang Internet dan Transaksi Elektronik (ITE) beserta peraturan turunannya. Jika hal tersebut terjadi, Kami akan melaporkan pelanggaran kepada pihak penegak hukum yang berwenang dan akan diambil tindakan hukum yang tepat.
+                					</p>
+                					<p>
+                						<b>Situs Web Pihak Ketiga</b>
+                						<ol>
+                						<li>Situs Web ini adakalanya terkait dengan Situs Web lain. Keterkaitan tersebut diluar kendali dan tanggung jawab kami. Kami tidak menerima jaminan atas isi atau ketersediaan situs terkait yang tidak dioperasikan oleh kami. Kaitan pada Situs Web kami, sediakan hanya untuk kenyamanan Anda dan kami tidak mengindikasikan kepercayaan atau persetujuan atas situs terkait. Untuk itu, Anda sebaiknya, selalu merujuk kepada syarat dan ketentuan yang ada pada situs terkait sebelum Anda menggunakan situs tersebut dan ajukanlah pertanyaan atau komentar Anda langsung kepada penyedia Situs web tersebut.</li>
+                						<li>Anda tidak diizinkan (dan juga Anda tidak diizinkan membantu orang lain) untuk membuat link dari Situs Web Anda ke Situs Web kami (dengan cara apapun) tanpa persetujuan tertulis, yang kami bisa berikan atau tolak sesuai dengan kebijakan kami. Anda tidak diizinkan untuk membuat tautan langsung (Hot Link) terhadap konten atau gambar tanpa izin tertulis dari kami terlebih dulu.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Perubahan Konten dan Situs Web</b>
+                						<ol>
+                						<li>Kami dapat merubah dari waktu ke waktu Situs Web beserta kontennya. Harap dicatat bahwa Konten dalam Situs Web kami dapat menjadi kadaluwarsa dan Kami tidak memiliki tanggungjawab untuk memperbaharui konten tersebut.</li>
+                						<li>Kami tidak menjamin bahwa Konten dan Situs Web Kami terbebas dari segala kesalahan dan kelalaian.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Penggunaan Cookies</b>
+                						<br /><br />Situs Web ini menggunakan cookie, yang harus Anda setujui penggunaannya untuk menikmati fungsionalitas penuh dari Situs Web ini. Cookie adalah file yang digunakan oleh peladen kami untuk mengidentifikasi komputer Anda. Cookie yang kami gunakan akan merekam bagian mana dari Situs Web ini yang Anda kunjungi dan berapa lama. Anda berhak untuk menolak penggunaan cookie dengan cara mengkonfigurasi web jelajah Anda. Mohon untuk diingat, bahwa konfigurasi tersebut bisa saja mengganggu beberapa fungsi dari Situs Web ini. Untuk informasi lebih lanjut terkait penggunaan cookie ini, silahkan melihat bagian Kebijakan Privasi kami.
+                					</p>
+                					<p>
+                						<b>Akun dan Kata Sandi Anda</b>
+                						<ol>
+                						<li>Apabila Anda memilih sendiri atau diberikan kode unik, kata sandi atau informasi lainnya dalam kaitannya dengan prosedur keamanan Kami, Anda harus memperlakukan informasi tersebut dengan rahasia dan hati-hati. Anda tidak dapat memberikan informasi tersebut kepada pihak ketiga.</li>
+                						<li>Kami memiliki hak untuk mengnonaktifkan kode unik atau kata sandi apapun, baik yang anda pilih sendiri atau yang kami buatkan, dalam waktu kapanpun, jika menurut pandangan Kami Anda telah gagal untuk melaksanakan Ketentuan Penggunaan ini.</li>
+                						<li>Apabila Anda mengetahui atau mencurigai adanya pihak lain yang mengetahui kode unik atau kata sandi anda, Anda wajib untuk memberitahukan dan menghubungi Kami.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Menggungah Konten ke dalam Situs Web Kami</b>
+                						<ol>
+                						<li>Apabila terdapat fitur dalam Situs Web kami yang memperbolehkan Anda menggugah konten ke dalam Situs Web kami, konten tersebut wajib tunduk sesuai dengan ketentuan dalam Ketentuan Penggunaan ini dan ketentuan-ketentuan peraturan perundang-undangan yang berlaku. Anda menjamin bahwa apabila konten tersebut tidak sesuai dengan ketentuan yang disyaratkan, maka Anda bertanggung jawab kepada Kami dan wajib mengganti rugi Kami atas pelanggaran ketentuan ini.</li>
+                						<li>Konten yang anda unggah kedalam Situs Web Kami akan Kami anggap sebagai bukan rahasia dan tidak menjadi milik siapapun. Anda memiliki hak milik terhadap konten tersebut, namun Anda dengan ini memberikan Kami kuasa terbatas untuk menggunakan, menyimpan dan menyalin konten tersebut dan untuk mendistribusikannya kepada pihak lain.</li>
+                						<li>Kami juga memiliki hak untuk memberitahukan identitas Anda kepada pihak ketiga yang mengklaim bahwa konten yang diunggah oleh Anda pada Situs Web Kami menyababkan timbulnya pelanggaran hak kekayaan intelektual pihak tersebut atau hak privasi mereka.</li>
+                						<li>Kami tidak bertanggung jawab atau wajib mengganti rugi pihak ketiga atas akurasi konten yang diunggah oleh Anda atau pihak lainnya dalam Situs Web Kami.</li>
+                						<li>Kami memiliki hak untuk menyingkirkan unggahan atau konten yang anda pasang dalam Situs Web Kami, jika menurut pandangan Kami unggahan atau konten tersebut tidak sesuai dengan Ketentuan Penggunaan ini dan ketentuan-ketentuan peraturan perundang-undangan yang berlaku.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Hak Pihak Ketiga</b>
+                						<br /><br />Kecuali sebagaimana diatur secara tegas dalam Ketentuan Penggunaan ini atau perjanjian lain antara kami dan Anda atau berdasarkan peraturan perundang-undangan yang berlaku, orang atau entitas yang bukan suatu pihak pada Perjanjian tidak memiliki hak berdasarkan setiap hukum yang berlaku untuk menuntut pelaksanaan setiap ketentuan Perjanjian ini, terlepas apakah orang atau entitas tersebut telah diidentifikasi dengan namanya, sebagai anggota dari suatu kelas atau sebagaimana sesuai dengan suatu deskripsi tertentu.
+                					</p>
+                					<p>
+                						<b>Pembatasan Tanggung Jawab dan Ganti Kerugian</b>
+                						<ol>
+                						<li>Dalam menyediakan Situs Web dan Layanan, Kami berupaya dan berkomitmen untuk tetap tunduk pada peraturan perundang-undangan yang berlaku, termasuk namun tidak terbatas pada Undang-Undang Nomor 11 Tahun 2008 tentang transaksi elektronik beserta peraturan turunannya dan Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen.</li>
+                						<li>Kami tidak bertanggung jawab atas segala kerugian yang timbul atas gagalnya pemenuhan atau kelalaian Anda untuk melaksanakan ketentuan-ketentuan dalam Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman antara Anda dengan pihak ketiga lainnya.</li>
+                						<li>Kami tidak bertanggungjawab atas hubungan hukum antara Peminjam dan Pemberi Pinjaman dalam Perjanjian Pinjaman, termasuk namun tidak terbatas apabila terdapatnya kerugian Anda atau pihak ketiga lainnya yang timbul berdasarkan Perjanjian Pinjaman tersebut.</li>
+                						<li>Kami tidak bertanggungjawab apabila setelah aplikasi Peminjam kami terima namun ternyata dikemudian hari Peminjam gagal melaksanakan kewajibannya berdasarkan Perjanjian Pinjaman kepada Pemberi Pinjaman.</li>
+                						<li>Tanpa mengesampingkan ketentuan-ketentuan lainnya dalam Ketentuan Penggunaan, Perjanjian Pinjaman dan Kebijakan Privasi, Kami tidak bertanggungjawab atas setiap kerugian yang timbul sehubungan dengan:</li>
+                							<ul>
+                						<li>Tidak tersedianya akses dari dan ke Situs Web, Layanan, Konten dikarenakan alasan dan sebab apapun;</li>
+                						<li>Perubahan, modifikasi, penghapusan, penambahan, penghentian dari Situs Web, Layanan kami, Konten, Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman.</li>
+                						<li>Kegagalan kinerja sistem, jaringan, server, koneksi Kami sehingga menyebabkan tidak tersedianya Situs Web dan Layanan Kami, baik yang terjadi secara sengaja, atau tidak sengaja, atau akibat dari perbuatan pihak ketiga di luar kuasa kami.</li>
+                						<li>Ketidaklayakan, kurangnya, ketidaksempurnaan, kesesuaian, ketidakakuratan, kesalahan, ketidaklengkapan dan kekeliruan dari Situs Web, Layanan dan Konten.</li>
+                						<li>Hilangnya keuntungan, peluang atau data yang timbul dari penggunaan Anda atas Situs Web, Konten, Layanan.</li>
+                						<li>Dampak merugikan yang Anda alami akibat mengakses Situs Web dan Layanan kami, termasuk namun tidak terbatas pada hilangnya keuntungan, gangguan bisnis, peluang bisnis;</li>
+                						<li>Setiap kerugian yang timbul diakibatkan oleh Keadaan Memaksa;</li>
+                						<li>Setiap pelanggaran atas pengesampingan Ketentuan Penggunaan dan Kebijakan Privasi yang diwajibkan oleh peraturan perundang-undangan yang berlaku, perintah otoritas yang berwajib atau putusan pengadilan.</li>
+                							</ul>
+                						<li>Anda setuju untuk mengganti kerugian dan melindungi Kami dari kerugian terhadap semua tuntutan, kewajiban (termasuk kewajiban berdasarkan undang-undang dan kewajiban kepada para pihak ketiga), biaya, pengeluaran, denda, ongkos (termasuk tetapi tidak terbatas pada biaya hukum atas dasar ganti rugi penuh), ganti rugi, keputusan dan/atau kerugian yang diderita atau ditimbulkan oleh Kami, termasuk keuntungan dan peluang (yang potensial atau sebenarnya) yang dapat diambil darinya atau hilang, yang disebabkan atau timbul karena:</li>
+                							<ul>
+                						<li>Pelanggaran Anda terhadap Ketentuan Penggunaan, Kebijakan Privasi, Perjanjian Pinjaman dan peraturan perundang-undangan yang berlaku;</li>
+                						<li>Pelanggaran terhadap pernyataan dan jaminan sebagaimana disebutkan diatas;</li>
+                						<li>Perbuatan dari pihak ketiga menggunakan akun Anda yang menyebabkan kerugian bagi Kami dan/atau pihak lainnya;</li>
+                						<li>Kealfaan dari Anda yang menyebabkan kerugian dari pihak ketiga.</li>
+                							</ul>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Pengakhiran</b>
+                						<ol>
+                						<li>Kami dapat setiap saat secara sepihak menonaktifkan dan menutup Akun Anda, termasuk untuk menghapus seluruh informasi, data dan konten Anda, baik untuk sementara atau permanen dengan tanpa pemberitahuan terlebih dahulu apabila menurut pertimbangan kami hal tersebut perlu dilakukan.</li>
+                						<li>Pengakhiran sebagaimana dimaksud dalam Pasal ini tidak menghilangkan kewajiban Anda atas segala pembayaran ganti rugi yang wajib dibayarkan sebagaimana diatur dalam Ketentuan Penggunaan dan Kebijakan Privasi ini.</li>
+                						<li>Sehubungan dengan pengakhiran, Para Pihak sepakat untuk mengesampingkan Pasal 1266 dan Pasal 1267 Kitab Undang-Undang Hukum Perdata.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Keterpisahan</b>
+                						<br /><br />Jika ada syarat atau ketentuan dalam Ketentuan Penggunaan ini secara keseluruhan atau sebagian dinyatakan sampai batas apapun sebagai tidak sah atau tidak dapat dilaksanakan berdasarkan undang-undang atau peraturan hukum, syarat atau ketentuan atau bagian itu hingga batas tersebut dianggap bukan merupakan bagian dari Ketentuan Penggunaan ini dan keberlakuan dari syarat dan ketentuan lainnya di dalam Ketentuan Penggunaan tidak akan terpengaruh. Kegagalan kami dalam melaksanakan atau menjalankan setiap hak atau ketentuan dari Ketentuan Penggunaan ini bukan merupakan pengesampingan hak atau ketentuan tersebut, keadaan tersebut atau setiap keadaan lainnya.
+                					</p>
+                					<p>
+                						<b>Keseluruhan Perjanjian</b>
+                						<br /><br />Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman merupakan keseluruhan perjanjian antara Anda dan Kami dan menggantikan setiap dan semua perjanjian sebelumnya dan kontemporer antara Anda. Setiap pengesampingan Ketentuan Penggunaan akan efektif jika secara tertulis dan ditandatangani oleh penandatangan resmi oleh Kami.
+                						<br />
+                						<br />Anda mengakui bahwa, dalam memasuki Perjanjian ini, baik Anda maupun kami tidak mengandalkan representasi apapun, melakukan atau janji yang diberikan oleh yang lain atau tersirat dari kata-kata apapun atau tertulis antara Anda dan kami sebelum Perjanjian, kecuali secara tegas dinyatakan dalam Perjanjian.
+                					</p>
+                					<p>
+                						<b>Keadaan Memaksa</b>
+                						<ol>
+                						<li>Yang dimaksud dengan Keadaan Memaksa adalah kejadian-kejadian di luar kekuasaan dan di luar kemampuan yang wajar dari Kami yang mengakibatkan terjadinya keterlambatan pemenuhan kewajiban di dalam Ketentuan Penggunaan ini, yang antara lain meliputi bencana alam seperti gempa bumi, angin topan, banjir, letusan gunung berapi, epidemi, kebakaran, pemogokan massal, perang, huru-hara, revolusi, kekacauan yang disebabkan keadaan ekonomi, politik, sosial, pemberontakan, perubahan pemerintah secara inkonstitusional, perubahan peraturan perundang-undangan dan perubahan kebijakan Pemerintah di bidang ekonomi dan moneter yang secara langsung mempengaruhi Kami.</li>
+                						<li>Kami tidak akan dipersalahkan bila terjadi keterlambatan pemenuhan kewajiban di dalam Perjanjian ini yang disebabkan oleh Keadaan Memaksa.</li>
+                						<li>Anda setuju untuk tidak menuntut hak apapun sehubungan dengan tidak dapat terlaksananya kewajiban Kami di dalam Perjanjian ini yang disebabkan oleh terjadinya Keadaan Memaksa.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Pajak dan Biaya-Biaya Lainnya</b>
+                						<br /><br />Pajak dan biaya-biaya lainnya yang timbul sehubungan dengan Layanan dan Situs Web akan menjadi beban dan tanggung jawab masing-masing Pihak sesuai peraturan yang berlaku.
+                					</p>
+                					<p>
+                						<b>Pemberitahuan</b>
+                						<br /><br />Setiap pemberitahuan dan notifikasi berdasarkan Perjanjian akan diberikan secara tertulis baik melalui surat, faksimili atau email kepada Anda di alamat atau alamat e-mail sesuai dengan yang diinformasikan oleh Anda.
+                					</p>
+                					<p>
+                						<b>Tanda Tangan Elektronik Perjanjian Pinjaman</b>
+                						<br /><br />Apabila diperlukan, maka penandatanganan Perjanjian Pinjaman beserta dokumen turunannya dapat dilaksanakan melalui tanda tangan elektronik yang memiliki kekuatan dan nilai yang sama dengan tanda tangan fisik diantara para pihak.
+                					</p>
+                					<p>
+                						<b>Pengalihan</b>
+                						<br /><br />Anda sepakat bahwa hak dan kewajiban masing-masing Anda dalam Ketentuan Penggunaan ini tidak dapat dialihkan kepada pihak ketiga lainnya, selain ketentuan-ketentuan yang telah disebutkan di dalam Ketentuan Penggunaan ini.
+                					</p>
+                					<p>
+                						<b>Hukum Yang Berlaku dan Penyelesaian Perselisihan</b>
+                						<ol>
+                						<li>Segala penafsiran, pelaksanakan dan segala akibat yang ditimbulkan Ketentuan Penggunaan, Kebijakan Privasi dan Perjanjian Pinjaman diatur dan tunduk kepada hukum yang berlaku di Negara Republik Indonesia.</li>
+                						<li>Apabila terjadi perselisihan dalam pelaksanaan Ketentuan Penggunaan ini, termasuk Kebijakan Privasi dan Perjanjian Pinjaman, maka akan dilakukan penyelesaian secara musyawarah untuk mufakat.</li>
+                						<li>Dalam hal penyelesaian perselisihan melalui musyawarah mufakat dirasa tidak memberikan hasil, maka disepakati untuk menyelesaikan perselisihan melalui Badan Arbritase Nasional Indonesia (BANI) di Jakarta.</li>
+                						</ol>
+                					</p>
+                					<p>
+                						<b>Pertentangan</b>
+                						<br /><br />Apabila terdapat pertentangan antara Ketentuan Penggunaan ini dengan Kebijakan Privasi, Perjanjian Pinjaman ataupun perikatan-perikatan yang timbul terkait dengan Situs Web dan Layanan antara Anda dengan Kami, maka urutan keberlakuan dari Perjanjian adalah sebagai berikut:
+                						<ol>
+                						<li>Ketentuan Penggunaan;</li>
+                						<li>Kebijakan Privasi;</li>
+                						<li>Perjanjian Pinjaman;</li>
+                						<li>Perikatan-perikatan lainnya antara Kami dengan Anda, apabila ada.</li>
+                						<li>Batal demi hukumnya salah satu perjanjian tersebut diatas tidak menyebabkan menjadi batalnya perjanjian lainnya.</li>
+                						</ol>
+                					</p>
+                                </div>
+                                <div class="col-md-12" style="float:left;">
+                                    <div class="row">
+                                        <div class="col-md-12" style="padding-left:25px;margin-bottom:15px;">
+                                            <input type="checkbox" name="check1" value="1" style="float:left;" required>
+                                            <div style="width:80%;float:left;margin-left:20px;">
+                                                <p style="font-size:12px;text-align:left;">Dengan mendaftarkan diri saya telah membaca dan menyetujui syarat & ketentuan yang berlaku.</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-12" style="text-align:center;">
+                                            <button type="submit" name="registerBtn" class="btn btn-danger btn-lg" style="margin-right:20px;">Daftar Sekarang !</button>
+                                            <button type="button" class="btn btn-secondary btn-lg" data-dismiss="modal">Tutup</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- The Modal end --> 
+                    
+                    <!-- The Modal disclaimer -->
+                    <div class="modal" id="myModal2" style="z-index:9999;overflow-y: auto;">
+                      <div class="modal-dialog" style="max-width: 100%;max-height: calc(100vh - 3.5rem);">
+                        <div class="modal-content" style="max-height: calc(100vh - 3.5rem);overflow-y: auto;">
+                          <!-- Modal Header -->
+                          <div class="modal-header">
+                            <h3 class="modal-title">DISCLAIMER RISIKO</h3>
+                            <button type="button" class="close" data-dismiss="modal" style="margin-top: -5%;">&times;</button>
+                          </div>
+                          <!-- Modal body -->
+                          <div class="modal-body" style="overflow-y: auto;">
+                            <div class="row" style="color:black;padding:25px;">
+                                <div class="col-md-12">
+                                    <ol class="text-black" style="list-style: inherit;">
+                                       <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, 
+                                       sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li> 
+                                       <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                                       <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, 
+                                       perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, 
+                                       dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                                       <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                                       <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                                       <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                                       <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                                       <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) 
+                                       terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                                       <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, 
+                                       Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan 
+                                       Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau 
+                                       ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib 
+                                       menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi 
+                                       hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                                    </ol>
+                                    <br /><br />
+                                    <p class="text-black">PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. 
+                                    Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, 
+                                    Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, 
+                                    organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran 
+                                    atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.
+                                    </p><br />
+                                    <p class="text-black">Isi dan materi yang tersedia pada situs Kotakkoin/WEBSITE dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, 
+                                    permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. 
+                                    Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+                                    </p><br />
+                                    <p class="text-black">Pendanaan dan pinjaman yang ditempatkan di rekening Kotakkoin adalah tidak dan tidak akan dianggap sebagai simpanan yang 
+                                    diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. 
+                                    Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau 
+                                    masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.
+                                    </p>
+                                </div>
+                                <div class="col-md-12" style="float:left;">
+                                    <div class="row">
+                                        <div class="col-md-12" style="padding-left:25px;margin-bottom:15px;">
+                                            <input type="checkbox" name="disclaimer_check2" id="disclaimer_check2" value="1" style="float:left;">
+                                            <div style="width:80%;float:left;margin-left:20px;">
+                                                <p style="font-size:12px;text-align:left;">Dengan mendaftarkan diri saya telah membaca dan menyetujui Disclaimer Risiko yang berlaku.</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-12" style="text-align:center;">
+                                            <button type="button" class="btn btn-secondary btn-lg" data-dismiss="modal">Tutup</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- The Modal end --> 
+                    
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+</div>
+<!-- end main-content -->
+<!-- Footer -->
+<footer id="footer" class="footer pb-0" data-bg-color="#25272e">
+    <div class="container pb-30">
+      <div class="row multi-row-clearfix">
+        <div class="col-sm-12 col-md-12">
+            <h2 class="text-white">Disclaimers</h2>
+            <h5 class="text-white">DISCLAIMER RISIKO:</h5>
+            <ol class="text-white" style="list-style: inherit;">
+               <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, 
+               sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li> 
+               <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+               <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, 
+               perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, 
+               dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+               <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+               <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+               <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+               <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+               <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) 
+               terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+               <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, 
+               Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan 
+               Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau 
+               ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib 
+               menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi 
+               hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+            </ol>
+        </div>
+        <div class="col-sm-12 col-md-12" style="padding-top:25px;">
+            <p class="text-white">PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. 
+            Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, 
+            Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, 
+            organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran 
+            atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.
+            </p><br />
+            <p class="text-white">Isi dan materi yang tersedia pada situs Kotakkoin/WEBSITE dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, 
+            permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. 
+            Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+            </p><br />
+            <p class="text-white">Pendanaan dan pinjaman yang ditempatkan di rekening Kotakkoin adalah tidak dan tidak akan dianggap sebagai simpanan yang 
+            diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. 
+            Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau 
+            masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.
+            </p>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid bg-theme-colored p-20">
+      <div class="row">
+        <div class="col-md-4" style="float:left;text-align:center;">
+          <p class="font-12 m-0 text-white">2020 PT. Coco Digital Technology (Kotakkoin) &copy; All Rights Reserved.</p>
+        </div>
+        <div class="col-md-5"></div>
+        <div class="col-md-3 text-white" style="float:right;">
+            <a class="text-white" href="term">Syarat & Ketentuan</a> | <a class="text-white" href="contactus">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+</footer>
+<a class="scrollToTop" href="#"><i class="fa fa-angle-up"></i></a>
+</div>
+<script src="include/js/custom.js"></script>
+
+<!-- SLIDER REVOLUTION 5.0 EXTENSIONS  
+      (Load Extensions only on Local File Systems ! 
+       The following part can be removed on Server for On Demand Loading) -->
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.actions.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.carousel.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.kenburn.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.layeranimation.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.migration.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.navigation.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.parallax.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.slideanims.min.js"></script>
+<script type="text/javascript" src="include/js/revolution-slider/js/extensions/revolution.extension.video.min.js"></script><script>
+$(document).ready(function(){
+    $("#disclaimer_check2").change(function(){
+        $('#disclaimer_check1').prop('checked', $(this).prop('checked'));
+    });
+});
+</script>
+</body>
+</html>

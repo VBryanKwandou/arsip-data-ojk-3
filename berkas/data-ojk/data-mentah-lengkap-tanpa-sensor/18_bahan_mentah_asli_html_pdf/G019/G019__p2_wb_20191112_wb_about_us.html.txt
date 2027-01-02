@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>About Us | bsalam | Portal P2P Financing Berbasis Syariah</title>
+  <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="keUfQoU9dObMBGjYcC776KWNyDZGQXCY+9LfRyoOsA+I3qg5wDh3CRVbON5Dk29+PMQX7TLbSZtuBiMORasCYg==" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name=title content="bsalam | Portal P2P Financing Berbasis Syariah">
+  <meta name=description content="bsalam.id - Portal P2P Financing berbasis syariah industri pariwisata halal khususnya umroh dan haji. Pembiayaan modal kerja penyelenggara haji dan umroh dengan resiko terukur dan bagi hasil lebih tinggi.">
+  <meta name="keywords" content="bsalam,peer to peer,peer to peer financing,pembiayaan modal kerja,investasi online,investasi aman,investasi syariah,pembiayaan haji dan umroh,investasi bagi hasil,investasi peer to peer,investasi,return tinggi,resiko rendah,investasi menguntungkan">
+  <link rel=canonical href="https://bsalam.id" />
+  <meta property=og:url content="https://bsalam.id" />
+  <meta property=og:site_name content="bsalam" />
+  <meta property=og:title content="bsalam | Portal P2P Financing Berbasis Syariah" />
+  <meta property=og:image content="" />
+  <meta property=og:description content="bsalam.id - Portal P2P Financing berbasis syariah industri pariwisata halal khususnya umroh dan haji. Pembiayaan modal kerja penyelenggara haji dan umroh dengan resiko terukur dan bagi hasil lebih tinggi." />
+
+
+  <!-- Favicon-->
+  <link rel=icon type=image/png href="/assets/favicon-e232d1d48c631c1c260957de4690612c6d6162e13ac2c7b09a85c009f6ee2033.png">
+    
+  <link rel="stylesheet" media="all" href="/assets/application-5f5c9ac88912bbb101e6e0ceafbfc3cd82cec79000539bc3bcf6ff22025b8199.css" data-turbolinks-track="reload" />
+  <script src="/assets/application-07542511a0969bd23abbe6a5972624163c244005170f66fa84f7ffd0061de9f8.js" data-turbolinks-track="reload"></script>
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-125091937-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-125091937-1');
+  </script>
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '509691729443302');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=509691729443302&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Facebook Pixel Code -->
+
+</head>
+
+<body>
+  <h1 style="display: none;">Bsalam.id | Portal Peer to Peer Financing Haji dan Umroh Berbasis Syariah.</h1>
+  <div class="wrapper">
+    <header>
+      <div class="tkb-bsalam">
+        <div class="container">
+          <div class="tkb-info">
+              <a href="#" data-toggle="tooltip" data-placement="bottom"
+                  title="TKB90 adalah tingkat keberhasilan penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo." class="orange-tooltip" style="float: right;">
+                  <span style="color:$blue;letter-spacing:2px; font-weight:bold">TKB90=</span>
+                  <span style="font-weight:bold">100%</span>
+                  <i class="fa fa-question-circle"></i>
+                  
+              </a>
+            </div>
+        </div>    
+       </div>   
+          
+              
+              
+      
+      <nav class="navbar navbar-white navbar-fixed-top" style="margin-top:35px;" role="navigation">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <a class="navbar-brand home show" href="/">
+                <img src="/assets/logo-f83a9986f2eebe7daeb3aadc390be07f8251f272b8f2657151c3729c98cc015f.png" width="100" class="mt-5">
+              </a>
+              <div class="navbar-brand">
+                <img src="/assets/logo-lengkap-03e8b361b524f49d795a095d9e79976470ea4775999b6de3fea97561ba3813a3.png" class="img-fluid" width="200">
+              </div>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse navbar-ex1-collapse">
+              <ul class="nav navbar-nav navbar-right">
+                <li class="">
+                    <a href="/">Beranda</a>
+                </li>
+                <li class="">
+                    <a href="/how-it-works">Cara Kerja</a>
+                </li>
+                <li class="active">
+                    <a href="/about-us">Tentang Kami</a>
+                </li>
+                <li class="">
+                    <a href="/contact-us">Hubungi Kami</a>
+                </li>
+
+                <li class="">
+                    <a href="/auth/login">Masuk</a>
+                </li>
+                <li class="dropdown ">
+                    <a href="" class="dropdown-toggle" data-toggle="dropdown">Daftar
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu user-menu">
+                        <li>
+                            <a href="/auth/register/lender">Daftar sebagai Pemberi Pembiayaan</a>
+                        </li>
+                        <li>
+                            <a href="/auth/register/borrower">Daftar sebagai Penerima Pembiayaan</a>
+                        </li>
+                    </ul>
+                </li>
+
+              </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        
+        </div>
+      </nav>
+
+    </header>
+    <div class="block-50"></div>
+    <div class="block-20"></div>
+
+    
+<div class="content">
+    <div class="container-fluid">
+        <div class="row mt-25">
+            <div class="col-md-12 text-center">
+                <h2>
+                    <strong>Apakah
+                        <span class="text-blue">Bsalam</span> itu?</strong>
+                </h2>
+            </div>
+        </div>
+        <div class="row mt-25">
+            <div class="col-md-8 col-md-offset-2 about-item odd">
+                <div class="col-md-3 text-center">
+                    <img src="/assets/icon-about-1-942cc357cf0647cb24a32bfa3208e2c3daed24b0eb7ad4278cb9e0a637b870ca.png" alt="Bsalam adalah portal peer-to-peer (P2P) financing berbasis syariah haji dan umroh" class="img-responsive">
+                </div>
+                <div class="col-md-8">
+                    <p class="mt-25">Bsalam adalah portal peer-to-peer (P2P) financing berbasis syariah yang fokus pada pendanaan modal kerja
+                        Penyelenggara Perjalanan Ibadah Umroh (PPIU) dan Penyelenggara Ibadah Haji Khusus (PIHK)</p>
+                </div>
+            </div>
+            <div class="col-md-8 col-md-offset-2 about-item">
+                <div class="col-md-9">
+                    <p class="mt-50">Bsalam dikelola oleh para profesional dengan pengalaman lebih dari 10 tahun dalam dunia perbankan syariah
+                        dan menangani transaksi pendanaan modal kerja kepada Penyelenggara Perjalanan Ibadah Umroh (PPIU)
+                        dan Penyelenggara Ibadah Haji Khusus (PIHK) di Indonesia</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <img src="/assets/icon-about-2-3e50aad7a337d619b77638a20f69e4770bfcb358c57718ee9cb6be1b147cb90d.png" alt="Bsalam dikelola oleh para profesional" class="img-responsive">
+                </div>
+
+            </div>
+            <div class="col-md-8 col-md-offset-2 about-item odd">
+                <div class="col-md-3 text-center">
+                    <img src="/assets/icon-about-3-1cb74a33a9cb23e95ce52698307e252bacaf15e213eb6823f3f3eabb5008d690.png" alt="Bsalam melakukan Proses seleksi kepada Pengguna Dana" class="img-responsive">
+                </div>
+                <div class="col-md-9">
+                    <p class="mt-25">Bsalam melakukan Proses seleksi dan analisa yang komprehensif dengan menjunjung tinggi prinsip kehati-hatian.
+                        Proses verifikasi secara selektif kepada Pengguna Dana agar kualitas pembiayaan memiliki kolektabilitas
+                        yang baik</p>
+                </div>
+
+
+            </div>
+            <div class="col-md-8 col-md-offset-2 about-item">
+                <div class="col-md-9">
+                    <p class="mt-50">Implementasi sistem penilaian profil risiko berbasis online mempersingkat waktu proses</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <img src="/assets/icon-about-4-957c644c0ca3f7e25da8dc969b249216d95344063f160a68a78773f5a4d9908b.png" alt="Implementasi sistem penilaian profil risiko berbasis online" class="img-responsive">
+                </div>
+
+            </div>
+        </div>
+        <div class="row mt-25">
+            <div class="col-md-12 text-center">
+                <h2>
+                    <strong>Dewan
+                        <span class="text-blue">Pengawas Syariah</span>
+                    </strong>
+                    <hr class="divider">
+                </h2>
+            </div>
+        </div>
+        <div class="row mt-25">
+            <div class="col-md-10 col-md-offset-2">
+                <div class="col-md-6">
+                        <a data-toggle="modal" href='#modal-5'>
+                                <img class="img-responsive img-circle" src="/assets/tim5-8eb43576e4ab2783a44d1e3c35140d8210688b2e5712a2a7cf9811478c43218f.png" alt="Tri Israharjo" style="padding: 30px;">
+                        </a>
+                            <div class="team-desc" style="margin-left:30px">
+                                <h4 style="font-weight:bold">DR.M.Sofwan Jauhari,Lc.,MAg</h4>
+                                <span>Dewan Pengawas Syariah</span>
+                            </div>
+                </div>
+                <div class="col-md-6">
+                        <a data-toggle="modal" href='#modal-6'>
+                                <img class="img-responsive img-circle" src="/assets/tim6-45d8e59fcade1aba848f4a56ab81a8ef254d561abd9463630f3b86f218d71fba.png" alt="Tri Israharjo" style="padding: 30px;">
+                        </a>
+                            <div class="team-desc" style="margin-left:30px">
+                                <h4 style="font-weight:bold">DR. Muhammad Choirin,Lc.,MA</h4>
+                                <span>Dewan Pengawas Syariah</span>
+                            </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-25">
+            <div class="col-md-12 text-center">
+                <h2>
+                    <strong>Dewan
+                        <span class="text-blue">Komisaris</span>
+                    </strong>
+                    <hr class="divider">
+                </h2>
+            </div>
+        </div> 
+
+        <div class="row mt-25">
+            <div class="col-md">
+                        <a data-toggle="modal" href='#modal-4'>
+                                <img class="img-responsive img-circle" src="/assets/tim4-07c75b00c292327923e940846ac6352e66b3c5a82e6f529a5750c51c3b20430c.png" alt="Tri Israharjo" style="padding: 30px;margin-left:auto;margin-right:auto;">
+                        </a>
+                            <div class="team-desc" style="text-align:center">
+                                <h4 style="font-weight:bold">Muhamad Idrus</h4>
+                                <span>Komisaris</span>
+                            </div>
+            </div>
+        </div>
+        
+          
+        <div class="row mt-25">
+            <div class="col-md-12 text-center">
+                <h2>
+                    <strong>Dewan
+                        <span class="text-blue">Direksi</span>
+                    </strong>
+                    <hr class="divider">
+                </h2>
+            </div>
+        </div>
+        <div class="row mt-25">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="col-md-4">
+                    <div class="team-image">
+                            <div class="team-avatars">
+                            </div>
+                        <a data-toggle="modal" href='#modal-1'>
+                                <img class="img-responsive img-circle" src="/assets/tim1-59381904d1f3a3e8ab3ab72ff92543b34e74ddf59bddf1a90ab167d76a543007.png" alt="Tri Israharjo">
+                        </a>
+                            <div class="team-desc">
+                                <h4 style="font-weight:bold">Tri Israharjo Santoso</h4>
+                                <span>Direktur Utama</span>
+                            </div>
+                    </div>   
+                </div>
+                <div class="col-md-4">
+                    <div class="team-image">
+                        <a data-toggle="modal" href='#modal-2'>
+                            <div class="team-avatars">
+                                <img class="img-responsive img-circle" src="/assets/tim2-26c3991c582506d4947d1771922498a15f22821bb42097292a5a83d1a980a5c0.png" alt="Sofyan Islamie">
+                            </div>
+                        </a>
+                            <div class="team-desc">
+                                <h4 style="font-weight:bold">Sofyan Islamie</h4>
+                                <span>Direktur Bisnis</span>
+                            </div>
+                    </div>    
+                </div>
+                <div class="col-md-4">
+                    <div class="team-image">
+                        <a data-toggle="modal" href='#modal-3'>
+                            <div class="team-avatars">
+                                <img class="img-responsive img-circle" src="/assets/tim3-b50ca95fe8c68e39786cdb09a36f7092b7fd39cfdd4669bd14a218575ed30f45.png" alt="Budi Prasetya">
+                            </a>
+                        </div>
+                            <div class="team-desc">
+                                <h4 style="font-weight:bold">Budi Prasetyo</h4>
+                                <span>Direktur Operasional dan Keuangan</span>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modal-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>Tri Israharjo Santoso</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim1-59381904d1f3a3e8ab3ab72ff92543b34e74ddf59bddf1a90ab167d76a543007.png" alt="Tri Israharjo Santoso">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Lahir di Bandung pada 1979. Meraih gelar Sarjana di bidang Produksi Ternak Universitas Padjadjaran
+                            pada 2003. Telah mengikuti berbagai kursus/pelatihan perbankan, keuangan dan kepemimpinan
+                        </p>
+                        <p>Mengawali karir perbankan dengan mengikuti program Management Trainee Bank Syariah Mandiri pada 2004.
+                            Selanjutnya berkarir sebagai Account Officer, Operation Manager, Marketing Manager hingga Kepala
+                            Cabang di Bank Syariah Mandiri (2004 s.d. 2014). Selanjutnya berkarir di Bank Mega Syariah (2014
+                            s.d. 2018) sebagai Regional Head III Jakarta dan posisi terakhir sebagai Commercial Business
+                            Manager.
+                        </p>
+                        <p>Pernah mengikuti Middle Management Development Program selama 6 bulan di Prasetya Business School
+                            (2010) dan berpengalaman menangani berbagai segmen, diantaranya :
+                            <ul type="disc">
+                                <li>Retail Banking(consumer, sme, micro, pawn) dan</li>
+                                <li>Commercial Banking</li>
+                            </ul>
+                            Pada akhirnya pengalaman berkarir di perbankan syariah mendorong untuk mengembangkan ekonomi syariah secara mandiri melalui
+                            fintech Peer To Peer Financing (P2PF).
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modal-2">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>Sofyan Islamie</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim2-26c3991c582506d4947d1771922498a15f22821bb42097292a5a83d1a980a5c0.png" alt="Sofyan Islamie">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Lahir di jakarta pada 1984. Menyelesaikan pendidikan program S1 Teknik Industri di Universitas Muhammadiyah
+                            pada 2006.</p>
+
+                        <p>Memulai karir perbankan sebagai Customer Service dan selanjutnya menempati berbagai posisi sebagai
+                            marketing hingga Sub Branch Manager dan Marketing Manager Di PT Bank Syariah Mandiri (2008 s.d.
+                            2015) serta Branch Manager PT Bank Mega Syariah (2015 s.d.2016) Berpengalaman mengelola portofolio
+                            berbagai segmen pembiayaan termasuk segmen pembiayaan umrah dan haji.</p>
+
+                        <p>Minat dan pengalaman di bidang marketing serta jaringan relasi yang luas mengantarkannya menduduki
+                            posisi sebagai Head of Marketing PT Ottopaint, perusahaan swasta nasional di bidang cat industri
+                            (2016 s.d. 2018). Pada 2018 memutuskan mengembangkan bsalam dengan motivasi memberikan manfaat
+                            yang lebih luas bersama PT Maslahat Indonesia Mandiri.</p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modal-3">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>Budi Prasetyo</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim3-b50ca95fe8c68e39786cdb09a36f7092b7fd39cfdd4669bd14a218575ed30f45.png" alt="Budi Prasetyo">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Lahir di Jakarta pada 1981. Menyelesaikan pendidikan program S1 Teknik Metalurgi di Universitas Indonesia
+                            pada 2004.</p>
+                        <p>Mengikuti program Management Trainee Bank Syariah Mandiri pada 2004 dilanjutkan berkarir di sektor
+                            Corporate Finance selama 10 tahun (2005 s.d. 2015) dengan posisi terakhir sebagai Manager.</p>
+                        <p>Pada 2018 mulai mengembangkan fintech peer to peer financing sebagai co founder Bsalam bersama PT
+                            Maslahat Indonesia Mandiri. </p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="modal-4">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>Muhamad Idrus</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim4-07c75b00c292327923e940846ac6352e66b3c5a82e6f529a5750c51c3b20430c.png" alt="Muhamad Idrus">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Lahir di jakarta pada 1978. Memperoleh gelar Sarjana Teknik dibidang Teknik Metalurgi dari Universitas
+                            Indonesia pada 2001.
+                        </p>
+                        <p>Memulai karir usaha secara mandiri dan pernah menduduki berbagai posisi penting diantaranya Ketua Asosiasi Pedagang Valuta asing Indonesia (2012-2015) Ketua
+                            HIPMI Jabar . Saat ini masih aktif sebagai Komisaris Independen PT Asuransi Mitra Maparya, Tbk.(Kresna
+                            Insurance), Ketua Bidang Ekonomi, Investasi dan Perbankan BPP HIPMI (2015-2018) serta pemilik dari Rumah
+                            Sakit Umum Islam Ibnu Sina.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-5">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>DR.M.Sofwan Jauhari,Lc.,MAg</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim5-8eb43576e4ab2783a44d1e3c35140d8210688b2e5712a2a7cf9811478c43218f.png" alt="DR.M.Sofwan Jauhari,Lc.,MAg">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Merupakan Anggota DSN MUI yang ditempatkan di Bsalam. Doktor bidang ekonomi syariah dari UIN Syarif Hidayatullah dan berpengalaman sebagai Dewan Pengawas Syariah dan Ahli Syariah Pengawas Pasar Modal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-6">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                <h4 class="modal-title">
+                    <b>DR. Muhammad Choirin,Lc.,MA</b>
+                </h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img class="img-responsive img-circle" src="/assets/tim6-45d8e59fcade1aba848f4a56ab81a8ef254d561abd9463630f3b86f218d71fba.png" alt="DR. Muhammad Choirin,Lc.,MA">
+                    </div>
+                    <div class="col-md-8">
+                        <p>Merupakan anggota DSN MUI yang meraih gelar Doktor di bidang ekonomi syariah dari University of Malaya. Selain menjadi  Dewan Pengawas Syariah di BPRS as Salaam juga aktif sebagai Wakil Direktur pada Puskas Baznas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="block-50"></div>
+
+    <footer class="footer">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-12">
+                  <div class="col-md-4">
+<!--                      <h3>-->
+<!--                          <strong>Bergabung dengan milis kami untuk mendapatkan info & penawaran terbaru dari bsalam</strong>-->
+<!--                      </h3>-->
+<!--                      <form action="" method="POST" class="form-inline mt-25" role="form">-->
+<!--                          <div class="form-group">-->
+<!--                              <input type="email" class="form-control" id="" placeholder="Alamat email Anda">-->
+<!--                          </div>-->
+
+<!--                          <button type="submit" class="btn btn-primary">Submit</button>-->
+<!--                      </form>-->
+                      <h3>
+                          <strong>Ikuti Kami</strong>
+                      </h3>
+                      <img src="/assets/facebook-e55869541d8d62428b5dbe5b9fb103a5f6d4279d92d501ffefc6933f09327c42.png" width="35px">
+                      <img src="/assets/twitter-c65bbe7e278afea762b40363a4bcdc29301b63057d4ec21e0e9ba90e6c751783.png" width="35px">
+                      <a href="https://www.instagram.com/bsalam.id/" target="_blank"><img src="/assets/instagram-e03bf9f7b50b42f0d390d3949d1202a69e0f0193e69326b83cf51e2abb7c988d.png" width="35px"></a>
+                      <img src="/assets/youtube-87f22b4839be51ff0db3f4a36971a541d8775486441207fa64bdb97948700a3f.png" width="35px">
+                  </div>
+                  <div class="col-md-3">
+                      <h3>
+                          <strong>Bantuan</strong>
+                      </h3>
+                      <hr>
+                      <ul class="footer-menu">
+                          <li>
+                              <a href="/about-us">Tentang Kami</a>
+                          </li>
+<!--                          <li>-->
+<!--                          </li>-->
+                          <li>
+                              <a href="/how-it-works">Cara Kerja</a>
+                          </li>
+                          <li>
+                              <a href="/terms">Syarat &amp; Ketentuan</a>
+                          </li>
+                          <li>
+                              <a href="/privacy-policy">Kebijakan Privasi</a>
+                          </li>
+                          <li>
+                              <a href="/faq">FAQ</a>
+                          </li>
+                          <li>
+                              <a href="/contact-us">Hubungi Kami</a>
+                          </li>
+                      </ul>
+                  </div>
+                  <div class="col-md-4">
+                      <h3>
+                          <strong>Hubungi</strong>
+                      </h3>
+                      <hr>
+                      <p> Operasional dan Layanan
+                      <p>Jam 09.00 s.d. 16.00 WIB
+                      <br>(021) 295-698-67 | info@bsalam.id</p>
+                      <p>Graha MIR Ground Floor
+                          <br> Jl. Pemuda No 9 Rawamangun
+                          <br> Jakarta Timur 13220 DKI Jakarta
+                          <br> Indonesia
+                      </p>
+                  </div>
+              </div>
+          </div>
+          <div class="row" style="margin-top:30px">
+            <div class="col">
+                  <p class="text-center">PT Maslahat Indonesia Mandiri<br>
+                  Menara MTH Lantai 15<br>
+                  Jl. Letjen M.T Haryono No. Kav 23 Tebet<br>
+                  Jakarta Selatan 12820 DKI Jakarta <br>
+                  Indonesia
+                  </p>
+            </div>
+          </div>
+          <div class="row">
+              <div class="col-md-12">
+                  <br>
+                  <hr class="mx-auto">
+
+                  <ol style="padding-left: 0">
+                    <div class="row">
+                      <div class="col-md-12">
+                      <h4>PERHATIAN:</h4>
+                    <div class="col-md-6">
+
+                    <li class="text-justify">Layanan Pembiayaan Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pembiayaan dengan Penerima Pembiayaan, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                    <li class="text-justify">Resiko Pembiayaan atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan Pembiayaan ditanggung sepenuhnya oleh Pemberi Pembiayaan. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+                    <li class="text-justify">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                    <li class="text-justify">Pemberi Pembiayaan yang belum memiliki pengetahuan dan pengalaman Pembiayaan, disarankan untuk tidak menggunakan layanan ini.</li>
+
+                      <li class="text-justify">Penerima Pembiayaan harus mempertimbangkan tingkat biaya bagi hasil pembiayaan dan biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan</li>
+                  </div>
+                  <div class="col-md-6">
+                  
+                    <li class="text-justify">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                    <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pembiayaan atau Penerima Pembiayaan</li>
+                    <li class="text-justify">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pembiayaan maupun Penerima Pembiayaan (baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pembiayaan dan/atau Penerima Pembiayaan</li>
+                    <li class="text-justify">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pembiayaan dan/atau Penerima Pembiayaan wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+                  </div>
+                </div>
+                </div>
+                  <br> 
+                  <p class="text-justify">PT Maslahat Indonesia Mandiri ("Bsalam") telah terdaftar di Otoritas Jasa Keuangan ("OJK") sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi sehingga pelaksanaan kegiatan usahanya akan diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi.</p>
+                  </ol>
+                  <br> 
+
+              </div>
+          </div>
+      </div>
+      <div class="copyright text-center">
+          Copyright PT Maslahat Indonesia Mandiri
+          <i class="fa fa-copyright"></i> 2018
+      </div>
+    </footer>
+  </%>
+
+<!--<div class="modal fade" id="bsalam-notice-ojk" style="display: block; padding-right: 15px;">
+  <div class="modal-dialog">
+    <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Pemberitahuan</h4>
+        </div>
+
+        <div class="modal-body">
+            <p><a href="bsalam.id">bsalam.id</a> saat ini sedang dalam proses pendaftaran sesuai POJK No.77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan akan beroperasional setelah terdaftar pada Otoritas Jasa Keuangan.</p>
+        </div>
+        
+        <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+    </div>
+  </div>
+</div>-->
+
+
+
+  <script type="text/javascript" charset="utf-8">
+        $(document).ready(function(){
+          $("a").tooltip();
+      });
+      $(".owl-carousel").owlCarousel({
+          items: 1,
+          animateOut: 'slideOutUp',
+          animateIn: 'slideInUp',
+          margin: 80,
+          mouseDrag: false,
+          touchDrag: false,
+          loop: true,
+      });
+
+        // var isO1 = getCookie('o1') === 'true' ? true : false;
+
+        // if(!isO1) {
+        //     setCookie('o1', 'true', 1, '/', 'bsalam.id', '');
+        //     // $('#bsalam-notice-ojk').modal('show');;
+        //     $('#bsalam-notice-ojk').addClass('in');
+        // } else {
+        //     $('#bsalam-notice-ojk').css('display', 'none');
+        // }
+        
+
+        function setCookie(name, value, expires, path, domain, secure) {
+            var today = new Date();
+            today.setTime(today.getTime());
+            if (expires) {
+                // expires = expires * 1000 * 60 * 60 * 24; // per day
+                expires = expires * 1000 * 60; // per minutes
+            }
+            var expires_date = new Date(today.getTime() + (expires));
+            document.cookie = name + '=' + escape(value) +
+                ((expires) ? ';expires=' + expires_date.toGMTString() : '') + //expires.toGMTString()
+                ((path) ? ';path=' + path : '') +
+                ((domain) ? ';domain=' + domain : '') +
+                ((secure) ? ';secure' : '');
+        }
+
+        function getCookie(name) {
+            var start = document.cookie.indexOf(name + "=");
+            var len = start + name.length + 1;
+            if ((!start) &&
+                (name != document.cookie.substring(0, name.length))) {
+                return null;
+            }
+            if (start == -1) return null;
+            var end = document.cookie.indexOf(';', len);
+            if (end == -1) end = document.cookie.length;
+            return unescape(document.cookie.substring(len, end));
+        }
+  </script>
+</body>
+
+</html>

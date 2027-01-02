@@ -1,0 +1,1204 @@
+    <!DOCTYPE html>
+    <html lang="id-ID"
+	prefix="og: https://ogp.me/ns#" >
+    <head itemscope itemtype="http://schema.org/WebSite">
+	    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <title>Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah</title>
+
+		<!-- All in One SEO 4.1.3.4 -->
+		<meta name="description" content="Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular."/>
+		<meta name="keywords" content="cara mengajukan pinjaman,biaya kuliah,keuangan" />
+		<link rel="canonical" href="https://pintek.id/blog/cara-mengajukan-pinjaman/" />
+
+		<script type="text/javascript">
+_linkedin_partner_id = "3655756";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=3655756&fmt=gif" />
+</noscript>
+
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '698569147771500');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=698569147771500&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '205987907520274');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=205987907520274&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Facebook Pixel Code -->
+		<meta property="og:site_name" content="Pintek Blog | Cicilan Pendidikan" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah" />
+		<meta property="og:description" content="Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular." />
+		<meta property="og:url" content="https://pintek.id/blog/cara-mengajukan-pinjaman/" />
+		<meta property="og:image" content="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" />
+		<meta property="og:image:secure_url" content="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" />
+		<meta property="article:published_time" content="2020-08-30T03:00:00Z" />
+		<meta property="article:modified_time" content="2020-09-04T03:43:13Z" />
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:domain" content="pintek.id" />
+		<meta name="twitter:title" content="Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah" />
+		<meta name="twitter:description" content="Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular." />
+		<meta name="twitter:image" content="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" />
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebSite","@id":"https:\/\/pintek.id\/blog\/#website","url":"https:\/\/pintek.id\/blog\/","name":"Pintek Blog","description":"Cicilan Pendidikan","publisher":{"@id":"https:\/\/pintek.id\/blog\/#organization"}},{"@type":"Organization","@id":"https:\/\/pintek.id\/blog\/#organization","name":"Pintek","url":"https:\/\/pintek.id\/blog\/","logo":{"@type":"ImageObject","@id":"https:\/\/pintek.id\/blog\/#organizationLogo","url":"https:\/\/pintek.id\/blog\/wp-content\/uploads\/2020\/06\/pintek-logo-s-mod.png","width":"320","height":"93"},"image":{"@id":"https:\/\/pintek.id\/blog\/#organizationLogo"}},{"@type":"BreadcrumbList","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/pintek.id\/blog\/#listItem","position":"1","item":{"@type":"WebPage","@id":"https:\/\/pintek.id\/blog\/","name":"Beranda","description":"Cicilan Pendidikan","url":"https:\/\/pintek.id\/blog\/"},"nextItem":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#listItem"},{"@type":"ListItem","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#listItem","position":"2","item":{"@type":"WebPage","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/","name":"Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah","description":"Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular.","url":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/"},"previousItem":"https:\/\/pintek.id\/blog\/#listItem"}]},{"@type":"Person","@id":"https:\/\/pintek.id\/blog\/author\/abdul\/#author","url":"https:\/\/pintek.id\/blog\/author\/abdul\/","name":"Admin Pintek 2","image":{"@type":"ImageObject","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#authorImage","url":"https:\/\/secure.gravatar.com\/avatar\/3ff0b9f13070f077fa5888f136647d9c?s=96&d=mm&r=g","width":"96","height":"96","caption":"Admin Pintek 2"}},{"@type":"WebPage","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#webpage","url":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/","name":"Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah","description":"Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular.","inLanguage":"id-ID","isPartOf":{"@id":"https:\/\/pintek.id\/blog\/#website"},"breadcrumb":{"@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#breadcrumblist"},"author":"https:\/\/pintek.id\/blog\/author\/abdul\/#author","creator":"https:\/\/pintek.id\/blog\/author\/abdul\/#author","image":{"@type":"ImageObject","@id":"https:\/\/pintek.id\/blog\/#mainImage","url":"https:\/\/pintek.id\/blog\/wp-content\/uploads\/2020\/09\/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1.jpg","width":"800","height":"415"},"primaryImageOfPage":{"@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#mainImage"},"datePublished":"2020-08-30T03:00:00+07:00","dateModified":"2020-09-04T03:43:13+07:00"},{"@type":"Article","@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#article","name":"Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah","description":"Cara mengajukan pinjaman uang untuk membayar tagihan kuliah di Pintek menggunakan skema pinjaman Students Regular.","headline":"Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah","author":{"@id":"https:\/\/pintek.id\/blog\/author\/abdul\/#author"},"publisher":{"@id":"https:\/\/pintek.id\/blog\/#organization"},"datePublished":"2020-08-30T03:00:00+07:00","dateModified":"2020-09-04T03:43:13+07:00","articleSection":"Keuangan, biaya kuliah","mainEntityOfPage":{"@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#webpage"},"isPartOf":{"@id":"https:\/\/pintek.id\/blog\/cara-mengajukan-pinjaman\/#webpage"},"image":{"@type":"ImageObject","@id":"https:\/\/pintek.id\/blog\/#articleImage","url":"https:\/\/pintek.id\/blog\/wp-content\/uploads\/2020\/09\/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1.jpg","width":"800","height":"415"}}]}
+		</script>
+		<script type="text/javascript" >
+			window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+			ga('create', "UA-13653665-1", { 'cookieDomain': 'pintek.id/blog','allowLinker': true } );
+			ga('send', 'pageview');
+		</script>
+		<script async src="https://www.google-analytics.com/analytics.js"></script>
+		<!-- All in One SEO -->
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<style type="text/css">.brave_popup{display:none}</style><script> var brave_popup_data = {}; var bravepop_emailValidation=false; var brave_popup_videos = {};  var brave_popup_formData = {};var brave_popup_adminUser = false; var brave_popup_pageInfo = {"type":"single","pageID":1790,"singleType":"post"};  var bravepop_emailSuggestions={};</script><link rel='stylesheet' id='wp-block-library-css'  href='https://pintek.id/blog/wp-includes/css/dist/block-library/style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='blossomthemes-email-newsletter-css'  href='https://pintek.id/blog/wp-content/plugins/blossomthemes-email-newsletter/public/css/blossomthemes-email-newsletter-public.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='blossomthemes-toolkit-css'  href='https://pintek.id/blog/wp-content/plugins/blossomthemes-toolkit/public/css/blossomthemes-toolkit-public.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='https://pintek.id/blog/wp-content/plugins/contact-form-7/includes/css/styles.css' type='text/css' media='all' />
+<link rel='stylesheet' id='owl-carousel-css'  href='https://pintek.id/blog/wp-content/themes/blossom-pin/css/owl.carousel.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='blossom-pin-google-fonts-css'  href='https://fonts.googleapis.com/css?family=Montserrat%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2Cregular%2Citalic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CMuli%3A200%2C200italic%2C300%2C300italic%2Cregular%2Citalic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CCormorant+Garamond%3Aregular' type='text/css' media='all' />
+<link rel='stylesheet' id='blossom-pin-css'  href='https://pintek.id/blog/wp-content/themes/blossom-pin/style.css' type='text/css' media='all' />
+<style id='blossom-pin-inline-css' type='text/css'>
+
+    
+    /*Typography*/
+
+    body,
+    button,
+    input,
+    select,
+    optgroup,
+    textarea{
+        font-family : Montserrat;
+        font-size   : 14px;        
+    }
+    
+    .site-header .site-branding .site-title,
+    .single-header .site-branding .site-title,
+    .mobile-header .mobile-site-header .site-branding .site-title{
+        font-family : Cormorant Garamond;
+        font-weight : 400;
+        font-style  : normal;
+    }
+
+    .blog #primary .format-quote .post-thumbnail blockquote cite, 
+    .newsletter-section .blossomthemes-email-newsletter-wrapper .text-holder h3,
+    .newsletter-section .blossomthemes-email-newsletter-wrapper.bg-img .text-holder h3, 
+    #primary .post .entry-content blockquote cite,
+    #primary .page .entry-content blockquote cite{
+        font-family : Montserrat;
+    }
+
+    .banner-slider .item .text-holder .entry-title, 
+    .banner .banner-caption .banner-title, 
+    .blog #primary .post .entry-header .entry-title, 
+    .blog #primary .format-quote .post-thumbnail .blockquote-holder, 
+    .search #primary .search-post .entry-header .entry-title,
+    .archive #primary .post .entry-header .entry-title, 
+    .single .post-entry-header .entry-title, 
+    #primary .post .entry-content blockquote,
+    #primary .page .entry-content blockquote, 
+    #primary .post .entry-content .pull-left,
+    #primary .page .entry-content .pull-left, 
+    #primary .post .entry-content .pull-right,
+    #primary .page .entry-content .pull-right, 
+    .single-header .title-holder .post-title, 
+    .recommended-post .post .entry-header .entry-title, 
+    .widget_bttk_popular_post ul li .entry-header .entry-title,
+    .widget_bttk_pro_recent_post ul li .entry-header .entry-title, 
+    .blossomthemes-email-newsletter-wrapper.bg-img .text-holder h3, 
+    .widget_recent_entries ul li a, 
+    .widget_recent_comments ul li a, 
+    .widget_bttk_posts_category_slider_widget .carousel-title .title, 
+    .single .navigation .post-title, 
+    .single-blossom-portfolio .post-navigation .nav-previous,
+    .single-blossom-portfolio .post-navigation .nav-next, 
+    .site-main .blossom-portfolio .entry-title {
+        font-family : Muli;
+    }
+    
+    /*Color Scheme*/
+    a, 
+    .main-navigation ul li a:hover,
+    .main-navigation ul .current-menu-item > a,
+    .main-navigation ul li:hover > a, 
+    .site-header .site-branding .site-title a:hover, 
+    .site-header .social-networks ul li a:hover, 
+    .banner-slider .item .text-holder .entry-title a:hover, 
+    .blog #primary .post .entry-header .entry-title a:hover, 
+    .blog #primary .post .entry-footer .read-more:hover, 
+    .blog #primary .post .entry-footer .edit-link a:hover, 
+    .blog #primary .post .bottom .posted-on a:hover, 
+    .newsletter-section .social-networks ul li a:hover, 
+    .instagram-section .profile-link:hover, 
+    .search #primary .search-post .entry-header .entry-title a:hover,
+     .archive #primary .post .entry-header .entry-title a:hover, 
+     .search #primary .search-post .entry-footer .posted-on a:hover,
+     .archive #primary .post .entry-footer .posted-on a:hover, 
+     .single #primary .post .holder .meta-info .entry-meta a:hover, 
+    .single-header .site-branding .site-title a:hover, 
+    .single-header .social-networks ul li a:hover, 
+    .comments-area .comment-body .text-holder .top .comment-metadata a:hover, 
+    .comments-area .comment-body .text-holder .reply a:hover, 
+    .recommended-post .post .entry-header .entry-title a:hover, 
+    .error-wrapper .error-holder h3, 
+    .widget_bttk_popular_post ul li .entry-header .entry-title a:hover,
+     .widget_bttk_pro_recent_post ul li .entry-header .entry-title a:hover, 
+     .widget_bttk_popular_post ul li .entry-header .entry-meta a:hover,
+     .widget_bttk_pro_recent_post ul li .entry-header .entry-meta a:hover,
+     .widget_bttk_popular_post .style-two li .entry-header .cat-links a:hover,
+     .widget_bttk_pro_recent_post .style-two li .entry-header .cat-links a:hover,
+     .widget_bttk_popular_post .style-three li .entry-header .cat-links a:hover,
+     .widget_bttk_pro_recent_post .style-three li .entry-header .cat-links a:hover, 
+     .widget_recent_entries ul li:before, 
+     .widget_recent_entries ul li a:hover, 
+    .widget_recent_comments ul li:before, 
+    .widget_bttk_posts_category_slider_widget .carousel-title .cat-links a:hover, 
+    .widget_bttk_posts_category_slider_widget .carousel-title .title a:hover, 
+    .site-footer .footer-b .footer-nav ul li a:hover, 
+    .single .navigation a:hover .post-title, 
+    .page-template-blossom-portfolio .portfolio-holder .portfolio-sorting .is-checked, 
+    .portfolio-item a:hover, 
+    .single-blossom-portfolio .post-navigation .nav-previous a:hover,
+     .single-blossom-portfolio .post-navigation .nav-next a:hover, 
+     .mobile-header .mobile-site-header .site-branding .site-title a:hover, 
+    .mobile-menu .main-navigation ul li:hover svg, 
+    .mobile-menu .main-navigation ul ul li a:hover,
+    .mobile-menu .main-navigation ul ul li:hover > a, 
+    .mobile-menu .social-networks ul li a:hover, 
+    .site-main .blossom-portfolio .entry-title a:hover, 
+    .site-main .blossom-portfolio .entry-footer .posted-on a:hover, 
+    .widget_bttk_social_links ul li a:hover, 
+    #crumbs a:hover, #crumbs .current a {
+        color: #2b4098;
+    }
+
+    .comments-area .comment-body .text-holder .reply a:hover svg {
+        fill: #2b4098;
+     }
+
+    button:hover,
+    input[type="button"]:hover,
+    input[type="reset"]:hover,
+    input[type="submit"]:hover, 
+    .banner-slider .item, 
+    .banner-slider .item .text-holder .category a, 
+    .banner .banner-caption .banner-link:hover, 
+    .blog #primary .post .entry-header .category a, 
+    .newsletter-section, 
+    .search #primary .search-post .entry-header .category a,
+    .archive #primary .post .entry-header .category a, 
+    .single .post-entry-header .category a, 
+    .single #primary .post .holder .meta-info .entry-meta .byline:after, 
+    .single #primary .post .entry-footer .tags a, 
+    .single-header .progress-bar, 
+    .recommended-post .post .entry-header .category a, 
+    .error-wrapper .error-holder .btn-home a:hover, 
+    .widget .widget-title:after, 
+    .widget_bttk_author_bio .readmore:hover, 
+    .widget_bttk_custom_categories ul li a:hover .post-count, 
+    .widget_blossomtheme_companion_cta_widget .text-holder .button-wrap .btn-cta, 
+    .widget_blossomtheme_featured_page_widget .text-holder .btn-readmore:hover, 
+    .widget_bttk_icon_text_widget .text-holder .btn-readmore:hover, 
+    .widget_bttk_image_text_widget ul li .btn-readmore:hover, 
+    .back-to-top, 
+    .single .post-entry-header .share .social-networks li a:hover {
+        background: #2b4098;
+    }
+
+    button:hover,
+    input[type="button"]:hover,
+    input[type="reset"]:hover,
+    input[type="submit"]:hover, 
+    .error-wrapper .error-holder .btn-home a:hover {
+        border-color: #2b4098;
+    }
+
+    .blog #primary .post .entry-footer .read-more:hover, 
+    .blog #primary .post .entry-footer .edit-link a:hover {
+        border-bottom-color: #2b4098;
+    }
+
+    @media screen and (max-width: 1024px) {
+        .main-navigation ul ul li a:hover, 
+        .main-navigation ul ul li:hover > a, 
+        .main-navigation ul ul .current-menu-item > a, 
+        .main-navigation ul ul .current-menu-ancestor > a, 
+        .main-navigation ul ul .current_page_item > a, 
+        .main-navigation ul ul .current_page_ancestor > a {
+            color: #2b4098 !important;
+        }
+    }
+</style>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/jquery/jquery.min.js' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/jquery/jquery-migrate.min.js' id='jquery-migrate-js'></script>
+<link rel="https://api.w.org/" href="https://pintek.id/blog/wp-json/" /><link rel="alternate" type="application/json" href="https://pintek.id/blog/wp-json/wp/v2/posts/1790" /><link rel='shortlink' href='https://pintek.id/blog/?p=1790' />
+		<!-- Custom Logo: hide header text -->
+		<style id="custom-logo-css" type="text/css">
+			.site-title, .site-description {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+			}
+		</style>
+		<!-- marketing@pintek.id -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-171498973-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-171498973-1');
+</script>
+
+<!-- admin@pintek.id -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-136538665-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-136538665-1');
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KFK8Z38');</script>
+<!-- End Google Tag Manager -->
+
+<!-- <script type="text/javascript" src="//script.crazyegg.com/pages/scripts/0105/8261.js" async="async" ></script> --><link rel="pingback" href="https://pintek.id/blog/xmlrpc.php"><script type="application/ld+json">{
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pintek.id/blog/cara-mengajukan-pinjaman/"
+    },
+    "headline": "Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah",
+    "datePublished": "2020-08-30T03:00:00+0700",
+    "dateModified": "2020-09-04T03:43:13+0700",
+    "author": {
+        "@type": "Person",
+        "name": "Admin Pintek 2"
+    },
+    "description": "Sebagai karyawan yang berkuliah, Pinters harus pandai mengelola keuangan. Selain membayar kuliah, kebutuhan ru",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://pintek.id/blog/wp-content/uploads/2020/09/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1.jpg",
+        "width": 800,
+        "height": 415
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "Pintek Blog",
+        "description": "Cicilan Pendidikan",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-116x60.png",
+            "width": 116,
+            "height": 60
+        }
+    }
+}</script><link rel="icon" href="https://pintek.id/blog/wp-content/uploads/2020/06/favicon-r.png" sizes="32x32" />
+<link rel="icon" href="https://pintek.id/blog/wp-content/uploads/2020/06/favicon-r.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://pintek.id/blog/wp-content/uploads/2020/06/favicon-r.png" />
+<meta name="msapplication-TileImage" content="https://pintek.id/blog/wp-content/uploads/2020/06/favicon-r.png" />
+</head>
+
+<body class="post-template-default single single-post postid-1790 single-format-standard wp-custom-logo rightsidebar hassidebar elementor-default elementor-kit-2010" itemscope itemtype="http://schema.org/WebPage">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFK8Z38"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->        <div class="single-header">
+                    <div class="site-branding" itemscope itemtype="http://schema.org/Organization">
+            <a href="https://pintek.id/blog/" class="custom-logo-link" rel="home"><img width="307" height="159" src="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" class="custom-logo" alt="Cicilan Pendidikan" srcset="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png 307w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-300x155.png 300w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-116x60.png 116w" sizes="(max-width: 307px) 100vw, 307px" /></a>                        <p class="site-title" itemprop="name"><a href="https://pintek.id/blog/" rel="home" itemprop="url">Pintek Blog</a></p>
+                                            <p class="site-description">Cicilan Pendidikan</p>
+                            </div>
+                <div class="title-holder">
+                <span>Anda sedang membaca</span>
+                <h2 class="post-title">Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah</h2>
+            </div>
+                <div class="social-networks">
+                <ul>
+        	                <li>
+                    <a href="https://www.facebook.com/pintek.id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.instagram.com/pintek.id/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.linkedin.com/company/pintekid/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://twitter.com/pintek_id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>    	   
+                    	</ul>
+    </div>
+                    <div class="progress-container">
+                <div class="progress-bar" id="myBar"></div>
+            </div>
+        </div>
+            <div id="page" class="site"><a aria-label="skip to content" class="skip-link" href="#content">Lompat ke Konten</a>
+        <div class="mobile-header">
+        <div class="mobile-site-header">
+            <button aria-label="primary menu toggle" id="toggle-button" data-toggle-target=".main-menu-modal" data-toggle-body-class="showing-main-menu-modal" aria-expanded="false" data-set-focus=".close-main-nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="mobile-menu-wrap">
+                <nav id="mobile-site-navigation" class="main-navigation" itemscope itemtype="http://schema.org/SiteNavigationElement">
+                    <div class="primary-menu-list main-menu-modal cover-modal" data-modal-target-string=".main-menu-modal">
+                        <button class="btn-close-menu close-main-nav-toggle" data-toggle-target=".main-menu-modal" data-toggle-body-class="showing-main-menu-modal" aria-expanded="false" data-set-focus=".main-menu-modal"><span></span></button>
+                        <div class="mobile-menu" aria-label="Mobile">
+                            <div class="menu-primary-container"><ul id="mobile-primary-menu" class="menu main-menu-modal"><li id="menu-item-361" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-361"><a href="https://pintek.id/blog/category/life/">Life</a></li>
+<li id="menu-item-363" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-363"><a href="https://pintek.id/blog/category/pendidikan/">Pendidikan</a></li>
+<li id="menu-item-359" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-359"><a href="https://pintek.id/blog/category/keuangan/">Keuangan</a></li>
+<li id="menu-item-360" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-360"><a href="https://pintek.id/blog/category/komunitas/">Komunitas</a></li>
+<li id="menu-item-362" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-362"><a href="https://pintek.id/blog/category/media-corner/">Media Corner</a></li>
+<li id="menu-item-4605" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4605"><a href="#">Promo</a></li>
+</ul></div>                        </div>
+                    </div>
+                </nav> 
+                
+                <span class="separator"></span>    <div class="social-networks">
+                <ul>
+        	                <li>
+                    <a href="https://www.facebook.com/pintek.id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.instagram.com/pintek.id/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.linkedin.com/company/pintekid/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://twitter.com/pintek_id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>    	   
+                    	</ul>
+    </div>
+                    </div>
+                    <div class="site-branding" itemscope itemtype="http://schema.org/Organization">
+            <a href="https://pintek.id/blog/" class="custom-logo-link" rel="home"><img width="307" height="159" src="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" class="custom-logo" alt="Cicilan Pendidikan" srcset="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png 307w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-300x155.png 300w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-116x60.png 116w" sizes="(max-width: 307px) 100vw, 307px" /></a>                        <p class="site-title" itemprop="name"><a href="https://pintek.id/blog/" rel="home" itemprop="url">Pintek Blog</a></p>
+                                            <p class="site-description">Cicilan Pendidikan</p>
+                            </div>
+                <div class="tools">
+                 <div class=header-search>
+                    <button aria-label="search form toggle" class="search-icon search-toggle" data-toggle-target=".mob-search-modal" data-toggle-body-class="showing-mob-search-modal" data-set-focus=".mob-search-modal .search-field" aria-expanded="false">
+                        <svg class="open-icon" xmlns="http://www.w3.org/2000/svg" viewBox="-18214 -12091 18 18"><path id="Path_99" data-name="Path 99" d="M18,16.415l-3.736-3.736a7.751,7.751,0,0,0,1.585-4.755A7.876,7.876,0,0,0,7.925,0,7.876,7.876,0,0,0,0,7.925a7.876,7.876,0,0,0,7.925,7.925,7.751,7.751,0,0,0,4.755-1.585L16.415,18ZM2.264,7.925a5.605,5.605,0,0,1,5.66-5.66,5.605,5.605,0,0,1,5.66,5.66,5.605,5.605,0,0,1-5.66,5.66A5.605,5.605,0,0,1,2.264,7.925Z" transform="translate(-18214 -12091)"/></svg>
+                    </button>
+                    <div class="search-form-holder mob-search-modal cover-modal" data-modal-target-string=".mob-search-modal">
+                        <div class="header-search-inner-wrap">
+                            <form role="search" method="get" class="search-form" action="https://pintek.id/blog/"><label class="screen-reader-text">Mencari Sesuatu?</label><label for="submit-field"><span>Cari apa saja dan tekan Enter.</span><input type="search" class="search-field" placeholder="Apa yang sedang Anda cari..." value="" name="s" /></label><input type="submit" class="search-submit" value="Cari" /></form> 
+                            <button aria-label="search form toggle" class="search-icon close" data-toggle-target=".mob-search-modal" data-toggle-body-class="showing-mob-search-modal" data-set-focus=".mob-search-modal .search-field" aria-expanded="false">
+                                <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="10906 13031 18 18"><path id="Close" d="M23,6.813,21.187,5,14,12.187,6.813,5,5,6.813,12.187,14,5,21.187,6.813,23,14,15.813,21.187,23,23,21.187,15.813,14Z" transform="translate(10901 13026)"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="overlay"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <header class="site-header" itemscope itemtype="http://schema.org/WPHeader">
+		        <div class="site-branding" itemscope itemtype="http://schema.org/Organization">
+            <a href="https://pintek.id/blog/" class="custom-logo-link" rel="home"><img width="307" height="159" src="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png" class="custom-logo" alt="Cicilan Pendidikan" srcset="https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo.png 307w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-300x155.png 300w, https://pintek.id/blog/wp-content/uploads/2021/06/Pintek-Blog-Logo-116x60.png 116w" sizes="(max-width: 307px) 100vw, 307px" /></a>                        <p class="site-title" itemprop="name"><a href="https://pintek.id/blog/" rel="home" itemprop="url">Pintek Blog</a></p>
+                                            <p class="site-description">Cicilan Pendidikan</p>
+                            </div>
+            <nav id="site-navigation" class="main-navigation" itemscope itemtype="http://schema.org/SiteNavigationElement">
+            <div class="menu-primary-container"><ul id="primary-menu" class="menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-361"><a href="https://pintek.id/blog/category/life/">Life</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-363"><a href="https://pintek.id/blog/category/pendidikan/">Pendidikan</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-359"><a href="https://pintek.id/blog/category/keuangan/">Keuangan</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-360"><a href="https://pintek.id/blog/category/komunitas/">Komunitas</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-362"><a href="https://pintek.id/blog/category/media-corner/">Media Corner</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4605"><a href="#">Promo</a></li>
+</ul></div>        </nav><!-- #site-navigation -->						
+		<div class="tools">
+            <div class=header-search>
+                <button aria-label="search form toggle" class="search-icon search-toggle" data-toggle-target=".search-modal" data-toggle-body-class="showing-search-modal" data-set-focus=".search-modal .search-field" aria-expanded="false">
+                    <svg class="open-icon" xmlns="http://www.w3.org/2000/svg" viewBox="-18214 -12091 18 18"><path id="Path_99" data-name="Path 99" d="M18,16.415l-3.736-3.736a7.751,7.751,0,0,0,1.585-4.755A7.876,7.876,0,0,0,7.925,0,7.876,7.876,0,0,0,0,7.925a7.876,7.876,0,0,0,7.925,7.925,7.751,7.751,0,0,0,4.755-1.585L16.415,18ZM2.264,7.925a5.605,5.605,0,0,1,5.66-5.66,5.605,5.605,0,0,1,5.66,5.66,5.605,5.605,0,0,1-5.66,5.66A5.605,5.605,0,0,1,2.264,7.925Z" transform="translate(-18214 -12091)"/></svg>
+                </button>
+                <div class="search-form-holder search-modal cover-modal" data-modal-target-string=".search-modal">
+                    <div class="header-search-inner-wrap">
+                        <form role="search" method="get" class="search-form" action="https://pintek.id/blog/"><label class="screen-reader-text">Mencari Sesuatu?</label><label for="submit-field"><span>Cari apa saja dan tekan Enter.</span><input type="search" class="search-field" placeholder="Apa yang sedang Anda cari..." value="" name="s" /></label><input type="submit" class="search-submit" value="Cari" /></form> 
+                        <button aria-label="search form toggle" class="search-icon close" data-toggle-target=".search-modal" data-toggle-body-class="showing-search-modal" data-set-focus=".search-modal .search-field" aria-expanded="false">
+                            <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="10906 13031 18 18"><path id="Close" d="M23,6.813,21.187,5,14,12.187,6.813,5,5,6.813,12.187,14,5,21.187,6.813,23,14,15.813,21.187,23,23,21.187,15.813,14Z" transform="translate(10901 13026)"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="overlay"></div>
+            </div>
+			<span class="separator"></span>    <div class="social-networks">
+                <ul>
+        	                <li>
+                    <a href="https://www.facebook.com/pintek.id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.instagram.com/pintek.id/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.linkedin.com/company/pintekid/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://twitter.com/pintek_id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>    	   
+                    	</ul>
+    </div>
+        		</div>
+	</header>
+    <div class="breadcrumb-wrapper"><div class="container">
+                <div id="crumbs" itemscope itemtype="http://schema.org/BreadcrumbList"> 
+                    <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+                        <a itemprop="item" href="https://pintek.id/blog"><span itemprop="name">Beranda</span></a>
+                        <meta itemprop="position" content="1" />
+                        <span class="separator"><i class="fa fa-angle-right"></i></span>
+                    </span> <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a itemprop="item" href="https://pintek.id/blog/category/keuangan/"><span itemprop="name">Keuangan </span></a><meta itemprop="position" content="2" /><span class="separator"><i class="fa fa-angle-right"></i></span></span> <span class="current" itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a itemprop="item" href="https://pintek.id/blog/cara-mengajukan-pinjaman/"><span itemprop="name">Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah</span></a><meta itemprop="position" content="3" /></span></div></div></div><!-- .breadcrumb-wrapper -->        <div id="content" class="site-content">   
+            <div class="container">
+                <div id="primary" class="content-area">
+                        <header class="post-entry-header">
+                <span class="category" itemprop="about"><a href="https://pintek.id/blog/category/keuangan/" rel="category tag">Keuangan</a></span>                <h1 class="entry-title">Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah</h1>                
+            </header>
+        
+		<main id="main" class="site-main">
+
+		
+<article id="post-1790" class="post-1790 post type-post status-publish format-standard has-post-thumbnail hentry category-keuangan tag-biaya-kuliah latest_post">
+   <div class="holder">
+
+                <div class="meta-info">
+            <div class="entry-meta">               
+                <span class="posted-on"><a href="https://pintek.id/blog/cara-mengajukan-pinjaman/" rel="bookmark"><time class="entry-date published" datetime="2020-08-30T03:00:00+07:00" itemprop="datePublished">Agustus 30, 2020</time><time class="updated" datetime="2020-09-04T03:43:13+07:00" itemprop="dateModified">September 4, 2020</time></a></span><span class="comments"><a href="https://pintek.id/blog/cara-mengajukan-pinjaman/#respond">Tinggalkan Komentar<span class="screen-reader-text"> pada Cara Mengajukan Pinjaman Pintek Students Regular bagi Karyawan yang Kuliah</span></a></span>            </div>
+        </div>
+        
+
+        <div class="post-content">
+        <div class="post-thumbnail"><img width="800" height="415" src="https://pintek.id/blog/wp-content/uploads/2020/09/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1.jpg" class="attachment-full size-full wp-post-image" alt="cara mengajukan pinjaman" loading="lazy" itemprop="image" srcset="https://pintek.id/blog/wp-content/uploads/2020/09/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1.jpg 800w, https://pintek.id/blog/wp-content/uploads/2020/09/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1-300x156.jpg 300w, https://pintek.id/blog/wp-content/uploads/2020/09/Cara-Mengajukan-Pinjaman-Pintek-Students-Regular-bagi-Karyawan-yang-Kuliah-1-768x398.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></div>    <div class="entry-content" itemprop="text">
+		
+<p>Sebagai karyawan yang berkuliah, Pinters harus pandai mengelola keuangan. Selain membayar kuliah, kebutuhan rumah tangga juga masih harus dipenuhi. Jika kamu mengalami masalah dana, ulasan tentang cara mengajukan pinjaman ke Pintek berikut ini bisa kamu simak.</p>
+
+
+
+<h2>Pintek Students Reguler, Cocok untuk Membiayai Kuliah</h2>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" width="800" height="533" src="https://pintek.id/blog/wp-content/uploads/2020/09/Sekilas-Tentang-Apa-Itu-SKS-IP-dan-IPK-Bagi-Calon-Mahasiswa-1.jpg" alt="biaya kuliah kelas karyawan" class="wp-image-1694" srcset="https://pintek.id/blog/wp-content/uploads/2020/09/Sekilas-Tentang-Apa-Itu-SKS-IP-dan-IPK-Bagi-Calon-Mahasiswa-1.jpg 800w, https://pintek.id/blog/wp-content/uploads/2020/09/Sekilas-Tentang-Apa-Itu-SKS-IP-dan-IPK-Bagi-Calon-Mahasiswa-1-300x200.jpg 300w, https://pintek.id/blog/wp-content/uploads/2020/09/Sekilas-Tentang-Apa-Itu-SKS-IP-dan-IPK-Bagi-Calon-Mahasiswa-1-768x512.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" /></figure>
+
+
+
+<p>Pada dasarnya Pintek memiliki 3 produk, yaitu Pintek Students Instant, Pintek Students Pro, dan Pintek Students Regular.</p>
+
+
+
+<p>Pintek Students Regular adalah skema pinjaman yang paling cocok untuk kamu gunakan.&nbsp;</p>
+
+
+
+<ul><li>Limit Pinjaman Lebih Besar</li></ul>
+
+
+
+<p>Kelas karyawan harganya lebih mahal daripada kelas umum. Jika ingin memanfaatkan pinjaman pendidikan, ada baiknya memilih produk pinjaman yang bisa memberikan limit kredit besar.</p>
+
+
+
+<p>Pintek Students Regular bisa memberi limit pinjaman hingga 300 juta. Minimal peminjamannya adalah 3 juta.&nbsp;</p>
+
+
+
+<p>Dengan angka tersebut, kamu bahkan bisa memanfaatkannya untuk membantu membayar biaya kuliah S2.</p>
+
+
+
+<ul><li>Cicilan Ringan</li></ul>
+
+
+
+<p>Tenor atau jangka waktu pinjaman untuk Pintek Students Regular bisa kamu pilih antara 0-24 bulan.&nbsp;</p>
+
+
+
+<p>Lama tenor pinjaman biasanya akan mempengaruhi besaran bunga.&nbsp;</p>
+
+
+
+<p>Bunga yang dibebankan tidak terlalu besar, yaitu 0-2%.&nbsp;</p>
+
+
+
+<p>Jika profilmu sebagai peminjam cukup baik dan tenor pinjaman yang kamu pilih tidak terlalu lama, bunga yang dibebankan bisa dibawah 2%.</p>
+
+
+
+<p>Jenis bunga pinjamannya flat. Jadi beban bunga setiap bulannya sama.</p>
+
+
+
+<p>Biaya admin juga tidak memberatkan. Hanya 99 ribu atau 3,99% dari pinjaman, tergantung mana yang lebih tinggi. Pembayaran biaya admin pada cicilan pertama.</p>
+
+
+
+<p>Cicilan harus dibayarkan setiap bulan, kurang lebih sama seperti pinjaman online pada umumnya. Jatuh tempo pembayaran menyesuaikan waktu kamu melakukan konfirmasi pembayaran cicilan pertama.</p>
+
+
+
+<p>Kamu akan mendapat denda 0,5% per hari jika terlambat membayar. Tapi pihak Pintek memberi masa tenggang 3 hari. Jadi denda akan ditanggungkan pada hari ke-4 keterlambatan pembayaran.&nbsp;</p>
+
+
+
+<ul><li>Syarat Mudah</li></ul>
+
+
+
+<p>Untuk mengajukan pinjaman uang kuliah ke Pintek, syaratnya cukup mudah. Dokumen yang diperlukan juga tidak ribet.</p>
+
+
+
+<ul><li>Peminjam berusia minimal 21 tahun, WNI dan memiliki KTP. Domisilinya harus di Indonesia.</li><li>Peminjam harus memiliki penghasilan minimal 3 juta per bulan. Jika gaji sebagai karyawan belum mencukupi, bisa diakumulasikan dari usaha sampingan. Bisa juga menggunakan skema join income dengan menggabungkan penghasilan suami dan istri.</li><li>Menyertakan dokumen pribadi berupa: KTP, foto selfie memegang KTP,&nbsp; KK, bukti penghasilan (bisa menggunakan slip gaji atau mutasi rekening 3 bulan) dan NPWP jika kamu mengajukan pinjaman 30 juta ke atas.</li><li>Menyertakan dokumen dari institusi yaitu: Bukti penerimaan sebagai mahasiswa, KTM, bukti tagihan, panduan pembayaran kuliah.</li></ul>
+
+
+
+<p>Setelah semua persyaratan kamu penuhi, kamu tinggal mengajukan pinjaman melalui website. </p>
+
+
+
+<p><strong>Baca Juga :</strong> <a href="https://pintek.id/blog/pinjaman-pendidikan-terbaik/" target="_blank" rel="noreferrer noopener" title="Penyedia Pinjaman Pendidikan Terbaik bagi Karyawan yang Kuliah">Penyedia Pinjaman Pendidikan Terbaik bagi Karyawan yang Kuliah</a></p><div class='code-block code-block-1' style='margin: 8px 0px 8px 15px; float: right;'>
+<a href="https://pintek.id/pintek-regular/?utm_source=blog&utm_medium=faux%20ads&utm_campaign=register" target="_blank"><img src="https://pintek.id/blog/wp-content/uploads/2020/09/ADS-1-revisi.jpg" width="250" height="250"></a></div>
+
+
+
+
+<h2>Langkah-langkah Mengajukan Pinjaman Pintek Students Regular</h2>
+
+
+
+<p>Pinjam uang untuk bayar kuliah di Pintek cukup sederhana proses nya. Ilustrasinya bisa kamu lihat dalam gambar berikut ini</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" width="768" height="405" src="https://pintek.id/blog/wp-content/uploads/2020/09/image.png" alt="" class="wp-image-1791" srcset="https://pintek.id/blog/wp-content/uploads/2020/09/image.png 768w, https://pintek.id/blog/wp-content/uploads/2020/09/image-300x158.png 300w, https://pintek.id/blog/wp-content/uploads/2020/09/image-390x205.png 390w" sizes="(max-width: 768px) 100vw, 768px" /></figure>
+
+
+
+<p>Supaya lebih jelas, berikut ini akan dibedah tiap-tiap proses.</p>
+
+
+
+<h3>1. Menyiapkan Data &amp; Melakukan Pengajuan </h3>
+
+
+
+<p>Supaya proses pendaftaran lebih efektif, kamu bisa menyiapkan seluruh data atau dokumen yang dipersyaratkan terlebih dahulu.&nbsp;</p>
+
+
+
+<p>Setelah itu, kamu perlu Sign Up di website <a href="https://pintek.id/">Pintek</a> untuk menjadi user.</p>
+
+
+
+<p>Di halaman Dashboard, pilih opsi “Pinjaman untuk Pelajar”. Setelah kami klik “Ajukan Sekarang”, kamu akan diminta memasukan nama institusi tempatmu mendaftar.&nbsp;</p>
+
+
+
+<p>Institusi yang masuk daftar adalah institusi yang sudah bermitra dengan Pintek.&nbsp;</p>
+
+
+
+<p>Jika kamu masuk ke institusi yang ada dalam daftar tersebut, kamu akan diminta mengisi form pengajuan pinjaman. Kamu akan diminta mengisi detail pinjaman seperti: Lokasi institusi, periode pinjaman, tanggal pembayaran, tanggal mulai belajar, nama program/tagihan, pembayaran awal ke institusi, dan harga program.</p>
+
+
+
+<p>Nominal pinjaman yang kamu ajukan harus sesuai dengan tagihan yang ingin kamu bayarkan, apakah itu uang pangkal, biaya semesteran, pembayaran sks, uang praktek, dll.</p>
+
+
+
+<p>Setelah mengisi form tersebut, klik tombol “Dapatkan Penawaran”. Kamu akan mendapat detail skema pinjaman, yang menunjukan berapa cicilan per bulannya.&nbsp;</p>
+
+
+
+<p>Jika kamu cocok dengan detail tersebut, kamu bisa klik “Ajukan Dana Pinjaman”.</p>
+
+
+
+<p>Jika institusi yang kamu tuju tidak terdaftar, kamu bisa skip dulu proses ini. Segera hubungi tim Pintek di contact person yang tertera di website. Kamu akan dibantu oleh Pintek Partner untuk proses pengajuan pinjamannya.</p>
+
+
+
+<h3>2. Verifikasi</h3>
+
+
+
+<p>Setelah kamu mengajukan pinjaman, kamu akan langsung dihubungi oleh tim Pintek untuk verifikasi data yang kamu input. Tim Pintek akan memastikan apakah seluruh data yang kamu masukan sudah benar atau ada data yang ingin direvisi.</p>
+
+
+
+<p>Sebelum mendapat pinjaman dana, ada proses <em>credit scoring </em>yang harus dilewati. Profilmu sebagai peminjam akan dinilai, apakah kamu layak menerima pinjaman Pintek atau tidak.</p>
+
+
+
+<p>Bunga yang dibebankan biasanya ditentukan dari hasil <em>credit scoring</em>.</p>
+
+
+
+<h3>3. Pembayaran Pertama</h3>
+
+
+
+<p>Pihak Pintek menyarankan pada peminjamnya, untuk membayar beberapa persen kepada institusi. Hal ini untuk meringankan peminjam supaya tidak terbeban dengan kredit yang terlalu besar.</p>
+
+
+
+<p>Jumlah pembayaran pertama yang direkomendasikan mulai dari 20% dari tagihan.&nbsp;</p>
+
+
+
+<p>Jadi setelah pembayaran pertama kamu bayarkan, seluruh sisa tagihan akan dipenuhi oleh uang pinjaman dari Pintek.</p>
+
+
+
+<h3>4. Penyaluran Dana</h3>
+
+
+
+<p>Setelah pengajuan pinjaman di approve dan pembayaran pertama sudah dilakukan, tagihanmu akan dilunasi oleh Pintek.</p>
+
+
+
+<p>Pintek hanya khusus melayani pinjaman pendidikan jadi sebisa mungkin dana yang disalurkan oleh Pintek benar-benar tepat sasaran untuk kebutuhan pendidikan.</p>
+
+
+
+<p>Pihak Pintek akan menyalurkan dana langsung ke rekening institusi. Rekening harus atas nama institusi, tidak bisa atas nama perorangan seperti kepala sekolah.</p>
+
+
+
+<p>Pencairan dana untuk Pintek Students Regular kurang lebih 1-3 hari kerja. Tergantung profilmu sebagai peminjam dan institusi pendidikan tempatmu mendaftar.</p>
+
+
+
+<p>Karena butuh beberapa hari untuk pencairan dana, ada baiknya kamu mengajukan pinjaman jauh-jauh hari. Setidaknya 14 hari sebelum jatuh tempo.</p>
+
+
+
+<p>Dengan demikian, prosesnya tidak terlalu mepet dan kamu bisa sedikit lebih tenang.&nbsp;</p>
+
+
+
+<h3>5. Mulai Belajar</h3>
+
+
+
+<p>Seluruh tagihan sudah dilunasi menggunakan pinjaman Pintek. Kamu sudah bisa kuliah dengan nyaman.</p>
+
+
+
+<p>Jika kamu sudah memutuskan untuk kerja sambil kuliah, sebaiknya kamu melakukannya dengan penuh komitmen dan tanggung jawab. Jangan sampai perkuliahanmu sia-sia dan berhenti di tengah jalan.</p>
+
+
+
+<p>Sayang waktunya, sayang juga uangnya.</p>
+
+
+
+<p>Ketika sudah mulai kuliah, lakukan dengan sungguh-sungguh. Jika kamu berhasil menyelesaikannya, kamu bisa mendapatkan peningkatan karir.</p>
+
+
+
+<h3>6. Pembayaran Cicilan</h3>
+
+
+
+<p>Meski kamu sudah bebas tagihan dari kampus, kamu masih memiliki tanggungan untuk membayar cicilan ke Pintek.&nbsp;</p>
+
+
+
+<p>Cicilan bisa dilakukan setiap bulan. Kamu bisa membayar cicilan melalui ATM atau teller bank. Pintek sebentar lagi juga akan membuka layanan pembayaran cicilan melalui Indomaret dan Alfamart.</p>
+
+
+
+<p>Kamu tidak bisa membayar cicilan dengan kartu kredit.</p>
+
+
+
+<p>Itu dia cara mengajukan pinjaman Pintek Students Regular untuk membiayai kuliahmu. Kredit untuk pendidikan tidak ada salahnya karena itu merupakan kredit produktif. Setelah kamu selesai menempuh pendidikan, value-mu akan naik dan kamu bisa mengejar karir yang lebih tinggi.</p>
+<a href="https://pintek.id/pintek-regular/?utm_source=blog&utm_medium=faux%20ads_2&utm_campaign=register" target="_blank"><img src="https://pintek.id/blog/wp-content/uploads/2020/11/728x90.jpg" width="728" height="90"></a><!-- AI CONTENT END 1 -->
+	</div><!-- .entry-content -->
+    	<footer class="entry-footer">
+		<div class="tags" itemprop="about"><span>Tag:</span>  <a href="https://pintek.id/blog/tag/biaya-kuliah/" rel="tag">biaya kuliah</a></div>	</footer><!-- .entry-footer -->
+
+     
+        </div> <!-- .post-content -->          
+    </div> <!-- .holder -->
+</article><!-- #post-1790 -->
+		</main><!-- #main -->
+        
+                    
+            <nav class="navigation" role="navigation">
+    			<h2 class="screen-reader-text">Navigasi Artikel</h2>
+    			<div class="nav-links">
+    				<div class="nav-previous nav-holder"><a href="https://pintek.id/blog/pinjaman-pendidikan-terbaik/" rel="prev"><span class="meta-nav">Artikel Sebelumnya</span><span class="post-title">Penyedia Pinjaman Pendidikan Terbaik bagi Karyawan yang Kuliah</span></a></div><div class="nav-next nav-holder"><a href="https://pintek.id/blog/solusi-keuangan-sekolah/" rel="next"><span class="meta-nav">Artikel Selanjutnya</span><span class="post-title">5 Solusi Keuangan Sekolah untuk Tahun Ajaran &#8220;New Normal&#8221; 2020/2021</span></a></div>    			</div>
+    		</nav>        
+                    
+	</div><!-- #primary -->
+
+    
+<aside id="secondary" class="widget-area" itemscope itemtype="http://schema.org/WPSideBar">
+	<section id="bttk_pro_recent_post-3" class="widget widget_bttk_pro_recent_post"><h2 class="widget-title" itemprop="name">Recent Posts</h2>            <ul class="style-one">
+                                    <li>
+                                                    <a target="_self" href="https://pintek.id/blog/tips-jitu-mengelola-manajemen-keuangan-bisnis-ukm/" class="post-thumbnail">
+                                <img width="286" height="190" src="https://pintek.id/blog/wp-content/uploads/2020/06/Membangun-Perencanaan-Keuangan-Pengembangan-Pendidikan-Dengan-Pintek-2.jpg" class="attachment-post-slider-thumb-size size-post-slider-thumb-size wp-post-image" alt="manajemen keuangan" loading="lazy" itemprop="image" srcset="https://pintek.id/blog/wp-content/uploads/2020/06/Membangun-Perencanaan-Keuangan-Pengembangan-Pendidikan-Dengan-Pintek-2.jpg 800w, https://pintek.id/blog/wp-content/uploads/2020/06/Membangun-Perencanaan-Keuangan-Pengembangan-Pendidikan-Dengan-Pintek-2-300x200.jpg 300w, https://pintek.id/blog/wp-content/uploads/2020/06/Membangun-Perencanaan-Keuangan-Pengembangan-Pendidikan-Dengan-Pintek-2-768x511.jpg 768w" sizes="(max-width: 286px) 100vw, 286px" />                            </a>
+                                                <div class="entry-header">
+                            <span class="cat-links"><a target="_self" href="https://pintek.id/blog/category/bisnis-ukm/tips-bisnis-bisnis-ukm/" alt="View all posts in Tips Bisnis">Tips Bisnis</a></span>                            <h3 class="entry-title"><a target="_self" href="https://pintek.id/blog/tips-jitu-mengelola-manajemen-keuangan-bisnis-ukm/">Tips Jitu Mengelola Manajemen Keuangan Bisnis UKM</a></h3>
+
+                                                            <div class="entry-meta">
+                                    <span class="posted-on"><a target="_self" href="https://pintek.id/blog/tips-jitu-mengelola-manajemen-keuangan-bisnis-ukm/">
+                                        <time datetime="2022-01-24">Januari 24, 2022</time></a>
+                                    </span>
+                                </div>
+                                                    </div>                        
+                    </li>        
+                                    <li>
+                                                    <a target="_self" href="https://pintek.id/blog/tips-menjadi-distributor-peralatan-sekolah/" class="post-thumbnail">
+                                <img width="330" height="190" src="https://pintek.id/blog/wp-content/uploads/2021/03/usaha-modal-kecil-Kerja-keras-menjadi-kunci-utama-berbisnis-330x190.jpg" class="attachment-post-slider-thumb-size size-post-slider-thumb-size wp-post-image" alt="usaha modal kecil - Kerja keras menjadi kunci utama berbisnis" loading="lazy" itemprop="image" />                            </a>
+                                                <div class="entry-header">
+                            <span class="cat-links"><a target="_self" href="https://pintek.id/blog/category/bisnis-ukm/tips-bisnis-bisnis-ukm/" alt="View all posts in Tips Bisnis">Tips Bisnis</a></span>                            <h3 class="entry-title"><a target="_self" href="https://pintek.id/blog/tips-menjadi-distributor-peralatan-sekolah/">Sukses Jadi Distributor Peralatan Sekolah, Ini Strateginya</a></h3>
+
+                                                            <div class="entry-meta">
+                                    <span class="posted-on"><a target="_self" href="https://pintek.id/blog/tips-menjadi-distributor-peralatan-sekolah/">
+                                        <time datetime="2022-01-23">Januari 23, 2022</time></a>
+                                    </span>
+                                </div>
+                                                    </div>                        
+                    </li>        
+                                    <li>
+                                                    <a target="_self" href="https://pintek.id/blog/bangkit-lagi-ini-dia-potensi-bisnis-sektor-pendidikan-yang-bisa-dijalani-pasca-pandemi/" class="post-thumbnail">
+                                <img width="330" height="190" src="https://pintek.id/blog/wp-content/uploads/2021/03/cara-bisnis-online-melayani-pelanggan-dengan-cepat-dan-ramah-330x190.jpg" class="attachment-post-slider-thumb-size size-post-slider-thumb-size wp-post-image" alt="Rencana Bisnis Berdasarkan Isinya" loading="lazy" itemprop="image" />                            </a>
+                                                <div class="entry-header">
+                            <span class="cat-links"><a target="_self" href="https://pintek.id/blog/category/bisnis-ukm/tips-bisnis-bisnis-ukm/" alt="View all posts in Tips Bisnis">Tips Bisnis</a></span>                            <h3 class="entry-title"><a target="_self" href="https://pintek.id/blog/bangkit-lagi-ini-dia-potensi-bisnis-sektor-pendidikan-yang-bisa-dijalani-pasca-pandemi/">Bangkit Lagi, Ini Dia Potensi Bisnis Sektor Pendidikan yang Bisa Dijalani Pasca Pandemi</a></h3>
+
+                                                            <div class="entry-meta">
+                                    <span class="posted-on"><a target="_self" href="https://pintek.id/blog/bangkit-lagi-ini-dia-potensi-bisnis-sektor-pendidikan-yang-bisa-dijalani-pasca-pandemi/">
+                                        <time datetime="2022-01-22">Januari 22, 2022</time></a>
+                                    </span>
+                                </div>
+                                                    </div>                        
+                    </li>        
+                            </ul>
+            </section><section id="bttk_custom_categories-5" class="widget widget_bttk_custom_categories"><h2 class="widget-title" itemprop="name">Categories</h2><div class="blossomthemes-custom-categories-wrap"><ul class="blossomthemes-custom-categories-meta-wrap"><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/09/3-Cara-Menyiapkan-Tabungan-Pendidikan-Anak-Sejak-Dini-3.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/keuangan/"><span class="cat-title">Keuangan</span><span class="post-count">210 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/10/Manajemen-Proyek-Pengembangan-Pendidikan-Vokasi-Menyambut-Industri-4.0-2.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/komunitas/"><span class="cat-title">Komunitas</span><span class="post-count">6 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/11/Dompet-Jebol-Ini-Cara-Menghemat-Uang-Agar-Tidak-Boros-1.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/life/"><span class="cat-title">Life</span><span class="post-count">87 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/10/5-Peran-Lembaga-Pendidikan-untuk-Peningkatan-Ekonomi-Digital-4.jpeg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/media-corner/"><span class="cat-title">Media Corner</span><span class="post-count">52 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/11/Mau-Kuliah-Kenali-Jenis-jenis-Perguruan-Tinggi-di-Indonesia-3.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/pendidikan/"><span class="cat-title">Pendidikan</span><span class="post-count">340 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/10/Masalah-Keuangan-Sekolah-Tanda-Tanda-Penyebab-dan-Solusinya-2.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/promo/"><span class="cat-title">Promo</span><span class="post-count">6 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/12/07122020_Web-banner_Siplah_1280-x-960-px_2-FA-01-330x190.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/siplah/"><span class="cat-title">SIPLah</span><span class="post-count">85 Post(s)</span></a></li><li style="background: url(https://pintek.id/blog/wp-content/uploads/2020/12/jenis-investasi-2-330x190.jpg) no-repeat"><a target="_self" href="https://pintek.id/blog/category/tips-sukses/"><span class="cat-title">Tips Sukses</span><span class="post-count">8 Post(s)</span></a></li></ul></div></section><section id="bttk_advertisement_widget-2" class="widget widget_bttk_advertisement_widget">        
+            <div class="bttk-add-holder">
+                <div class="bttk-add-inner-holder">
+                    <div class="text-holder">
+	                    <h2 class="widget-title" itemprop="name">Cicilan Pendidikan</h2>                              
+                    </div>
+                                            <div class="icon-holder">
+                            <a href="https://pintek.id/pintek-regular/?utm_source=blog&#038;utm_medium=faux%20ads_3&#038;utm_campaign=register" rel="noopener noexternal" target="_blank">                            <img width="720" height="300" src="https://pintek.id/blog/wp-content/uploads/2020/11/banner.jpg" class="attachment-full size-full" alt="Cicilan Pendidikan" loading="lazy" srcset="https://pintek.id/blog/wp-content/uploads/2020/11/banner.jpg 720w, https://pintek.id/blog/wp-content/uploads/2020/11/banner-300x125.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" /></a>
+                        </div>
+                                    
+        
+                </div>
+			</div>
+        </section></aside><!-- #secondary -->
+            
+            </div><!-- .container -->        
+        </div><!-- .site-content -->
+        
+        <section class="recommended-post">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Rekomendasi untuk Anda</h2>                </header>    
+                <div class="post-wrapper">    		
+    			                
+                    <article class="post">
+                        <div class="holder">
+                            <div class="top">
+                                <div class="post-thumbnail">
+                                    <a href="https://pintek.id/blog/cara-menabung-yang-benar/" class="post-thumbnail">
+                                    <img width="374" height="249" src="https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-374x249.jpg" class="attachment-blossom-pin-related size-blossom-pin-related wp-post-image" alt="Cara menabung yang benar" loading="lazy" itemprop="image" srcset="https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-374x249.jpg 374w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-300x200.jpg 300w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-1024x683.jpg 1024w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-768x513.jpg 768w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-1536x1025.jpg 1536w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-2048x1367.jpg 2048w, https://pintek.id/blog/wp-content/uploads/2020/11/portrait-cheery-young-girl-holding-piggy-bank-1-min-90x60.jpg 90w" sizes="(max-width: 374px) 100vw, 374px" />                                    </a>
+                                </div>
+                                <header class="entry-header">
+                                <span class="category" itemprop="about"><a href="https://pintek.id/blog/category/keuangan/" rel="category tag">Keuangan</a></span><h3 class="entry-title"><a href="https://pintek.id/blog/cara-menabung-yang-benar/" rel="bookmark">Cara Menabung yang Benar dan Efisien Menurut Pakar Keuangan</a></h3>                        
+                                </header>                                
+                            </div> <!-- .top -->
+                            <div class="bottom">
+                                <span class="posted-on"><a href="https://pintek.id/blog/cara-menabung-yang-benar/" rel="bookmark"><time class="entry-date published" datetime="2021-11-12T11:28:25+07:00" itemprop="datePublished">November 12, 2021</time><time class="updated" datetime="2021-11-12T11:29:08+07:00" itemprop="dateModified">November 12, 2021</time></a></span>                            </div> <!-- .bottom --> 
+                    </div> <!-- .holder -->
+        			</article>            
+    			                
+                    <article class="post">
+                        <div class="holder">
+                            <div class="top">
+                                <div class="post-thumbnail">
+                                    <a href="https://pintek.id/blog/investasi-saham/" class="post-thumbnail">
+                                    <img width="374" height="249" src="https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek-374x249.jpg" class="attachment-blossom-pin-related size-blossom-pin-related wp-post-image" alt="Investasi Saham" loading="lazy" itemprop="image" srcset="https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek-374x249.jpg 374w, https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek-300x200.jpg 300w, https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek-768x512.jpg 768w, https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek-90x60.jpg 90w, https://pintek.id/blog/wp-content/uploads/2021/03/Perhitungan-keuntungan-investasi-jangka-pendek.jpg 1024w" sizes="(max-width: 374px) 100vw, 374px" />                                    </a>
+                                </div>
+                                <header class="entry-header">
+                                <span class="category" itemprop="about"><a href="https://pintek.id/blog/category/keuangan/" rel="category tag">Keuangan</a></span><h3 class="entry-title"><a href="https://pintek.id/blog/investasi-saham/" rel="bookmark">Investasi Saham Bikin Cuan, Begini Perhitungan Keuntungannya!</a></h3>                        
+                                </header>                                
+                            </div> <!-- .top -->
+                            <div class="bottom">
+                                <span class="posted-on"><a href="https://pintek.id/blog/investasi-saham/" rel="bookmark"><time class="entry-date published" datetime="2021-10-26T17:30:21+07:00" itemprop="datePublished">Oktober 26, 2021</time><time class="updated" datetime="2021-10-26T17:28:45+07:00" itemprop="dateModified">Oktober 26, 2021</time></a></span>                            </div> <!-- .bottom --> 
+                    </div> <!-- .holder -->
+        			</article>            
+    			                
+                    <article class="post">
+                        <div class="holder">
+                            <div class="top">
+                                <div class="post-thumbnail">
+                                    <a href="https://pintek.id/blog/investasi-syariah/" class="post-thumbnail">
+                                    <img width="374" height="249" src="https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-374x249.jpg" class="attachment-blossom-pin-related size-blossom-pin-related wp-post-image" alt="Investasi syariah" loading="lazy" itemprop="image" srcset="https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-374x249.jpg 374w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-300x200.jpg 300w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-1024x683.jpg 1024w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-768x512.jpg 768w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-1536x1024.jpg 1536w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-2048x1366.jpg 2048w, https://pintek.id/blog/wp-content/uploads/2021/06/Investasi-syariah-90x60.jpg 90w" sizes="(max-width: 374px) 100vw, 374px" />                                    </a>
+                                </div>
+                                <header class="entry-header">
+                                <span class="category" itemprop="about"><a href="https://pintek.id/blog/category/keuangan/" rel="category tag">Keuangan</a></span><h3 class="entry-title"><a href="https://pintek.id/blog/investasi-syariah/" rel="bookmark">Investasi Syariah: Jenis, Cara Kerja dan Simulasi Perhitungan Imbal Hasilnya!</a></h3>                        
+                                </header>                                
+                            </div> <!-- .top -->
+                            <div class="bottom">
+                                <span class="posted-on"><a href="https://pintek.id/blog/investasi-syariah/" rel="bookmark"><time class="entry-date published" datetime="2021-11-26T10:00:51+07:00" itemprop="datePublished">November 26, 2021</time><time class="updated" datetime="2021-11-26T07:57:31+07:00" itemprop="dateModified">November 26, 2021</time></a></span>                            </div> <!-- .bottom --> 
+                    </div> <!-- .holder -->
+        			</article>            
+    			                </div><!-- .post-wrapper -->
+    	   </div> <!-- .container -->
+        </section>
+        <div class="comment-section">
+    <div class="container">
+		<div id="comments" class="comments-area">
+
+				<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Tinggalkan Balasan <small><a rel="nofollow" id="cancel-comment-reply-link" href="/cara-mengajukan-pinjaman/#respond" style="display:none;">Batalkan balasan</a></small></h3><form action="https://pintek.id/blog/wp-comments-post.php" method="post" id="commentform" class="comment-form"><p class="comment-notes"><span id="email-notes">Alamat email Anda tidak akan dipublikasikan.</span> Ruas yang wajib ditandai <span class="required">*</span></p><p class="comment-form-comment"><label class="screen-reader-text">Komentar</label><textarea id="comment" name="comment" placeholder="Komentar" cols="45" rows="8" aria-required="true"></textarea></p><p class="comment-form-author"><label class="screen-reader-text">Nama Lengkap</label><input id="author" name="author" placeholder="Nama*" type="text" value="" size="30" aria-required='true' /></p>
+<p class="comment-form-email"><label class="screen-reader-text">E-mail</label><input id="email" name="email" placeholder="E-mail*" type="text" value="" size="30" aria-required='true' /></p>
+<p class="comment-form-url"><label class="screen-reader-text">Situs Web</label><input id="url" name="url" placeholder="Situs Web" type="text" value="" size="30" /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /> <label for="wp-comment-cookies-consent">Simpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya.</label></p>
+<p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Kirim Komentar" /> <input type='hidden' name='comment_post_ID' value='1790' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p></form>	</div><!-- #respond -->
+			</div>		
+	</div> <!-- .container -->
+</div> <!-- .comment-section -->
+
+            
+            </div><!-- .container -->        
+        </div><!-- .site-content -->
+    <div class="newsletter-section"><div class="container">                <div class="blossomthemes-email-newsletter-wrapper" id="boxes-3063" style="background: ; color:  ">
+
+                    
+                    <div class="text-holder" >
+                        <h3>Newsletter Pintek Blog</h3>                                            </div>
+                    <form id="blossomthemes-email-newsletter-3063" class="blossomthemes-email-newsletter-window-3063">
+                                                    <input type="text" name="subscribe-email" required="required" class="subscribe-email-3063" value="" placeholder="Your Email">
+                                                <div id="loader-3063" style="display: none">
+                            <div class="table">
+                                <div class="table-row">
+                                    <div class="table-cell">
+                                        <img src="https://pintek.id/blog/wp-content/plugins/blossomthemes-email-newsletter/public/css/loader.gif">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="submit" name="subscribe-submit" class="subscribe-submit-3063" value="Subscribe">
+                        <input type="hidden" id="bten_subscription_nonce_3063" name="bten_subscription_nonce_3063" value="31de058cf6" /><input type="hidden" name="_wp_http_referer" value="/cara-mengajukan-pinjaman/" />                    </form>
+
+                    
+                    <div class="bten-response" id="bten-response-3063"><span></span></div>
+                    <div id="mask-3063"></div>
+                </div>
+                <style>#mask-3063{position:fixed;width:100%;height:100%;left:0;top:0;z-index:9000;background-color:#000;display:none}#boxes-3063 #dialog{width:750px;height:300px;padding:10px;background-color:#fff;font-family:"Segoe UI Light",sans-serif;font-size:15pt}#loader-3063{position:absolute;top:27%;left:0;width:100%;height:80%;text-align:center;font-size:50px}#loader-3063 .table{display:table;width:100%;height:100%}#loader-3063 .table-row{display:table-row}#loader-3063 .table-cell{display:table-cell;vertical-align:middle}</style><script>jQuery(document).ready(function(){jQuery(document).on("submit","form#blossomthemes-email-newsletter-3063",function(e){e.preventDefault();jQuery(".subscribe-submit-3063").attr("disabled","disabled");var email=jQuery(".subscribe-email-3063").val();var fname=jQuery(".subscribe-fname-3063").val();var confirmation=jQuery(".subscribe-confirmation-3063").val();var sid=3063;var nonce=jQuery("#bten_subscription_nonce_3063").val();jQuery.ajax({type:"post",dataType:"json",url:bten_ajax_data.ajaxurl,data:{action:"subscription_response",email:email,fname:fname,sid:sid,confirmation:confirmation,nonce:nonce},beforeSend:function(){jQuery("#loader-3063").fadeIn(500)},success:function(response){jQuery(".subscribe-submit-3063").attr("disabled","disabled");if(response.type==="success"){jQuery("#bten-response-3063 span").html(response.message);jQuery("#bten-response-3063").fadeIn("slow").delay("3000").fadeOut("3000",function(){jQuery(".subscribe-submit-3063").removeAttr("disabled","disabled");jQuery("form#blossomthemes-email-newsletter-3063").find("input[type=text]").val("");jQuery("form#blossomthemes-email-newsletter-3063").find("input[type=checkbox]").prop("checked",!1)})}else{jQuery("#bten-response-3063 span").html(response.message);jQuery("#bten-response-3063").fadeIn("slow").delay("3000").fadeOut("3000",function(){jQuery(".subscribe-submit-3063").removeAttr("disabled","disabled");jQuery("form#blossomthemes-email-newsletter-3063").find("input[type=text]").val("");jQuery("form#blossomthemes-email-newsletter-3063").find("input[type=checkbox]").prop("checked",!1)})}},complete:function(){jQuery("#loader-3063").fadeOut(500)}})})});</script>    <div class="social-networks">
+        <span class="title">Pintek Social Media</span>        <ul>
+        	                <li>
+                    <a href="https://www.facebook.com/pintek.id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.instagram.com/pintek.id/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.linkedin.com/company/pintekid/" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://www.youtube.com/channel/UCJwyDHnI_4o8SKgjHAL7GyA" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </li>    	   
+                                <li>
+                    <a href="https://twitter.com/pintek_id" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>    	   
+                    	</ul>
+    </div>
+        </div></div>    <footer id="colophon" class="site-footer" itemscope itemtype="http://schema.org/WPFooter">
+    
+        <div class="footer-t">
+            <div class="container">
+                <div class="col-3 grid">
+                    <div class="col"><section id="text-1" class="widget widget_text"><h2 class="widget-title" itemprop="name">Tentang Pintek</h2>			<div class="textwidget"><a title="PINTEK" href="https://pintek.id/"><img alt="Cicilan Pendidikan" src="https://pintek.id/blog/wp-content/uploads/2020/05/pintek-logo-color.png"></a><br/><br><p style="font-size:14px;">Pintek merupakan perusahaan teknologi finansial ( Peer-to-Peer Lending ) yang memiliki misi mendorong transformasi pendidikan melalui inovasi layanan keuangan. Terdaftar dan diawasi oleh OJK sejak tahun 2018. Pintek menyediakan akses dana untuk pelajar / orang tua murid untuk biaya belajar ( uang pangkal, uang semester, SPP, uang kursus, dsb. ), serta lembaga pendidikan dalam pengembangan fasilitas, pengadaan buku, alat peraga, dsb. Dengan layanan ini, Pintek berkomitmen untuk menjadi roda penggerak perkembangan pendidikan Indonesia.</p></div>
+		</section></div><div class="col"><section id="text-3" class="widget widget_text">			<div class="textwidget"><ul>
+<li> <a href="https://pintek.id/pintek-regular">Cicilan Biaya Kuliah</a></li>
+<li> <a href="https://pintek.id/pintek-pro">Pintek Pro</a></li>
+<li> <a href="https://pintek.id/modal-kerja">Pinjaman Modal Kerja</a></li>
+<li> <a href="https://pintek.id/invoice-financing">Pendanaan vendor Pendidikan</a></li>
+<li> <a href="https://pintek.id/career">Karir</a></li>
+</ul></div>
+		</section></div><div class="col"><section id="text-2" class="widget widget_text">			<div class="textwidget"><ul>
+<li> <a href="https://pintek.id/blog/category/media-corner/">Media Release</a></li>
+<li> <a href="https://pintek.id/kebijakan-privasi">Kebijakan Privasi</a></li>
+<li> <a href="https://pintek.id/syarat-ketentuan">Syarat dan Ketentuan</a></li>
+<li> <a href="https://pintek.id/perhatian-mengenai-risiko">Disclaimer Resiko</a></li>
+<li> <a href="https://pintek.id/ketentuan-tandatangan-digital">ketentuan Tanda Tangan Digital</a></li>
+</ul></div>
+		</section></div>                </div>
+            </div><!-- .container -->
+        </div><!-- .footer-t -->
+        <div class="footer-b">
+		<div class="container">
+			<div class="site-info">            
+            PT Pinduit Teknologi Indonesia
+            </div>
+                <nav class="footer-nav">
+            </nav>
+    		</div>
+	</div>
+        <button aria-label="go to top" class="back-to-top">
+        <span><i class="fas fa-long-arrow-alt-up"></i></span>
+    </button>
+        </footer><!-- #colophon -->
+        </div><!-- #page -->
+                <div class="brave_popup brave_popup--popup" id="brave_popup_3170" data-loaded="false" >
+               <!-- <p></p> -->
+               <div id="brave_popup_3170__step__0" class="brave_popup__step_wrap brave_popup__step--mobile-noContent"><div class="brave_popup__step brave_popup__step__desktop  position_bottom_right closeButton_icon brave_popup__step--boxed closeButtonPosition_above_right" data-nomobilecontent="true" data-width="300" data-height="276" data-open="false" style="z-index:99999"  data-exitanimlength="0.5" data-layout="boxed" data-position="bottom_right"><div class="brave_popup__step__inner">
+                     <div class="brave_popupSections__wrap">
+                        <div class="brave_popupMargin__wrap">
+                           <div class="brave_popup__step__close"><div class="brave_popup__close brave_popup__close--above_right brave_popup__close--icon" onclick="brave_close_popup('3170', 0, false)" onkeypress="if(event.key == 'Enter') { brave_close_popup('3170', 0, false) }"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><rect x="0" fill="none" width="20" height="20"/><g><path d="M14.95 6.46L11.41 10l3.54 3.54-1.41 1.41L10 11.42l-3.53 3.53-1.42-1.42L8.58 10 5.05 6.47l1.42-1.42L10 8.58l3.54-3.53z"/></g></svg></div></div>
+                           <div class="brave_popup__step__popup"><div class="brave_popup__step__content"><div class="brave_popup__step__elements"><div class="brave_popup__elements_wrap "><div id="brave_element--MN1hyhzsaxCSnhrOQdv" class="brave_element brave_element--text ">
+                  <div class="brave_element__wrap ">
+                     <div class="brave_element__styler ">
+                        <div class="brave_element__inner">
+                           
+                              <div class="brave_element__text_inner">Mau Nyicil Biaya Pendidikan.?
+Klik Disini</div>
+                              
+                           
+                        </div>
+                     </div>
+                  </div>
+               </div><div id="brave_element--MN1hyhzsaxCSnhrOQdw" class="brave_element brave_element--image   ">
+                  <div class="brave_element__wrap">
+                     <div class="brave_element__styler">
+                        <div class="brave_element__inner">
+                           <div class="brave_element__image_inner">
+                              
+                                 
+                                 <img class="brave_element__image  brave_element_img_item skip-lazy no-lazyload" data-lazy="https://pintek.id/blog/wp-content/uploads/2020/11/Newsletter-Biaya-Kuliah-Makin-Murah.jpg" src="https://pintek.id/blog/wp-content/plugins/brave-popup-builder/assets/images/preloader.png" alt="" />
+                              
+                           </div>
+                           
+                        </div>
+                     </div>
+                  </div>
+               </div><div id="brave_element--MN1t4lZHfaM1Hd99LFS" class="brave_element brave_element--button  brave_element--has-click-action">
+                  <div class="brave_element__wrap">
+                     <div class="brave_element__styler">
+                        <a class="brave_element__inner_link " onclick="" href="https://pintek.id/pintek-regular?utm_source=PintekBlog&utm_medium=Popupbutton&utm_campaign=yangpentingbelajar" target="_blank"    >
+                           <div class="brave_element__button_text">Ajukan Cicilan Pendidikan</div>
+                        </a>
+                     </div>
+                  </div>
+               </div></div></div></div></div>
+                           
+                        </div>
+                     </div>
+                  </div></div><div class="brave_popup__step brave_popup__step__mobile brave_popup__step--noContent position_center closeButton_icon brave_popup__step--boxed closeButtonPosition_inside_right has_overlay" data-width="320" data-height="480" data-open="false" style="z-index:99999" data-nomobilecontent="true"  data-exitanimlength="0.5" data-layout="boxed" data-position="center"><div class="brave_popup__step__inner">
+                     <div class="brave_popupSections__wrap">
+                        <div class="brave_popupMargin__wrap">
+                           <div class="brave_popup__step__close"><div class="brave_popup__close brave_popup__close--inside_right brave_popup__close--icon" onclick="brave_close_popup('3170', 0, false)" onkeypress="if(event.key == 'Enter') { brave_close_popup('3170', 0, false) }"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><rect x="0" fill="none" width="20" height="20"/><g><path d="M14.95 6.46L11.41 10l3.54 3.54-1.41 1.41L10 11.42l-3.53 3.53-1.42-1.42L8.58 10 5.05 6.47l1.42-1.42L10 8.58l3.54-3.53z"/></g></svg></div></div>
+                           <div class="brave_popup__step__popup"><div class="brave_popup__step__content"><div class="brave_popup__step__elements"><div class="brave_popup__elements_wrap "></div></div></div></div>
+                           
+                        </div>
+                     </div>
+                  </div><div class="brave_popup__step__overlay " ></div></div></div>            </div>
+         <div id="bravepop_element_tooltip"></div><div id="bravepop_element_lightbox"><div id="bravepop_element_lightbox_close" onclick="brave_lightbox_close()"></div><div id="bravepop_element_lightbox_content"></div></div>            <script>
+               
+               brave_popup_data[3170] = {
+                  title: 'Side Pop Up &#8211; Cicilan Pendidikan',
+                  type: 'popup',
+                  fonts: ["PT Sans"],
+                  advancedAnimation:false,
+                  hasAnimation: true,
+                  hasContAnim:  false,
+                  animationData: [{"desktop":{"elements":[{"animation":{"load":{"props":{"start":{"opacity":0,"posy":50},"end":{"opacity":100,"posy":0}},"duration":500,"delay":0,"easing":"easeInSine","preset":"fadeInBottom"},"continious":{},"exit":{}},"id":"popup","top":"","left":""}],"totalDuration":500},"mobile":{"elements":[],"totalDuration":0}}],
+                  videoData: [],
+                  hasYoutube: false,
+                  hasVimeo: false,
+                  settings: {"goal":"newsletter","goalAction":{"step":0,"type":"step"},"audience":{"devices":"desktop"},"frequency":{},"placement":{"exclude":{"pages":[2009,2349,3129,3135,2467,3298,3886,5253],"posts":[3453,3439]}},"trigger":{}},
+                  close: [{"desktop":{},"mobile":{}}],
+                  forceLoad: false,
+                  forceStep: false,
+                  hasDesktopEmbed: false,
+                  hasMobileEmbed: false,
+                  schedule:{},
+                  embedLock: false,
+                  ajaxLoad: false,
+                  ajaxLoaded: false,
+                  timers: [],
+               }
+               document.addEventListener("DOMContentLoaded", function(event) {
+                  brave_init_popup(3170, brave_popup_data[3170]);
+               });
+
+                        </script>
+                  <style type='text/css'>
+               #brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__step__inner{ width: 300px;  height: 276px;font-family:Arial;}#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_element__wrap{ font-family:Arial;}#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popupMargin__wrap{ top:-15px; left:-15px; }#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__step__popup{ box-shadow: 0 0 15px rgba(0,0,0, 0.1); }#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__step__content{ background-color: rgba(255,255,255, 1); }#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__step__overlay{ background-color: rgba(0,0,0, 0.7);}#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__close{ font-size:20px; width:20px; color:rgba(44,64,152, 1);top:-26.666666666667px}
+                        #brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__close svg{ width:20px; height:20px;}
+                        #brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popup__close svg path{ fill:rgba(44,64,152, 1);}#brave_popup_3170__step__0 .brave_popup__step__desktop .brave_popupSections__wrap.brave_element-3170_0_openAnim{ animation: bravefadeInBottom 0.5s linear; animation-timing-function: linear; }#brave_popup_3170__step__0 #brave_element--MN1hyhzsaxCSnhrOQdv{ width: 265px;height: 57px;top: 159px;left: 17px;z-index: 0;}#brave_popup_3170__step__0 #brave_element--MN1hyhzsaxCSnhrOQdw{ width: 300.5811965812px;height: 157px;top: 1px;left: 0px;z-index: 1;}#brave_popup_3170__step__0 #brave_element--MN1t4lZHfaM1Hd99LFS{ width: 204px;height: 37px;top: 223px;left: 49px;z-index: 2;}#brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__step__inner{ width: 320px;  height: 480px;margin-top:-240px;font-family:Arial;}#brave_popup_3170__step__0 .brave_popup__step__mobile .brave_element__wrap{ font-family:Arial;}#brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__step__content{ background-color: rgba(255,255,255, 1); }#brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__step__overlay{ background-color: rgba(0,0,0, 0.7);}#brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__close{ font-size:24px; width:24px; color:rgba(0,0,0, 1);top:-32px}
+                        #brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__close svg{ width:24px; height:24px;}
+                        #brave_popup_3170__step__0 .brave_popup__step__mobile .brave_popup__close svg path{ fill:rgba(0,0,0, 1);}#brave_popup_3170__step__0 #brave_element--MN1hyhzsaxCSnhrOQdv .brave_element__text_inner{
+            text-align: center;font-size: 15px;font-family: 'PT Sans';line-height: 1.7em;letter-spacing: -0.4px;font-weight: bold;color: rgba(44,64,152, 1);}#brave_popup_3170__step__0 #brave_element--MN1hyhzsaxCSnhrOQdw .brave_element__styler{ }#brave_popup_3170__step__0 #brave_element--MN1hyhzsaxCSnhrOQdw img{ }#brave_popup_3170__step__0 #brave_element--MN1t4lZHfaM1Hd99LFS .brave_element__styler{
+            font-size: 13px;font-weight: bold;color: rgba(255,255,255, 1);box-shadow: 0 0 10px rgba(0,0,0, 1);background-color: rgba(44,64,152, 1);line-height: 37px;}            </style>
+      <link rel='stylesheet' id='bravepop_front_css-css'  href='https://pintek.id/blog/wp-content/plugins/brave-popup-builder/assets/css/frontend.min.css' type='text/css' media='all' />
+<script type='text/javascript' id='blossomthemes-email-newsletter-js-extra'>
+/* <![CDATA[ */
+var bten_ajax_data = {"ajaxurl":"https:\/\/pintek.id\/blog\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/blossomthemes-email-newsletter/public/js/blossomthemes-email-newsletter-public.min.js' id='blossomthemes-email-newsletter-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/blossomthemes-email-newsletter/public/js/all.min.js' id='all-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/blossomthemes-toolkit/public/js/isotope.pkgd.min.js' id='isotope-pkgd-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/imagesloaded.min.js' id='imagesloaded-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/masonry.min.js' id='masonry-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/blossomthemes-toolkit/public/js/blossomthemes-toolkit-public.min.js' id='blossomthemes-toolkit-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/blossomthemes-toolkit/public/js/fontawesome/v4-shims.min.js' id='v4-shims-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/dist/vendor/regenerator-runtime.min.js' id='regenerator-runtime-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/dist/vendor/wp-polyfill.min.js' id='wp-polyfill-js'></script>
+<script type='text/javascript' id='contact-form-7-js-extra'>
+/* <![CDATA[ */
+var wpcf7 = {"api":{"root":"https:\/\/pintek.id\/blog\/wp-json\/","namespace":"contact-form-7\/v1"},"cached":"1"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/contact-form-7/includes/js/index.js' id='contact-form-7-js'></script>
+<script type='text/javascript' id='rocket-browser-checker-js-after'>
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+</script>
+<script type='text/javascript' id='rocket-preload-links-js-extra'>
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"\/blog(\/(.+\/)?feed\/?.+\/?|\/(?:.+\/)?embed\/|\/(index\\.php\/)?wp\\-json(\/.*|$))|\/wp-admin\/|\/logout\/|\/wp-login.php","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"https:\/\/pintek.id\/blog","onHoverDelay":"100","rateThrottle":"3"};
+/* ]]> */
+</script>
+<script type='text/javascript' id='rocket-preload-links-js-after'>
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/themes/blossom-pin/js/owl.carousel.min.js' id='owl-carousel-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/themes/blossom-pin/js/owlcarousel2-a11ylayer.min.js' id='owlcarousel2-a11ylayer-js'></script>
+<script type='text/javascript' id='blossom-pin-js-extra'>
+/* <![CDATA[ */
+var blossom_pin_data = {"rtl":"","ajax_url":"https:\/\/pintek.id\/blog\/wp-admin\/admin-ajax.php","single":"1"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/themes/blossom-pin/js/custom.min.js' id='blossom-pin-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/themes/blossom-pin/js/modal-accessibility.min.js' id='blossom-pin-modal-js'></script>
+<script type='text/javascript' id='blossom-pin-ajax-js-extra'>
+/* <![CDATA[ */
+var blossom_pin_ajax = {"url":"https:\/\/pintek.id\/blog\/wp-admin\/admin-ajax.php","startPage":"1","maxPages":"0","nextLink":"","autoLoad":"infinite_scroll"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/themes/blossom-pin/js/ajax.min.js' id='blossom-pin-ajax-js'></script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-includes/js/comment-reply.min.js' id='comment-reply-js'></script>
+<script type='text/javascript' id='bravepop_front_js-js-extra'>
+/* <![CDATA[ */
+var bravepop_global = {"loggedin":"false","isadmin":"false","referer":"","security":"3c0dacd477","goalSecurity":"1e5dbcc897","ajaxURL":"https:\/\/pintek.id\/blog\/wp-admin\/admin-ajax.php","field_required":"Required","no_html_allowed":"No Html Allowed","invalid_number":"Invalid Number","invalid_email":"Invalid Email","invalid_url":"Invalid URL","invalid_date":"Invalid Date","fname_required":"First Name is Required.","lname_required":"Last Name is Required.","username_required":"Username is Required.","email_required":"Email is Required.","email_invalid":"Invalid Email addresss.","pass_required":"Password is Required.","pass_short":"Password is too Short.","yes":"Yes","no":"No","login_error":"Something Went Wrong. Please contact the Site administrator.","pass_reset_success":"Please check your Email for the Password reset link.","customFonts":[]};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://pintek.id/blog/wp-content/plugins/brave-popup-builder/assets/frontend/brave.js' id='bravepop_front_js-js'></script>
+         <script>
+                     </script>
+      
+</body>
+</html>

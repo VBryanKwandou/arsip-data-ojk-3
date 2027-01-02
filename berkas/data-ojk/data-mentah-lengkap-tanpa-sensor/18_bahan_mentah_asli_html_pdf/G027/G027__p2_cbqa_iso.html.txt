@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>CBQA GLOBAL Certificate Validation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/Logo_circle.png" sizes="32x32" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+
+        :root {
+            --cbqa-teal: #309ea8;
+            --cbqa-black: #000000;
+            --cbqa-white: #ffffff;
+            --cbqa-nav-height: 76px;
+        }
+
+        * {
+            font-family: 'Inter', sans-serif !important;
+            font-size: 16px !important;
+            font-weight: 400 !important;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif !important;
+            font-weight: 300;
+            font-size: 16px;
+            background-color: var(--cbqa-white);
+            color: var(--cbqa-black);
+            line-height: 1.6;
+            margin: 0;
+            padding-top: calc(var(--cbqa-nav-height) - 100px);
+        }
+
+        /* ── FIXED NAV WRAPPER ── */
+        .cbqa-nav-fixed {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 9999;
+            padding: 30px 24px 8px;
+            background: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: var(--cbqa-nav-height);
+        }
+
+        .cbqa-nav-fixed .cbqa-logo img {
+            height: 44px;
+            width: auto;
+            display: block;
+            flex-shrink: 0;
+        }
+
+        .cbqa-nav-fixed .cbqa-site-nav {
+            flex: 1;
+            min-width: 0;
+        }
+
+        /* ── PAGE CONTENT STYLES ── */
+        /* Hero banner */
+        .cv-hero {
+            width: 100%;
+            min-height: 100vh;
+            background-color: #309EA8;
+            background-image:
+                linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 45%, rgba(0,0,0,0) 100%),
+                url('/assets/images/hero-validation.webp?v=1');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            padding: 80px;
+        }
+
+        .cv-hero-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0;
+            width: 100%;
+        }
+
+        .cv-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .cv-breadcrumb a {
+            color: rgba(255, 255, 255, 0.85) !important;
+            text-decoration: none !important;
+            font-size: 14px !important;
+            font-weight: 400 !important;
+        }
+
+        .cv-breadcrumb a:hover {
+            color: #ffffff !important;
+        }
+
+        .cv-breadcrumb svg {
+            width: 10px;
+            height: 10px;
+            fill: rgba(255, 255, 255, 0.7);
+            flex-shrink: 0;
+        }
+
+        .cv-breadcrumb span {
+            color: #ffffff !important;
+            font-size: 14px !important;
+            font-weight: 400 !important;
+        }
+
+        .cv-hero-title {
+            color: #ffffff !important;
+            font-size: 48px !important;
+            font-weight: 600 !important;
+            margin: 0 0 16px 0 !important;
+            text-transform: none !important;
+            line-height: 1.2 !important;
+        }
+
+        /* Glass container for hero title + description (matches cbqaglobal.com/about-us) */
+        .cv-hero-glass {
+            position: relative;
+            isolation: isolate;
+            width: 60%;
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: 0 9px 36px rgba(31, 38, 135, 0.105);
+        }
+
+        .cv-hero-glass::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            background-color: rgba(20, 20, 20, 0.40);
+            background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.03), transparent 50%);
+            pointer-events: none;
+        }
+
+        .cv-hero-glass::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            pointer-events: none;
+        }
+
+        .cv-hero-glass > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cv-hero-desc {
+            color: #ffffff !important;
+            font-size: 18px !important;
+            font-weight: 300 !important;
+            line-height: 28px !important;
+            text-align: justify;
+            margin: 0 !important;
+        }
+
+        /* Hero buttons (match cbqaglobal.com home/about-us hero buttons) */
+        .cv-hero-glass { margin-bottom: 28px; }
+
+        .cv-hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cv-hero-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 20px;
+            border-radius: 10px;
+            line-height: 1;
+            color: #FFFFFF !important;
+            text-decoration: none !important;
+            transition: opacity 0.2s ease;
+        }
+
+        .cv-hero-btn,
+        .cv-hero-btn span {
+            font-size: 16px !important;
+            font-weight: 300 !important;
+        }
+
+        .cv-hero-btn:hover { opacity: 0.9; }
+
+        .cv-hero-btn svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        .cv-hero-btn--request { background-color: #31C3C5; border-radius: 8px; }
+        .cv-hero-btn--partner { background-color: #31B7A9; }
+        .cv-hero-btn--chat { background-color: #FFFFFF; color: #319EA9 !important; }
+        .cv-hero-btn--chat svg { fill: #319EA9; }
+
+        @media (max-width: 767px) {
+            .cv-hero-btns {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 16px;
+                padding: 10px;
+                background: rgba(20, 20, 20, 0.35);
+                border: 1.5px solid rgba(255, 255, 255, 0.12);
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+                border-radius: 16px;
+                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
+            }
+
+            .cv-hero-btn {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                line-height: 1.3;
+                padding: 12px;
+            }
+
+            .cv-hero-btn,
+            .cv-hero-btn span { font-size: 12px !important; }
+        }
+
+        @media (max-width: 1024px) {
+            .cv-hero-glass { width: 100%; }
+        }
+
+        @media (max-width: 768px) {
+            .cv-hero { padding: 100px 16px 40px; }
+            .cv-breadcrumb a,
+            .cv-breadcrumb span { font-size: 12px !important; }
+            .cv-hero-title { font-size: 32px !important; }
+            .cv-hero-desc { font-size: 16px !important; }
+            .cv-hero-glass::after {
+                backdrop-filter: blur(1.4px);
+                -webkit-backdrop-filter: blur(1.4px);
+            }
+        }
+
+        .cv-top-section {
+            width: 100%;
+            background-color: #ffffff;
+        }
+
+        .cv-form-section {
+            width: 100%;
+            background-color: rgba(241, 252, 251, 1);
+            padding-bottom: 3rem;
+        }
+
+        .cv-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .cv-verify-title {
+            margin-top: 0 !important;
+            margin-bottom: 1.5rem !important;
+            padding-top: 0 !important;
+            line-height: 1.2 !important;
+            text-transform: none !important;
+        }
+
+        .page-title {
+            color: var(--cbqa-teal);
+            font-size: 48px !important;
+            font-weight: 600 !important;
+            text-align: center;
+            margin-bottom: 2rem;
+            text-transform: none;
+        }
+
+        .page-description {
+            margin-bottom: 3rem;
+        }
+
+        .page-description,
+        .page-description p,
+        .page-description * {
+            font-size: 18px !important;
+            font-weight: 300 !important;
+            color: var(--cbqa-black);
+            text-align: justify;
+        }
+
+        .page-description p {
+            margin-bottom: 1rem !important;
+        }
+
+        .form-container {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .form-title {
+            color: var(--cbqa-teal);
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .form-group { margin-bottom: 1.5rem; }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: var(--cbqa-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            background-color: var(--cbqa-white);
+            transition: border-color 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--cbqa-teal);
+            box-shadow: 0 0 0 2px rgba(48,158,168,0.2);
+        }
+
+        .required { color: red; font-weight: bold; }
+
+        .section-title {
+            font-weight: 700;
+            color: var(--cbqa-teal);
+            margin: 2rem 0 1rem;
+            font-size: 1.1rem;
+        }
+
+        .privacy-notice {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin: 1.5rem 0;
+            font-size: 0.875rem;
+        }
+
+        .privacy-notice input[type="checkbox"] { margin-top: 0.2rem; }
+        .privacy-notice a { color: var(--cbqa-teal); text-decoration: none; }
+        .privacy-notice a:hover { text-decoration: underline; }
+
+        .submit-button {
+            background-color: var(--cbqa-teal);
+            color: var(--cbqa-white);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            display: block;
+            margin: 2rem auto 1rem;
+            min-width: 200px;
+            font-family: inherit;
+        }
+
+        .submit-button:hover { background-color: #2a8a94; }
+
+        .mandatory-note {
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--cbqa-black);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .certificate-validation-page { padding: 1rem; }
+            .page-title { font-size: 2rem; }
+            .form-container { padding: 1.5rem; }
+        }
+
+        /* ═══════════════════════════════════════
+           CBQA SITE NAV CSS (from cbqaglobal.com)
+        ═══════════════════════════════════════ */
+        .cbqa-site-nav,
+        .cbqa-site-nav * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none;
+        }
+
+        .cbqa-site-nav a,
+        .cbqa-site-nav a:hover,
+        .cbqa-site-nav a:visited,
+        .cbqa-site-nav a:focus,
+        .cbqa-site-nav a:active {
+            text-decoration: none;
+        }
+
+        .cbqa-site-nav button:focus,
+        .cbqa-site-nav a:focus,
+        .cbqa-site-nav button:active,
+        .cbqa-site-nav a:active,
+        .cbqa-site-nav button:hover,
+        .cbqa-site-nav a:hover,
+        .cbqa-site-nav a:visited {
+            outline: none;
+            color: var(--cbqa-text);
+        }
+
+        .cbqa-site-nav {
+            --cbqa-teal: rgba(48, 158, 168, 1);
+            --cbqa-teal-dim: rgba(48, 158, 168, 1);
+            font-family: "Inter", sans-serif;
+            --cbqa-glass-bg: rgba(0, 0, 0, 0.25);
+            --cbqa-glass-blur: 5px;
+            --cbqa-glass-border: 1px solid rgba(255, 255, 255, 0.3);
+            --cbqa-glass-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5),
+                inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 0 6px 3px rgba(255, 255, 255, 0.3);
+            --cbqa-text: #fff;
+            --cbqa-muted: rgba(255, 255, 255, 0.75);
+            --cbqa-left-w: 260px;
+            --cbqa-right-w: 300px;
+            --cbqa-mega-min: calc(var(--cbqa-left-w) + 1px + var(--cbqa-right-w) + 24px + 40px);
+            --cbqa-radius-pill: 60px;
+            --cbqa-radius-panel: 14px;
+            --cbqa-dropdown-gap: 18px;
+            --cbqa-simple-panel-min: 280px;
+            --cbqa-sectors-panel-width: min(36rem, calc(100vw - 32px));
+            --cbqa-search-bar-max: min(42rem, calc(100vw - 32px));
+            --cbqa-search-overlay-bg: rgba(15, 23, 42, 0.58);
+            --cbqa-search-overlay-blur: 4px;
+            position: relative;
+            z-index: 1000;
+            isolation: isolate;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            overflow: visible;
+        }
+
+        .cbqa-search-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background: var(--cbqa-search-overlay-bg);
+            backdrop-filter: blur(var(--cbqa-search-overlay-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-search-overlay-blur));
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.28s ease, visibility 0.28s ease;
+        }
+
+        .cbqa-search-overlay.cbqa-search-overlay--open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .cbqa-nav-shell {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 42px;
+            width: 100%;
+            min-width: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cbqa-mainbar {
+            display: flex;
+            align-items: center;
+            flex: 1 1 auto;
+            flex-wrap: wrap;
+            min-width: 0;
+            width: auto;
+            gap: 4px 8px;
+            padding: 8px 16px;
+            border-radius: var(--cbqa-radius-pill);
+            opacity: 1;
+            background: transparent;
+            border: none;
+            box-shadow: none;
+            position: relative;
+            overflow: visible;
+        }
+
+        .cbqa-mainbar::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            z-index: 0;
+            pointer-events: none;
+            background: var(--cbqa-glass-bg);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            border: var(--cbqa-glass-border);
+            box-shadow: var(--cbqa-glass-shadow);
+        }
+
+        .cbqa-mainbar > .cbqa-mainbar__list {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cbqa-mainbar__list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            min-width: 0;
+            width: 100%;
+        }
+
+        .cbqa-search-toggle {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            margin: 0;
+            padding: 0;
+            border: var(--cbqa-glass-border);
+            border-radius: 14px;
+            background: var(--cbqa-glass-bg);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            box-shadow: var(--cbqa-glass-shadow);
+            color: var(--cbqa-text);
+            cursor: pointer;
+            position: relative;
+            transition: background 0.18s ease, transform 0.12s ease;
+        }
+
+        .cbqa-search-toggle:hover { background: var(--cbqa-glass-bg); }
+
+        .cbqa-search-toggle:focus-visible {
+            outline: 2px solid var(--cbqa-teal);
+            outline-offset: 2px;
+        }
+
+        .cbqa-search-toggle svg { display: block; width: 24px; height: 24px; }
+
+        .cbqa-region-wrap { position: relative; flex-shrink: 0; }
+
+        .cbqa-region-toggle {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            height: 60px;
+            margin: 0;
+            padding: 0 16px;
+            border: var(--cbqa-glass-border);
+            border-radius: 999px;
+            background: var(--cbqa-glass-bg);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            box-shadow: var(--cbqa-glass-shadow);
+            color: var(--cbqa-text);
+            font-weight: 400;
+            letter-spacing: 0.01em;
+            cursor: pointer;
+            transition: background 0.18s ease, transform 0.12s ease;
+        }
+
+        .cbqa-region-toggle__chev {
+            transition: transform 0.2s ease, opacity 0.2s ease;
+            opacity: 0.85;
+        }
+
+        .cbqa-region-wrap:hover .cbqa-region-toggle__chev,
+        .cbqa-region-wrap:focus-within .cbqa-region-toggle__chev,
+        .cbqa-region-wrap.is-open .cbqa-region-toggle__chev {
+            transform: rotate(180deg);
+            opacity: 1;
+        }
+
+        .cbqa-dropdown.cbqa-dropdown--region { left: auto; right: 0; }
+
+        .cbqa-region-wrap:hover .cbqa-dropdown--region,
+        .cbqa-region-wrap:focus-within .cbqa-dropdown--region,
+        .cbqa-region-wrap.is-open .cbqa-dropdown--region {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .cbqa-region-option { display: flex; align-items: center; gap: 10px; }
+        .cbqa-region-flag { font-size: 1.1rem; line-height: 1; }
+        .cbqa-region-option.is-active { background: rgba(255,255,255,0.08); color: var(--cbqa-text); }
+        .cbqa-region-toggle:hover { background: var(--cbqa-glass-bg); }
+        .cbqa-region-toggle:focus-visible { outline: 2px solid var(--cbqa-teal); outline-offset: 2px; }
+        .cbqa-region-toggle__icon { width: 24px; height: 24px; display: block; opacity: 0.92; }
+        .cbqa-region-toggle__chev { width: 16px; height: 16px; display: block; opacity: 0.85; }
+
+        .cbqa-search-panel {
+            display: none;
+            width: 100vw;
+            max-width: var(--cbqa-search-bar-max);
+            margin-left: auto;
+            margin-right: auto;
+            min-width: 0;
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 12px;
+            z-index: 1;
+        }
+
+        .cbqa-search-panel.cbqa-search-panel--open { display: block; }
+
+        .cbqa-search-panel__shell {
+            display: flex;
+            align-items: center;
+            gap: 12px 16px;
+            width: 100%;
+            padding: 14px 20px 14px 24px;
+            border-radius: 20px;
+            background: var(--cbqa-glass-bg);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            border: var(--cbqa-glass-border);
+            box-shadow: var(--cbqa-glass-shadow);
+        }
+
+        .cbqa-search-panel__field { flex: 1 1 auto; min-width: 0; }
+
+        .cbqa-search-panel__input {
+            display: block;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            border: none;
+            background: transparent;
+            color: var(--cbqa-text);
+            font-size: 1.35rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            outline: none;
+        }
+
+        .cbqa-search-panel__input::placeholder { color: var(--cbqa-muted); }
+
+        .cbqa-search-panel__divider {
+            display: block;
+            width: 100%;
+            height: 1px;
+            margin: 10px 0 0;
+            padding: 0;
+            border: 0;
+            background: rgba(255,255,255,0.22);
+        }
+
+        .cbqa-search-panel__hint {
+            margin: 10px 0 0;
+            padding: 0;
+            font-size: 0.75rem;
+            font-weight: 400;
+            line-height: 1.3;
+            color: var(--cbqa-muted);
+        }
+
+        .cbqa-search-results { margin-top: 10px; max-height: 260px; overflow: auto; scrollbar-width: thin; }
+        .cbqa-search-results ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+
+        .cbqa-search-results a {
+            display: block;
+            padding: 9px 10px;
+            border-radius: 6px;
+            color: var(--cbqa-muted);
+            text-decoration: none;
+            font-size: 0.9375rem;
+            font-weight: 300;
+            transition: background 0.12s, color 0.12s;
+        }
+
+        .cbqa-search-results a:hover { background: rgba(255,255,255,0.06); color: var(--cbqa-text); }
+        .cbqa-search-results__state { padding: 6px 2px 2px; color: var(--cbqa-muted); font-size: 0.78rem; }
+
+        .cbqa-search-panel__close {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            margin: 0;
+            padding: 0;
+            border: var(--cbqa-glass-border);
+            border-radius: 50%;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            color: var(--cbqa-text);
+            cursor: pointer;
+            transition: background 0.18s ease;
+        }
+
+        .cbqa-search-panel__close:hover { background: rgba(255,255,255,0.14); }
+        .cbqa-search-panel__close:focus-visible { outline: 2px solid var(--cbqa-teal); outline-offset: 2px; }
+        .cbqa-search-panel__close svg { width: 18px; height: 18px; display: block; }
+
+        @media (max-width: 720px) {
+            .cbqa-search-panel__shell { flex-wrap: wrap; border-radius: var(--cbqa-radius-panel); padding: 12px 16px; }
+            .cbqa-search-panel__input { font-size: 1.1rem; }
+        }
+
+        .cbqa-mainbar__item { position: relative; flex: 0 0 auto; }
+        .cbqa-mainbar__item--dropdown { overflow: visible; }
+
+        .cbqa-mainbar__link {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 12px;
+            border-radius: var(--cbqa-radius-pill);
+            color: var(--cbqa-text);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+            transition: background 0.18s ease, color 0.18s ease;
+        }
+
+        .cbqa-mainbar__link:hover,
+        .cbqa-mainbar__link:focus-visible {
+            background: var(--cbqa-teal-dim);
+            color: #fff;
+            outline: none;
+        }
+
+        .cbqa-mainbar__trigger {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: var(--cbqa-radius-pill);
+            border: none;
+            background: transparent;
+            color: var(--cbqa-text);
+            font-size: 1rem;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background 0.18s ease, color 0.18s ease;
+        }
+
+        .cbqa-mainbar__trigger:focus-visible { outline: 2px solid var(--cbqa-teal); outline-offset: 2px; }
+
+        .cbqa-mainbar__trigger:hover,
+        .cbqa-mainbar__trigger:focus-visible {
+            background: var(--cbqa-teal-dim);
+            color: #fff;
+        }
+
+        .cbqa-mainbar__chev { flex-shrink: 0; opacity: 0.85; transition: transform 0.2s ease, opacity 0.2s ease; }
+
+        .cbqa-mainbar__item--dropdown:hover .cbqa-mainbar__trigger,
+        .cbqa-mainbar__item--dropdown:focus-within .cbqa-mainbar__trigger {
+            background: var(--cbqa-teal-dim);
+            color: #fff;
+            box-shadow: none;
+        }
+
+        .cbqa-mainbar__item--dropdown:hover .cbqa-mainbar__chev,
+        .cbqa-mainbar__item--dropdown:focus-within .cbqa-mainbar__chev {
+            transform: rotate(180deg);
+            opacity: 1;
+        }
+
+        .cbqa-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            padding-top: var(--cbqa-dropdown-gap);
+            min-width: 100%;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-4px);
+            transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+        }
+
+        .cbqa-dropdown.cbqa-dropdown--mega {
+            min-width: 100%;
+            width: fit-content;
+            max-width: min(calc(100vw - 32px), 720px);
+        }
+
+        .cbqa-dropdown.cbqa-dropdown--mega:has(.cbqa-mega-row--nested:hover),
+        .cbqa-dropdown.cbqa-dropdown--mega:has(.cbqa-mega-row--nested:focus-within),
+        .cbqa-dropdown.cbqa-dropdown--mega:has(.cbqa-mega-sub:hover),
+        .cbqa-dropdown.cbqa-dropdown--mega:has(.cbqa-mega-sub:focus-within),
+        .cbqa-dropdown.cbqa-dropdown--mega:has(.cbqa-mega-sub .cbqa-mega-panel:hover) {
+            width: min(var(--cbqa-mega-min), calc(100vw - 32px));
+            max-width: min(calc(100vw - 32px), 720px);
+        }
+
+        .cbqa-mainbar__item--align-end .cbqa-dropdown { left: auto; right: 0; }
+
+        .cbqa-mainbar__item--dropdown:hover .cbqa-dropdown,
+        .cbqa-mainbar__item--dropdown:focus-within .cbqa-dropdown,
+        .cbqa-mainbar__item--dropdown.is-open .cbqa-dropdown {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .cbqa-dropdown.cbqa-dropdown--simple {
+            box-sizing: border-box;
+            width: min(var(--cbqa-simple-panel-min), calc(100vw - 32px));
+            min-width: min(var(--cbqa-simple-panel-min), calc(100vw - 32px));
+            max-width: min(calc(100vw - 32px), 720px);
+        }
+
+        .cbqa-dropdown.cbqa-dropdown--sectors {
+            box-sizing: border-box;
+            width: var(--cbqa-sectors-panel-width);
+            min-width: min(280px, calc(100vw - 32px));
+            max-width: min(calc(100vw - 32px), 720px);
+        }
+
+        .cbqa-mega--sectors .cbqa-sectors-cols {
+            display: grid;
+            grid-template-columns: minmax(0,1fr) 1px minmax(0,1fr);
+            column-gap: 16px;
+            align-items: stretch;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .cbqa-mega--sectors .cbqa-sectors-cols > ul {
+            margin: 0; padding: 0; list-style: none;
+            display: flex; flex-direction: column; gap: 4px; min-width: 0;
+        }
+
+        .cbqa-mega--sectors .cbqa-sectors-vline {
+            width: 1px;
+            background: rgba(255,255,255,0.22);
+            align-self: stretch;
+            margin-top: 6px;
+            margin-bottom: 6px;
+        }
+
+        @media (max-width: 720px) {
+            .cbqa-mega--sectors .cbqa-sectors-cols { grid-template-columns: 1fr; row-gap: 12px; }
+            .cbqa-mega--sectors .cbqa-sectors-vline { display: none; }
+            .cbqa-mega--sectors .cbqa-sectors-col--second { border-top: 1px solid rgba(255,255,255,0.22); padding-top: 8px; }
+        }
+
+        .cbqa-mega {
+            width: 100%;
+            max-width: min(calc(100vw - 32px), 720px);
+            border-radius: var(--cbqa-radius-panel);
+            padding: var(--cbqa-dropdown-gap);
+            opacity: 1;
+            background: rgba(10,10,10,0.55);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            border: var(--cbqa-glass-border);
+            box-shadow: var(--cbqa-glass-shadow);
+            position: relative;
+            overflow: visible;
+            transition: max-width 0.2s ease;
+        }
+
+        .cbqa-mega-inner {
+            display: grid;
+            grid-template-columns: var(--cbqa-left-w) 0 0;
+            align-items: stretch;
+            min-height: 0;
+            width: 100%;
+            min-width: 0;
+            position: relative;
+            isolation: isolate;
+            transition: grid-template-columns 0.2s ease, min-height 0.2s ease, min-width 0.2s ease;
+        }
+
+        .cbqa-mega-inner:has(.cbqa-mega-row--nested:hover),
+        .cbqa-mega-inner:has(.cbqa-mega-row--nested:focus-within),
+        .cbqa-mega-inner:has(.cbqa-mega-sub:hover),
+        .cbqa-mega-inner:has(.cbqa-mega-sub:focus-within),
+        .cbqa-mega-inner:has(.cbqa-mega-sub .cbqa-mega-panel:hover) {
+            grid-template-columns: var(--cbqa-left-w) 1px var(--cbqa-right-w);
+            column-gap: 12px;
+            min-width: min(var(--cbqa-mega-min), calc(100vw - 64px));
+        }
+
+        .cbqa-mega-main {
+            display: flex; flex-direction: column; gap: 4px;
+            width: var(--cbqa-left-w); max-width: var(--cbqa-left-w); min-width: 0; box-sizing: border-box;
+        }
+
+        .cbqa-mega-vline {
+            width: 1px;
+            background: rgba(255,255,255,0.22);
+            align-self: stretch;
+            opacity: 0;
+            transition: opacity 0.15s ease;
+            position: relative; z-index: 2;
+            margin-top: 10px; margin-bottom: 10px;
+        }
+
+        .cbqa-mega-inner:has(.cbqa-mega-row--nested:hover) .cbqa-mega-vline,
+        .cbqa-mega-inner:has(.cbqa-mega-row--nested:focus-within) .cbqa-mega-vline,
+        .cbqa-mega-inner:has(.cbqa-mega-sub:hover) .cbqa-mega-vline,
+        .cbqa-mega-inner:has(.cbqa-mega-sub:focus-within) .cbqa-mega-vline,
+        .cbqa-mega-inner:has(.cbqa-mega-sub .cbqa-mega-panel:hover) .cbqa-mega-vline { opacity: 1; }
+
+        .cbqa-mega-row { position: relative; z-index: 3; }
+
+        .cbqa-mega-row--nested::after {
+            content: "";
+            position: absolute;
+            left: 100%; top: 0; bottom: 0;
+            width: 56px; z-index: 4;
+        }
+
+        .cbqa-mega-left-item {
+            padding: 9px 10px;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: background 0.12s ease, color 0.12s ease;
+            color: var(--cbqa-muted);
+            font-size: 0.9375rem;
+            font-weight: 300;
+            display: flex; flex-wrap: nowrap; align-items: center; gap: 8px;
+            outline: none; min-width: 0; width: 100%; max-width: 100%; box-sizing: border-box;
+        }
+
+        .cbqa-mega-left-item:hover,
+        .cbqa-mega-row:hover .cbqa-mega-left-item,
+        .cbqa-mega-row:focus-within .cbqa-mega-left-item {
+            background: rgba(255,255,255,0.06);
+            color: var(--cbqa-text);
+        }
+
+        .cbqa-mega-left-item .cbqa-mega-title { font-weight: inherit; letter-spacing: normal; flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; }
+        .cbqa-mega-left-item .cbqa-mega-chev { margin-left: auto; flex-shrink: 0; opacity: 0.55; transition: opacity 0.15s; align-self: center; }
+        .cbqa-mega-row:hover .cbqa-mega-left-item .cbqa-mega-chev,
+        .cbqa-mega-row:focus-within .cbqa-mega-left-item .cbqa-mega-chev { opacity: 1; }
+
+        .cbqa-mega-sub { position: relative; z-index: 5; padding: 4px 0 4px 16px; align-self: stretch; min-width: 0; overflow: visible; }
+
+        .cbqa-mega-panel {
+            position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+            padding: 4px 12px 4px 20px;
+            opacity: 0; visibility: hidden; pointer-events: none;
+            transition: opacity 0.12s ease;
+            display: flex; flex-direction: column; justify-content: flex-start;
+            z-index: 6;
+        }
+
+        .cbqa-mega-panel ul,
+        .cbqa-mega--simple ul {
+            list-style: none; padding: 0; margin: 0;
+            display: flex; flex-direction: column; gap: 4px;
+        }
+
+        .cbqa-mega-panel li,
+        .cbqa-mega--simple li { padding: 0; border-radius: 6px; overflow-wrap: anywhere; }
+
+        .cbqa-mega-panel a,
+        .cbqa-mega--simple a {
+            display: block; padding: 9px 10px; border-radius: 6px;
+            color: var(--cbqa-muted); text-decoration: none;
+            font-size: 0.9375rem; font-weight: 300;
+            transition: background 0.12s, color 0.12s;
+        }
+
+        .cbqa-mega-panel a:hover,
+        .cbqa-mega--simple a:hover { background: rgba(255,255,255,0.06); color: var(--cbqa-text); }
+
+        .cbqa-mega-inner:has(.cbqa-mega-row[data-mega-target="cert"]:hover) .cbqa-mega-panel[data-mega-target="cert"],
+        .cbqa-mega-inner:has(.cbqa-mega-row[data-mega-target="cert"]:focus-within) .cbqa-mega-panel[data-mega-target="cert"],
+        .cbqa-mega-inner:has(.cbqa-mega-sub .cbqa-mega-panel[data-mega-target="cert"]:hover) .cbqa-mega-panel[data-mega-target="cert"],
+        .cbqa-mega-inner:has(.cbqa-mega-row[data-mega-target="sust"]:hover) .cbqa-mega-panel[data-mega-target="sust"],
+        .cbqa-mega-inner:has(.cbqa-mega-row[data-mega-target="sust"]:focus-within) .cbqa-mega-panel[data-mega-target="sust"],
+        .cbqa-mega-inner:has(.cbqa-mega-sub .cbqa-mega-panel[data-mega-target="sust"]:hover) .cbqa-mega-panel[data-mega-target="sust"] {
+            opacity: 1; visibility: visible; pointer-events: auto;
+        }
+
+        @media (min-width: 721px) {
+            .cbqa-dropdown.cbqa-dropdown--mega:not(:has(.cbqa-mega-row--nested:hover)):not(:has(.cbqa-mega-row--nested:focus-within)):not(:has(.cbqa-mega-sub:hover)):not(:has(.cbqa-mega-sub:focus-within)):not(:has(.cbqa-mega-sub .cbqa-mega-panel:hover)) .cbqa-mega {
+                max-width: min(calc(var(--cbqa-left-w) + 44px), calc(100vw - 32px));
+            }
+            .cbqa-hamburger { display: none; }
+            .cbqa-mobile-menu { display: none !important; }
+        }
+
+        @media (max-width: 720px) {
+            .cbqa-nav-shell { gap: 8px; align-items: center; }
+            .cbqa-mainbar { display: none; }
+            .cbqa-region-wrap { display: none; }
+            .cbqa-dropdown { left: 0; right: auto; max-width: calc(100vw - 32px); }
+            .cbqa-mega { max-width: calc(100vw - 32px); }
+            .cbqa-mega-inner { grid-template-columns: 1fr !important; min-height: unset !important; }
+            .cbqa-mega-main { width: 100%; max-width: none; }
+            .cbqa-mega-row--nested::after { display: none; }
+            .cbqa-mega-vline { width: 100%; height: 1px; margin: 12px 0; opacity: 1; }
+            .cbqa-mega-sub { position: relative; min-height: 160px; padding: 8px 0; overflow: visible; }
+            .cbqa-mega-panel { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+        }
+
+        .cbqa-hamburger {
+            flex-shrink: 0;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            width: 56px;
+            height: 56px;
+            padding: 0;
+            border: var(--cbqa-glass-border);
+            border-radius: 12px;
+            background: var(--cbqa-glass-bg);
+            backdrop-filter: blur(var(--cbqa-glass-blur));
+            -webkit-backdrop-filter: blur(var(--cbqa-glass-blur));
+            box-shadow: var(--cbqa-glass-shadow);
+            color: var(--cbqa-text) !important;
+            cursor: pointer;
+            transition: background 0.18s ease;
+            margin-left: auto;
+        }
+
+        .cbqa-hamburger:hover,
+        .cbqa-hamburger:focus,
+        .cbqa-hamburger:active { color: var(--cbqa-text) !important; background: var(--cbqa-glass-bg) !important; }
+        .cbqa-hamburger:focus-visible { outline: 2px solid var(--cbqa-teal); outline-offset: 2px; }
+
+        .cbqa-hamburger__bar {
+            display: block; width: 22px; height: 2px; border-radius: 2px;
+            background: currentColor;
+            transition: transform 0.25s ease, opacity 0.25s ease, width 0.25s ease;
+            transform-origin: center;
+        }
+
+        .cbqa-hamburger.is-open .cbqa-hamburger__bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .cbqa-hamburger.is-open .cbqa-hamburger__bar:nth-child(2) { opacity: 0; width: 0; }
+        .cbqa-hamburger.is-open .cbqa-hamburger__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        @media (max-width: 720px) { .cbqa-hamburger { display: flex; } }
+
+        .cbqa-mobile-menu {
+            border-radius: var(--cbqa-radius-panel);
+            background: rgba(49,158,169,0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: var(--cbqa-glass-border);
+            box-shadow: var(--cbqa-glass-shadow);
+            filter: drop-shadow(0 16px 28px rgba(0,0,0,0.35));
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(-8px);
+            transition: opacity 0.26s ease, transform 0.26s ease;
+            position: fixed;
+            top: 76px; left: 0; right: 0;
+            border-radius: 0;
+            z-index: 999;
+            max-height: calc(100vh - 96px);
+        }
+
+        .cbqa-mobile-menu.cbqa-mobile-menu--open { opacity: 1; transform: translateY(0); }
+
+        .cbqa-mobile-menu__list {
+            list-style: none; margin: 0; padding: 8px 0;
+            display: flex; flex-direction: column; gap: 2px;
+            max-height: calc(100vh - 96px); overflow-y: auto;
+            transition: transform 0.28s ease;
+        }
+
+        .cbqa-mobile-menu.cbqa-mobile-menu--drilled .cbqa-mobile-menu__list { transform: translateX(-100%); }
+
+        .cbqa-mobile-drill {
+            position: absolute; inset: 0;
+            display: flex; flex-direction: column; gap: 2px;
+            padding: 8px 0;
+            max-height: calc(100vh - 96px); overflow-y: auto;
+            background: rgba(49,158,169,0.5);
+            transform: translateX(100%);
+            transition: transform 0.28s ease;
+        }
+
+        .cbqa-mobile-menu.cbqa-mobile-menu--drilled .cbqa-mobile-drill.is-open { transform: translateX(0); }
+
+        .cbqa-mobile-drill__back {
+            display: flex; align-items: center; gap: 8px;
+            width: 100%; padding: 12px 16px; margin-bottom: 4px;
+            border: none; background: rgba(255,255,255,0.07);
+            color: var(--cbqa-text); font-size: 0.9375rem; font-weight: 500;
+            text-align: left; cursor: pointer; border-radius: 8px;
+            transition: background 0.14s;
+        }
+
+        .cbqa-mobile-drill__back svg { flex-shrink: 0; }
+        .cbqa-mobile-drill__back:hover,
+        .cbqa-mobile-drill__back:focus-visible { background: rgba(255,255,255,0.14); outline: none; }
+
+        .cbqa-mobile-item { border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+
+        .cbqa-mobile-item__link {
+            display: block; padding: 12px 16px;
+            color: var(--cbqa-muted); text-decoration: none;
+            font-size: 0.9375rem; font-weight: 400; border-radius: 8px;
+            transition: background 0.14s, color 0.14s;
+        }
+
+        .cbqa-mobile-item__link:hover,
+        .cbqa-mobile-item__link:focus-visible { background: rgba(255,255,255,0.07); color: var(--cbqa-text); outline: none; }
+
+        .cbqa-mobile-item__trigger {
+            display: flex; align-items: center; justify-content: space-between;
+            width: 100%; padding: 12px 16px; border: none; background: transparent;
+            color: var(--cbqa-muted); font-size: 0.9375rem; font-weight: 400;
+            text-align: left; cursor: pointer; border-radius: 8px;
+            transition: background 0.14s, color 0.14s;
+        }
+
+        .cbqa-mobile-item__trigger:hover,
+        .cbqa-mobile-item__trigger:focus-visible { background: rgba(255,255,255,0.07); color: var(--cbqa-text); outline: none; }
+        .cbqa-mobile-item__trigger.is-open { background: rgba(0,0,0,0.25); color: var(--cbqa-text); }
+
+        .cbqa-mobile-item__chev { flex-shrink: 0; opacity: 0.7; transition: transform 0.22s ease; }
+        .cbqa-mobile-item__trigger.is-open .cbqa-mobile-item__chev { transform: rotate(180deg); }
+
+        .cbqa-mobile-accordion {
+            margin: 4px 16px 8px; padding: 6px;
+            display: flex; flex-direction: column; gap: 4px;
+            border: 1px solid rgba(255,255,255,0.18); border-radius: 10px;
+            background: rgba(255,255,255,0.04);
+        }
+
+        .cbqa-mobile-accordion[hidden] { display: none; }
+
+        .cbqa-mobile-subitems { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+
+        .cbqa-mobile-subitems a {
+            display: block; padding: 10px 16px;
+            color: var(--cbqa-muted); text-decoration: none;
+            font-size: 0.875rem; font-weight: 300; border-radius: 6px;
+            transition: background 0.12s, color 0.12s;
+        }
+
+        .cbqa-mobile-subitems a:hover { background: rgba(255,255,255,0.06); color: var(--cbqa-text); }
+
+        .cbqa-mobile-nested__trigger {
+            display: flex; align-items: center; justify-content: space-between;
+            width: 100%; padding: 10px 16px; border: none; background: transparent;
+            color: var(--cbqa-muted); font-size: 0.875rem; font-weight: 400;
+            text-align: left; cursor: pointer; border-radius: 6px;
+            transition: background 0.12s, color 0.12s;
+        }
+
+        .cbqa-mobile-nested__trigger:hover,
+        .cbqa-mobile-nested__trigger.is-open { background: rgba(255,255,255,0.06); color: var(--cbqa-text); }
+        .cbqa-mobile-nested__trigger.is-open .cbqa-mobile-item__chev { transform: rotate(180deg); }
+
+        .cbqa-mobile-nested__link {
+            display: block; padding: 10px 16px;
+            color: var(--cbqa-muted); text-decoration: none;
+            font-size: 0.875rem; font-weight: 300; border-radius: 6px;
+            transition: background 0.12s, color 0.12s;
+        }
+
+        .cbqa-mobile-nested__link:hover { background: rgba(255,255,255,0.06); color: var(--cbqa-text); }
+
+        .cbqa-mobile-subitems--flat { padding: 0; }
+    </style>
+</head>
+<body>
+
+<!-- Nav content -->
+<div style="position:fixed;top:0;left:0;right:0;z-index:9999;height:var(--cbqa-nav-height);display:flex;align-items:flex-start;justify-content:center;padding-top:30px;">
+<div style="width:100%;max-width:1280px;padding:0 24px;display:flex;align-items:center;gap:24px;height:100%;">
+
+    <!-- Logo (glass pill) -->
+    <a href="https://cbqaglobal.com/" style="flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:60px;background:rgba(0,0,0,0.25);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);border:1px solid rgba(255,255,255,0.3);box-shadow:0 8px 32px rgba(0,0,0,0.1),inset 0 1px 0 rgba(255,255,255,0.5),inset 0 -1px 0 rgba(255,255,255,0.1),inset 0 0 6px 3px rgba(255,255,255,0.3);text-decoration:none;">
+        <img src="https://cbqaglobal.com/wp-content/uploads/2026/04/2-Logo-CBQA-Global-white-scaled.png" alt="CBQA Global" style="height:36px;width:auto;display:block;">
+    </a>
+
+    <!-- Site nav -->
+    <div class="cbqa-site-nav" style="flex:1;min-width:0;">
+        <div id="cbqa-search-overlay" class="cbqa-search-overlay" aria-hidden="true" hidden></div>
+        <div class="cbqa-nav-shell">
+            <nav class="cbqa-mainbar" aria-label="Primary">
+                <ul class="cbqa-mainbar__list">
+
+                    <li class="cbqa-mainbar__item cbqa-mainbar__item--dropdown">
+                        <button type="button" class="cbqa-mainbar__trigger" aria-haspopup="true">
+                            Services
+                            <svg class="cbqa-mainbar__chev" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="cbqa-dropdown cbqa-dropdown--mega" role="region" aria-label="Services menu">
+                            <div class="cbqa-mega">
+                                <div class="cbqa-mega-inner">
+                                    <div class="cbqa-mega-main">
+                                        <div class="cbqa-mega-row cbqa-mega-row--nested" data-mega-target="cert">
+                                            <div class="cbqa-mega-left-item" tabindex="0">
+                                                <span class="cbqa-mega-title">Certification</span>
+                                                <svg class="cbqa-mega-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                            </div>
+                                        </div>
+                                        <div class="cbqa-mega-row">
+                                            <a href="https://cbqaglobal.com/audit/" class="cbqa-mega-left-item"><span class="cbqa-mega-title">Audit</span></a>
+                                        </div>
+                                        <div class="cbqa-mega-row">
+                                            <a href="https://cbqaglobal.com/training/" class="cbqa-mega-left-item"><span class="cbqa-mega-title">Training</span></a>
+                                        </div>
+                                        <div class="cbqa-mega-row cbqa-mega-row--nested" data-mega-target="sust">
+                                            <div class="cbqa-mega-left-item" tabindex="0">
+                                                <span class="cbqa-mega-title">Sustainability</span>
+                                                <svg class="cbqa-mega-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cbqa-mega-vline" aria-hidden="true"></div>
+                                    <div class="cbqa-mega-sub">
+                                        <div class="cbqa-mega-panel" data-mega-target="cert" role="region" aria-label="Certification">
+                                            <ul>
+                                                <li><a href="https://cbqaglobal.com/iso-certification/">ISO Certification</a></li>
+                                                <li><a href="https://cbqaglobal.com/personnel-certification/">Personnel Certification</a></li>
+                                                <li><a href="https://cbqaglobal.com/product-certification/">Product Certification</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="cbqa-mega-panel" data-mega-target="sust" role="region" aria-label="Sustainability">
+                                            <ul>
+                                                <li><a href="https://cbqaglobal.com/sustainability/">Our Product</a></li>
+                                                <li><a href="https://cbqaglobal.com/sustainability/sustainable-management-system/">Sustainable Management System</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="cbqa-mainbar__item cbqa-mainbar__item--dropdown">
+                        <button type="button" class="cbqa-mainbar__trigger" aria-haspopup="true">
+                            Sectors
+                            <svg class="cbqa-mainbar__chev" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="cbqa-dropdown cbqa-dropdown--sectors" role="menu" aria-label="Sectors">
+                            <div class="cbqa-mega cbqa-mega--simple cbqa-mega--sectors">
+                                <div class="cbqa-sectors-cols" role="none">
+                                    <ul>
+                                        <li><a href="https://cbqaglobal.com/sectors/cybersecurity-technology/" role="menuitem">Cybersecurity &amp; Technology</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/financial-services/" role="menuitem">Financial Services</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/energy-utilities/" role="menuitem">Energy &amp; Utilities</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/manufacturing/" role="menuitem">Manufacturing</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/constructions-infrastructure/" role="menuitem">Construction &amp; Infrastructure</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/public-services-education/" role="menuitem">Public Services &amp; Education</a></li>
+                                    </ul>
+                                    <div class="cbqa-sectors-vline" aria-hidden="true"></div>
+                                    <ul class="cbqa-sectors-col--second">
+                                        <li><a href="https://cbqaglobal.com/sectors/agriculture-food-production/" role="menuitem">Agriculture &amp; Food Production</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/automotive/" role="menuitem">Automotive</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/chemical-industry/" role="menuitem">Chemical Industry</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/transportation-logistics/" role="menuitem">Transportation &amp; Logistics</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/aerospace/" role="menuitem">Aerospace</a></li>
+                                        <li><a href="https://cbqaglobal.com/sectors/healthcare-social-network/" role="menuitem">Healthcare &amp; Social Network</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="cbqa-mainbar__item">
+                        <a class="cbqa-mainbar__link" href="https://cbqaglobal.com/about-us/">About Us</a>
+                    </li>
+
+                    <li class="cbqa-mainbar__item">
+                        <a class="cbqa-mainbar__link" href="https://cbqaglobal.com/news/">CBQA Global News</a>
+                    </li>
+
+                    <li class="cbqa-mainbar__item cbqa-mainbar__item--dropdown cbqa-mainbar__item--align-end">
+                        <button type="button" class="cbqa-mainbar__trigger" aria-haspopup="true">
+                            CBQA Global Rules
+                            <svg class="cbqa-mainbar__chev" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="cbqa-dropdown cbqa-dropdown--simple" role="menu" aria-label="CBQA Global Rules">
+                            <div class="cbqa-mega cbqa-mega--simple">
+                                <ul>
+                                    <li><a href="https://validation.cbqaglobal.com/" role="menuitem">Certificate Validation</a></li>
+                                    <li><a href="https://cbqaglobal.com/cbqa-global-rules" role="menuitem">Our Rules</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="cbqa-mainbar__item">
+                        <a class="cbqa-mainbar__link" href="https://cbqaglobal.com/grievance/">Grievance</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <button type="button" class="cbqa-search-toggle" id="cbqa-search-toggle" aria-label="Open search" aria-expanded="false" aria-controls="cbqa-search-panel">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                    <path d="M20 20l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+
+            <div class="cbqa-region-wrap">
+                <button type="button" class="cbqa-region-toggle" id="cbqa-region-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="cbqa-region-menu" aria-label="Select language">
+                    <svg class="cbqa-region-toggle__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                        <path d="M3.7 10.5h16.6M3.7 13.5h16.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M12 3c2.2 2.3 3.5 5.5 3.5 9s-1.3 6.7-3.5 9c-2.2-2.3-3.5-5.5-3.5-9s1.3-6.7 3.5-9z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="cbqa-region-toggle__label">Global</span>
+                    <svg class="cbqa-region-toggle__chev" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="cbqa-dropdown cbqa-dropdown--simple cbqa-dropdown--region" id="cbqa-region-menu" role="menu" aria-label="Select language">
+                    <div class="cbqa-mega cbqa-mega--simple">
+                        <ul>
+                            <li>
+                                <a href="https://validation.cbqaglobal.com/" class="cbqa-region-option is-active" role="menuitem" data-lang="en" data-lang-name="Global" aria-current="true">
+                                    <span class="cbqa-region-flag" aria-hidden="true">🌐</span> Global (English)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://validation.cbqaglobal.com/" class="cbqa-region-option" role="menuitem" data-lang="id" data-lang-name="Indonesia">
+                                    <span class="cbqa-region-flag" aria-hidden="true">🇮🇩</span> Indonesia
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="cbqa-hamburger" id="cbqa-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="cbqa-mobile-menu">
+                <span class="cbqa-hamburger__bar"></span>
+                <span class="cbqa-hamburger__bar"></span>
+                <span class="cbqa-hamburger__bar"></span>
+            </button>
+        </div>
+
+        <div id="cbqa-search-panel" class="cbqa-search-panel" role="search" aria-hidden="true" hidden>
+            <form class="cbqa-search-panel__shell" action="https://cbqaglobal.com/" method="get" id="cbqa-search-form">
+                <div class="cbqa-search-panel__field">
+                    <input type="search" id="cbqa-search-input" class="cbqa-search-panel__input" name="s" placeholder="Search Anything!" autocomplete="off" aria-label="Search">
+                    <div class="cbqa-search-panel__divider" aria-hidden="true"></div>
+                    <p class="cbqa-search-panel__hint">Hit enter to search or ESC to close</p>
+                    <div id="cbqa-search-results" class="cbqa-search-results" aria-live="polite"></div>
+                </div>
+                <button type="button" class="cbqa-search-panel__close" id="cbqa-search-close" aria-label="Close search">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <div id="cbqa-mobile-menu" class="cbqa-mobile-menu" aria-hidden="true" hidden>
+            <ul class="cbqa-mobile-menu__list">
+
+                <li class="cbqa-mobile-item cbqa-mobile-item--accordion">
+                    <button type="button" class="cbqa-mobile-item__trigger" aria-expanded="false">
+                        Services
+                        <svg class="cbqa-mobile-item__chev" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="cbqa-mobile-accordion" hidden>
+                        <button type="button" class="cbqa-mobile-nested__trigger" data-drill-open="cert">
+                            Certification
+                            <svg class="cbqa-mobile-item__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <a href="https://cbqaglobal.com/audit/" class="cbqa-mobile-nested__link">Audit</a>
+                        <a href="https://cbqaglobal.com/training/" class="cbqa-mobile-nested__link">Training</a>
+                        <button type="button" class="cbqa-mobile-nested__trigger" data-drill-open="sust">
+                            Sustainability
+                            <svg class="cbqa-mobile-item__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                </li>
+
+                <li class="cbqa-mobile-item cbqa-mobile-item--accordion">
+                    <button type="button" class="cbqa-mobile-item__trigger" aria-expanded="false">
+                        Sectors
+                        <svg class="cbqa-mobile-item__chev" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="cbqa-mobile-accordion" hidden>
+                        <ul class="cbqa-mobile-subitems cbqa-mobile-subitems--flat">
+                            <li><a href="https://cbqaglobal.com/sectors/cybersecurity-technology/">Cybersecurity &amp; Technology</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/financial-services/">Financial Services</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/energy-utilities/">Energy &amp; Utilities</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/manufacturing/">Manufacturing</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/constructions-infrastructure/">Construction &amp; Infrastructure</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/public-services-education/">Public Services &amp; Education</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/agriculture-food-production/">Agriculture &amp; Food Production</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/automotive/">Automotive</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/chemical-industry/">Chemical Industry</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/transportation-logistics/">Transportation &amp; Logistics</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/aerospace/">Aerospace</a></li>
+                            <li><a href="https://cbqaglobal.com/sectors/healthcare-social-network/">Healthcare &amp; Social Network</a></li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="cbqa-mobile-item">
+                    <a href="https://cbqaglobal.com/about-us/" class="cbqa-mobile-item__link">About Us</a>
+                </li>
+                <li class="cbqa-mobile-item">
+                    <a href="https://cbqaglobal.com/news/" class="cbqa-mobile-item__link">CBQA Global News</a>
+                </li>
+
+                <li class="cbqa-mobile-item cbqa-mobile-item--accordion">
+                    <button type="button" class="cbqa-mobile-item__trigger" aria-expanded="false">
+                        CBQA Global Rules
+                        <svg class="cbqa-mobile-item__chev" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="cbqa-mobile-accordion" hidden>
+                        <ul class="cbqa-mobile-subitems cbqa-mobile-subitems--flat">
+                            <li><a href="https://validation.cbqaglobal.com/">Certificate Validation</a></li>
+                            <li><a href="https://cbqaglobal.com/cbqa-global-rules">Our Rules</a></li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="cbqa-mobile-item">
+                    <a href="https://cbqaglobal.com/grievance/" class="cbqa-mobile-item__link">Grievance</a>
+                </li>
+
+            </ul>
+
+            <div class="cbqa-mobile-drill" data-drill="cert" hidden>
+                <button type="button" class="cbqa-mobile-drill__back" data-drill-back>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Certification
+                </button>
+                <ul class="cbqa-mobile-subitems cbqa-mobile-subitems--flat">
+                    <li><a href="https://cbqaglobal.com/iso-certification/">ISO Certification</a></li>
+                    <li><a href="https://cbqaglobal.com/personnel-certification/">Personnel Certification</a></li>
+                    <li><a href="https://cbqaglobal.com/product-certification/">Product Certification</a></li>
+                </ul>
+            </div>
+
+            <div class="cbqa-mobile-drill" data-drill="sust" hidden>
+                <button type="button" class="cbqa-mobile-drill__back" data-drill-back>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Sustainability
+                </button>
+                <ul class="cbqa-mobile-subitems cbqa-mobile-subitems--flat">
+                    <li><a href="https://cbqaglobal.com/sustainability/">Our Product</a></li>
+                    <li><a href="https://cbqaglobal.com/sustainability/sustainable-management-system/">Sustainability Management Systems</a></li>
+                </ul>
+            </div>
+        </div>
+    </div><!-- /.cbqa-site-nav -->
+</div><!-- /inner 1280px wrapper -->
+</div><!-- /fixed nav -->
+
+<script>
+(function () {
+    var root = document.querySelector(".cbqa-site-nav");
+    if (!root) return;
+
+    var dropdownItems = root.querySelectorAll(".cbqa-mainbar__item--dropdown");
+    var regionWrap = root.querySelector(".cbqa-region-wrap");
+    var regionToggle = root.querySelector("#cbqa-region-toggle");
+
+    function closeDropdowns(except) {
+        dropdownItems.forEach(function (item) { if (item !== except) item.classList.remove("is-open"); });
+        if (regionWrap && regionWrap !== except) {
+            regionWrap.classList.remove("is-open");
+            if (regionToggle) regionToggle.setAttribute("aria-expanded", "false");
+        }
+    }
+
+    dropdownItems.forEach(function (item) {
+        var trigger = item.querySelector(".cbqa-mainbar__trigger");
+        if (!trigger) return;
+        trigger.addEventListener("click", function (e) {
+            e.preventDefault(); e.stopPropagation();
+            var open = item.classList.contains("is-open");
+            closeDropdowns(item);
+            item.classList.toggle("is-open", !open);
+        });
+    });
+
+    document.addEventListener("click", function () { closeDropdowns(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDropdowns(); });
+
+    if (regionWrap && regionToggle) {
+        regionToggle.addEventListener("click", function (e) {
+            e.preventDefault(); e.stopPropagation();
+            var open = regionWrap.classList.contains("is-open");
+            closeDropdowns();
+            regionWrap.classList.toggle("is-open", !open);
+            regionToggle.setAttribute("aria-expanded", String(!open));
+        });
+        regionWrap.addEventListener("click", function (e) { e.stopPropagation(); });
+    }
+
+    /* Search */
+    var toggle = root.querySelector("#cbqa-search-toggle");
+    var panel = root.querySelector("#cbqa-search-panel");
+    var overlay = root.querySelector("#cbqa-search-overlay");
+    var form = root.querySelector("#cbqa-search-form");
+    var input = root.querySelector("#cbqa-search-input");
+    var closeBtn = root.querySelector("#cbqa-search-close");
+    var results = root.querySelector("#cbqa-search-results");
+    var searchTimer = null, activeController = null;
+
+    function escHtml(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+            return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+        });
+    }
+
+    function openSearch() {
+        overlay.hidden = false; overlay.classList.add("cbqa-search-overlay--open"); overlay.setAttribute("aria-hidden","false");
+        panel.hidden = false; panel.classList.add("cbqa-search-panel--open"); panel.setAttribute("aria-hidden","false");
+        toggle.setAttribute("aria-expanded","true");
+        document.body.style.overflow = "hidden"; input.focus();
+    }
+
+    function closeSearch() {
+        overlay.classList.remove("cbqa-search-overlay--open"); overlay.setAttribute("aria-hidden","true"); overlay.hidden = true;
+        panel.classList.remove("cbqa-search-panel--open"); panel.setAttribute("aria-hidden","true"); panel.hidden = true;
+        toggle.setAttribute("aria-expanded","false");
+        document.body.style.overflow = "";
+        clearTimeout(searchTimer); if (activeController) activeController.abort();
+        if (results) results.innerHTML = "";
+    }
+
+    if (overlay) overlay.addEventListener("click", closeSearch);
+    if (closeBtn) closeBtn.addEventListener("click", closeSearch);
+    if (toggle) toggle.addEventListener("click", function () {
+        panel.classList.contains("cbqa-search-panel--open") ? closeSearch() : openSearch();
+    });
+
+    if (input) input.addEventListener("input", function () {
+        var q = input.value.trim();
+        clearTimeout(searchTimer);
+        if (!q) { if (activeController) activeController.abort(); if (results) results.innerHTML = ""; return; }
+        searchTimer = setTimeout(function () {
+            if (activeController) activeController.abort();
+            activeController = new AbortController();
+            results.innerHTML = '<div class="cbqa-search-results__state">Searching…</div>';
+            fetch("https://cbqaglobal.com/wp-json/wp/v2/search?subtype=page&per_page=8&search=" + encodeURIComponent(q), { signal: activeController.signal })
+                .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+                .then(function (data) {
+                    if (!data.length) { results.innerHTML = '<div class="cbqa-search-results__state">No results found.</div>'; return; }
+                    results.innerHTML = "<ul>" + data.map(function (item) {
+                        return '<li><a href="' + escHtml(item.url||"#") + '">' + escHtml(item.title||"Untitled") + "</a></li>";
+                    }).join("") + "</ul>";
+                })
+                .catch(function (err) { if (err.name !== "AbortError") results.innerHTML = '<div class="cbqa-search-results__state">Unable to search right now.</div>'; });
+        }, 220);
+    });
+
+    if (form) form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var q = input.value.trim();
+        if (q) location.href = "https://cbqaglobal.com/?s=" + encodeURIComponent(q);
+    });
+
+    document.addEventListener("keydown", function (e) {
+        if (e.key !== "Escape") return;
+        if (panel && panel.classList.contains("cbqa-search-panel--open")) { closeSearch(); toggle.focus(); }
+        closeDropdowns();
+    });
+
+    /* Mobile */
+    var hamburger = root.querySelector("#cbqa-hamburger");
+    var mobileMenu = root.querySelector("#cbqa-mobile-menu");
+    if (!hamburger || !mobileMenu) return;
+
+    function openMobile() {
+        mobileMenu.hidden = false;
+        requestAnimationFrame(function () { mobileMenu.classList.add("cbqa-mobile-menu--open"); });
+        mobileMenu.setAttribute("aria-hidden","false");
+        hamburger.setAttribute("aria-expanded","true"); hamburger.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeMobile() {
+        mobileMenu.classList.remove("cbqa-mobile-menu--open");
+        mobileMenu.setAttribute("aria-hidden","true");
+        hamburger.setAttribute("aria-expanded","false"); hamburger.classList.remove("is-open");
+        document.body.style.overflow = "";
+        setTimeout(function () {
+            if (!mobileMenu.classList.contains("cbqa-mobile-menu--open")) { mobileMenu.hidden = true; resetDrill(); }
+        }, 280);
+    }
+
+    hamburger.addEventListener("click", function () {
+        mobileMenu.classList.contains("cbqa-mobile-menu--open") ? closeMobile() : openMobile();
+    });
+
+    var accordionItems = mobileMenu.querySelectorAll(".cbqa-mobile-item--accordion");
+    accordionItems.forEach(function (item) {
+        var trigger = item.querySelector(":scope > .cbqa-mobile-item__trigger");
+        var panel = item.querySelector(":scope > .cbqa-mobile-accordion");
+        if (!trigger || !panel) return;
+        trigger.addEventListener("click", function () {
+            var isOpen = !panel.hidden;
+            accordionItems.forEach(function (other) {
+                var op = other.querySelector(":scope > .cbqa-mobile-accordion");
+                var ot = other.querySelector(":scope > .cbqa-mobile-item__trigger");
+                if (op && ot) { op.hidden = true; ot.classList.remove("is-open"); ot.setAttribute("aria-expanded","false"); }
+            });
+            if (!isOpen) { panel.hidden = false; trigger.classList.add("is-open"); trigger.setAttribute("aria-expanded","true"); }
+        });
+    });
+
+    var drillPanels = mobileMenu.querySelectorAll(".cbqa-mobile-drill");
+
+    function openDrill(id) {
+        drillPanels.forEach(function (p) {
+            if (p.getAttribute("data-drill") !== id) return;
+            p.hidden = false;
+            requestAnimationFrame(function () { p.classList.add("is-open"); });
+        });
+        mobileMenu.classList.add("cbqa-mobile-menu--drilled");
+    }
+
+    function closeDrill() {
+        mobileMenu.classList.remove("cbqa-mobile-menu--drilled");
+        drillPanels.forEach(function (p) { p.classList.remove("is-open"); });
+        setTimeout(function () {
+            if (!mobileMenu.classList.contains("cbqa-mobile-menu--drilled")) drillPanels.forEach(function (p) { p.hidden = true; });
+        }, 280);
+    }
+
+    function resetDrill() {
+        mobileMenu.classList.remove("cbqa-mobile-menu--drilled");
+        drillPanels.forEach(function (p) { p.classList.remove("is-open"); p.hidden = true; });
+    }
+
+    root.querySelectorAll("[data-drill-open]").forEach(function (btn) {
+        btn.addEventListener("click", function () { openDrill(btn.getAttribute("data-drill-open")); });
+    });
+    root.querySelectorAll("[data-drill-back]").forEach(function (btn) {
+        btn.addEventListener("click", closeDrill);
+    });
+
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && mobileMenu.classList.contains("cbqa-mobile-menu--open")) { closeMobile(); hamburger.focus(); }
+    });
+})();
+</script>
+
+<style>
+    :root {
+        --cbqa-teal: #309ea8;
+        --cbqa-black: #000000;
+        --cbqa-white: #ffffff;
+        --cbqa-gray: #f5f5f5;
+    }
+    
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--cbqa-white);
+        color: var(--cbqa-black);
+        line-height: 1.6;
+    }
+    
+    .certificate-validation-page {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+    }
+    
+    .page-header {
+        text-align: left;
+        margin-bottom: 3rem;
+    }
+    
+    .page-title {
+        color: var(--cbqa-teal);
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .company-name {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--cbqa-black);
+        margin-bottom: 2rem;
+    }
+    
+    .certificate-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 3rem;
+        margin-bottom: 3rem;
+        border-bottom: 1px solid #e0e0e0;
+        padding-bottom: 2rem;
+    }
+    
+    .certificate-details {
+        background: transparent;
+        padding: 0;
+    }
+    
+    .detail-item {
+        margin-bottom: 1.5rem;
+    }
+    
+    .detail-label {
+        font-weight: 600;
+        color: var(--cbqa-black);
+        margin-bottom: 0.5rem;
+    }
+    
+    .detail-value {
+        font-weight: 500;
+        color: var(--cbqa-black);
+    }
+    
+    .status-active {
+        color: var(--cbqa-teal);
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    
+    .certification-mark {
+        background: var(--cbqa-white);
+        padding: 2rem;
+        text-align: center;
+        border: 2px solid #e0e0e0;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        height: fit-content;
+        align-self: start;
+    }
+    
+    .mark-title {
+        font-weight: 600;
+        color: var(--cbqa-black);
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+    }
+    
+    .certification-logo {
+        width: 200px;
+        height: 200px;
+        margin: 0 auto 1rem auto;
+        text-align: center;
+    }
+    
+    .certification-logo img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .certification-standard {
+        font-weight: 600;
+        color: var(--cbqa-teal);
+        margin-top: 1rem;
+    }
+    
+    .information-section {
+        background: transparent;
+        border-bottom: 1px solid #e0e0e0;
+        margin-bottom: 3rem;
+        margin-top: 1rem;
+    }
+    
+    .section-title {
+        font-weight: 700;
+        color: var(--cbqa-black);
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+    }
+    
+    .info-text {
+        margin-bottom: 1rem;
+        text-align: justify;
+    }
+    
+    .contact-section {
+        background: transparent;
+        padding: 2rem 0;
+    }
+    
+    .contact-title {
+        font-weight: 700;
+        color: var(--cbqa-black);
+        margin-bottom: 1.5rem;
+        font-size: 1.2rem;
+    }
+    
+    .contact-item {
+        margin-bottom: 1rem;
+    }
+    
+    .contact-label {
+        font-weight: 600;
+        color: var(--cbqa-black);
+        margin-bottom: 0.25rem;
+    }
+    
+    .contact-value {
+        color: var(--cbqa-black);
+    }
+    
+    .contact-link {
+        color: var(--cbqa-teal);
+        text-decoration: none;
+    }
+    
+    .contact-link:hover {
+        text-decoration: underline;
+    }
+    
+    @media (max-width: 768px) {
+        .certificate-content {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        
+        .page-title {
+            font-size: 2rem;
+        }
+        
+        .company-name {
+            font-size: 1.5rem;
+        }
+        
+        .certification-logo {
+            width: 150px;
+            height: 150px;
+        }
+    }
+</style>
+
+
+<div class="certificate-validation-page">
+
+    
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">
+            Certificate Validation
+            <button onclick="window.print()" class="print-btn" style="background: var(--cbqa-teal); color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; font-size: 0.875rem;">
+                <i class="fas fa-print"></i> Print
+            </button>
+        </h1>
+        <div class="company-name">PT Amanah Karyananta Nusantara</div>
+    </div>
+    
+    <!-- Certificate Content -->
+    <div class="certificate-content">
+        <!-- Certificate Details -->
+        <div class="certificate-details">
+            <div class="detail-item">
+                <div class="detail-label">Certificate Number:</div>
+                <div class="detail-value"><strong>ISMS1001114</strong></div>
+            </div>
+            
+            <div class="detail-item">
+                <div class="detail-label">Scheme:</div>
+                <div class="detail-value">Information Security Management Systems – ISO/IEC 27001:2013</div>
+            </div>
+            
+            <div class="detail-item">
+                <div class="detail-label">Scope of Certification:</div>
+                <div class="detail-value">
+                    The Provision of Information Security Management Systems for Peer-to-Peer Lending System Service based on Information Technology
+                                            <br>This is in-accordance with Statement of Applicability Document, Number SOA-SMKI-001, Revision 1.0, Release date 22 February 2024
+                                    </div>
+            </div>
+            
+            
+                        
+            <div class="detail-item row">
+                <div class="col-4">
+                    <div class="detail-label">Status:</div>
+                    <div class="detail-value status-active">Not Active</div>
+                </div>
+                
+            </div>
+        </div>
+        
+        <!-- Certification Mark -->
+        <div class="certification-mark">
+            <div class="mark-title">Certification Mark</div>
+            <div class="certification-logo">
+                <img src="https://www.cbqaglobal.com/wp-content/uploads/2025/08/isoiec_27001.png" alt="CBQA GLOBAL CERTIFICATE LOGO ISO/IEC 27001:2013">
+            </div>
+        </div>
+    </div>
+        <!-- Information Section -->
+    <div class="information-section">
+        <div class="section-title">Information</div>
+        <div class="info-text">
+            ISO/IEC 27001 focuses on process information security. Information Security Management Systems ensures that your organization keeps information assets secure and protected in accordance with the confidentiality, integrity, and availability principles. Information security governance is established to achieve that objective by protecting information against the risks of loss, damage, or any other threats.
+                <br/>Organizations that have obtained ISO/IEC 27001 certification validate that the security of information assets and other assets related to information management, including information entrusted by third parties, are being well managed and continuously improved based on best practice approaches and frameworks.
+                <br/>The information security management system showing the CBQA Global mark is audited and certified by CBQA Global.
+        </div>
+    </div>
+        
+    <!-- Contact Section -->
+    <div class="contact-section">
+        <div class="contact-title">Contact to the certificate holder</div>
+        <div class="contact-item">
+            <div class="contact-label">Company Name:</div>
+            <div class="contact-value">PT Amanah Karyananta Nusantara</div>
+        </div>
+        <div class="contact-item">
+            <div class="contact-label">Address:</div>
+            <div class="contact-value">
+                                Puri Indah Financial Tower Lt.5, Puri Indah Raya Blok T no. 8, Kembangan Selatan Jakarta Barat
+                <br/>Indonesia
+            </div>
+        </div>
+            </div>
+    
+    <!-- Separator -->
+    <div style="border-bottom: 1px solid #e0e0e0; margin: 2rem 0;"></div>
+    
+    <!-- All Certified Management Systems Section -->
+    <div class="contact-section">
+        <div class="contact-item">
+            <div class="contact-value">
+                                <a href="https://validation.cbqaglobal.com/certificate-list/59" class="contact-link">All certified management systems of PT Amanah Karyananta Nusantara</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .footer-section {
+        background-color: #309EA8;
+        padding: 3rem 0 0;
+        color: #ffffff;
+        font-family: "Inter", sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+    }
+
+    .footer-row {
+        display: grid;
+        grid-template-columns: 1fr 1.8fr 1.6fr 0.8fr;
+        gap: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    /* Main menu column: heading spans both sub-cols, then two lists side by side */
+    .footer-menu-column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-menu-lists {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 20px;
+    }
+
+    .footer-column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-logo img {
+        max-width: 120px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .footer-heading {
+        font-family: "Inter", sans-serif;
+        font-size: 18px !important;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+        word-spacing: 0.1em;
+        color: #ffffff;
+        margin: 0 0 1rem;
+        text-transform: uppercase;
+    }
+
+    /* Newsletter form */
+    .tnp-subscription,
+    .tnp-subscription form {
+        margin: 0 !important;
+        padding: 0 !important;
+        line-height: 1;
+    }
+
+    .tnp-subscription form {
+        display: flex;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .tnp-subscription .tnp-field-email label {
+        display: none;
+    }
+
+    .tnp-subscription .tnp-field {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .tnp-subscription .tnp-field-email {
+        flex: 1;
+    }
+
+    .tnp-subscription .tnp-email {
+        width: 100%;
+        height: 36px !important;
+        padding: 0 16px !important;
+        margin: 0 !important;
+        border: 1px solid #dcdcdc;
+        border-right: none;
+        border-radius: 6px 0 0 6px;
+        box-sizing: border-box;
+        outline: none;
+        display: block;
+        line-height: 36px;
+        font-family: "Inter", sans-serif;
+    }
+
+    .tnp-subscription .tnp-field-button {
+        display: flex;
+        align-items: stretch;
+        margin: 0 !important;
+    }
+
+    .tnp-subscription .tnp-submit {
+        height: 36px !important;
+        padding: 0 10px !important;
+        margin: 0 !important;
+        border: none;
+        border-radius: 0 6px 6px 0;
+        background-color: #AAD400 !important;
+        color: #075E48 !important;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 36px !important;
+        box-sizing: border-box;
+        cursor: pointer;
+        display: block;
+        vertical-align: top;
+        font-family: "Inter", sans-serif;
+    }
+
+    /* Menu links */
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .footer-links a {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-size: 14px !important;
+        font-weight: 300 !important;
+        transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+        color: #ffffff;
+    }
+
+    /* Social icons */
+    .footer-follow-label {
+        font-family: "Inter", sans-serif;
+        font-size: 18px !important;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+        word-spacing: 0.1em;
+        color: #ffffff;
+        text-transform: uppercase;
+        margin: 0 0 0.75rem;
+    }
+
+    .social-icons {
+        display: flex;
+        gap: 0.75rem;
+    }
+
+    .social-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        text-decoration: none;
+        transition: opacity 0.2s ease;
+    }
+
+    .social-icon svg {
+        width: 30px;
+        height: 30px;
+        fill: #ffffff;
+    }
+
+    .social-icon:hover {
+        opacity: 0.75;
+    }
+
+    /* Copyright bar */
+    .footer-bottom {
+        background-color: #309EA8;
+        color: rgba(255, 255, 255, 0.85);
+        text-align: center;
+        font-size: 12px !important;
+        font-family: "Inter", sans-serif;
+    }
+
+    .footer-bottom-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 1rem 1.5rem;
+        border-top: 1px solid #ffffff;
+    }
+
+    .footer-bottom p {
+        margin: 0;
+        font-size: 12px !important;
+    }
+
+    @media (max-width: 1024px) {
+        .footer-row {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .footer-row {
+            grid-template-columns: 1fr;
+            gap: 1.75rem;
+        }
+
+        .footer-menu-lists {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+</style>
+
+<footer class="footer-section">
+    <div class="footer-container">
+        <div class="footer-row">
+
+            <!-- Logo -->
+            <div class="footer-column">
+                <a href="https://cbqaglobal.com/">
+                    <img src="https://cbqaglobal.com/wp-content/uploads/2026/04/2-Logo-CBQA-Global-white-scaled.png" alt="CBQA Global" style="width:120px;height:auto;" />
+                </a>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-column">
+                <h4 class="footer-heading">Subscribe to Our E-Newsletter</h4>
+                <div class="tnp tnp-subscription">
+                    <form method="post" action="https://cbqaglobal.com/wp-admin/admin-ajax.php?action=tnp&na=s">
+                        <input type="hidden" name="nlang" value="en">
+                        <div class="tnp-field tnp-field-email">
+                            <label for="tnp-footer">Email</label>
+                            <input class="tnp-email" type="email" name="ne" id="tnp-footer" value="" placeholder="" required>
+                        </div>
+                        <div class="tnp-field tnp-field-button" style="text-align: left">
+                            <input class="tnp-submit" type="submit" value="Register">
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Main Menu -->
+            <div class="footer-menu-column">
+                <h4 class="footer-heading">Main Menu</h4>
+                <div class="footer-menu-lists">
+                    <ul class="footer-links">
+                        <li><a href="https://cbqaglobal.com/join-our-team/">Join Our Team</a></li>
+                        <li><a href="https://cbqaglobal.com/our-location-contact/">Our Location &amp; Contact</a></li>
+                        <li><a href="https://cbqaglobal.com/news/">CBQA Global News</a></li>
+                        <li><a href="https://cbqaglobal.com/cbqa-global-rules/">CBQA Global Rules</a></li>
+                        <li><a href="https://cbqaglobal.com/certificate-validation/">Certificate Validation</a></li>
+                    </ul>
+                    <ul class="footer-links">
+                        <li><a href="https://cbqaglobal.com/services/">Services</a></li>
+                        <li><a href="https://cbqaglobal.com/sectors/">Sectors</a></li>
+                        <li><a href="https://cbqaindonesia-my.sharepoint.com/personal/admin_cbqaglobal_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fadmin%5Fcbqaglobal%5Fcom%2FDocuments%2FCBQA%20GLOBAL%20Folders%2F05%20-%20Marketing%2F10%20-%20Marketing%20Shared%20Folder%2FWebsite%2FBrochures&ga=1">Get Our Brochures</a></li>
+                        <li><a href="https://cbqaindonesia-my.sharepoint.com/:f:/g/personal/admin_cbqaglobal_com/IgBE0SMgQdo2SKjETNbmlY_CAaUEYdWK2d-Hi0-GQSpxfIM?e=hcF440">Training Catalog</a></li>
+                        <li><a href="https://academy.cbqaglobal.co.id/calendar/view.php?view=month">Training Calendar</a></li>
+                        <li><a href="https://cbqaglobal.com/training/#training-registration">Training Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Follow Us -->
+            <div class="footer-column">
+                <p class="footer-follow-label">Follow Us:</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/cbqaglobal?igsh=dnI3NzdxNzY1YjA=" target="_blank" class="social-icon" aria-label="Instagram">
+                        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/cbqa-global/" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+                    </a>
+                    <a href="https://youtube.com/@cbqaglobalindonesia?si=E1piTs0uDO_8o_bf" target="_blank" class="social-icon" aria-label="YouTube">
+                        <svg viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+            <p>© Copyright 2026 CBQA Global</p>
+        </div>
+    </div>
+</footer>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="7sztBKC6eQfehtf0x1pfjTgngHTzLlrWqAHBFbjc42I" />
+<meta name="description" content="PT. Oriente Mas Sejahtera (FINMAS) adalah perusahaan pemberi pinjaman peer-to-peer yang terdaftar pada Otoritas Jasa Keuangan. Finmas bertujuan menjadi perusahaan platform lending online terkemuka di Indonesia dan berkomitmen untuk membangun masa depan yang lebih inklusif secara keuangan bagi semua orang Indonesia"/>
+
+<!-- OPENGRAPH -->
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="FAQ FINMAS - Sahabat Finansial Indonesia" />
+<meta property="og:description" content="Sahabat Finansial Indonesia" />
+<meta property="og:url" content="https://www.finmas.co.id/faq" />
+<meta property="og:site_name" content="Finmas" />
+<meta property="og:image" content="https://www.finmas.co.id/media/images/original/" />
+<meta property="og:image:width" content="600" />
+<meta property="og:image:height" content="400" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Sahabat Finansial Indonesia" />
+<meta name="twitter:title" content="Finmas - Sahabat Finansial Indonesia" />
+<script type='application/ld+json'>{"@context":"https:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/www.finmas.co.id\/","name":"Finmas","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.finmas.co.id\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script>
+
+<title>FAQ FINMAS - Sahabat Finansial Indonesia</title>
+
+<!-- FAVICON -->
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-32x32.png" sizes="32x32" />
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-180x180.png" />
+<meta name="msapplication-TileImage" content="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-270x270.png" />
+
+<!-- GENERAL CSS -->
+<link href="/assets/themes/default/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick-theme.css"/>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link href="/assets/themes/default/assets/css/style.css?v=6.3" rel="stylesheet">
+    <link href="https://www.finmas.co.id/assets/themes/default/assets/css/category.css?v=3.4" rel="stylesheet">
+
+</head>
+<body>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-129172100-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-129172100-1');
+</script>
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="/">
+        <img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo.png" alt="" class="img-responsive">
+      </a>
+      <div class="tkb90 visible-xs-inline-block">TKB90=88.96%</div>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+                        <li class="">
+          <a href="https://www.finmas.co.id/">
+            Beranda          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/mengapa-finmas">
+            Mengapa Finmas          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/lender">
+            PENDANAAN          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/tentang-kami">
+            Bangga Finmas          </a>
+        </li>
+                                  <li class=" dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+              Berita &amp; Kegiatan <span class="caret"></span>
+            </a>
+            <ul class="dropdown-menu">
+            <li><a href="/category/berita">Berita</a></li>
+            <li><a href="/category/seputar-finmas">Kegiatan</a></li>
+          </ul>
+          </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/category/blog">
+            Blog          </a>
+        </li>
+                                <li class="active">
+          <a href="https://www.finmas.co.id/faq">
+            FAQ          </a>
+        </li>
+                                <li class="visible-xs ">
+          <a href="https://www.finmas.co.id/category/seputar-finmas">
+            Seputar Finmas          </a>
+        </li>
+                                <li class="">
+          <a href="https://www.finmas.co.id/hubungi-kami">
+            Hubungi Kami          </a>
+        </li>
+                        <div class="tkb90">TKB90=88.96%</div>
+      </ul>
+    </div>
+  </div>
+</nav>
+	
+	<section id="category">
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="head_tittle">
+						<h2>FAQ</h2>
+					</div>
+				</div>
+			</div>
+
+			<div class="row blog-post">
+				<div class="col-md-8 col-md-offset-2">
+					<div class="list-faq">
+						<ul class="list-item">
+														<li>
+				                <h5>Apakah saya bisa membatalkan pengajuan pinjaman?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Calon Penerima Pinjaman dapat membatalkan permohonan pengajuan Pinjaman melalui Sahabat FINMAS di&nbsp;</span><a style="box-sizing: border-box; color: #00b3e3; text-decoration-line: none; font-family: Oxygen, sans-serif; font-size: 14px;" href="mailto:cs@finmas.co.id">cs@finmas.co.id</a><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">&nbsp;dan telepon 021-2789 9666 sepanjang proses verifikasi kelengkapan syarat belum selesai dan pengajuan pinjaman belum disetujui.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Kapan saya menerima perjanjian pinjam-meminjam?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">FINMAS akan mengirimkan penjanjian pinjam-meminjam secara elektronik ke email penerima pinjaman dan setiap saat dapat di akses oleh penerima pinjaman melalui aplikasi FINMAS pada bagian Tentang Finmas.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Apa yang terjadi jika saya terlambat melakukan pembayaran atas pinjaman di FINMAS?</h5>
+				                <article>
+				                    <p style="box-sizing: border-box; margin: 0px; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; color: #a0a0a0; padding: 10px 0px;">Anda akan diwajibkan untuk melakukan pembayaran atas Biaya Denda Keterlambatan Pembayaran yang akan berlaku sejak hari ke-4 setelah Tanggal Jatuh Tempo beserta Bunga Denda Keterlambatan Pembayaran Bulanan atau Harian dan biaya-biaya lainnya.</p>
+<p style="box-sizing: border-box; margin: 0px; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; color: #a0a0a0; padding: 10px 0px;">Bunga Denda Keterlambatan Pembayaran Bulanan atau Harian, yang kemudian akan ditambahkan dengan jumlah Pinjaman secara kumulatif, dihitung dengan cara sebagai berikut:</p>
+<ul style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px; padding-left: 25px; color: #333333; font-family: Oxygen, sans-serif; font-size: 16px;">
+<li style="box-sizing: border-box; color: #a0a0a0; list-style: initial; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; padding: 10px 0px;">Untuk Pinjaman Jangka Panjang, Bunga Denda Keterlambatan Pembayaran bulanan akan dihitung dengan cara tingkat Bunga Denda Keterlambatan Pembayaran dikalikan dengan jumlah pokok yang jatuh tempo dan belum dibayar;</li>
+<li style="box-sizing: border-box; color: #a0a0a0; list-style: initial; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; padding: 10px 0px;">Untuk Pinjaman Kilat atau Jangka Pendek, Bunga Denda Keterlambatan Pembayaran harian akan dihitung dengan cara tingkat Bunga Denda Keterlambatan Pembayaran dikalikan dengan jumlah pokok yang jatuh tempo dan belum dibayar</li>
+</ul>				                </article>
+				            </li>
+														<li>
+				                <h5>Apa itu FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">FINMAS adalah aplikasi handphone yang menawarkan layanan keuangan yang aman bagi warga Indonesia &ndash; kapan saja, di mana saja, dan selalu berkomitmen untuk menyediakan solusi untuk memberikan kebebasan finansial di ujung jari seluruh warga Indonesia. FINMAS adalah bagian dari PT. Oriente Mas Sejahtera, sebuah peer-to-peer lending platform di industri fintech, terdaftar dan diawasi oleh Otoritas Jasa Keuangan (OJK) (S-56/NB.213/2018).</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Siapa saja yang dapat menggunakan FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Seluruh warga negara Indonesia yang berusia 18+, bekerja atau memiliki pendapatan tetap, dan memiliki KTP.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Bagaimana cara mengajukan pinjaman di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Mengajukan pinjaman dengan FINMAS hanya membutuhkan beberapa menit dan langkah yang mudah.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">1. Unduh aplikasi dan daftar dengan nomor handphone Anda.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">2. Lengkapi semua data (pribadi, info pekerjaan, nomor rekening) dan verifikasi KTP.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">3. Pilih jumlah pinjaman yang Anda inginkan dan ketentuan pembayaran, kemudian ajukan.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">4. Silakan tunggu hingga konfirmasi diterima.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Apa saja persyaratan mengajukan pinjaman di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Untuk mengajukan pinjaman di FINMAS, Anda cukup menyediakan:</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">1. KTP</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">2. Informasi pribadi dan pekerjaan</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">3. Rekening bank</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Apakah data pribadi yang saya isikan akan dijamin kerahasiaannya?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Keamanan dan kerahasiaan Anda sangat penting bagi kami. Prioritas FINMAS adalah untuk memberikan tingkat keamanan yang tinggi dan memberi kepercayaan kepada Anda bahwa informasi Anda aman dan hanya dapat diakses ketika Anda membutuhkannya. Silakan melihat kebijakan privasi kami untuk informasi lebih detail.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Berapa lama pinjaman yang tersedia di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Saat ini Anda dapat memilih tenor antara 14 dan 30 hari sesuai dengan ketentuan pembayaran yang Anda inginkan dengan FINMAS. Kami akan menyediakan lebih banyak opsi untuk masa datang.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Seberapa cepat pengajuan pinjaman saya akan diproses di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Pengajuan dana bisa diproses hanya dalam waktu beberapa menit. Waktu proses dapat berubah-ubah sesuai dengan kelengkapan dan seberapa akurat data dan informasi Anda.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Seberapa cepat saya akan mendapatkan dana pinjaman FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Setelah disetujui, FINMAS akan mentransfer dana ke rekening Anda secepatnya selama 24 jam. Dana akan ditransfer ke rekening Anda sesuai dengan proses dan ketentuan bank pilihan Anda. Sahabat FINMAS akan memberitahu Anda via email dan SMS saat pinjaman telah disetujui dan diberikan.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Bagaimana saya mendapatkan dana pinjaman FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">FINMAS akan mengirim dana pinjaman ke rekening bank yang Anda masukkan ketika pendaftaran akun FINMAS.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Bagaimana cara melakukan pembayaran atas pinjaman saya di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">FINMAS menyediakan Virtual Account / Kode Pembayaran untuk mempermudah pembayaran pinjaman. Pembayaran ke Virtual Account dapat dilakukan secara online dan realtime melalui Internet Banking, ATM, Mobile Banking, Teller Bank, dan untuk Kode Pembayaran di Toko.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Apa itu rekening virtual (virtual account) atau kode pembayaran?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Rekening virtual adalah rekening yang dapat membantu mempercepat proses pembayaran Anda ke FINMAS. Setelah mendaftar di FINMAS, Anda akan mendapatkan rekening virtual Sinarmas dan Alfa. Jika Anda memiliki rekening selain Sinarmas, Anda dapat melakukan pembayaran ke rekening virtual Sinarmas melalui Internet Banking bank lainnya atau melalui ATM berlogo ATM Bersama/PRIMA/ALTO. Untuk pembayaran menggunakan rekening virtual Alfa (atau juga disebut kode pembayaran) dapat dilakukan di toko Alfamart, Alfamidi, Alfa Express, Lawson, dan Dandan.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Apakah saya dapat menunda pembayaran atas pinjaman saya di FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Tidak. Segala bentuk keterlambatan akan dikenakan denda sesuai dengan ketentuan antara peminjam dan FINMAS.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Saya membutuhkan bantuan, bagaimana cara saya menghubungi FINMAS?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Jika Anda membutuhkan bantuan, Anda dapat menghubungi Sahabat FINMAS di&nbsp;</span><a style="box-sizing: border-box; color: #00b3e3; text-decoration-line: none; font-family: Oxygen, sans-serif; font-size: 14px;" href="mailto:cs@finmas.co.id">cs@finmas.co.id</a><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">&nbsp;dan telepon 021 - 2789 9666.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Saya melakukan pembayaran dengan jumlah yang salah, apa yang harus saya lakukan?</h5>
+				                <article>
+				                    <p><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">Anda dapat menghubungi Layanan FINMAS di nomor 021 - 2789 9666 atau mengirimkan email ke&nbsp;</span><a style="box-sizing: border-box; color: #00b3e3; text-decoration-line: none; font-family: Oxygen, sans-serif; font-size: 14px;" href="mailto:cs@finmas.co.id">cs@finmas.co.id</a><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">. Agar kami dapat membantu Anda secara optimal, mohon sertakan nomor pinjaman Anda dan juga lampirkan foto yang berkaitan dengan transaksi pembayaran Anda.</span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Jika saya melakukan pembayaran lebih awal untuk pinjaman angsuran, apakah saya akan mendapat pengurangan atas bunga ataupun denda pembayaran lebih awal?</h5>
+				                <article>
+				                    <p><span style="box-sizing: border-box; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; display: block; margin: 10px 0px; color: #545456;"><span style="color: #a0a0a0; font-family: Oxygen, sans-serif;"><span style="font-size: 14px;">Jika anda membayar secara penuh di muka (pelunasan awal) untuk pinjaman angsuran, kami akan menghapuskan bunga dari periode angsuran berikutnya sampai akhir pinjaman, tetapi kami akan mengenakan Biaya Pemrosesan Pelunasan Awal. Biaya Pemrosesan Pelunasan Awal dan setiap biaya terkait dengan pemrosesan pelunasan pinjaman lebih awal tersebut (jika ada), akan menjadi tanggungan anda sebagai Penerima Pinjaman.</span></span></span><span style="box-sizing: border-box; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; display: block; margin: 10px 0px; color: #545456;"><span style="color: #a0a0a0; font-family: Oxygen, sans-serif;"><span style="color: #a0a0a0; font-family: Oxygen, sans-serif;"><span style="font-size: 14px;">Pembayaran apa pun yang diterima dari anda sebagai Penerima Pinjaman selain untuk tujuan pelunasan awal pinjaman sebagaimana disebutkan di atas, atau pembayaran yang dilakukan oleh anda di muka atau sebelum tanggal jatuh tempo pembayaran angsuran, sebagaimana berlaku, harus dianggap dan diperhitungkan sebagai pembayaran atau angsuran pinjaman (masing-masing merupakan &ldquo;Pembayaran Di Muka&rdquo;) dan akan dikreditkan untuk kewajiban pembayaran berikutnya. Dalam hal jumlah yang dibayarkan lebih dari yang diperlukan dalam pembayaran angsuran berikutnya, kelebihannya akan dianggap dan diperhitungkan sebagai kontribusi untuk Pembayaran Di Muka untuk angsuran berikutnya dan akan dikreditkan ke pembayaran tersebut pada saat jatuh tempo.</span></span></span></span></p>				                </article>
+				            </li>
+														<li>
+				                <h5>Risiko dan hal apa saja yang harus diperhatikan sebelum menggunakan layanan FINMAS?</h5>
+				                <article>
+				                    <p><strong style="box-sizing: border-box; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; display: block; margin: 10px 0px; color: #545456;">Bagi Pemberi Pinjaman:</strong><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">1. Keputusan pendanaan sepenuhnya berada pada Pemberi Pinjaman, oleh sebab itu Pemberi Pinjaman disarankan untuk lebih mencermati dengan teliti sebelum memutuskan untuk melakukan pendanaan.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">2. Risiko kredit atau gagal bayar oleh Penerima Pinjaman ditanggung sepenuhnya oleh Pemberi Pinjaman.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><strong style="box-sizing: border-box; font-variant-numeric: normal; font-variant-east-asian: normal; font-stretch: normal; font-size: 14px; line-height: 21px; font-family: Oxygen, sans-serif; display: block; margin: 10px 0px; color: #545456;">Bagi Penerima Pinjaman:</strong><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">1. Pikirkan dengan cermat kemampuan untuk membayar pinjaman sebelum mengajukan peminjaman dana.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">2. Apabila terjadi gagal bayar oleh Penerima Pinjaman, maka Penerima Pinjaman dapat dimungkinkan untuk dilaporkan kepada pihak otoritas berwenang dan akan berdampak pada reputasi Penerima Pinjaman.&nbsp;</span><br style="box-sizing: border-box; color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;" /><span style="color: #a0a0a0; font-family: Oxygen, sans-serif; font-size: 14px;">3. Apabila Penerima Pinjaman memberikan informasi yang tidak benar, menyesatkan atau menipu, maka FINMAS berhak untuk tidak meluluskan pengajuan peminjaman dana.</span></p>				                </article>
+				            </li>
+													</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<section id="footer_section">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_link hidden-xs">
+						<div class="btn_nav"><a href="/kebijakan-privasi" title="">KEBIJAKAN PRIVASI</a></div>
+						<div class="btn_nav"><a href="/syarat-ketentuan" title="">SYARAT DAN KETENTUAN</a></div>
+						<div class="btn_nav"><a href="/ojk-disclaimer" title="">OJK DISCLAIMER</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12 col-md-4">
+				<div class="address_wrap">
+					<div class="middle_tittle">
+						<span>PT. ORIENTE MAS SEJAHTERA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+					<table>
+						<tr>
+							<td>Address:</td>
+							<td>
+								Co-Hive, Lantai 3A
+								<br>Jl. Timor no. 16, Gondangdia, Menteng
+								<br>Jakarta Pusat, DKI Jakarta, Indonesia
+							</td>
+						</tr>
+						<tr>
+							<td>Phone:</td>
+							<td>021 - 278 996 66</td>
+						</tr>
+						<tr>
+							<td>Email:</td>
+							<td>cs@ﬁnmas.co.id</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-4">
+				<div class="sosmed_wrap">
+					<div class="middle_tittle">
+						<span>SOCIAL MEDIA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+				<!--	<div class="desc">
+						Lorem Ipsum is simply dummy text of the printing and typesetting industry
+					</div>-->
+					<div class="link_sosmed">
+							<a href="https://www.facebook.com/finmasid" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/fb.png" alt="" class="img_link">
+						</a>
+						<a href="https://twitter.com/finmascare" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/twitter.png" alt="" class="img_link">
+						</a>
+							<a href="https://www.instagram.com/finmasid/" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/ig.png" alt="" class="img_link">
+						</a>
+					</a>
+						<a href="https://www.linkedin.com/company/finmas-id/" title="" target="_blank">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/linkedin.png" alt="" class="img_link">
+					</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-4">
+				<div class="ojk_wrap">
+					<div class="middle_tittle">
+						<span>TERDAFTAR DAN DIAWASI OLEH</span>
+					</div>
+					<div class="desc">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-ojk_rounded.jpg" class="img-ojk" alt="">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-kominfo_rounded.jpg" class="img-kominfo" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_wrap">
+					<div class="tittle">
+						PERHATIAN
+					</div>
+					<ul class="desc">
+						<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+						<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+						<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware)  maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+						<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan FINMAS ini.</li>
+						<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+						<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+						<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+						<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “FINMAS”) dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+						<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan FINMAS, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh FINMAS sehingga FINMAS wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<script src="https://www.finmas.co.id/assets/themes/default/assets/js/jquery-3.3.1.min.js" type="text/javascript"></script>
+<script src="https://www.finmas.co.id/assets/themes/default/assets/plugins/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/jquery-migrate-1.2.1.min.js"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/slick.min.js"></script>
+<script>
+$('ul.nav li.dropdown').hover(function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+}, function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+});
+</script>
+	
+	<script type="text/javascript">
+		$(document).ready(function () {
+			$('.list-faq li,.list_pt li').click(function () {
+				$(this).toggleClass('active');
+			});
+		});
+    </script>
+</body>
+</html>

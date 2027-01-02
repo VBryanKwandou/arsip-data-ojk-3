@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <link rel="shortcut icon" href="https://bbxfintech.co.id/assets/img/misc/ic_bbxfintech.png">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>BBX Fintech</title>
+    <!-- Bootstrap Core CSS-->
+    <link href="https://bbxfintech.co.id/assets/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS-->
+    <link href="https://bbxfintech.co.id/assets/css/pheromone.css" rel="stylesheet">
+    <style>
+        .navbar-custom.top-nav-collapse {
+            /*background-color: #009146;*/
+        }
+        .no-pad-custom {
+            padding: 0px 10px 10px 0px !important;
+            margin: 0 !important;
+        }
+
+        .navbar-custom.top-nav-collapse .navbar-brand .logo {
+            max-width: 80%;
+            margin-top: -8px !important;
+        }
+
+        .intro h1.classic {
+            margin: 20px 0 20px;
+            margin-bottom: 0px;
+        }
+
+        .color-green {
+            color: #009145 !important;
+        }
+
+        .color-white {
+            color: #ffffff !important;
+        }
+
+        .bg-green {
+            background: #009145;
+        }
+
+        .nomargin {
+            margin: 0;
+        }
+
+        .intro-body:before {
+            background: none !important;
+        }
+
+        .navbar-custom .nav li a {
+            color: #fff;
+        }
+
+        body.vegas-container > .vegas-overlay, body.vegas-container > .vegas-slide, body.vegas-container > .vegas-timer {
+            position: absolute !important;
+        }
+
+        section, .section {
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+
+        @media screen and (max-width: 1024px) {
+            .box-shadow-custom {
+                max-width: 100% !important;
+            }
+
+            .logo {
+                width: 150px !important;
+            }
+
+            .navbar-custom.top-nav-collapse .navbar-brand .logo {
+                max-width: 100% !important;
+            }
+
+            .navbar-custom .nav li a {
+                text-align: center;
+            }
+
+            .navbar-custom {
+                /*background-color: #ededed !important;*/
+                /*opacity: 0.5;*/
+            }
+            .mob-mt-30 {
+                margin-top: 30px;
+            }.no-pad-custom {
+                 padding: 0px 0px 5px 5px !important;
+                 margin: 0 !important;
+             }
+
+        }
+    </style>
+
+    
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BJ81H0FH8V"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BJ81H0FH8V');
+</script>
+</head>
+<body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top" class="top">
+<!-- Preloader-->
+<div id="preloader">
+    <div id="status"></div>
+</div>
+
+<nav class="navbar navbar-custom navbar-fixed-top navbar-onepage top-nav-collapse">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" data-toggle="collapse" data-target=".navbar-main-collapse" class="navbar-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a href="#page-top" class="navbar-brand page-scroll">
+                <!-- Img or text logo--><img style="width: 200px" src="https://bbxfintech.co.id/assets/img/logo_ijo.png"
+                                             alt="" class="logo"></a>
+            <!--  <img src="https://bbxfintech.co.id/assets/img/OJK_Logo.png" style="width: 90px;margin-top: 10px -->
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling-->
+        <div class="collapse navbar-collapse navbar-right navbar-main-collapse">
+            <ul class="nav navbar-nav">
+                <!-- Hidden li included to remove active class from about link when scrolled up past about section-->
+                <li class="hidden"><a href="#page-top"></a></li>
+                <li><a href="https://bbxfintech.co.id/#about" class="page-scroll color-green navlink">Tentang Kami</a></li>
+                <li><a href="https://bbxfintech.co.id/#pendana" class="page-scroll color-green navlink">Pemberi Pinjaman</a></li>
+                <li><a href="https://bbxfintech.co.id/#peminjam" class="page-scroll color-green navlink">Penerima Pinjaman</a></li>
+                <li><a href="https://bbxfintech.co.id/#simulasi" class="page-scroll color-green navlink">Simulasi Kredit</a></li>
+                <li><a href="https://bbxfintech.co.id/#timkami" class="page-scroll color-green navlink">Tim Kami</a></li>
+                <li><a href="https://bbxfintech.co.id/#hubungikami" class="page-scroll color-green navlink">Hubungi Kami</a></li>
+                <li><a href="https://bbxfintech.co.id/#faq" class="page-scroll color-green navlink">FAQ</a></li>
+                <li><a href="https://bbxfintech.co.id/bantuan" class="page-scroll color-green navlink">Bantuan</a></li>
+                <li><a href="#" class="page-scroll btn-primary" data-toggle="modal" data-target="#myModal">TKB90 : 100% </a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<section id="bantuan" class="knowledgebase">
+    <div class="container wow fadeIn animated" style="visibility: visible; animation-name: fadeIn;">
+        <div class="row">
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-general" >
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-globe fa-2x"></i> <span class="title">Umum</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Alur</span>
+                            <h3 class="post-title">Tahapan Umum</h3>
+                            <p>
+                                Alur peminjaman secara umum
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>Umum</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-register" >
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-user-plus fa-2x"></i> <span class="title">Pendaftaran</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Registrasi</span>
+                            <h3 class="post-title">Pendaftaran Pengguna</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam pendaftaran diri Anda sebagai peminjam
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>peminjam, akun</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-login" >
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-sign-in fa-2x"></i> <span class="title">Login</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Login</span>
+                            <h3 class="post-title">Login Pengguna</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam proses Login ke dalam sistem
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>peminjam, akun</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-profile">
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-edit fa-2x"></i> <span class="title">Profil</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Profile</span>
+                            <h3 class="post-title">Pengisian Profile</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam pengisian data profil peminjam.
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>peminjam, akun</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-loan">
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-list-alt fa-2x"></i> <span class="title">Pinjaman</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Pinjaman</span>
+                            <h3 class="post-title">Pengajuan Pinjaman</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam proses pengajuan pinjaman
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>peminjam, akun</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-digitalsignature">
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-pencil fa-2x"></i> <span class="title">Tanda Tangan Digital</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Digital Signature</span>
+                            <h3 class="post-title">Tanda Tangan Perjanjian</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam proses penandatanganan perjanjian digital dengan akun PRIVY
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>peminjam, akun</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-6 col-sm-6 col-xs-6">
+                <a href="#" data-toggle="modal" data-target=".modal-payment">
+                    <div class="card panel panel-default">
+                        <div class="panel-heading post-thumb">
+                            <i class="fa fa-money fa-2x"></i> <span class="title">Pembayaran</span>
+                        </div>
+                        <div class="panel-body post-body">
+                            <span class="label label-default" href="#">Repayment</span>
+                            <h3 class="post-title">Pembayaran Pinjaman</h3>
+                            <p>
+                                Tahap-tahap yang dilakukan dalam proses pembayaran pinjaman
+                            </p>
+                            <div class="post-tag">
+                                <i class="fa fa-tags"></i>
+                                <span>pembayaran, cara pembayaran, virtual account</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+<div class="modal fade modal-general" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Tahapan Umum</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Sebelum dapat mengajukan pinjaman di platform BBX Fintech Pengguna harus mendaftarkan diri sebagai peminjam dengan <strong>data diri sendiri</strong> yang valid.</p>
+<p>Berikut ini adalah alur proses peminjaman secara umum: </p>
+<ol>
+    <li>Pendaftaran/Registrasi Pengguna.</li>
+    <li>Validasi Alamat E-mail.</li>
+    <li>Aktivasi akun dengan memasukan security text.</li>
+    <li>Pengisian Profile Peminjam</li>
+    <li>Verifikasi Data Peminjam melalui pihak ketiga (Privy ID)</li>
+    <li>Jika data valid, Akun Privy ID &amp; passwordnya akan dikirimkan melalui email yg didaftarkan</li>
+    <li>Peminjam dapat mengajukan pinjaman jika Akun PRIVY tersebut sudah terkirim.</li>
+    <li>Pinjaman akan diproses oleh pihak BBX Fintech.</li>
+    <li>Pendana dapat mendanai pinjaman yang sudah divalidasi BBX Fintech</li>
+    <li>Jika pendanaan pinjaman sudah terpenuhi, pinjaman siap untuk disalurkan ke peminjam.</li>
+    <li>Pihak Pendana dan Peminjam akan menandatangani dokumen perjanjian menggunakan tanda tangan digital PRIVY (proses dilakukan di website platform BBX Fintech).</li>
+    <li>Pencairan pinjaman akan langsung masuk ke nomor rekening yang didaftarkan peminjam sebelumnya.</li>
+</ol>            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-register" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Registrasi Pengguna</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Sebelum dapat mengajukan pinjaman di platform BBX Fintech Pengguna harus mendaftarkan diri sebagai peminjam dengan <strong>data diri sendiri</strong> yang valid.</p>
+<p>Berikut ini adalah tata cara pendaftaran peminjam: </p>
+<ol>
+    <li>
+        <p>Masuk Ke Halaman <a href="https://bbxfintech.co.id/peminjam//register" title="Daftar sebagai Peminjam" target="_blank"><em>Pendaftaran</em></a> Peminjam</p>
+    </li>
+
+    <li>
+        <p>Isi alamat e-mail beserta password/kata sandi yang aman.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-register-a.jpg"alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>Link Aktivasi akan dikirimkan melalui e-mail Anda
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-register-b.jpg"alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>Klik link aktivasi akun yang ada pada e-mail tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-register-c.jpg"alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>Masukan security text / kata keamanan yang nanti akan muncul di halaman login Anda
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-register-d.jpg"alt="" class="img-responsive">
+        </p>
+    </li>
+    <li><p>Akun BBX Fintech Anda sudah berhasil didaftarkan. Pengguna sudah dapat login di sistem BBX Fintech.</p></li>
+</ol>
+            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade modal-profile" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Profil Pengguna</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Setelah mendaftarkan diri di platform BBX Fintech, Pengguna dapat mengisi bagian profil peminjam.</p>
+<p>Berikut ini adalah alur proses pengisian data profil tersebut: </p>
+<ol>
+    <li>
+        <p>Isi semua data yang dibutuhkan di halaman form profil peminjam, lengkap dan valid sesuai dengan data diri Anda. Data yang wajib diisi ditandai dengan tanda bintang merah (*)
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-a.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>Pilih gambar foto ktp dan selfie Anda
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-b.jpg" alt="" class="img-responsive">
+        </p>
+        <p>Jika Anda mengambil gambar menggunakan perangkat Handphone pastikan resolusi kamera tidak terlalu besar (max ukuran 5 MB) agar foto dapat terunggah.</p>
+    </li>
+    <li>
+        <p>Jika ada kesalahan format data, sistem akan memberitahukan kepada Anda, mohon untuk memperbaiki data tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-c.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Jika semua data telah lengkap namun jika masih ada data yang ingin diperbaiki, silahkan ubah data tersebut dan klik tombol simpan.</p>
+    </li>
+
+    <li>
+        <p>Jika semua data telah lengkap beserta foto ktp dan selfie dan sudah benar, akan muncul tombol kirim, lalu klik tombol tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-d.jpg" alt="" class="img-responsive">
+        </p>
+        <p>Tekan tombol setuju untuk melanjutkan proses verifikasi data ke pihak PRIVY</p>
+    </li>
+
+    <li>
+        <p>Jika sudah terkirim maka akan ada notifikasi bahwa akun Anda sedang dalam proses verifikasi. Silahkan menunggu sampai proses tersebut selesai.
+            Jika sudah diverifikasi oleh PRIVY, Anda akan menerima username &amp; password PRIVY melalui e-mail yang didaftarkan.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-e.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Jika sudah terverifikasi oleh PRIVY maka akan ada notifikasi bahwa akun Anda sudah diverifikasi dan sudah dapat mengajukan pinjaman.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/profile/01-profile-f.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+</ol>            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-login" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Login Pengguna</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                <p>Jika Akun BBX Fintech Anda sudah berhasil didaftarkan dan diaktivasi. Pengguna sudah dapat login di sistem BBX Fintech.</p>
+<p>Berikut ini adalah tata cara login ke dalam sistem: </p>
+<ol>
+    <li>
+        <p>Masuk Ke Halaman <a href="https://bbxfintech.co.id/peminjam/" title="Daftar sebagai Peminjam" target="_blank"><em>Login</em></a> Peminjam</p>
+    </li>
+    <li>
+        <p>Masukan alamat e-mail lalu klik tombol masuk
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-login-a.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>Selanjutnya jika alamat e-mail Anda benar maka security text / kata keamanan Anda akan muncul, lalu masukan password, dan klik tombol captcha
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/akun/01-login-b.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+    <li>
+        <p>
+            Jika login sukses Akun akan diarahkan ke halaman dashboard peminjam.
+        </p>
+    </li>
+</ol>
+            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-loan" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Pengajuan Pinjaman</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Setelah verifikasi data diri di platform BBX Fintech selesai, Pengguna dapat mengajukan pinjaman.</p>
+<p>Berikut ini adalah alur proses pengajuan pinjaman tersebut: </p>
+<ol>
+    <li>
+        <p>
+            Masuk ke halaman menu pinjaman, lalu klik menu "Pengajuan Pinjaman"
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-a.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Silahkan pilih jenis pinjaman Anda, jangka waktu serta jumlah pengajuan pinjaman, jika Anda merupakan karyawan yang terafiliasi dengan Mayapada Group Anda bisa mengisi NIP (Karyawan) jika memilikinya.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-b.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Klik tombol simulasi untuk melihat perhitungan simulasi pinjaman sesuai dengan jumlah pinjaman dan tenor yang Anda pilih.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-c.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Jika ingin mengajukan peminjaman Anda dapat mengklik tombol "Ajukan Pinjaman" dan tekan "OK" untuk menyetujui dan melanjutkan proses peminjaman.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-d.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Akan ada notifikasi ke e-mail Anda bahwa Anda sudah mengajukan peminjaman tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-e.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Pengajuan pinjaman tersebut akan muncul di list pinjaman. Silahkan tunggu pihak BBX Fintech untuk melakukan analisa kredit Anda.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/loan/01-loan-f.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Jika pinjaman disetujui maka pinjaman dapat didanai oleh pendana dan apabila pendanaan sudah terpenuhi maka langkah selanjutnya adalah
+            proses penandatanganan perjanjian secara digital menggunakan PRIVY.</p>
+    </li>
+</ol>            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-digitalsignature" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Tanda Tangan Digital</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Setelah pinjaman Anda sudah terdanai maka langkah selanjutnya adalah proses penandatanganan perjanjian secara digital menggunakan PRIVY dan Anda akan diberikan notifikasi melalui e-mail mengenai hal tersebut.</p>
+<p>Berikut ini adalah alur proses penandatanganan digital dengan akun login PRIVY di sistem BBX Fintech: </p>
+<ol>
+    <li>
+        <p>
+            Login dan masuk ke halaman menu List pinjaman dengan mengklik menu "List Pinjaman" di menu samping (sidebar)
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-a.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Pada kolom "Perjanjian" klik nomor perjanjian tersebut untuk selanjutnya sistem akan mengarahkan Anda ke halaman tanda tangan digital menggunakan akun login
+            PRIVY ID yang telah dikirimkan ke alamat e-mail Anda. Silahkan periksa e-mail Anda dan pastikan sudah menerima Akun tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-b.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Silahkan login di sistem PRIVY, masukan username dan password sesuai dengan akun PRIVY tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-c.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Jika berhasil login maka dokumen perjanjian akan ditampilkan. Klik tombol "TANDA TANGANI" lalu signature dengan nama Anda akan muncul di kolom Penerima Pinjaman.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-d.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>Jika posisi sudah sesuai silahkan untuk menekan tombol "Lanjutkan"
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-e.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Selanjutnya pop up konfirmasi akan muncul dan kode akan dikirimkan ke nomor handphone Anda yang terdaftar, silahkan masukan kode tersebut dan klik tombol "Konfirmasi".
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/signature/01-signature-f.jpg" alt="" class="img-responsive">
+        </p>
+        <p>Silahkan tunggu beberapa saat sampai muncul notifikasi bahwa dokumen telah ditandatangani.</p>
+    </li>
+
+
+    <li>
+        <p>Jika dokumen telah berhasil ditandatangani, silahkan tunggu proses pencairan pinjaman masuk ke rekening Anda.</p>
+    </li>
+
+</ol>            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade modal-payment" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title">Pembayaran Pinjaman</h4>
+            </div>
+            <div class="modal-body" style="text-align: justify">
+                
+<p>Setelah pinjaman Anda sudah dicairkan dan sudah menerima email pencairan, Anda sudah dapat mulai mengangsur dengan jangka waktu 1 bulan setelah tanggal pencairan tersebut.
+Anda bisa mentransfer cicilan ke nomor rekening yang sudah diinformasikan melalui email pencairan dan cara pembayaran tersebut. Anda juga dapat melihat informasi pembayaran cicilan melalui langkah berikut ini.
+</p>
+<p>Berikut ini adalah alur proses pembayaran pinjaman di sistem BBX Fintech: </p>
+<ol>
+    <li>
+        <p>
+            Login dan masuk ke halaman menu List pinjaman dengan mengklik menu "List Pinjaman" di menu samping (sidebar)
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/payment/01-payment-a.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Klik tombol detail untuk melihat detail pinjaman tersebut.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/payment/01-payment-b.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Informasi pembayaran tagihan Anda akan muncul, pastikan pembayaran dilakukan sebelum <strong>tanggal jatuh tempo</strong> untuk menghindari biaya keterlambatan pembayaran cicilan atau maksimal di tanggal jatuh tempo.
+            Jika melewati tanggal jatuh tempo Anda akan dikenakan denda keterlambatan yang besarnya adalah 2% x angsuran yang tertunda, yang nilainya tertera sesuai di aplikasi.
+            <img src="https://bbxfintech.co.id/assets/img/knowledgebase/payment/01-payment-d.jpg" alt="" class="img-responsive">
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Silahkan transfer ke nomor Virtual Akun untuk pembayaran cicilan tersebut sesuai dengan nominal yang tertera di sistem BBX Fintech.
+            Perlu dicatatat bahwa nomor virtual account tersebut memiliki kadaluarsa, mohon ditransfer sebelum tanggal dan jam yang tertera di sistem.
+        </p>
+    </li>
+
+    <li>
+        <p>
+            Untuk melihat tata cara pembayaran silahkan klik link berikut ini <a href="https://bbxfintech.co.id/support/cara_pembayaran.html" class="label label-info">Cara Pembayaran</a>
+        </p>
+    </li>
+
+
+    <li>
+        <p>
+           Jika Anda telah berhasil mentransfer pembayaran tersebut selanjutnya status Pembayaran akan berubah secara otomatis, menjadi "Pembayaran Diterima".
+        </p>
+    </li>
+
+
+</ol>            </div>
+            <div class="modal-footer">
+                <div class="pull-right">
+                    <button type="button" class="btn btn-danger" data-dismiss="modal"><i class="fa fa-close"></i> Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><!-- jQuery-->
+<script src="https://bbxfintech.co.id/assets/js/jquery-1.12.3.min.js"></script>
+<!-- Bootstrap Core JavaScript-->
+<script src="https://bbxfintech.co.id/assets/js/bootstrap.min.js"></script>
+<!-- Plugin JavaScript-->
+<script src="https://bbxfintech.co.id/assets/js/jquery.easing.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/jquery.countdown.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/device.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/form.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/jquery.placeholder.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/jquery.parallax.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/jquery.circle-progress.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/jquery.swipebox.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/smoothscroll.min.js"></script>
+<script src="https://bbxfintech.co.id/assets/js/wow.min.js"></script>
+<!-- Background Slider-->
+<script>
+    $(function () {
+        var navlink = $(".navlink");
+        $(window).scroll(function () {
+            var scroll = $(window).scrollTop();
+
+            if (scroll >= 100) {
+                navlink.removeClass('color-green').addClass("color-white");
+            } else {
+                navlink.removeClass("color-white").addClass('color-green');
+            }
+        });
+    });
+
+</script>
+<!-- Custom Theme JavaScript-->
+<script src="https://bbxfintech.co.id/assets/js/pheromone.js"></script>
+<!--[if lt IE 9]>
+<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+<script src="https://oss.maxcdn.com/libs/respond.https://bbxfintech.co.id/assets/js/1.4.2/respond.min.js"></script>
+<![endif]-->
+</body>
+</html>

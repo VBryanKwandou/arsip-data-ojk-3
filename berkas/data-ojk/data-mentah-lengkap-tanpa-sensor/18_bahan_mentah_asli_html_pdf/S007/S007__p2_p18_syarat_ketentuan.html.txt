@@ -1,0 +1,2689 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr" prefix="og: https://ogp.me/ns#"><head>
+    <title>Syarat &amp; Ketentuan | JULO</title>
+    <meta charset="utf-8">
+<link rel="canonical" href="https://www.julo.co.id/terms-and-conditions">
+<link rel="icon" href="https://www.julo.co.id/themes/julo_v2/favicon.ico">
+<link rel="icon" sizes="32x32" href="https://www.julo.co.id/themes/julo_v2/favicon.ico">
+<link rel="icon" sizes="96x96" href="https://www.julo.co.id/themes/julo_v2/favicon.ico">
+<link rel="icon" sizes="192x192" href="https://www.julo.co.id/themes/julo_v2/favicon.ico">
+<meta property="og:title" content="Syarat &amp; Ketentuan">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="Syarat &amp; Ketentuan">
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <link rel="preload" href="/themes/julo_v2/src/css/production_v0625.css" as="style">
+    <link rel="stylesheet" media="all" href="/themes/julo_v2/src/css/production_v0625.css">
+    
+                <link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/ajax-progress.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/align.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/autocomplete-loading.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/fieldgroup.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/container-inline.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/clearfix.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/details.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/hidden.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/item-list.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/js.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/nowrap.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/position-container.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/progress.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/reset-appearance.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/resize.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/sticky-header.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-counter.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-report-counters.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/system-status-report-general-info.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tabledrag.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tablesort.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/core/themes/stable/css/system/components/tree-child.module.css?tnh3da">
+<link rel="stylesheet" media="all" href="/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tnh3da">
+
+        <!-- Global site tag google site tag gtag (gtag.js) - Google Analytics -->
+    <!--<script defer src="https://www.googletagmanager.com/gtag/js?id=UA-192637129-3"></script>-->
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-859296828&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-PDYSJMSN4M&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://websdk.appsflyer.com?st=banners&amp;"></script><script src="https://connect.facebook.net/signals/config/181206109176630?v=2.9.451&amp;r=stable&amp;domain=www.julo.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-5NRQBMX"></script><script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(function(){
+                let script = document.createElement('script');
+                script.src = 'https://www.googletagmanager.com/gtag/js?id=UA-192637129-3'; // use this to set the source
+                document.body.appendChild(script);
+            }, 3000)
+        });
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            document.addEventListener('DOMContentLoaded', () => {
+                setTimeout(function(){
+                    w[l] = w[l] || [];
+                    w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+                    var f = d.getElementsByTagName(s)[0],
+                        j = d.createElement(s),
+                        dl = l != "dataLayer" ? "&l=" + l : "";
+                    j.async = true;
+                    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+                    f.parentNode.insertBefore(j, f);
+                }, 3500)
+            });
+        })(window, document, "script", "dataLayer", "GTM-5NRQBMX");
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- Event snippet for Click Button conversion page -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(function(){
+                gtag("js", new Date());
+                gtag("config", "UA-192637129-3");
+                gtag("event", "conversion", { send_to: "AW-859296828/6-j2CN7R-IIBELyo35kD" });
+            }, 3500)
+        });
+    </script>
+            <!-- Facebook Pixel Code -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(function(){
+                !(function (f, b, e, v, n, t, s) {
+                    if (f.fbq) return;
+                    n = f.fbq = function () {
+                        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+                    };
+                    if (!f._fbq) f._fbq = n;
+                    n.push = n;
+                    n.loaded = !0;
+                    n.version = "2.0";
+                    n.queue = [];
+                    t = b.createElement(e);
+                    t.async = !0;
+                    t.src = v;
+                    s = b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t, s);
+                })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+                fbq("init", "181206109176630");
+                fbq("track", "PageView"); }, 3500
+            );
+        });
+    </script>
+    <noscript>
+        <img height="1" width="1" src="https://www.facebook.com/tr?id=181206109176630&ev=PageView
+         &noscript=1" />
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+        <!-- Smart Banner -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(function(){
+                !(function (t, e, n, s, a, c, i, o, p) {
+                    (t.AppsFlyerSdkObject = a),
+                    (t.AF =
+                    t.AF ||
+                    function () {
+                        (t.AF.q = t.AF.q || []).push([Date.now()].concat(Array.prototype.slice.call(arguments)));
+                    }),
+                    (t.AF.id = t.AF.id || i),
+                    (t.AF.plugins = {}),
+                    (o = e.createElement(n)),
+                    (p = e.getElementsByTagName(n)[0]),
+                    (o.async = 1),
+                    (o.src = "https://websdk.appsflyer.com?" + (c.length > 0 ? "st=" + c.split(",").sort().join(",") + "&" : "") + (i.length > 0 ? "af_id=" + i : "")),
+                    p.parentNode.insertBefore(o, p);
+                })(window, document, "script", 0, "AF", "banners", { banners: { key: "5c544405-0275-4d28-96ab-428e135fa017" } });
+                AF("banners", "showBanner");
+            }, 3500)
+        });
+    </script>
+    <!-- End Smart Banner -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(function(){
+            //Initializing Smart Script arguments
+            var oneLinkURL = "https://go.onelink.me/zOQD";
+            var mediaSource = {keys:["utm_source"],defaultValue:"default_source"};
+            var campaign = {keys:["utm_campaign"],defaultValue:"default_campaign"};
+            var medium = {paramKey:"medium",keys:["utm_medium"],defaultValue:"default_medium"};
+            var custom_ss_ui = {paramKey:"af_ss_ui",defaultValue:"true"};
+
+            //Call the function after embedding the code through a global parameter on the window object called window.AF_SMART_SCRIPT.
+            //Onelink URL is generated.
+            var result = window.AF_SMART_SCRIPT.generateOneLinkURL({
+                oneLinkURL: oneLinkURL,
+                afParameters: {
+                    mediaSource: mediaSource,
+                    campaign: campaign,
+                    afCustom: [
+                        medium,
+                        custom_ss_ui
+                    ]
+                }
+            });
+
+            const url = new URL(window.location.href);
+            if(url.searchParams.has('utm_source') || url.searchParams.has('utm_campaign') || url.searchParams.has('utm_medium') && result){
+                if(document.querySelector('header .cta .btn-julo')){
+                   document.querySelector('header .cta .btn-julo').setAttribute('href', result.clickURL);
+                }
+                if(document.querySelector('.content-home__header__button a')){
+                   document.querySelector('.content-home__header__button a').setAttribute('href', result.clickURL);
+                }
+                if((document.querySelector('.section-download .section__button a')) && document.querySelector('.section-download .section__button a').getAttribute('href') === 'https://go.onelink.me/app/downloadbutton'){
+                    document.querySelector('.section-download .section__button a').setAttribute('href', result.clickURL);
+                }
+            }
+            }, 3000)
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('body').style.opacity = 1;
+        })
+    </script>
+                <script async="" src="https://static.hotjar.com/c/hotjar-3748151.js?sv=6"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Corporation","name":"JULO","alternateName":"Julo","url":"https://www.julo.co.id/","logo":"https://www.julo.co.id/themes/julo/logo.svg","contactPoint":{"@type":"ContactPoint","telephone":"+62 21 762761","contactType":"customer service","areaServed":"ID","availableLanguage":"Indonesian"},"sameAs":["https://www.instagram.com/juloindonesia/","https://www.youtube.com/c/JULOIndonesia","https://www.linkedin.com/company/juloindonesia/","https://twitter.com/juloindonesia","https://www.facebook.com/JULOIndonesia/"]}</script><script async="" src="https://script.hotjar.com/modules.3b00393d397cfe9dd0bd.js" charset="utf-8"></script><script src="https://script.hotjar.com/browser-perf.8417c6bba72228fa2e29.js"></script></head><body data-gin-accent="blue" data-gin-focus="gin" class="julo-login page-node-general_page page-node-481" style="opacity: 1;"><p><meta name="facebook-domain-verification" content="1p96ed4bba3wv83ujwt0kz1gp5d2tx">
+<style type="text/css">.page-node-article .content .section-download .section__title {width:65%!important;}
+.page-node-campaign ol, .page-node-campaign ul {
+    list-style: disc;
+    padding: 5px 24px;
+}
+.page-node-campaign .social-sharing-buttons__button:last-child{
+    display: none;
+}
+@media screen and (min-width: 1220px){
+.region--header .mega-menu {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    align-items: start;
+}
+.page-node-628 .section-download .section__image img {
+    max-width:420px;
+}
+}
+@media screen and (max-width: 1220px) {
+.page-node-article .content .section-download .section__title {width:100%;}
+.header nav ul a {text-align:center;}
+}
+@media screen and (max-width: 720px){
+.content-home__header__button a{
+display: block; width: 100%; text-align:center 
+}
+}
+</style>
+</p>
+<style type="text/css">@media screen and (min-width: 1248px){
+.page-node-campaign .breadcrumb{
+    margin-bottom: 25px;
+}
+.page-node-campaign .gradient-blue-white-homepage{
+    padding-bottom: 0px;
+}
+}
+a.with-badges button.beta {
+    display: none !important;
+}
+</style>
+
+                  <meta name="robots" content="index, follow">
+                  <!-- Hotjar Tracking Code for https://www.julo.co.id --><script>
+ document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(function () {
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3748151,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    }, 3000);
+  });
+</script>
+      
+    
+
+  <div class="region region--after-body">
+                <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5NRQBMX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+      
+  </div>
+
+<a href="#main-content" class="visually-hidden focusable">
+Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<header class="header" role="banner">
+  <div>
+  <div class="alert-info" id="session-alert" style="display: flex;">
+  <div class="alert-content">
+    <div class="alert-title">Perhatian</div>
+    <div class="alert-text">
+      Hati-hati, transaksi ini beresiko tinggi. Anda dapat saja mengalami kerugian
+      atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar.
+      Pertimbangkan secara bijak sebelum bertransaksi.
+    </div>
+  </div>
+  <button aria-label="Close alert" class="alert-close">
+    <img src="https://www.julo.co.id/sites/default/files/icon/warning-ic-cross.png">
+  </button>
+</div>
+
+<style>
+#session-alert {
+  display: none;
+}
+
+.alert-info {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  font-family: 'Nunito';
+  justify-content: center;
+  align-items: center;
+  background: #EAF0FE;
+  position: relative;
+}
+
+.alert-content {
+  flex: 1;
+}
+
+.alert-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  font-size: 12px;
+  color: #132B63;
+}
+
+.alert-text {
+  line-height: 16px;
+  font-size: 12px;
+  color: #132B63;
+}
+
+.alert-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0 4px;
+  width: 18px;
+}
+
+main {
+  transition: padding-top 0.25s ease;
+}
+</style>
+
+<script>
+(function () {
+  function initAlertPadding() {
+    const alertBox = document.getElementById('session-alert');
+    if (!alertBox) return;
+
+    const closeBtn = alertBox.querySelector('.alert-close');
+    const main = document.querySelector('main');
+    if (!closeBtn || !main) return;
+
+    function updatePadding() {
+      main.style.paddingTop = (alertBox.offsetHeight + 72) + 'px';
+    }
+
+    if (!sessionStorage.getItem('alertClosed')) {
+      alertBox.style.display = 'flex';
+      requestAnimationFrame(updatePadding);
+      window.addEventListener('resize', updatePadding);
+    }
+
+    closeBtn.addEventListener('click', function () {
+      alertBox.style.display = 'none';
+      main.style.paddingTop = '';
+      sessionStorage.setItem('alertClosed', 'true');
+      window.removeEventListener('resize', updatePadding);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAlertPadding);
+  } else {
+    initAlertPadding();
+  }
+})();
+</script>  </div>
+  	<div x-data="{ open: false }" class="region region--header">
+		<div id="block-logo">
+  
+    
+        <a href="/" rel="home" class="site-logo">
+      <img width="96" height="34.28" src="/themes/julo_v2/logo.svg" alt="Home">
+    </a>
+      </div><nav role="navigation" aria-labelledby="block-julo-v2-mainnavigation-menu" id="block-julo-v2-mainnavigation">
+            
+  <h2 class="visually-hidden" id="block-julo-v2-mainnavigation-menu">Main navigation</h2>
+  
+
+        <ul :class="{'block': open, 'hidden': !open}" class="hidden">
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/" data-drupal-link-system-path="&lt;front&gt;">Beranda</a>
+                  </li>
+            <li class="nav-item dropdown" @mouseleave="open = false" x-data="{ open: false }">
+   <button @mouseenter="open = !open" class="flex flex-row items-center w-full sub">
+      <a href="/product">Produk &amp; Layanan</a>
+      <div @click="open = !open" class="flex-shrink-0 flex-grow justify-end text-right">
+         <svg fill="currentColor" @click="open = !open" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 rotate-0">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+         </svg>
+      </div>
+   </button>
+         <ul x-show="open" x-transition:enter="transition ease-in-out duration-800 transform" x-transition:enter-start="-translate-y-2 opacity-0" x-transition:enter-end="translate-y-0 opacity-100" x-transition:leave="transition ease-in-out duration-800" x-transition:leave-start="opacity-100" x-transition:leave-end="-translate-y-2 opacity-0" class="mega-menu lg:block" style="display: none;">
+               <li class="nav-item dropdown" @click.away="open = false" x-data="{ open: false }">
+      <div class="flex items-center">
+      <img class="icon" loading="lazy" src="/themes/julo_v2/assets/images/icons/icon_dana_tunai.svg">
+      <a href="/product/pinjaman-online" class="hidden lg:flex">Dana Tunai</a>
+      <button @click="open = !open" class="btn-dropdown">
+         <a href="/product/pinjaman-online">Dana Tunai</a>
+         <div class="flex-shrink-0 flex-grow justify-end text-right">
+            <svg fill="currentColor" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 ml--8 rotate-0">
+               <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+         </div>
+      </button>
+   </div>
+               <ul x-show="open" class="child-mega-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/pinjaman-online/pinjaman-uang-online" data-drupal-link-system-path="node/458">Pinjam Dana Online</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/pinjaman-online/gopay" data-drupal-link-system-path="node/459">GoPay</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/pinjaman-online/ovo" data-drupal-link-system-path="node/460">OVO</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/pinjaman-online/linkaja" data-drupal-link-system-path="node/462">LinkAja</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/pinjaman-online/shopeepay" data-drupal-link-system-path="node/463">ShopeePay</a>
+                  </li>
+      </ul>
+
+      </li>
+            <li class="nav-item dropdown" @click.away="open = false" x-data="{ open: false }">
+      <div class="flex items-center">
+      <img class="icon" loading="lazy" src="/themes/julo_v2/assets/images/icons/icon_paylater.svg">
+      <a href="/product/paylater" class="hidden lg:flex">Paylater</a>
+      <button @click="open = !open" class="btn-dropdown">
+          <a href="/product/paylater">Paylater</a>
+         <div class="flex-shrink-0 flex-grow justify-end text-right">
+            <svg fill="currentColor" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 ml--8 rotate-0">
+               <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+         </div>
+      </button>
+   </div>
+               <ul x-show="open" class="child-mega-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/paylater/tokopedia" data-drupal-link-system-path="node/464">Tokopedia</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/paylater/shopee" data-drupal-link-system-path="node/465">Shopee</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/paylater/lazada" data-drupal-link-system-path="node/669">Lazada</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/paylater/blibli" data-drupal-link-system-path="node/670">Blibli</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/paylater/tiktok-shop" data-drupal-link-system-path="node/2941">Tiktok Shop</a>
+                  </li>
+      </ul>
+
+      </li>
+            <li class="nav-item dropdown" @click.away="open = false" x-data="{ open: false }">
+      <div class="flex items-center">
+      <img class="icon" loading="lazy" src="/themes/julo_v2/assets/images/icons/icon_tagihan_online.svg">
+      <a href="/product/tagihan-online" class="hidden lg:flex">Tagihan Online</a>
+      <button @click="open = !open" class="btn-dropdown">
+         <a href="/product/tagihan-online">Tagihan Online</a>
+         <div class="flex-shrink-0 flex-grow justify-end text-right">
+            <svg fill="currentColor" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 ml--8 rotate-0">
+               <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+         </div>
+      </button>
+   </div>
+               <ul x-show="open" class="child-mega-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/bayar-listrik" data-drupal-link-system-path="node/467">Bayar Listrik</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/pulsa-dan-data" data-drupal-link-system-path="node/468">Isi Pulsa &amp; Data</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/pascabayar" data-drupal-link-system-path="node/469">Pascabayar</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/bpjs" data-drupal-link-system-path="node/470">Bayar BPJS</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/pdam" data-drupal-link-system-path="node/684">PDAM</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/product/tagihan-online/biaya-pendidikan" data-drupal-link-system-path="node/730">Biaya Pendidikan</a>
+                  </li>
+      </ul>
+
+      </li>
+            <li class="nav-item dropdown" @click.away="open = false" x-data="{ open: false }">
+      <div class="flex items-center">
+      <img class="icon" loading="lazy" src="/themes/julo_v2/assets/images/icons/icon_kredit_menu.svg">
+      <a href="/kredit" class="hidden lg:flex">Kredit</a>
+      <button @click="open = !open" class="btn-dropdown">
+         <a href="/kredit">Kredit</a>
+         <div class="flex-shrink-0 flex-grow justify-end text-right">
+            <svg fill="currentColor" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 ml--8 rotate-0">
+               <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+         </div>
+      </button>
+   </div>
+               <ul x-show="open" class="child-mega-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/kredit/hp" data-drupal-link-system-path="node/1593">Handphone (HP)</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/kredit/laptop" data-drupal-link-system-path="node/2832">Laptop</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/kredit/motor" data-drupal-link-system-path="node/894">Motor</a>
+                  </li>
+      </ul>
+
+      </li>
+      </ul>
+
+      </li>
+            <li class="nav-item dropdown" @mouseleave="open = false" x-data="{ open: false }">
+   <button @mouseenter="open = !open" class="flex flex-row items-center w-full sub">
+      <a href="/about">Tentang Kami</a>
+      <div @click="open = !open" class="flex-shrink-0 flex-grow justify-end text-right">
+         <svg fill="currentColor" @click="open = !open" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 rotate-0">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+         </svg>
+      </div>
+   </button>
+         <ul x-show="open" x-transition:enter="transition ease-in-out duration-800 transform" x-transition:enter-start="-translate-y-2 opacity-0" x-transition:enter-end="translate-y-0 opacity-100" x-transition:leave="transition ease-in-out duration-800" x-transition:leave-start="opacity-100" x-transition:leave-end="-translate-y-2 opacity-0" class="mega-menu lg:block kamus-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/dampak-sosial" data-drupal-link-system-path="node/2380">Dampak Sosial</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/kemitraan" data-drupal-link-system-path="node/2961">Jadi Partner JULO</a>
+                  </li>
+      </ul>
+
+      </li>
+            <li class="nav-item dropdown" @mouseleave="open = false" x-data="{ open: false }">
+   <button @mouseenter="open = !open" class="flex flex-row items-center w-full sub">
+      <a href="/blog">Berita &amp; Tips</a>
+      <div @click="open = !open" class="flex-shrink-0 flex-grow justify-end text-right">
+         <svg fill="currentColor" @click="open = !open" viewBox="0 0 20 20" :class="{'rotate-180': open, 'rotate-0': !open}" class="inline w-6 h-6 ml-1 transition-transform duration-200 transform lg:-mt-1 rotate-0">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+         </svg>
+      </div>
+   </button>
+         <ul x-show="open" x-transition:enter="transition ease-in-out duration-800 transform" x-transition:enter-start="-translate-y-2 opacity-0" x-transition:enter-end="translate-y-0 opacity-100" x-transition:leave="transition ease-in-out duration-800" x-transition:leave-start="opacity-100" x-transition:leave-end="-translate-y-2 opacity-0" class="mega-menu lg:block kamus-menu" style="display: none;">
+               <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/blog" data-drupal-link-system-path="node/488">Artikel</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/kamus" data-drupal-link-system-path="kamus">Kamus Keuangan</a>
+                  </li>
+      </ul>
+
+      </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/promo" data-drupal-link-system-path="node/471">Promo</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="/faq" data-drupal-link-system-path="node/535">Bantuan</a>
+                  </li>
+            <li class="nav-item" @click.away="open = false" x-data="{ open: false }">
+      <a href="https://www.julo.co.id/career" title="Laman Karir Julo Terbaru">Karir</a>
+                  </li>
+         <a class="block lg:hidden btn secondary--blue ml-[var(--spacing-md)] btn-julo" href="https://go.onelink.me/app/downloadbutton" target="_blank">Download Aplikasi JULO</a>
+   </ul>
+
+
+  </nav>
+
+		<div class="cta">
+      <a class="btn btn-header-download secondary--blue ml-[var(--spacing-md)] btn-julo" href="https://r.julo.co.id/1mYI/downloadbutton" target="_blank">Download Aplikasi JULO</a>
+      <div class="flex items-center tkp-container relative">
+        <div class="tkp-element-label" id="tkpLabelWrapper" style="height: 40px; line-height: 40px;">
+          <div class="tkp-labels-inner" id="tkpLabelsInner" aria-hidden="true" style="transition: transform 300ms; transform: translateY(-160px);"><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Lancar</div><div class="tkp-value">82.06%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">DPK</div><div class="tkp-value">7.02%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">KL</div><div class="tkp-value">6.01%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Diragukan</div><div class="tkp-value">3.76%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Macet</div><div class="tkp-value">1.15%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Lancar</div><div class="tkp-value">82.06%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">DPK</div><div class="tkp-value">7.02%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">KL</div><div class="tkp-value">6.01%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Diragukan</div><div class="tkp-value">3.76%</div></div><div class="tkp-label-row" style="height: 40px; line-height: 40px;"><div class="tkp-label">Macet</div><div class="tkp-value">1.15%</div></div></div>
+        </div>
+        <div class="tkp-arrow absolute"></div>
+      </div>
+      <div class="cta-mobile">
+        <button class="lg:hidden rounded-lg focus:outline-none focus:shadow-outline menu-butt" @click="open = !open">
+          <svg fill="currentColor" viewBox="0 0 20 20" class="w-6 h-6">
+            <path x-show="!open" fill-rule="evenodd" d="M 3 5 a 1 1 0 0 1 1 -1 h 12 a 1 1 0 1 1 0 2 H 4 a 1 1 0 0 1 -1 -1 z M 3 10 a 1 1 0 0 1 1 -1 h 12 a 1 1 0 1 1 0 2 H 4 a 1 1 0 0 1 -1 -1 z M 3 15 a 1 1 0 0 1 1 -1 h 12 a 1 1 0 1 1 0 2 H 4 a 1 1 0 0 1 -1 -1 z" clip-rule="evenodd"></path>
+            <path x-show="open" style="display:none;" fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+          </svg>
+        </button>
+      </div>
+		</div>
+	</div>
+
+</header>
+
+<main class="main" role="main" x-data="" style="padding-top: 158px;">
+    <div class="main__content">
+      <div class="region region--content">
+    <div data-drupal-messages-fallback="" class="hidden"></div><div id="block-julo-v2-content">
+  
+    
+      <div class="container general_page">
+            <div class="breadcrumb"><img class="breadcrumb__item_beranda" alt="breadcrumb" src="/themes/julo_v2/assets/images/beranda.png"><div class="breadcrumb__item"><span class="crumbs"><a href="/">Beranda</a></span></div><img class="breadcrumb__item_arrow" alt="breadcrumb" src="/themes/julo_v2/assets/images/arrow-breadcrumb.png"><div class="breadcrumb__item"><span class="title">Syarat &amp; Ketentuan</span></div></div>
+    </div>
+                <section class="component row section-banner">
+  <div class="container full fadeinup">
+      <div class="container">
+        
+    </div>
+                      
+
+  <div class="component main-banner">
+    <div class="main-banner-wrapper">
+                            <h1 class="main-banner__header fields big">            <p>Syarat &amp; Ketentuan</p>
+        </h1>
+                                              <div class="main-banner__button fields desktop">                <div class="component button color">
+    </div>
+            </div>
+                  
+            </div>
+                                                            <div class="main-banner__image opacity-0 fadeInSlideLeft" x-intersect="$el.classList.add('fadeInSlideLeft')">
+          <picture>
+            <source class="rounded-xl" data-srcset="/sites/default/files/2023-10/ezgif-4-d3bfd4736a.webp" media="(max-width: 1024px)" srcset="/sites/default/files/2023-10/ezgif-4-d3bfd4736a.webp">
+            <img class="rounded-xl" alt="Syarat &amp; Ketentuan" data-src="/sites/default/files/2023-10/ezgif-4-d3bfd4736a.webp" width="534" height="370" src="/sites/default/files/2023-10/ezgif-4-d3bfd4736a.webp" style="opacity: 1;">
+         </picture>
+        </div>
+              <div class="main-banner__button fields block lg:hidden">                <div class="component button color">
+    </div>
+            </div>
+            </div>
+<style>
+  .content-home__header__button .main-banner__button a { 
+    width: 240px;
+  }
+  .main-banner__button a { 
+    display: block;
+    width: max-content;
+    min-width: 206px;
+    text-align: center;
+  }
+  .desktop-flex {
+      display: none;
+  }
+  @media (min-width: 1220px) {
+    .desktop-flex {
+        display: flex;
+    }
+  }
+  @media  (max-width: 1119px) {
+    .main-banner__button a { 
+      display: block;
+      width: 100%;
+      min-width: 206px;
+      text-align: center;
+      margin-top: 12px;
+    }
+  }
+</style>
+            
+  </div>
+</section>
+        <section class="component row bg-neutrals-10 pb-half">
+  <div class="container full fadenone">
+                      <div class="content">
+                <div class="page-node-promo">
+<div class="content">
+<p style="font-size: 1.5rem;text-align: center;padding-bottom: 16px;"><strong>Syarat &amp; Ketentuan Umum</strong></p>
+
+<p>Salam dari JULO!</p>
+
+<p>Terima kasih kepercayaan Anda telah memilih JULO sebagai Penyedia Layanan Jasa Keuangan Anda. Syarat dan Ketentuan Umum &nbsp;ini dan (Adendum)-Adendumnya (<strong>“Syarat dan Ketentuan Umum”</strong>) adalah ketentuan antara pengguna layanan JULO (<strong>“Anda”</strong>) dan &nbsp;PT. Julo Teknologi Perdana, masing-masing induk dan anak perusahaan, Afiliasi, perusahaan terkait dan entitas yang dikendalikan bersama (secara bersama-sama disebut&nbsp;<strong>“JULO”,&nbsp;“kami”</strong>, atau&nbsp;<strong>“milik kami”</strong>) yang mengatur bagaimana Anda mengakses dan menggunakan layanan yang disediakan oleh JULO dan/atau afiliasi JULO melalui penggunaan aplikasi seluler dan situs web JULO (masing-masing disebut&nbsp;<strong>“Aplikasi”</strong>&nbsp;dan&nbsp;<strong>“Situs Web”</strong>), serta produk, fitur, dan layanan lainnya secara global, yang dioperasikan oleh JULO (secara bersama-sama disebut&nbsp;<strong>“Layanan”</strong>).</p>
+
+<p>&nbsp;</p>
+
+<p>Berikut selengkapnya Syarat dan Ketentuan Umum yang dapat Anda baca :</p>
+
+<ul>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Istilah Penting Apa saja yang Anda Harus Ketahui pada Syarat dan Ketentuan Umum ini?</strong></strong>
+
+	<ol class="sub-lists-romawi">
+		<li style="font-weight: 400;"><strong>Afiliasi </strong><span style="font-weight: 400;">berarti hubungan antara perusahaan dengan pihak yang secara langsung atau tidak langsung mengendalikan, dikendalikan, atau di bawah satu pengendalian dari perusahaan tersebut.</span></li>
+		<li style="font-weight: 400;"><strong>Akun</strong><span style="font-weight: 400;"> berarti data tentang Pengguna, minimum terdiri dari username, password, dan nomor telepon yang wajib diisi oleh Pengguna Terdaftar.</span></li>
+		<li style="font-weight: 400;"><strong>Anda </strong><span style="font-weight: 400;">berarti memiliki arti sebagaimana yang dijelaskan diatas atau pada bagian awal Syarat dan Ketentuan Umum ini.</span></li>
+		<li style="font-weight: 400;"><strong>Aplikasi</strong><span style="font-weight: 400;"> berarti memiliki arti sebagaimana yang dijelaskan diatas atau pada bagian awal Syarat dan Ketentuan Umum ini.</span></li>
+		<li style="font-weight: 400;"><strong>Hak Kekayaan Intelektual</strong><span style="font-weight: 400;"> berarti hak-hak secara hukum yang berhubungan dengan hasil penemuan dan kreativitas yang dimiliki dalam hal ini adalah JULO, yang karenanya memiliki perlindungan secara hukum dari Pemerintah.</span></li>
+		<li style="font-weight: 400;"><strong>Konten </strong><span style="font-weight: 400;">atau</span><strong> Konten Anda</strong><span style="font-weight: 400;"> adalah data pribadi, segala materi dan informasi yang Anda berikan, unggah, publikasikan, sediakan, kirimkan dan tampilkan pada Sistem Elektronik JULO.</span></li>
+		<li style="font-weight: 400;"><strong>JULO</strong><span style="font-weight: 400;"> adalah memiliki arti sebagaimana yang dijelaskan diatas atau pada bagian awal Syarat dan Ketentuan Umum ini.</span></li>
+		<li style="font-weight: 400;"><strong>Layanan</strong><span style="font-weight: 400;"> adalah memiliki arti sebagaimana yang dijelaskan diatas atau pada bagian awal Syarat dan Ketentuan Umum ini.</span></li>
+		<li style="font-weight: 400;"><strong>Mitra Bisnis </strong><span style="font-weight: 400;">atau</span><strong> Mitra Bisnis JULO </strong><span style="font-weight: 400;">adalah pihak ketiga yang bekerjasama dengan JULO dengan pola partnership/kemitraan untuk menunjang bisnis JULO.</span></li>
+		<li style="font-weight: 400;"><strong>Pengguna</strong><span style="font-weight: 400;"> berarti&nbsp; pihak (terdaftar/tidak terdaftar), termasuk namun tidak terbatas pada Anda yang berarti nasabah, customer, pelanggan, pemilik kartu, pemberi pinjaman/pemberi dana, penerima pinjaman/penerima dana, pihak ketiga lainnya, mitra, user </span>offline (apabila ada)<span style="font-weight: 400;">, klien, dan penyebutan apapun lainnya yang menunjukan pihak yang telah mengakses dan menggunakan Aplikasi dan/atau Situs Web, yang mana wajib mematuhi Syarat dan Ketentuan Umum ini beserta ketentuan-ketentuan lain termasuk namun tidak terbatas pada Kebijakan Privasi JULO.</span></li>
+		<li style="font-weight: 400;"><strong>Sistem Elektronik</strong><span style="font-weight: 400;"> berarti serangkaian perangkat dan prosedur elektronik yang berfungsi mempersiapkan, mengumpulkan, mengolah, menganalisis, menyimpan, menampilkan, mengumumkan, mengirimkan, dan/atau menyebarkan Informasi Elektronik.</span></li>
+		<li style="font-weight: 400;"><strong>Situs Web</strong><span style="font-weight: 400;"> berarti memiliki arti sebagaimana yang dijelaskan diatas atau pada bagian awal Syarat dan Ketentuan Umum ini.</span></li>
+		<li style="font-weight: 400;"><strong>Syarat dan Ketentuan Penggunaan</strong><span style="font-weight: 400;"> berarti aturan yang menjelaskan fitur utama dari JULO, yang berisi spesifikasi Layanan beserta segala fitur-fitur tambahan yang tersimpan didalamnya baik yang dimiliki sendiri maupun dimiliki atas kerjasama dengan pihak lain.</span></li>
+		<li style="font-weight: 400;"><strong>Syarat dan Ketentuan Fitur/Program</strong><span style="font-weight: 400;"> berarti bagian dari Syarat dan Ketentuan Penggunaan yang menjelaskan spesifikasi atas fitur tambahan yang berfungsi mengembangkan dan mendukung kegiatan usaha JULO.</span></li>
+		<li style="font-weight: 400;"><strong>Kebijakan Privasi</strong> adalah ketentuan lebih lanjut mengenai tujuan dan pemrosesan data pribadi yang merujuk kepada <a href="https://www.julo.co.id/privacy-policy" style="color:#00acf0; text-decoration:none;">https://www.julo.co.id/privacy-policy</a></li>
+		<li style="font-weight: 400;"><strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Data Pribadi</span></span></span></span></span></span></strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> memiliki arti sebagaimana diatur dalam Kebijakan Privasi JULO dan Hukum yang Berlaku.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Penghapusan Data</span></span></span></span></span></span></strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> berarti tindakan menutup Akun Anda dan menghentikan penggunaan Data Pribadi Anda untuk Layanan, di mana Data Pribadi Anda tetap disimpan secara aman dan terbatas selama Masa Retensi.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pemusnahan Data</span></span></span></span></span></span></strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><strong> </strong>berarti tindakan menghilangkan Data Pribadi Anda secara permanen dan tidak dapat dipulihkan, dengan cara menghapus, menimpa (</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:italic"><span style="text-decoration:none">overwrite</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">), dan/atau menganonimkan data sehingga Data Pribadi tersebut tidak dapat lagi digunakan untuk mengidentifikasi Anda, baik secara langsung maupun tidak langsung.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Masa Retensi</span></span></span></span></span></span></strong><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><strong> </strong>berarti jangka waktu penyimpanan Data Pribadi yang diwajibkan atau diizinkan oleh Hukum yang Berlaku, sebagaimana diatur pada bagian "Bagaimana Anda Dapat Meminta Penghapusan dan Pemusnahan Data Pribadi Anda?".</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Dokumen Perjanjian Pendanaan</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> berarti dokumen elektronik terkait transaksi pendanaan Anda, termasuk Surat Konfirmasi Rincian Transaksi Pendanaan ("</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">SKRTP</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">") dan Perjanjian Penyaluran Pendanaan Berbasis Teknologi Informasi (“</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">P3BTI</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">”), yang wajib disimpan oleh JULO berdasarkan Hukum yang Berlaku.</span></span></span></span></span></span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana Cara Mengakses dan Menggunakan Akun JULO?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Sebelum menggunakan Aplikasi, Anda harus menyetujui Ketentuan Penggunaan ini dan Kebijakan Privasi, dan mendaftarkan diri Anda dengan memberikan informasi yang dibutuhkan oleh Kami.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Saat melakukan pendaftaran, Kami akan meminta Anda untuk memberikan </span><span style="font-weight: 400;">nomor telepon seluler pribadi Anda yang sah.</span><span style="font-weight: 400;"> Anda dapat mengubah informasi data diri Anda pada fitur pengaturan dalam Aplikasi.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Sistem Kami akan mengirimkan kode verifikasi secara otomatis&nbsp; melalui pesan singkat ke nomor telepon genggam yang Anda berikan. Anda perlu melakukan verifikasi dengan memasukan kode verifikasi tersebut pada halaman pendaftaran di Aplikasi.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Kode verifikasi (</span><em><span style="font-weight: 400;">one time password</span></em><span style="font-weight: 400;">) dihasilkan secara otomatis oleh sistem kami. kami tidak mengetahui dan tidak pernah meminta kode verifikasi Anda. Anda dilarang memberitahukan kode verifikasi anda kepada siapapun bahkan kepada kami atau pihak lain yang mengaku sebagai perwakilan kami. Apabila hal ini terjadi maka Anda sadar bahwa hal ini bukan merupakan tanggung jawab Kami.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Dengan mengakses dengan mengunduh dan menggunakan Layanan JULO, Anda menyatakan dan mengakui bahwa:</span>
+		<ol class="sub-lists-inside">
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda telah membaca, memahami dan menyetujui semua yang tertera dalam Syarat dan Ketentuan Umum ini.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda adalah pengguna Layanan JULO yang berusia di atas 18 tahun.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda dalam keadaan sadar dan tidak di bawah pengaruh pihak lain serta tidak melakukan atau memiliki catatan yang tidak baik baik dari Kepolisian Republik Indonesia ataupun dari Kepolisian atau satuan keamanan yang terkait di negara manapun &nbsp;mengenai tindakan-tindakan/perbuatan-perbuatan ilegal yang dapat merugikan JULO ataupun pihak lainnya baik yang menggunakan layanan Kami ataupun tidak, melakukan pendanaan yang bersumber dari/atau sengaja menggunakan Layanan JULO untuk, termasuk namun tidak terbatas melakukan tindakan pencucian uang, pendanaan terorisme, pendanaan pembelian senjata massal, perdagangan narkotik dan obat-obat terlarang, perjudian, mengunggah, mentransmisikan, mengirim email atau mempublikasikan informasi atau materi apa pun yang berbahaya, bersifat mengancam, kasar, memfitnah, tidak pantas, menghina (dalam bentuk apa pun), merupakan pencemaran nama baik atau fitnah, diskriminatif, tidak dapat diterima secara rasial atau etnis atau mengandung pornografi.</span></li>
+			<li style="font-weight: 400;">Anda memahami dan menyadari bahwa dalam hal penggunaan Layanan, Kami akan melakukan penilaian dan peninjauan kelayakan profil Anda yang dilakukan oleh Kami dan/atau pihak ketiga lainnya sebelum Anda dapat menggunakan Layanan JULO. Lebih lanjut mengenai penggunaan dan pengungkapan data pribadi dapat merujuk pada Kebijakan Privasi JULO (<a href="https://www.julo.co.id/privacy-policy" style="color: #00acf0; font-weight:bold">https://www.julo.co.id/privacy-policy</a>).</li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk memanfaatkan Layanan JULO untuk keperluan-keperluan yang bertentangan dengan Hukum.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk menggunakan, mengakses, mengumpulkan dan/atau mengambil data pada Sistem Elektronik JULO.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk menggunakan sarana dan/atau program otomatis apapun untuk mengakses Sistem Elektronik JULO dan/atau mengumpulkan informasi dari Sistem Elektronik JULO.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk mengunggah, mempublikasikan, mengirim email dan menyediakan iklan, promosi, junk mail, spam dan/atau segala bentuk apapun lainnya baik untuk komersial ataupun non-komersial, pada Sistem Elektronik JULO dan/atau pihak manapun.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk mengubah tampilan pada Sistem Elektronik JULO.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk membuat pop-up untuk setiap akses terhadap Sistem Elektronik JULO.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak diperbolehkan untuk melakukan hal-hal lain yang dapat merugikan JULO dan/atau fasilitas dalam Sistem Elektronik JULO.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda sepakat bahwa apabila terdapat pelanggaran yang Anda lakukan atas Syarat dan Ketentuan Umum ini, atau terhadap Hukum yang berlaku, maka JULO dapat menghapus akun Anda pada Sistem Elektronik JULO secara sepihak dan tanpa pemberitahuan, serta membatasi atau melarang Anda menggunakan Sistem Elektronik JULO dan mengakhiri Layanan kepada Anda. Anda sepakat bahwa segala kerugian materiil maupun non-materiil yang timbul dari penghapusan akun dan/atau pembatasan akses Anda sebagaimana dimaksud diatas merupakan sepenuhnya tanggung jawab Anda.</span></li>
+		</ol>
+		</li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa yang Perlu Anda Pahami mengenai Hak Kekayaan Intelektual Kami?</strong></strong>
+	<ol class="sub-lists-romawi decimal">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Hak kekayaan intelektual dalam situs dan Sistem Elektronik JULO seluruhnya merupakan kepemilikan JULO. Hak kekayaan intelektual ini meliputi hak cipta, hak basis, paten, merek dagang, desain terdaftar dan juga semua hak cipta yang terdapat pada konten Sistem Elektronik JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Merek dagang JULO (baik terdaftar ataupun tidak), gambar grafis, logo, desain, header, halaman, ikon, tulisan dan nama layanan milik JULO yang ditampilkan pada Sistem Elektronik JULO adalah aset milik JULO yang secara tegas dilindungi oleh JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Semua produk, data, asumsi, model, model statistik, formula, angka/ranking/score, machine learning dan semua pembelajaran sebagai hasil dari proses uji kelayakan underwriting secara saintifik, seluruh statistik dan teknologinya, merupakan aset milik JULO yang secara tegas dilindungi oleh JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Akses pada konten Sistem Elektronik dan Layanan JULO tidak dianggap sebagai pemberian, sehingga apabila menginginkan pengerjaan/pengembangan/penggunaan konten tersebut, diharuskan untuk meminta persetujuan tertulis terlebih dahulu dari JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Penggunaan nama dan merek dagang JULO, termasuk dalam iklan, publisitas atau sebagai </span><em><span style="font-weight: 400;">hyperlink</span></em><span style="font-weight: 400;">, harus dengan persetujuan tertulis terlebih dahulu dari JULO dan/atau pihak ketiga yang relevan. Segala hal yang berhubungan dengan JULO merupakan aset milik JULO yang secara tegas dilindungi oleh JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Nama domain untuk situs JULO merupakan hak milik JULO dan pengadopsian dan/atau penggunaan kembali nama domain tersebut sama sekali tidak diizinkan.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Akses serta penggunaan Sistem Elektronik JULO untuk mengunduh dan/atau mencetak salinan dari bagian manapun dari Sistem Elektronik JULO untuk penggunaan pribadi, diperbolehkan selama tidak melanggar hak kekayaan intelektual milik JULO. Anda wajib memelihara semua hak cipta atau memberitahukan kepemilikan dari salinan dan/atau unduhan tersebut. Status JULO sebagai penulis konten pada Sistem Elektronik JULO harus selalu diakui.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Lisensi terbatas saat mengakses Sistem Elektronik JULO ini sewaktu-waktu dapat dibatalkan tanpa pemberitahuan atau alasan. Penggunaan Sistem Elektronik tanpa izin tertulis dari JULO dan/atau pihak ketiga yang relevan, sangat dilarang dan lisensi yang diberikan dalam Syarat dan Ketentuan Umum harus diakhiri. Penggunaan tidak sah tersebut melanggar Hukum yang berlaku, termasuk undang-undang hak cipta dan merek, peraturan dan undang-undang komunikasi yang berlaku, yang dapat dituntut secara hukum kepada Anda.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Penggunaan merek, Sistem Elektronik dan Layanan JULO yang melanggar Syarat dan Ketentuan Umum, akan dikenakan sanksi berupa pemberhentian penggunaan. Anda berkewajiban untuk mengembalikan dan/atau memusnahkan materi yang telah Anda salin.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Pilihan Hukum dan Pilihan Forum </strong></strong>
+	<ol class="sub-lists-romawi decimal">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Syarat dan Ketentuan Umum dan ketentuan lain yang ditetapkan oleh JULO, diatur oleh dan ditafsirkan sesuai dengan hukum Republik Indonesia.</span></li>
+		<li style="font-weight: 400;">Anda sepakat bahwa tindakan hukum apapun dan/atau sengketa yang mungkin timbul dari, berhubungan dengan, termasuk namun tidak terbatas atas&nbsp; penggunaan Sistem Elektronik JULO, dokumentasi elektronik berkaitan dengan Anda sebagai pengguna layanan JULO, akan tunduk pada yurisdiksi Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan ("<strong>LAPS SJK"</strong><span style="font-weight: 400;">) dan diselesaikan secara non-eksklusif, baik dalam yuridiksi Pengadilan Negeri Jakarta Selatan Republik Indonesia atau pengadilan manapun di setiap yuridiksi yang kompeten.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong>Mengenai Kelebihan Pembayaran</strong>
+	<ol class="sub-lists-romawi">
+		<li>Jika Anda melakukan pembayaran melebihi jumlah tagihan, terdapat 2 (dua) skema pengembalian kelebihan pembayaran yang dapat dilakukan:
+		<ol class="sub-lists-inside">
+			<li><span style="font-weight: 400;">Jika jumlah kelebihan bayar senilai Rp20.000 (dua puluh ribu rupiah) atau lebih, dana kelebihan bayar tersebut akan ditransfer kembali ke rekening asal paling lambat 10 (sepuluh) hari. Jika Anda ingin proses pengembalian kelebihan dana bayar lebih cepat waktu yang ditentukan, Anda dapat tunjukkan bukti kelebihan bayar dalam bentuk mutasi rekening atau bukti transfer di aplikasi JULO atau kepada agen kami melalui fitur <em>Live Chat</em>.</span></li>
+			<li><span style="font-weight: 400;">Jika jumlah kelebihan bayar kurang dari Rp20.000 (dua puluh ribu rupiah), dana akan otomatis dimasukkan ke dalam cashback di JULO.</span></li>
+		</ol>
+		</li>
+		<li><span style="font-weight: 400;">Pengembalian kelebihan dana bayar akan dikenakan biaya admin tertentu &nbsp;(sesuai dengan bank terkait).</span></li>
+		<li><span style="font-size:12pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Calibri,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Kebijakan terkait Kelebihan Pembayaran dapat berbeda tergantung pada jenis produk pinjaman yang Anda pilih.</span></span></span></span></span></span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Kebijakan Privasi</strong></strong><br>
+	<span>Informasi terkait jenis data pribadi yang kami kumpulkan, proses, dan gunakan, serta tujuan pemrosesannya, diatur lebih lanjut dalam Kebijakan Privasi yang dapat diakses melalui <a href="https://www.julo.co.id/privacy-policy" style="color:#00acf0; text-decoration:none;">https://www.julo.co.id/privacy-policy</a></span><br>
+	<strong style="text-align: -webkit-match-parent; color: rgb(64, 64, 64); font-family: inherit;"><strong>​​</strong></strong></li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana Anda Dapat Meminta Penghapusan dan Pemusnahan Data Pribadi Anda?</strong></strong>
+	<ol class="sub-lists-romawi decimal">
+		<li style="font-weight: 400;"><span style="font-weight: 400;"><strong>Hak Anda</strong>. Sesuai dengan Hukum yang Berlaku, Anda berhak untuk meminta Penghapusan Data dan/atau Pemusnahan Data atas Data Pribadi Anda yang Kami kendalikan, dengan tunduk pada ketentuan dalam bagian ini.</span></li>
+		<li style="font-weight: 400;">
+		<div>
+		<p>&nbsp;<span style="font-weight: 400;"><strong>Perbedaan Penghapusan Data dan Pemusnahan Data</strong>. Sebelum mengajukan permintaan, mohon pahami perbedaan berikut:</span>&nbsp;</p>
+
+		<table style="border:none; border-collapse:collapse" width="624">
+			<colgroup>
+				<col width="146">
+				<col width="232">
+				<col width="246">
+			</colgroup>
+			<tbody>
+				<tr>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:146px">
+					<p style="line-height: 1.38; text-align: center; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Aspek</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:232px">
+					<p style="line-height: 1.38; text-align: center; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Penghapusan Data</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:246px">
+					<p style="line-height: 1.38; text-align: center; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pemusnahan Data</span></span></span></span></span></span></span></span></p>
+					</td>
+				</tr>
+				<tr>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:146px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Akun</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:232px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Ditutup dan tidak dapat digunakan</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:246px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Ditutup dan tidak dapat digunakan</span></span></span></span></span></span></span></span></p>
+					</td>
+				</tr>
+				<tr>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:146px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Data Pribadi</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:232px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Disimpan secara aman dan terbatas selama Masa Retensi</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:246px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Dihilangkan secara permanen dan tidak dapat dipulihkan</span></span></span></span></span></span></span></span></p>
+					</td>
+				</tr>
+				<tr>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:146px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Setelah Masa Retensi berakhir</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:232px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Dimusnahkan secara otomatis</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:246px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Tidak berlaku (data telah dimusnahkan)</span></span></span></span></span></span></span></span></p>
+					</td>
+				</tr>
+				<tr>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:146px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Dokumen Perjanjian Pendanaan</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:232px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Disimpan selama Masa Retensi</span></span></span></span></span></span></span></span></p>
+					</td>
+					<td style="border-bottom:1px solid #000000; vertical-align:top; padding:7px 7px 7px 7px; border-top:1px solid #000000; border-right:1px solid #000000; border-left:1px solid #000000; width:246px">
+					<p style="line-height: 1.38; margin-top: 16px; margin-bottom: 16px;"><span style="overflow:hidden"><span style="overflow-wrap:break-word"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Tetap disimpan selama Masa Retensi, kemudian dimusnahkan</span></span></span></span></span></span></span></span></p>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+		</div>
+
+		<p>&nbsp;</p>
+		</li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;"><strong>Cara Mengajukan Permintaan</strong>. Anda dapat mengajukan permintaan Pemusnahan Data melalui:<br>
+		email ke </span><a href="mailto:cs@julo.co.id" style="color: #00acf0;"><span style="font-weight: 400;">cs@julo.co.id</span></a><span style="font-weight: 400;">&nbsp;dari alamat email yang terdaftar pada Akun Anda.&nbsp;</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Kami dapat meminta Anda melakukan verifikasi identitas (misalnya melalui kode verifikasi atau informasi Akun) untuk memastikan bahwa permintaan diajukan oleh Anda sebagai pemilik Data Pribadi. Kami tidak akan meminta dokumen identitas baru untuk keperluan ini.</span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Syarat Permintaan.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Permintaan Pemusnahan Data hanya dapat diproses apabila Anda tidak memiliki kewajiban yang belum diselesaikan kepada JULO dan/atau Pemberi Pinjaman, termasuk namun tidak terbatas pada:</span></span></span></span></span></span>
+		<ol>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Pinjaman yang masih berjalan atau memiliki sisa tagihan;</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">tagihan yang telah jatuh tempo dan belum dibayar; dan/atau</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Pinjaman yang telah dihapusbukukan (</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:italic"><span style="text-decoration:none">write-off</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">) namun belum dilunasi.</span></span></span></span></span></span></li>
+		</ol>
+		</li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Penolakan Permintaan.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Apabila syarat pada poin di atas tidak terpenuhi, atau apabila Kami wajib menyimpan Data Pribadi berdasarkan Hukum yang Berlaku (misalnya karena adanya proses hukum yang sedang berjalan), Kami akan menolak permintaan Anda dan memberitahukan alasannya. Anda dapat mengajukan kembali permintaan setelah seluruh kewajiban Anda diselesaikan.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Jangka Waktu Pemrosesan.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Kami akan memproses permintaan yang memenuhi syarat paling lambat 30 (tiga puluh) Hari Kerja sejak permintaan Anda diverifikasi. Setiap permintaan akan diberikan nomor referensi yang dapat Anda gunakan untuk menanyakan status permintaan kepada Kami. Pemrosesan permintaan ini tidak dikenakan biaya</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pembatalan Permintaan.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Anda dapat membatalkan permintaan Pemusnahan Data dengan menghubungi Kami sebelum proses Pemusnahan Data dimulai. Setelah proses Pemusnahan Data dimulai, permintaan tidak dapat dibatalkan.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pemberitahuan Penyelesaian.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Setelah Pemusnahan Data selesai, Kami akan mengirimkan pemberitahuan beserta nomor referensi melalui email yang terdaftar pada Akun Anda.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Akun yang Telah Dihapus. </span></span></span><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Apabila permintaan Penghapusan Data atas Akun Anda telah disetujui, Anda tidak dapat lagi mengajukan permintaan Pemusnahan Data. Data Pribadi Anda akan tetap disimpan selama Masa Retensi dan dimusnahkan secara otomatis setelah Masa Retensi berakhir sebagaimana diatur pada bagian ini. Apabila Anda menghendaki Pemusnahan Data, mohon ajukan permintaan Pemusnahan Data secara langsung tanpa terlebih dahulu mengajukan Penghapusan Data.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><strong>Masa Retensi. </strong>Kami menyimpan Data Pribadi Anda paling lama selama Masa Retensi berikut:</span></span></span></span></span></span>
+		<ol>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Data Pribadi yang tidak berkaitan dengan transaksi keuangan (misalnya data identitas, data kontak, dan data profil Anda yang tidak pernah digunakan untuk transaksi pendanaan): 5 (lima) tahun; dan</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Data Pribadi yang berkaitan dengan transaksi keuangan, termasuk Dokumen Perjanjian Pendanaan dan riwayat transaksi: 10 (sepuluh) tahun.</span></span></span></span></span></span></li>
+		</ol>
+		</li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pemusnahan Otomatis.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Setelah Masa Retensi berakhir, Kami akan melakukan Pemusnahan Data secara otomatis tanpa perlu permintaan dari Anda, kecuali Hukum yang Berlaku mewajibkan penyimpanan lebih lama.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Data yang Tetap Disimpan Setelah Permintaan Pemusnahan Data.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Dalam hal Anda pernah memiliki Pinjaman yang telah lunas, Kami akan segera memusnahkan data biometrik, foto diri (</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:italic"><span style="text-decoration:none">selfie</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">), foto KTP, data alamat, dan data kontak Anda. Namun, Dokumen Perjanjian Pendanaan Anda tetap Kami simpan secara terpisah, terenkripsi, dan dengan akses terbatas hanya untuk keperluan kepatuhan hukum, sampai Masa Retensi berakhir, dan selanjutnya dimusnahkan secara otomatis.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Data yang Disimpan oleh Pihak Lain.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Data Pribadi yang telah Kami laporkan kepada otoritas atau lembaga sesuai Hukum yang Berlaku, termasuk Otoritas Jasa Keuangan (melalui SLIK dan Pusdafil) dan Asosiasi Fintech Pendanaan Bersama Indonesia (melalui Fintech Data Center), disimpan sesuai kebijakan masing-masing lembaga tersebut dan berada di luar kendali Kami.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Pengenal Teknis.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Untuk keperluan pencatatan dan audit atas pelaksanaan Pemusnahan Data, Kami dapat tetap menyimpan nomor referensi dan pengenal teknis yang tidak dapat digunakan untuk mengidentifikasi Anda setelah Data Pribadi Anda dimusnahkan.</span></span></span></span></span></span></li>
+		<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none">Konsekuensi Pemusnahan Data.</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"> Dengan mengajukan permintaan Pemusnahan Data, Anda memahami dan menyetujui bahwa:</span></span></span></span></span></span>
+		<ol>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Pemusnahan Data bersifat permanen dan tidak dapat dibatalkan atau dipulihkan setelah prosesnya dimulai;</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Akun Anda akan ditutup dan Limit Pinjaman Anda, termasuk sisa limit yang belum digunakan, akan dibatalkan;</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">saldo </span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:italic"><span style="text-decoration:none">cashback</span></span></span></span></span></span><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">, promo, atau manfaat lain yang melekat pada Akun Anda akan hangus;</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Anda tidak lagi dapat mengakses riwayat transaksi, dokumen, maupun bukti pembayaran melalui Aplikasi, sehingga Kami menyarankan Anda menyimpan salinan dokumen yang Anda perlukan sebelum mengajukan permintaan;</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Kami tidak lagi dapat membantu keluhan atau pertanyaan yang memerlukan Data Pribadi yang telah dimusnahkan; dan</span></span></span></span></span></span></li>
+			<li style="font-weight: 400;"><span style="font-size:11pt; font-variant:normal; white-space:pre-wrap"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none">Apabila Anda ingin menggunakan Layanan kembali, Anda harus mendaftar sebagai Pengguna baru dan melalui proses verifikasi dan penilaian kelayakan dari awal.</span></span></span></span></span></span></li>
+		</ol>
+		</li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Hal-Hal Lain yang Perlu Diatur</strong></strong>
+	<ol class="sub-lists-romawi decimal">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Anda mengerti dan setuju bahwa Ketentuan Penggunaan ini merupakan perjanjian dalam bentuk elektronik dan tindakan Anda menekan tombol ‘daftar’ saat pembukaan Akun atau tombol ‘masuk’ saat akan mengakses Akun Anda merupakan persetujuan aktif Anda untuk mengikatkan diri dalam perjanjian dengan Kami sehingga keberlakuan Ketentuan Penggunaan ini dan Kebijakan Privasi adalah sah dan mengikat secara hukum dan terus berlaku sepanjang penggunaan Aplikasi dan Layanan oleh Anda.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak akan mengajukan tuntutan atau keberatan apapun terhadap keabsahan dari Syarat dan Ketentuan Umum ini atau Kebijakan Privasi yang dibuat dalam bentuk elektronik. </span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Anda tidak dapat mengalihkan hak Anda berdasarkan Ketentuan Penggunaan ini tanpa persetujuan tertulis sebelumnya dari Kami. Namun, Kami dapat mengalihkan hak Kami berdasarkan Ketentuan Penggunaan ini setiap saat kepada pihak lain tanpa perlu mendapatkan persetujuan terlebih dahulu dari atau memberikan pemberitahuan sebelumnya kepada Anda.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Jika salah satu dari ketentuan dalam Ketentuan Penggunaan ini tidak dapat diberlakukan, hal tersebut tidak akan memengaruhi ketentuan lainnya.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">Kami membuat Ketentuan Penggunaan ini dalam bahasa Indonesia dan Inggris. Setiap perbedaan akan diartikan sesuai dengan bahasa Indonesia.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Kontak kami</strong></strong><br>
+	<span style="font-weight: 400;">Untuk informasi lebih lanjut, hubungi JULO melalui email: </span><a href="mailto:cs@julo.co.id" style="color: #00acf0;"><span style="font-weight: 400;">cs@julo.co.id</span></a><span style="font-weight: 400;">.</span></li>
+</ul>
+</div>
+</div>
+
+        
+</div>
+            
+  </div>
+</section>
+        <section class="component row bg-neutrals-10 pb-half">
+  <div class="container full fadenone">
+                      <div class="content fadenone" x-intersect.threshold.25="$el.classList.add('fadeInUp')">
+                <p style="text-align: right;font-size:14px;max-width: 856px;margin:auto;"><strong>Terakhir Diubah: 07 Desember 2026</strong></p>
+
+        
+</div>
+            
+  </div>
+</section>
+        <section class="component row bg-neutrals-20 pt-half">
+  <div class="container  ">
+                      
+<div class="component accordion" id="caritopik?">
+        <div class="accordion-wrapper">
+                  <div class="flex items-center" style="gap:8px;">
+                    <h2 class="accordion__header fields" id="caritopik?">            CARI TOPIK?
+        </h2>
+          </div>
+                    </div>
+            <div class="accordion__item fields" x-data="{selected:-1}">                <div class="component accordion-item" id="julopinjaman">
+                  <h3 class="accordion-item__label fields" x-bind:class="selected == 0 ? 'expand' : ''" @click="selected !== 0 ? selected = 0 : selected = null">
+                      JULO PINJAMAN
+        
+                    <span class="accordion-item__label__arrow" x-bind:style="selected == 0 ? 'transform: rotate(180deg)' : ''" style=""><img alt="arrow down" width="19" height="12" src="/themes/julo_v2/assets/images/arrow-down.png"></span>
+        </h3>
+                      <div class="accordion-item__content fields field0" style="max-height:0; padding:0" x-ref="container0" x-bind:style="selected == 0 ? 'max-height: calc(' + $refs.container0.scrollHeight + 'px + 32px)' : 'max-height:0; padding:0'">
+                      <div class="page-node-promo">
+<div class="content" style="margin-top:16px">
+<p align="center"><span><span><span><strong>SYARAT DAN KETENTUAN PENGGUNAAN JULO PINJAMAN</strong></span></span></span></p>
+
+<p align="justify"><span><span><span>Salam dari JULO!</span></span></span></p>
+
+<p align="justify"><span><span><span>Sebelum Anda menggunakan JULO Pinjaman Kami, Mohon agar Anda membaca, mengerti, memeriksa dan memahami Ketentuan Umum Penggunaan JULO Pinjaman ini (</span></span></span><span>“</span><span><span><span><strong>Syarat dan Ketentuan Penggunaan JULO Pinjaman”</strong></span></span></span><span><span><span>) dengan seksama sebelum Anda menyetujui Ketentuan Penggunaan JULO Pinjaman.&nbsp;</span></span></span></p>
+
+<p align="justify"><span><span><span>Ketentuan Penggunaan JULO Pinjaman ini merupakan bagian yang tidak terpisahkan dari (a) Syarat dan Ketentuan Umum JULO dan (b) Perjanjian Pemberian Fasilitas Pinjaman JULO Pinjaman antara Pemberi Pinjaman dan Penerima Pinjaman (</span></span></span><span>“</span><span><span><span><strong>Perjanjian Pemberian Fasilitas Pendanaan”</strong></span></span></span><span><span><span>), dimana Syarat dan Ketentuan Penggunaan JULO Pinjaman ini merupakan bentuk kesepakatan yang sah, berlaku dan mengikat Para Pihak.</span></span></span></p>
+
+<ul>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja istilah yang Anda harus ketahui pada JULO Pinjaman?</strong></strong>
+
+	<ol class="sub-lists-romawi">
+		<li>
+		<p align="justify"><span><span><span><strong>PT Julo Teknologi Finansial</strong> </span></span></span>adalah perusahaan di bidang teknologi finansial yang beroperasi sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi, sesuai dengan Peraturan OJK Nomor 40 Tahun 2024.</p>
+
+		<ol start="2">
+			<li>
+			<p align="justify"><span><span><span><strong>Sistem Elektronik JULO</strong> adalah aplikasi yang bisa diunduh melalui smartphone ataupun situs yang dapat dikunjungi melalui perangkat elektronik Anda.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="3">
+			<li>
+			<p align="justify"><span><span><span><strong>Layanan</strong> adalah pengadaan sarana melalui Sistem Elektronik JULO milik PT Julo Teknologi Finansial yang digunakan untuk mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman, untuk melaksanakan kegiatan pinjaman secara langsung atau peer-to-peer lending.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="4">
+			<li>
+			<p align="justify"><span><span><span><strong>Penerima Pinjaman</strong> adalah Anda yang menggunakan Layanan JULO atas nama perseorangan, badan usaha mikro, kecil atau menengah, yang bermaksud untuk menerima pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="5">
+			<li>
+			<p align="justify"><span><span><span><strong>Pemberi Pinjaman</strong> adalah Anda yang menggunakan Layanan JULO atas nama perseorangan, badan usaha, institusi, perusahaan yang menyediakan dana sebagai Pinjaman, yang disalurkan oleh JULO ke Penerima Pinjaman atas persetujuan Pemberi Pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="6">
+			<li>
+			<p align="justify"><span><span><span><strong>Pinjaman</strong> adalah dana yang diberikan Pemberi Pinjaman kepada Penerima Pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="7">
+			<li>
+			<p align="justify"><span><span><span><strong>Hukum</strong> adalah undang-undang, peraturan, surat keputusan dan kebijakan yang memiliki kekuatan hukum, baik di daerah, provinsi, wilayah, kotamadya, kabupaten, pusat maupun pemerintahan regional, otoritas gabungan pemerintahan dan swasta; baik dari pemerintah Republik Indonesia dan yuridiksi terkait lainnya, termasuk kementerian, departemen, komisi, biro, dewan, administratif dan/atau lembaga atau badan lainnya.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="8">
+			<li>
+			<p align="justify"><span><span><span><strong>Limit Pinjaman </strong>adalah batas maksimum fasilitas Pinjaman yang tersedia bagi Penerima Pinjaman yang dapat digunakan secara sebagian atau seluruhnya untuk melakukan transaksi melalui JULO sesuai dengan Hukum dan ketentuan yang berlaku di JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="9">
+			<li>
+			<p align="justify"><span><span><span><strong>Surat Konfirmasi Rincian Transaksi Pendanaan (“SKRTP”)</strong> adalah Dokumen elektronik yang Penerima Pinjaman akan terima pada saat Penerima melakukan setiap transaksi apapun&nbsp; dengan menggunakan Batas Kredit yang tersedia pada Aplikasi Penerima Pinjaman.</span></span></span></p>
+			</li>
+		</ol>
+		</li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana pengaturan terkait penggunaan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><strong>Ketentuan Pokok Pinjaman</strong><br>
+		Ketentuan-ketentuan dan syarat-syarat yang diatur pada Ketentuan Penggunaan JULO Pinjaman ini mengacu dan tunduk pada Perjanjian Pemberian Fasilitas Pendanaan.</li>
+		<li><strong>Biaya dan Pembayaran Kembali</strong><br>
+		Penerima Pinjaman akan dikenakan Biaya Layanan, Nilai Angsuran beserta Bunga Pinjaman dan/atau Denda Keterlambatan (sebagaimana relevan) untuk setiap Pinjaman yang diterima sebagaimana diatur lebih lanjut di dalam Perjanjian Pemberian Fasilitas Pendanaan.</li>
+		<li><span style="font-weight: 400;">Aktivasi Layanan JULO yang dilakukan Penerima Pinjaman merupakan persetujuan untuk melakukan pembayaran kembali Pinjaman hanya melalui akun JULO atau cara lain yang diinstruksikan PT Julo Teknologi Finansial. Dengan melakukan Aktivasi JULO Pinjaman, maka Penerima Pinjaman memberikan instruksi dan kuasa yang tidak dapat ditarik kembali kepada PT Julo Teknologi Finansial untuk memberikan instruksi dan kuasa kepada PT Julo Teknologi Finansial untuk melakukan pemotongan secara otomatis dari akun JULO Anda sebagai bentuk penggunaan atas Limit Pinjaman Anda, dengan tunduk pada ketentuan sebagaimana diatur lebih lanjut dalam Perjanjian Pemberian Fasilitas Pendanaan. Kuasa dari Penerima Pinjaman kepada PT Julo Teknologi Finansial sebagaimana dimaksud akan terus berlaku dan tidak dapat berakhir karena alasan apapun juga termasuk karena alasan-alasan sebagaimana diatur dalam Pasal 1813, 1814 dan 1816 Kitab Undang-Undang Hukum perdata sampai dengan pembayaran kembali Pinjaman telah dilakukan.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja layanan Kami sebagai Penyedia Layanan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><span style="font-weight: 400;">Layanan JULO Pinjam bersifat administratif dan PT Julo Teknologi Finansial bertindak sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Berbasis Teknologi Informasi (peer-to-peer lending).</span></li>
+		<li><span style="font-weight: 400;">Kami tidak memihak siapapun, baik Penerima Pinjaman maupun Pemberi Pinjaman, dalam perjanjian Pemberian Fasilitas Pendanaan.</span></li>
+		<li><span style="font-weight: 400;">Kami memegang wewenang tunggal dan absolut untuk menerima dan menolak Pemberi Pinjaman dan/atau Penerima Pinjaman. Apabila Anda ditolak, Kami tidak akan menyediakan Layanan atau kewajiban apapun kepada Anda.</span></li>
+		<li><span style="font-weight: 400;">Ketentuan Layanan JULO Pinjaman tunduk pada Hukum dan Syarat dan Ketentuan Penggunaan JULO Pinjaman ini. Kami tidak bertanggung jawab atas tindakan yang diambil oleh pihak manapun dalam rangka mematuhi Hukum dan Syarat dan Ketentuan Umum ini, kecuali memperoleh persetujuan terlebih dahulu dari pihak JULO.</span></li>
+		<li><span style="font-weight: 400;">PT Julo Teknologi Finansial tidak akan menyediakan layanan simpanan atau deposito dalam bentuk apapun, dan/atau layanan penyimpanan/penghimpunan dana, dan/atau mengadakan kegiatan perbankan, pasar modal atau kegiatan lainnya seperti yang diatur oleh OJK dan BI, kecuali hal itu dilakukan oleh pihak ketiga lain yang bekerjasama dengan JULO.</span></li>
+		<li><span style="font-weight: 400;">Layanan yang disediakan oleh JULO dapat termasuk memfasilitasi Pinjaman dan/atau jenis layanan produk pinjaman lain yang dapat ditambahkan sewaktu-waktu.</span></li>
+		<li><span style="font-weight: 400;">PT Julo Teknologi Finansial didirikan berdasarkan Hukum Republik Indonesia dan merupakan badan hukum yang terdaftar dan diawasi oleh OJK.</span></li>
+		<li><span style="font-weight: 400;">Apabila terdapat pertentangan atau perbedaan antara Syarat dan Ketentuan Umum, Syarat Penggunaan JULO Pinjaman dan Perjanjian lainnya, maka yang berlaku adalah Perjanjian atau Syarat dan Ketentuan yang berlaku secara spesifik.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana pengaturan terkait penggunaan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">PT Julo Teknologi Finansial sebagai penyedia Sistem Elektronik JULO, tanggung jawab PT Julo Teknologi Finansial hanya sebatas memfasilitasi kebutuhan dan keluhan antara pengguna (antara Pemberi Pinjaman dengan Penerima Pinjaman). JULO menyediakan fasilitas </span><em><span style="font-weight: 400;">customer service</span></em><span style="font-weight: 400;"> untuk melayani pengguna dalam Layanan yang diberikan melalui Sistem Elektronik JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">JULO dan afiliasinya, pemegang saham, direktur, komisaris, karyawan, subkontraktor, pemasok, agen, tidak bertanggung jawab secara kontraktual ketika terjadi pelanggaran pada Perjanjian Pemberian Fasilitas Pendanaan (termasuk kelalaian dan/atau pelanggaran kewajiban), untuk (1) terjadinya kehilangan keuntungan, bisnis dan/atau pendapatan, (2) setiap biaya atau beban, atau secara tidak langsung ataupun langsung, diderita atau disebabkan oleh Penerima Pinjaman sebagai hasil atau hubungan dengan ketentuan penyedia Layanan.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja batasan Kami sebagai Penyedia Layanan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><span style="font-weight: 400;">Dengan menggunakan Sistem Elektronik JULO, Anda memahami dan menyetujui bahwa segala bentuk komunikasi berkaitan dengan Layanan kepada Anda melalui Sistem Elektronik JULO, akan diberikan secara elektronik baik melalui sms, email, WhatsApp, WhatsApp Call, in-app chat, telepon atau publikasi (</span><em><span style="font-weight: 400;">push notification</span></em><span style="font-weight: 400;">) dari Sistem Elektronik JULO.</span></li>
+		<li><span style="font-weight: 400;">Anda sepakat untuk memberikan dan menerima seluruh dokumen, pemberitahuan dan perjanjian secara elektronik yang timbul atas penggunaan Layanan dan Sistem Elektronik JULO, termasuk Layanan sebagai Pemberi Pinjaman dan/atau sebagai Penerima Pinjaman. Segala persetujuan dari Anda terhadap setiap dokumen, pemberitahuan dan perjanjian secara elektronik yang timbul karena penggunaan Layanan dan Sistem Elektronik JULO, diberikan dengan melakukan tanda tangan secara elektronik.</span></li>
+		<li><span style="font-weight: 400;">Dalam menggunakan Layanan JULO PINJAMAN, Kami melakukan peninjauan dan penilaian kelayakan kredit Anda pada kesempatan pertama sebelum menggunakan Layanan JULO PINJAMAN (setelah proses pendaftaran selesai dilengkapi oleh Anda), di mana proses tersebut dilakukan oleh Kami dan/atau oleh pihak ketiga (seperti misalnya biro kredit) serta bersumber pada informasi kredit yang diperoleh dari OJK dan/atau AFPI, untuk menghasilkan suatu skor kredit Anda.</span></li>
+		<li>Apabila Anda telah memiliki Limit Pinjaman pada Layanan JULO PINJAMAN, Kami sewaktu-waktu dapat melakukan peninjauan ulang dan/atau penilaian kembali atas skor kredit Anda secara berkala untuk memastikan kemampuan dan kelayakan Anda selama menggunakan Layanan JULO PINJAMAN.</li>
+		<li><span style="font-weight: 400;">Anda mengerti dan menyetujui bahwa Anda menggunakan Aplikasi menurut kehendak dan berdasarkan penilaian Anda sendiri dan sepakat bahwa JULO tidak menyatakan dengan cara apa pun bahwa:</span>
+		<ol class="sub-lists-inside">
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Menjamin keabsahan dan ketepatan informasi apa pun yang dimuat pada Aplikasi.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Aplikasi akan tersedia pada setiap waktu dan akan beroperasi tanpa eror atau bahwa akses dan layanan tidak akan mengalami gangguan.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Aplikasi atau konten apa pun bebas dari virus dan perangkat perusak lainnya.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda menyetujui dan mengerti bahwa konten dan layanan pada Aplikasi tersedia atas dasar “diterima apa adanya”.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda dengan tegas membebaskan Perusahaan dan direktur, pejabat serta perwakilannya dari biaya, kerugian, kewajiban atau konsekuensi lain apa pun yang disebabkan oleh Penggunaan Aplikasi oleh Anda atau tindakan-tindakan Anda yang dapat merugikan Anda atau akun Anda sendiri seperti namun tidak terbatas memberikan data informasi pribadi seperti kata sandi, kode OTP, Pin, mentransfer dana dan mengikuti instruksi dari pihak lain yang mengatasnamakan JULO dan tidak bertanggung jawab melalui kanal manapun dengan metode komunikasi yang tidak resmi dan tidak dibenarkan oleh JULO.</span></li>
+		</ol>
+		</li>
+		<li><span style="font-weight: 400;">Seluruh persetujuan yang telah Anda berikan secara elektronik melalui Sistem Elektronik JULO adalah sepenuhnya tanggung jawab Anda dan mengikat Anda selaku pengguna Layanan, baik hal maupun kewajiban yang timbul atas persetujuan tersebut.</span></li>
+	</ol>
+	</li>
+</ul>
+&nbsp; <a class="btn primary--blue" href="https://www.julo.co.id/terms-and-conditions/julo-pinjaman" style="width: 100%;display: block;text-align: center;">Sub Topik JULO Pinjaman</a></div>
+</div>
+
+        
+        </div>
+    </div>
+        <div class="component accordion-item" id="julotabungan">
+                  <h3 class="accordion-item__label fields" x-bind:class="selected == 1 ? 'expand' : ''" @click="selected !== 1 ? selected = 1 : selected = null">
+                      JULO TABUNGAN
+        
+                    <span class="accordion-item__label__arrow" x-bind:style="selected == 1 ? 'transform: rotate(180deg)' : ''" style=""><img alt="arrow down" width="19" height="12" src="/themes/julo_v2/assets/images/arrow-down.png"></span>
+        </h3>
+                      <div class="accordion-item__content fields field1" style="max-height:0; padding:0" x-ref="container1" x-bind:style="selected == 1 ? 'max-height: calc(' + $refs.container1.scrollHeight + 'px + 32px)' : 'max-height:0; padding:0'">
+                      <div class="page-node-promo">
+<div class="content" style="margin-top:16px">
+<p align="center"><span><span><span><strong>SYARAT DAN KETENTUAN PENGGUNAAN JULO PINJAMAN</strong></span></span></span></p>
+
+<p align="justify"><span><span><span>Salam dari JULO!</span></span></span></p>
+
+<p align="justify"><span><span><span>Sebelum Anda menggunakan JULO Pinjaman Kami, Mohon agar Anda membaca, mengerti, memeriksa dan memahami Ketentuan Umum Penggunaan JULO Pinjaman ini (</span></span></span><span>“</span><span><span><span><strong>Syarat dan Ketentuan Penggunaan JULO Pinjaman”</strong></span></span></span><span><span><span>) dengan seksama sebelum Anda menyetujui Ketentuan Penggunaan JULO Pinjaman.&nbsp;</span></span></span></p>
+
+<p align="justify"><span><span><span>Ketentuan Penggunaan JULO Pinjaman ini merupakan bagian yang tidak terpisahkan dari (a) Syarat dan Ketentuan Umum JULO dan (b) Perjanjian Pemberian Fasilitas Pinjaman JULO Pinjaman antara Pemberi Pinjaman dan Penerima Pinjaman (</span></span></span><span>“</span><span><span><span><strong>Perjanjian Pemberian Fasilitas Pendanaan”</strong></span></span></span><span><span><span>), dimana Syarat dan Ketentuan Penggunaan JULO Pinjaman ini merupakan bentuk kesepakatan yang sah, berlaku dan mengikat Para Pihak.</span></span></span></p>
+
+<ul>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja istilah yang Anda harus ketahui pada JULO Pinjaman?</strong></strong>
+
+	<ol class="sub-lists-romawi">
+		<li>
+		<p align="justify"><span><span><span><strong>PT Julo Teknologi Finansial</strong> adalah perusahaan di bidang teknologi finansial yang beroperasi sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi, sesuai dengan Peraturan OJK Nomor 10/POJK.05/20122.</span></span></span></p>
+
+		<ol start="2">
+			<li>
+			<p align="justify"><span><span><span><strong>Sistem Elektronik JULO</strong> adalah aplikasi yang bisa diunduh melalui smartphone ataupun situs yang dapat dikunjungi melalui perangkat elektronik Anda.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="3">
+			<li>
+			<p align="justify"><span><span><span><strong>Layanan</strong> adalah pengadaan sarana melalui Sistem Elektronik JULO milik PT Julo Teknologi Finansial yang digunakan untuk mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman, untuk melaksanakan kegiatan pinjaman secara langsung atau peer-to-peer lending.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="4">
+			<li>
+			<p align="justify"><span><span><span><strong>Penerima Pinjaman</strong> adalah Anda yang menggunakan Layanan JULO atas nama perseorangan, badan usaha mikro, kecil atau menengah, yang bermaksud untuk menerima pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="5">
+			<li>
+			<p align="justify"><span><span><span><strong>Pemberi Pinjaman</strong> adalah Anda yang menggunakan Layanan JULO atas nama perseorangan, badan usaha, institusi, perusahaan yang menyediakan dana sebagai Pinjaman, yang disalurkan oleh JULO ke Penerima Pinjaman atas persetujuan Pemberi Pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="6">
+			<li>
+			<p align="justify"><span><span><span><strong>Pinjaman</strong> adalah dana yang diberikan Pemberi Pinjaman kepada Penerima Pinjaman melalui JULO.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="7">
+			<li>
+			<p align="justify"><span><span><span><strong>Hukum</strong> adalah undang-undang, peraturan, surat keputusan dan kebijakan yang memiliki kekuatan hukum, baik di daerah, provinsi, wilayah, kotamadya, kabupaten, pusat maupun pemerintahan regional, otoritas gabungan pemerintahan dan swasta; baik dari pemerintah Republik Indonesia dan yuridiksi terkait lainnya, termasuk kementerian, departemen, komisi, biro, dewan, administratif dan/atau lembaga atau badan lainnya.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="8">
+			<li>
+			<p align="justify"><span><span><span><strong>Perjanjian Fasilitas (“Master Agreement”)</strong> adalah perjanjian pinjam meminjam antara Pemberi Pinjaman dan Penerima Pinjaman, dimana Penerima Pinjaman berjanji akan membayar kembali semua Pinjaman beserta bunga dalam kurun waktu yang telah disetujui kedua belah pihak.</span></span></span></p>
+			</li>
+		</ol>
+
+		<ol start="9">
+			<li>
+			<p align="justify"><span><span><span><strong>Surat Konfirmasi Rincian Transaksi Pendanaan (“SKRTP”)</strong> adalah Dokumen elektronik yang Penerima Pinjaman akan terima pada saat Penerima melakukan setiap transaksi apapun&nbsp; dengan menggunakan Batas Kredit yang tersedia pada Aplikasi Penerima Pinjaman.</span></span></span></p>
+			</li>
+		</ol>
+		</li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana pengaturan terkait penggunaan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><strong>Ketentuan Pokok Pinjaman</strong><br>
+		Ketentuan-ketentuan dan syarat-syarat yang diatur pada Ketentuan Penggunaan JULO Pinjaman ini mengacu dan tunduk pada Perjanjian Pemberian Fasilitas Pendanaan.</li>
+		<li><strong>Biaya dan Pembayaran Kembali</strong><br>
+		Penerima Pinjaman akan dikenakan Biaya Layanan, Nilai Angsuran beserta Bunga Pinjaman dan/atau Denda Keterlambatan (sebagaimana relevan) untuk setiap Pinjaman yang diterima sebagaimana diatur lebih lanjut di dalam Perjanjian Pemberian Fasilitas Pendanaan.</li>
+		<li><span style="font-weight: 400;">Aktivasi Layanan JULO yang dilakukan Penerima Pinjaman merupakan persetujuan untuk melakukan pembayaran kembali Pinjaman hanya melalui akun JULO atau cara lain yang diinstruksikan PT Julo Teknologi Finansial. Dengan melakukan Aktivasi JULO Pinjaman, maka Penerima Pinjaman memberikan instruksi dan kuasa yang tidak dapat ditarik kembali kepada PT Julo Teknologi Finansial untuk memberikan instruksi dan kuasa kepada PT Julo Teknologi Finansial untuk melakukan pemotongan secara otomatis dari akun JULO Anda sebagai bentuk penggunaan atas Limit Pinjaman Anda, dengan tunduk pada ketentuan sebagaimana diatur lebih lanjut dalam Perjanjian Pemberian Fasilitas Pendanaan. Kuasa dari Penerima Pinjaman kepada PT Julo Teknologi Finansial sebagaimana dimaksud akan terus berlaku dan tidak dapat berakhir karena alasan apapun juga termasuk karena alasan-alasan sebagaimana diatur dalam Pasal 1813, 1814 dan 1816 Kitab Undang-Undang Hukum perdata sampai dengan pembayaran kembali Pinjaman telah dilakukan.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja layanan Kami sebagai Penyedia Layanan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><span style="font-weight: 400;">Layanan JULO Pinjam bersifat administratif dan PT Julo Teknologi Finansial bertindak sebagai penyelenggara Layanan Pendanaan Bersama Berbasis Berbasis Teknologi Informasi (peer-to-peer lending).</span></li>
+		<li><span style="font-weight: 400;">Kami tidak memihak siapapun, baik Penerima Pinjaman maupun Pemberi Pinjaman, dalam perjanjian Pemberian Fasilitas Pendanaan.</span></li>
+		<li><span style="font-weight: 400;">Kami memegang wewenang tunggal dan absolut untuk menerima dan menolak Pemberi Pinjaman dan/atau Penerima Pinjaman. Apabila Anda ditolak, Kami tidak akan menyediakan Layanan atau kewajiban apapun kepada Anda.</span></li>
+		<li><span style="font-weight: 400;">Ketentuan Layanan JULO Pinjaman tunduk pada Hukum dan Syarat dan Ketentuan Penggunaan JULO Pinjaman ini. Kami tidak bertanggung jawab atas tindakan yang diambil oleh pihak manapun dalam rangka mematuhi Hukum dan Syarat dan Ketentuan Umum ini, kecuali memperoleh persetujuan terlebih dahulu dari pihak JULO.</span></li>
+		<li><span style="font-weight: 400;">PT Julo Teknologi Finansial tidak akan menyediakan layanan simpanan atau deposito dalam bentuk apapun, dan/atau layanan penyimpanan/penghimpunan dana, dan/atau mengadakan kegiatan perbankan, pasar modal atau kegiatan lainnya seperti yang diatur oleh OJK dan BI, kecuali hal itu dilakukan oleh pihak ketiga lain yang bekerjasama dengan JULO.</span></li>
+		<li><span style="font-weight: 400;">Layanan yang disediakan oleh JULO dapat termasuk memfasilitasi Pinjaman dan/atau jenis layanan produk pinjaman lain yang dapat ditambahkan sewaktu-waktu.</span></li>
+		<li><span style="font-weight: 400;">PT Julo Teknologi Finansial didirikan berdasarkan Hukum Republik Indonesia dan merupakan badan hukum yang terdaftar dan diawasi oleh OJK.</span></li>
+		<li><span style="font-weight: 400;">Apabila terdapat pertentangan atau perbedaan antara Syarat dan Ketentuan Umum, Syarat Penggunaan JULO Pinjaman dan Perjanjian lainnya, maka yang berlaku adalah Perjanjian atau Syarat dan Ketentuan yang berlaku secara spesifik.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Bagaimana pengaturan terkait penggunaan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li style="font-weight: 400;"><span style="font-weight: 400;">PT Julo Teknologi Finansial sebagai penyedia Sistem Elektronik JULO, tanggung jawab PT Julo Teknologi Finansial hanya sebatas memfasilitasi kebutuhan dan keluhan antara pengguna (antara Pemberi Pinjaman dengan Penerima Pinjaman). JULO menyediakan fasilitas </span><em><span style="font-weight: 400;">customer service</span></em><span style="font-weight: 400;"> untuk melayani pengguna dalam Layanan yang diberikan melalui Sistem Elektronik JULO.</span></li>
+		<li style="font-weight: 400;"><span style="font-weight: 400;">JULO dan afiliasinya, pemegang saham, direktur, komisaris, karyawan, subkontraktor, pemasok, agen, tidak bertanggung jawab secara kontraktual ketika terjadi pelanggaran pada Perjanjian Pemberian Fasilitas Pendanaan (termasuk kelalaian dan/atau pelanggaran kewajiban), untuk (1) terjadinya kehilangan keuntungan, bisnis dan/atau pendapatan, (2) setiap biaya atau beban, atau secara tidak langsung ataupun langsung, diderita atau disebabkan oleh Penerima Pinjaman sebagai hasil atau hubungan dengan ketentuan penyedia Layanan.</span></li>
+	</ol>
+	</li>
+	<li style="
+            list-style: decimal;
+            "><strong><strong>Apa saja batasan Kami sebagai Penyedia Layanan JULO PINJAMAN?</strong></strong>
+	<ol class="sub-lists-romawi">
+		<li><span style="font-weight: 400;">Dengan menggunakan Sistem Elektronik JULO, Anda memahami dan menyetujui bahwa segala bentuk komunikasi berkaitan dengan Layanan kepada Anda melalui Sistem Elektronik JULO, akan diberikan secara elektronik baik melalui sms, email, WhatsApp, WhatsApp Call, in-app chat, telepon atau publikasi (</span><em><span style="font-weight: 400;">push notification</span></em><span style="font-weight: 400;">) dari Sistem Elektronik JULO.</span></li>
+		<li><span style="font-weight: 400;">Anda sepakat untuk memberikan dan menerima seluruh dokumen, pemberitahuan dan perjanjian secara elektronik yang timbul atas penggunaan Layanan dan Sistem Elektronik JULO, termasuk Layanan sebagai Pemberi Pinjaman dan/atau sebagai Penerima Pinjaman. Segala persetujuan dari Anda terhadap setiap dokumen, pemberitahuan dan perjanjian secara elektronik yang timbul karena penggunaan Layanan dan Sistem Elektronik JULO, diberikan dengan melakukan tanda tangan secara elektronik.</span></li>
+		<li><span style="font-weight: 400;">Anda mengerti dan menyetujui bahwa Anda menggunakan Aplikasi menurut kehendak dan berdasarkan penilaian Anda sendiri dan sepakat bahwa JULO tidak menyatakan dengan cara apa pun bahwa:</span>
+		<ol class="sub-lists-inside">
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Menjamin keabsahan dan ketepatan informasi apa pun yang dimuat pada Aplikasi.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Aplikasi akan tersedia pada setiap waktu dan akan beroperasi tanpa eror atau bahwa akses dan layanan tidak akan mengalami gangguan.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Aplikasi atau konten apa pun bebas dari virus dan perangkat perusak lainnya.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda menyetujui dan mengerti bahwa konten dan layanan pada Aplikasi tersedia atas dasar “diterima apa adanya”.</span></li>
+			<li style="font-weight: 400;"><span style="font-weight: 400;">Anda dengan tegas membebaskan Perusahaan dan direktur, pejabat serta perwakilannya dari biaya, kerugian, kewajiban atau konsekuensi lain apa pun yang disebabkan oleh Penggunaan Aplikasi oleh Anda atau tindakan-tindakan Anda yang dapat merugikan Anda atau akun Anda sendiri seperti namun tidak terbatas memberikan data informasi pribadi seperti kata sandi, kode OTP, Pin, mentransfer dana dan mengikuti instruksi dari pihak lain yang mengatasnamakan JULO dan tidak bertanggung jawab melalui kanal manapun dengan metode komunikasi yang tidak resmi dan tidak dibenarkan oleh JULO.</span></li>
+		</ol>
+		</li>
+		<li><span style="font-weight: 400;">Seluruh persetujuan yang telah Anda berikan secara elektronik melalui Sistem Elektronik JULO adalah sepenuhnya tanggung jawab Anda dan mengikat Anda selaku pengguna Layanan, baik hal maupun kewajiban yang timbul atas persetujuan tersebut.</span></li>
+	</ol>
+	</li>
+</ul>
+</div>
+</div>
+
+        
+        </div>
+    </div>
+        <div class="component accordion-item" id="bagaimanajikasayamembayarlebihdarijumlahtagihan?">
+                  <h3 class="accordion-item__label fields" x-bind:class="selected == 2 ? 'expand' : ''" @click="selected !== 2 ? selected = 2 : selected = null">
+                      Bagaimana jika saya membayar lebih dari jumlah tagihan?
+        
+                    <span class="accordion-item__label__arrow" x-bind:style="selected == 2 ? 'transform: rotate(180deg)' : ''" style=""><img alt="arrow down" width="19" height="12" src="/themes/julo_v2/assets/images/arrow-down.png"></span>
+        </h3>
+                      <div class="accordion-item__content fields field2" style="max-height:0; padding:0" x-ref="container2" x-bind:style="selected == 2 ? 'max-height: calc(' + $refs.container2.scrollHeight + 'px + 32px)' : 'max-height:0; padding:0'">
+                      <p>Terdapat 2 skema yang dapat dilakukan:</p>
+
+<ol>
+	<li style="list-style: decimal;">Jika jumlah kelebihan bayar senilai Rp20.000 (dua puluh ribu rupiah) atau lebih, dana akan ditransfer kembali ke rekening asal paling lambat 10 hari.<br>
+	Jika ingin lebih cepat dari 10 hari, kamu dapat tunjukkan bukti kelebihan bayar dalam bentuk mutasi rekening atau bukti transfer di aplikasi JULO atau kepada agent kami melalui fitur Live Chat.<br>
+	Pengembalian kelebihan dana bayar akan dikenakan biaya admin tertentu (sesuai dengan bank terkait)</li>
+	<li style="list-style: decimal;">Jika jumlah kelebihan bayar kurang dari Rp20.000 (dua puluh ribu rupiah), dana akan dimasukkan ke dalam cashback di JULO</li>
+</ol>
+
+        
+        </div>
+    </div>
+            </div>
+    </div>
+
+            
+  </div>
+</section>
+        <section class="component row bg-neutrals-10 p-0">
+  <div class="container  style (css)">
+                      <div class="content" x-intersect.threshold.25="$el.classList.add('fadeInUp')">
+                <style type="text/css">.sub-lists-romawi li {
+    list-style: lower-alpha;
+}
+
+.sub-lists-romawi {
+    padding-left: 16px;
+padding-bottom: 16px;
+}
+
+.sub-lists-romawi.desc li {
+    list-style: inside;
+}
+
+h3.expand + div.accordion-item__content.fields {
+  max-height: 10000px!important;
+}
+
+.sub-lists-inside li {
+    list-style: lower-roman;
+}
+
+.sub-lists-inside {
+    padding-left: 16px;
+}
+.component.accordion {
+  margin: auto;
+    margin-top: auto;
+  margin-top: auto;
+  margin-top: auto;
+  margin-top: 4rem;
+  margin-top: var(--spacing-5xl);
+  max-width: 856px;
+}
+.page-node-promo {
+  text-align: justify;
+}
+.sub-lists-romawi.decimal li {
+    list-style: decimal;
+}
+</style>
+
+        
+</div>
+            
+  </div>
+</section>
+            
+  </div>
+  </div>
+
+  </div>
+  </main>
+
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <button x-data="{scroll : false}" @scroll.window="document.documentElement.scrollTop &gt; 20 ? scroll = true : scroll = false" x-show="scroll" @click="window.scrollTo({top: 0, behavior: 'smooth'})" type="button" data-mdb-ripple="true" data-mdb-ripple-color="light" class="to_top inline-block text-xs font-medium leading-tight text-white uppercase transition duration-150 ease-in-out shadow-md hover:bg-primary-hover hover:shadow-lg focus:bg-primary-hover focus:shadow-lg focus:outline-none focus:ring-0 active:bg-primary-slected active:shadow-lg bottom-5 right-5" id="btn-back-to-top" x-transition.opacity="" style="display: none;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M17.6484 15.2484C17.4234 15.4734 17.1182 15.5998 16.8 15.5998C16.4818 15.5998 16.1767 15.4734 15.9516 15.2484L12 11.2968L8.04842 15.2484C7.8221 15.467 7.51898 15.588 7.20434 15.5852C6.88971 15.5825 6.58873 15.4563 6.36624 15.2338C6.14375 15.0113 6.01755 14.7103 6.01482 14.3957C6.01208 14.0811 6.13304 13.7779 6.35163 13.5516L11.1516 8.75161C11.3767 8.52665 11.6818 8.40027 12 8.40027C12.3182 8.40027 12.6234 8.52665 12.8484 8.75161L17.6484 13.5516C17.8734 13.7766 17.9998 14.0818 17.9998 14.4C17.9998 14.7182 17.8734 15.0234 17.6484 15.2484Z" fill="#404040"></path>
+      </svg>
+    </button>
+  </div>
+    <div class="region region--footer">
+    <div class="footer-menu">
+    <div class="footer-menu__grid">
+        <div class="footer-menu__title">
+                        JULO Kredit Digital
+        
+        </div>
+        <div class="footer-menu__link">
+              <a href="/about">Tentang Kami</a>
+  <a href="/blog">Berita &amp; Tips</a>
+  <a href="/faq">Bantuan</a>
+  <a href="/promo">Promo</a>
+<a href="/career" class="with-badges">
+  Karir <button class="badges full--rounded">We Are Hiring!</button>
+</a>
+  
+        </div>
+    </div>
+
+    <div class="footer-menu__grid">
+        <div class="footer-menu__title">
+                        Produk &amp; Layanan
+        
+        </div>
+        <div class="footer-menu__link">
+              <a href="/product/pinjaman-online">Dana Tunai</a>
+  <a href="/product/paylater">Paylater</a>
+  <a href="/product/tagihan-online">Tagihan Online</a>
+<a href="https://www.julo.co.id/sites/default/files/pdf/RIPLAY-Umum-Borrower.pdf" class="with-badges">
+  RIPLAY <button class="badges full--rounded beta">Beta</button>
+</a>
+  
+        </div>
+    </div>
+
+    <div class="footer-menu__grid">
+        <div class="footer-menu__title">
+                        Lainnya
+        
+        </div>
+        <div class="footer-menu__link">
+                            <a href="/terms-and-conditions">Syarat &amp; Ketentuan</a>
+        <a href="/privacy-policy">Kebijakan Privasi</a>
+        <a href="/fraud_awareness">Laporan Penipuan</a>
+        <a href="/cara-bayar">Cara Membayar</a>
+        <a href="/kemitraan">Jadi Partner JULO</a>
+            
+        </div>
+    </div>
+
+    <div class="footer-menu__grid">
+        <div class="footer-menu__title">
+                        Media Sosial Kami
+        
+        </div>
+        <div class="footer-menu__link social-media">
+            <a href="https://www.instagram.com/juloindonesia/" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/instagram.svg" src="/themes/julo_v2/assets/images/social-media/instagram.svg" width="32" height="32"></image>
+    </svg>
+</a>
+<a href="https://www.facebook.com/juloindonesia/" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/facebook.svg" src="/themes/julo_v2/assets/images/social-media/facebook.svg" width="32" height="32"></image>
+    </svg>
+</a>
+<a href="https://twitter.com/juloindonesia" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/twitter.svg" src="/themes/julo_v2/assets/images/social-media/twitter.svg" width="32" height="32"></image>
+    </svg>
+</a>
+<a href="https://www.linkedin.com/company/juloindonesia/" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/linkedin.svg" src="/themes/julo_v2/assets/images/social-media/linkedin.svg" width="32" height="32"></image>
+    </svg>
+</a>
+<a href="https://www.youtube.com/channel/UCA9WsBMIg3IHxwVA-RvSctA" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/youtube.svg" src="/themes/julo_v2/assets/images/social-media/youtube.svg" width="32" height="32"></image>
+    </svg>
+</a>
+<a href="https://www.tiktok.com/@juloindonesia" target="_blank">
+    <svg width="32" height="32">
+        <image xlink:href="/themes/julo_v2/assets/images/social-media/tiktok.svg" src="/themes/julo_v2/assets/images/social-media/tiktok.svg" width="32" height="32"></image>
+    </svg>
+</a>
+
+        </div>
+    </div>
+
+    <div class="footer-menu__grid icons">
+        <div class="footer-menu__link ojk">
+            <img src="https://www.julo.co.id/sites/default/files/icon/berizin-ojk.png">
+        </div>
+        <div class="footer-menu__title">
+                        Standar Keamanan
+        
+        </div>
+        <div class="footer-menu__link logo-on-bottom">
+                              <img src="/sites/default/files/2025-02/ISO%2027001_JULO%20website%20bagde%404x.png" width="161" height="129" alt="" loading="lazy">
+
+
+          <img src="/sites/default/files/2025-02/ISO%2027701_JULO%20Website%20Badge%404x_0.png" width="161" height="129" alt="" loading="lazy">
+
+
+            
+        </div>
+        <div class="footer-menu__title">
+                        Menjadi Anggota
+        
+        </div>
+        <div class="footer-menu__link">
+                              <img src="/sites/default/files/2025-09/LAPS%20SJK%20Logo.webp" width="2800" height="2240" alt="LAPS" loading="lazy">
+
+
+          <img src="/sites/default/files/2025-11/Stamp%20Legal%20dan%20Aman%281%29.png" width="355" height="355" alt="Aman" loading="lazy">
+
+
+            
+        </div>
+    </div>
+</div>
+<div class="footer-address">
+    <div class="footer-address__grid">
+                      <img src="/sites/default/files/2022-08/Logo.svg" alt="" loading="lazy">
+
+
+        
+    </div>
+    <div class="footer-address__grid right">
+                    <div class="footer-seo__body">
+<p>PT. JULO Teknologi Finansial<br>
+88@Kasablanka Tower A Lantai 5. Jl. Raya Casablanca<br>
+Kav.88, Jakarta Selatan 12870<br>
+cs@julo.co.id</p>
+</div>
+
+        
+    </div>
+</div>
+<style>
+    .footer-menu__link.logo-on-bottom img{
+        cursor: pointer;
+    }
+</style>
+<script>
+    const images = document.querySelectorAll(".footer-menu__link.logo-on-bottom img");
+
+    if (images.length > 0) {
+        images.forEach(image => {
+            if (image.src.includes("ISO%2027001_JULO")) {
+                image.addEventListener("click", function() {
+                    window.open("https://www.bsigroup.com/en-ID/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/IS%20700594", "_blank");
+                });
+            } else if (image.src.includes("ISO%2027701_JULO")) {
+                image.addEventListener("click", function() {
+                    window.open("https://www.bsigroup.com/en-ID/products-and-services/assessment-and-certification/validation-and-verification/client-directory-certificate/PM%20810018", "_blank");
+                });
+            }
+        });
+    }
+</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,900;1,900&amp;display=swap" rel="stylesheet">
+<div id="apps-floating" class="apps-floating-banner type_2">
+      <div style="position:relative; z-index: 2;">
+      <div class="flex header-floating">
+        <span class="title-floating title-top" style="max-width: 95%;"></span>
+        <button class="close">
+                    <img src="/themes/julo_v2/assets/images/x-icon-banner-type.png">
+                  </button>
+      </div>
+      <div class="flex content-star-wrapper">
+        <span class="content-wrapper" style="width:66%;">
+                      <p class="white nunito">Ajukan Pinjaman&nbsp;JULO</p><p class="white nunito">Limit Hingga <span class="yellow nunito">50 JUTA</span></p>
+      
+                  </span>
+                  <div class="text-primary-base rounded-md banner__button">
+                        <div class="component button color">
+                  <a href="https://r.julo.co.id/1mYI/stickybanner" target="Same Tab" class="btn primary--white ml-0">            Download Sekarang!
+        </a>
+          </div>
+        
+          </div>
+                      </div>
+    </div>
+
+      
+          
+    <script>
+    document.querySelector(".apps-floating-banner.type_2 button.close").addEventListener("click", (e) => {
+      document.querySelector(".apps-floating-banner.type_2").classList.add("slide-from-top");
+    });
+  </script>
+  </div>
+<style>
+.in-app .apps-floating-banner { display: none; }
+.apps-floating-banner {
+  background: #00acf0;
+  border-radius: 16px 16px 0px 0px;
+  padding: 16px;
+  position: fixed;
+  bottom: -100vh;
+  left: 0;
+  right: 0;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0.3, 0.3);
+  animation: slideFromBottom 1.5s ease forwards;
+  animation-delay: 0s;
+  z-index: 99999;
+}
+p.white.mont{
+  color: #FFF;
+  font-family: Montserrat;
+  font-size: 26px;
+  font-weight: 900;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.25);
+  padding: 0px;
+  margin: 0;
+  line-height: 26px;
+  margin-bottom: 10px;
+
+  font-size: 4.2vw;
+  line-height: 3.8vw;
+}
+p.yellow.mont{
+  color: #FAFF00;
+  font-family: Montserrat;
+  font-size: 40px;
+  font-weight: 900;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.25);
+  line-height: 40px;
+  margin-bottom: 10px;
+
+  font-size: 6.5vw;
+  line-height: 6.1vw;
+}
+p.white.nunito{
+  color: #FFF;
+  font-family: Nunito !important;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.25);
+  margin-bottom: 10px;
+
+  font-size: 3.3vw;
+  line-height: 2.9vw;
+}
+span.yellow.nunito{
+  color: #FAFF00;
+  font-family: Nunito !important;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 24px;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.25);
+  margin-bottom: 10px;
+
+  font-size: 3.3vw;
+  line-height: 2.9vw;
+}
+.apps-floating-banner .close {
+  color: white;
+  font-weight: bold;
+  text-align: right;
+  background: none;
+  border: none;
+  position: absolute;
+  top: -4px;
+  right: 4px;
+}
+.apps-floating-banner .content-star-wrapper {
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  font-size: 12px;
+  padding: 8px 0;
+  gap: 12px;
+}
+.apps-floating-banner .button-star-wrapper{
+  min-width: 80px;
+}
+.apps-floating-banner span.flex.star{
+  gap: 6px;
+  margin-left: 6px;
+  margin-top: 4px;
+}
+.apps-floating-banner .star svg {
+  width: 16px;
+  filter: drop-shadow(1px 1px rgba(0, 0, 0, 0.25));
+}
+.apps-floating-banner .star-rating {
+  margin-left: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.25);
+}
+.apps-floating-banner .title-floating {
+  font-weight: bold;
+  color: white;
+}
+
+.apps-floating-banner .header-floating {
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.apps-floating-banner .download {
+  width: 100%;
+  background: white;
+  display: block;
+  text-align: center;
+  padding: 8px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 12px;
+}
+.apps-floating-banner .native-banner__button{
+  align-items: center;
+  gap: 8px;
+
+  border-radius: 13px;
+  border: 3px solid #13637B;
+  background: #FFF;
+  color: #13637B;
+  font-family: Nunito;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  text-transform: uppercase;
+  max-width: 164px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 12px;
+}
+.apps-floating-banner .native-banner__button .component.button{
+  width: 50%;
+  flex-grow: 1;
+  text-align: center;
+}
+.apps-floating-banner .native-banner__button a{
+  width: 100%;
+  height: 63px;
+  display: flex;
+  align-items: center;
+  height: 63px;
+  padding: 0;
+  color: #13637B;
+  font-size: 16px;
+  font-weight: bolder;
+  text-align: left;
+}
+.apps-floating-banner .icon{
+  width: 75px;
+  height: 75px;
+}
+
+/*.apps-floating-banner.type_1*/
+.apps-floating-banner.type_1 .content-star-wrapper {
+    padding-top: 4px;
+}
+.apps-floating-banner.type_1{
+  background: url("/themes/julo_v2/assets/images/bg-native-banner-type-1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+  padding-top: 4px;
+  padding-bottom: 0;
+  border-radius: 8px 8px 0px 0px;
+}
+.apps-floating-banner.type_1 .banner__button {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.apps-floating-banner.type_1 .banner__button a{
+  font-size: 14px;
+  font-weight: bolder;
+  padding: 4px 10px;
+
+  font-size: 2.3vw;
+  line-height: 2.9vw;
+  border: 2px solid #66CDF6;
+  border-radius: 8px;
+}
+.apps-floating-banner.type_1 p.white.nunito,
+.apps-floating-banner.type_2 p.white.nunito{ margin-bottom: 12px;}
+.apps-floating-banner.type_1 .close { top: -2px; right: -10px; width: 30px; }
+.apps-floating-banner.type_2 .close { top: -25px; right: -22px; width: 30px; }
+.image-type-1{ position: absolute; z-index: 1; bottom: 0px; right: 14px; width: 40%; max-width: 130px; }
+.apps-floating-banner.type_1 span.yellow.nunito { color: #F9DD60; text-shadow: 1px 1px rgb(240 149 55 / 100%);}
+
+/*.apps-floating-banner.type_2*/
+.apps-floating-banner.type_2 {
+  background-image: url("/themes/julo_v2/assets/images/overlay-native-banner-type-2.png");
+  border-radius: 8px;
+  margin: 12px 16px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-blend-mode: lighten;
+}
+.apps-floating-banner.type_2 .content-wrapper {
+  width: 53%!important;
+}
+.apps-floating-banner.type_2 .banner__button a{
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 3px 4px 2px rgba(0, 103, 144, 0.6);
+  border: 2px solid #006790;
+}
+.apps-floating-banner.type_2 p,
+.apps-floating-banner.type_2 span.yellow.nunito{
+  text-shadow: 
+    1px 2px 0px rgba(0,0,0,0.3),         
+    1px 1px 2px rgba(0,0,0,0.3),        
+    1px 2px 0px rgba(0,0,0,0.3),        
+    1px 1px 2px rgba(0,0,0,0.3)
+}
+.apps-floating-banner.type_2 .component.button { margin-bottom: 12px;}
+.apps-floating-banner.type_2 span.yellow.nunito { color: #f8a425; }
+
+/*.apps-floating-banner.type_3*/
+.apps-floating-banner.type_3{
+  background: rgb(0 0 0 / 40%);top: 0px;
+  border-radius: 0; left: 0px;
+  display: flex;flex-direction: column;
+  align-items: center; justify-content: center;
+  bottom: 0;
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+  animation-delay: 0.3s;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999991;
+}
+.apps-floating-banner.type_3 .banner__button{ margin-top: -12px; }
+.apps-floating-banner.type_3 .banner__button a { background: #00ACF0; color: white; border-radius: 8px; }
+.apps-floating-banner.type_3 .close { top: 10%; right: 11%; width: 32px; }
+
+.slide-from-top{
+  bottom: 0px;
+  animation: slideFromTop 1.5s ease forwards!important;
+  animation-delay: 0s;
+  z-index: 99999;
+}
+
+.fade-out{
+  bottom: 0px;
+  animation: fadeOut 0.3s ease forwards!important;
+  animation-delay: 0s;
+  z-index: 99999;
+}
+@keyframes slideFromBottom {
+  0% { bottom: -100vh; }
+  100% { bottom: 0; }
+}
+@keyframes slideFromTop {
+  0% { bottom: 0; opacity: 1; }
+  100% { opacity: 0; bottom: -100vh; display: none;}
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1;}
+}
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; display: none;}
+}
+
+
+@media (min-width: 1025px){
+  .apps-floating-banner { display: none!important; }
+}
+@media (max-width: 640px){
+  .image-type-1{
+    position: absolute;
+    z-index: 1;
+    bottom: 0px;
+    right: 12px;
+    width: 40%;
+    max-width: 125px;
+  }
+}
+@media (max-width: 480px){
+  .apps-floating-banner { padding: 12px 8px; }
+  .apps-floating-banner .button-star-wrapper{ width: 110px; }
+  .apps-floating-banner .native-banner__button { gap: 4px; padding: 0px 8px; }
+  .apps-floating-banner .native-banner__button img { width: 14px; }
+  .apps-floating-banner .native-banner__button a { height: 40px; font-size: 11px; line-height: 13px; }
+  .apps-floating-banner span.flex.star { margin-left: 0px; gap: 4px; }
+  .apps-floating-banner .star-rating { margin-left: 0px; font-size: 12px; margin-top: 1px; }
+  .apps-floating-banner.type_1 { background-size: 100% 100%; }
+  .apps-floating-banner.type_1 p.white.nunito,.apps-floating-banner.type_2 p.white.nunito{ font-size: 4vw; line-height: 5vw; margin-bottom: 6px !important; }
+  .apps-floating-banner.type_1 span.yellow.nunito, .apps-floating-banner.type_2 span.yellow.nunito{ font-size: 4.6vw; line-height: 5.2vw; }
+  .apps-floating-banner.type_2 { padding: 10px 8px; }
+  .apps-floating-banner.type_1 p.white.nunito, .apps-floating-banner.type_2 p.white.nunito, .apps-floating-banner.type_4 p.white.nunito {
+    font-size: 13px; line-height: 16px; margin-bottom: 3px !important;
+  }
+  .image-type-1 { position: absolute; z-index: 1; bottom: 0px; right: 10px; width: 40%; max-width: 120px; }
+}
+@media (max-width: 430px){
+  .apps-floating-banner.type_2 .content-wrapper {
+    width: 50% !important;
+  }
+  .apps-floating-banner.type_2 .banner__button a{
+    font-size: 12px;
+    padding: 8px 8px;
+  }
+}
+@media (max-width: 380px){
+  .apps-floating-banner .native-banner__button {
+    gap: 4px;
+    padding: 0px 8px;
+  }
+  .apps-floating-banner .native-banner__button img {
+    width: 14px;
+  }
+  p.white.mont{
+    margin-bottom: 6px;
+  }
+  p.yellow.mont{
+    margin-bottom: 8px;
+    font-size: 6vw;
+    line-height: 5.7vw;
+  }
+  .apps-floating-banner .close {
+    width: 12px;
+    top: -5px;
+  }
+  .apps-floating-banner.type_1 .banner__button a{
+    font-size: 4vw;
+  }
+  .apps-floating-banner.type_1 .close {
+    width: 23px;
+    top: -4px;
+    right: -7px;
+  }
+  .apps-floating-banner.type_2 .banner__button a{
+    font-size: 11px;
+  }
+}
+@media (max-width: 330px){
+  .apps-floating-banner.type_2 .banner__button a{
+    font-size: 9px;
+  }
+}
+@media (max-width: 300px){
+  .apps-floating-banner .native-banner__button {
+    padding: 0px 6px;
+  }
+  .apps-floating-banner .native-banner__button a{
+    font-size: 10px;
+    line-height: 12px;
+  }
+  .apps-floating-banner.type_2 .banner__button a{
+    font-size: 8px;
+  }
+}
+</style><div id="block-newcustomcss">
+  
+    
+                  <style type="text/css">em { font-family: "sans-serif"; }
+.julo-mitra .carousel__header__subheader,
+.julo-media .carousel__header__subheader { text-align: center; }
+.footer-menu__grid.icons .footer-menu__link img { background: white; border-radius: 5px; }
+.color-grey { color: #757575; }
+
+
+@media (max-width: 710px) {
+  .region--footer .footer-menu .icons {
+    margin-top: 0!important;
+  }
+}
+
+@media (max-width: 710px) {
+  .kemitraan-page .kemitraan-hero__title {
+    font-size: 16px!important;
+  }
+}
+</style>
+
+        
+  </div>
+  </div>
+
+  <script type="text/javascript">
+  // ===========================
+  // SECTION: in app code block
+  // ===========================
+  const queryString = window.location.search;
+  const urlParams = new URLSearchParams(queryString);
+  const in_app = urlParams.get('in_app');
+    
+  if (in_app) {
+    var element = document.querySelector("body");
+    element.classList.add("in-app");
+
+    if (window.location.href.indexOf("faq") > -1) {
+    document.querySelectorAll('a').forEach((e) => {
+        if (e.getAttribute("href") == '/faq/kontak' || e.getAttribute("href") == 'https://julo.co.id/faq/kontak' || e.getAttribute("href") == 'https://www.julo.co.id/faq/kontak') {
+        e.setAttribute('href', "/faq/kontak?in_app=true");
+        }
+    });
+    }
+  } else {
+    const urlRefer = document.referrer;
+    if (urlRefer != "" && urlRefer.includes('in_app=true')) {
+      const curUrl = window.location.href;
+      if (curUrl.includes('search?keywords')) {
+        window.location.href = window.location.href + '&in_app=true';
+      } else {
+        window.location.href = window.location.href + '?in_app=true';
+      }
+    }
+  }
+  
+  // ===========================
+  // SECTION: add class on menu
+  // ===========================
+  var nodes = document.querySelectorAll('.region--header .mega-menu');
+  if (nodes.length > 1) {
+    var first = nodes[0];
+    var last = nodes[nodes.length - 1];
+    last.classList.add('kamus-menu');
+
+    if (nodes.length > 2) {
+      var tentangKami = nodes[nodes.length - 2];
+      tentangKami.classList.add('kamus-menu');
+    }
+  }
+
+  // ===========================
+  // SECTION: utility block
+  // ===========================
+  document.querySelectorAll('.content__back').forEach((element, index) => {
+    if (element.innerText.includes('Lihat Promo Lainnya')) {
+      element.style.display = 'none';
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelector('body').style.opacity = 1;
+  });
+
+  if (window.outerWidth < 800) {
+    if (document.querySelector('.fadenone .content') !== null) {
+      document.querySelector('.fadenone .content').removeAttribute('x-intersect.threshold.25');
+    }
+
+    if (document.querySelector('.main-banner-wrapper') !== null) {
+      document.querySelector('.main-banner-wrapper').removeAttribute('x-intersect');
+      document.querySelector('.main-banner-wrapper').classList.remove('opacity-0');
+      document.querySelector('.main-banner-wrapper').classList.remove('fadeInSlideRight');
+    }
+
+    if (document.querySelector('.page-node-article .content__image img') !== null) {
+      document.querySelector('.page-node-article .content__image img').style.display = 'none';
+    }
+
+    setTimeout(function () {
+      if (document.querySelector('.page-node-article .content__image img') !== null) {
+        document.querySelector('.page-node-article .content__image').style.height = 'auto';
+        document.querySelector('.page-node-article .content__image img').style.display = 'block';
+      }
+    }, 5000);
+  }
+
+  // ===========================
+  // SECTION: faq click event
+  // ===========================
+  if (window.location.href.indexOf("faq/") > -1) {
+    document.querySelectorAll('.accordion-item__label.fields').forEach((label) => {
+      label.addEventListener('click', function () {
+        if (!label.classList.contains("expand") && !label.classList.contains("clicked-once")) {
+          label.classList.add("clicked-once");
+          gtag('event', 'faq_click_rate', {
+            'event_category': 'Button clicks',
+            'event_label': label.textContent.trim(),
+            'event_abcd': window.location.href
+          });
+        }
+      });
+    });
+  }
+</script>
+  
+<style type="text/css">
+    @media (min-width: 1220px) {
+      .lg\:flex {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+      }
+    }
+  
+    div[role=alert] { display: none; }
+    .contact-message-kontak-customer-service-form div[role=alert] { display: block; }
+    .slide-from-top {
+      bottom: 0px;
+      animation: slideFromTop 1.5s ease forwards!important;
+      animation-delay: 0s;
+      z-index: 99999;
+    }
+    .page-node-promo .content__body a { color: #00acf0; }
+  
+    @supports (-webkit-touch-callout: none) {
+      .fade-out {
+        z-index: 0!important;
+        display: none!important;
+      }
+    }
+  
+    .in-app header,
+    .in-app footer,
+    .in-app .toc.mobile,
+    .in-app .breadcrumb,
+    .in-app .content__share,
+    .in-app.page-node-campaign .content__share-item,
+    .in-app #block-julo-v2-views-block-blog-other-article,
+    .in-app .content__share-item:nth-child(2),
+    .in-app iframe,
+    .in-app .responsive-wrapper,
+    .in-app .grecaptcha-badge { display: none!important; }
+    .in-app #iframeVideo.video__url iframe { display: block!important; }
+    .in-app main.main { padding-top: 0px; }
+    .in-app .section-content { padding-top: 0px; }
+    .in-app .page-node-faq .faq-wrapper,
+    .in-app .page-node-faq .section-content { padding-top: 15px; }
+    .in-app.page-node-faq .toc.mobile { display: block!important; }
+    .in-app.page-node-faq .main-banner__header { padding-top: 15px; }
+    .in-app.page-node-faq .section-content { padding-top: 40px; }
+    .in-app.page-node-faq .toc-list { overflow: scroll; }
+  
+    ol { padding: 0 16px; }
+
+    .page-node-faq .toc,
+    .page-node-faq .toc-list {  max-height: initial!important; }
+    .page-node-faq .toc.mobile .toc-list { height: 550px; overflow-y: scroll; }
+    .page-node-faq .accordion-item__content a { color: #00acf0; font-weight: bold; }
+    .page-node-faq .contact-us-block__info .card-item__description a { color: #00acf0; }
+    .page-node-faq #contact_ajax_contact_message_permintaan_hapus_akun_form a { font-weight: 700; color: #00acf0; }
+
+    .page-list-faq ol,
+    .page-list-faq ul { list-style: auto; padding: 5px 24px; }
+    .page-list-faq a { color: #00acf0; font-weight: bold; }
+    .page-list-faq .section-faq-artikel { display: none; }
+  
+    .page-node-product .main-banner__image {
+      opacity: 1!important;
+      -webkit-transform: translateX(0)!important;
+      transform: translateX(0)!important;
+    }
+  
+    .page-node-campaign .promo-detail img[src=""] { display: none; }
+  
+    .page-node-1110 .content .contact-us-block .form-item,
+    .page-node-297 .content .contact-us-block .form-item,
+    .page-node-96 .content .contact-us-block .form-item,
+    .page-node-544 .content .contact-us-block .form-item {
+      padding-left: 0px;
+    }
+  
+    .page-node-96 .counter,
+    .page-node-544 .counter { display: none; }
+    .page-node-544 div[role="contentinfo"] { display: block!important; }
+  
+    .kamus-menu { min-width: 176px!important; grid-template-columns: repeat(1, minmax(0, 1fr))!important; }
+    .kamus-menu li:hover { background: white!important; }
+    .kamus-menu li:hover:after { display: none!important; }
+  
+    .md\:shrink-0.border.border-\[\#EDEDED\].py-1.text-center.w-\[90px\].rounded-md,
+    div.md\:shrink-0.border.border-\[\#EDEDED\].py-1.text-\[14px\].text-center.w-\[90px\].rounded-md {
+      cursor: pointer;
+    }
+  
+    b, strong { font-weight: bold; }
+  
+    .carousel.about_statistics .carousel-slide .text_subtitle {
+      min-height: 34px!important;
+      width: 100%!important;
+    }
+    .carousel.about_statistics .carousel-slide{
+      width:318px!important;
+      min-width: 318px!important;;
+    }
+  
+    .campaign-card .promo-title { font-weight: 600; }
+    .carousel-productLine .card-item__link { position: absolute; bottom: 30px; width: 85%; }
+
+    .toc-list { scrollbar-width: auto!important; }
+  
+    .region--footer { user-select: initial!important; }
+    .region--footer .footer-menu__link a { color: white; }
+    .region--header nav ul li a { color: #404040; }
+    .region--header .mega-menu .child-mega-menu li:hover a { color: white; }
+  
+    .confirmation.flex {
+      display: flex!important;
+    }
+  
+    #contact_ajax_contact_message_permintaan_hapus_akun_form .js-form-managed-file.form-managed-file {
+      overflow: hidden;
+    }
+
+    .event__text__description iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 400px;
+      margin-top: 30px;
+    }
+  
+    @media screen and (min-width: 1024px) {
+      .page-node-home .carousel.no_carousel .wrapper .block p {
+        padding-top: 14px;
+      }
+  
+      #block-julo-v2-mainnavigation .nav-item.dropdown div.flex a.hidden {
+        display: block!important;
+      }
+    }
+  
+    @media screen and (min-width: 1220px) {
+      .region--header .mega-menu { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .content-home__header .lg\:block { display: block; }
+    }
+  
+    @media (max-width: 1220px) {
+      .page-node-campaign .gradient-blue-white-homepage { padding-bottom: 0px; }
+      .page-node-campaign .section-hero { padding-top: 12px; }
+      .page-node-campaign .section-hero img.mobile { margin: auto; }
+    }
+  
+    @media (max-width: 900px) {
+      .page-node-product_line .section-banner .main-banner__button { margin-top: -12px; margin-bottom: 24px; }
+    }
+
+    @media only screen and (max-width: 800px) {
+      .event__text__description iframe {
+        width: 100%;
+        height: 100%;
+        min-height: auto;
+      }
+  
+      .page-node-article .content__image {
+        animation: shimmer 8s;
+        animation-iteration-count: infinite;
+        background: linear-gradient(to right, #e6e6e6 5%, #cccccc 25%, #e6e6e6 35%);
+        height: 150px;
+      }
+  
+      @keyframes shimmer {
+        0% { background-position: -1000px 0; }
+        100% { background-position: 1000px 0; }
+      }
+    }
+  
+    @media (max-width: 475px) {
+      .field--name-field-upload-selfie label { top: 24px; }
+    }
+  
+    @media (max-width: 390px) {
+      .apps-floating-banner.type_1 span.yellow.nunito,
+      .apps-floating-banner.type_2 span.yellow.nunito {
+        font-size: 4.4vw;
+        line-height: 5.2vw;
+      }
+    }
+  
+    @media (max-width: 345px) {
+      .apps-floating-banner.type_1 span.yellow.nunito,
+      .apps-floating-banner.type_2 span.yellow.nunito {
+        font-size: 4.1vw;
+        line-height: 5.2vw;
+      }
+    }
+</style>
+    <!-- TKP script + tooltip + arrow -->
+<script type="application/json" id="tkp-values-json">
+  {"lancar":82.06,"dpk":7.02,"kl":6.01,"diragukan":3.76,"macet":1.15}
+</script>
+
+<script defer="">
+document.addEventListener('DOMContentLoaded', function() {
+  const jsonEl = document.getElementById('tkp-values-json');
+  if (!jsonEl) return;
+
+  function isMobile() { return window.matchMedia("(pointer: coarse)").matches; }
+
+  let tkpValues;
+  try { tkpValues = JSON.parse(jsonEl.textContent); }
+  catch (e) { console.error('Invalid tkp-values JSON', e); return; }
+
+  function normalizeValue(raw) {
+    if (raw === undefined || raw === null) return '-';
+    const s = String(raw).trim(); if (s === '') return '-';
+    const cleaned = s.replace('%', '').trim();
+    const n = Number(cleaned);
+    if (!isFinite(n) || n < 0) return '-';
+    const safe = Number.isInteger(n) ? String(n) : String(n).replace(/(?:\.0+|(\.\d+?)0+)$/, '$1');
+    return safe + '%';
+  }
+
+  const tkpValuesArr = {
+    lancar: normalizeValue(tkpValues && tkpValues["lancar"]),
+    dpk: normalizeValue(tkpValues && tkpValues["dpk"]),
+    kl: normalizeValue(tkpValues && tkpValues["kl"]),
+    diragukan: normalizeValue(tkpValues && tkpValues["diragukan"]),
+    macet: normalizeValue(tkpValues && tkpValues["macet"])
+  };
+
+  const keys = Object.keys(tkpValuesArr);
+  if (!keys.length) return;
+
+  // Hardcoded config (contains maxOpen per request)
+  const tkpConfig = {
+    lancar: { label: "Lancar", interval: 1000, maxOpen: 1, longLabel: "Lancar", description: "Tidak terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan." },
+    dpk: { label: "DPK", interval: 1000, maxOpen: 1, longLabel: "Dalam Perhatian Khusus (DPK)", description: "Terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo sampai dengan 30 (tiga puluh) hari kalender." },
+    kl: { label: "KL", interval: 1000, maxOpen: 1, longLabel: "Kurang Lancar (KL)", description: "Terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo sampai dengan 30 (tiga puluh) hari kalender sampai dengan 60 (enam puluh) hari kalender." },
+    diragukan: { label: "Diragukan", interval: 3000, maxOpen: 2, longLabel: "Diragukan", description: "Terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 60 (enam puluh) hari kalender sampai dengan 90 (sembilan puluh) hari kalender." },
+    macet: { label: "Macet", interval: 5000, maxOpen: 3, longLabel: "Macet", description: "Terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 90 (sembilan puluh) hari kalender." }
+  };
+
+  const labelWrapper = document.querySelector('.tkp-element-label');
+  let labelsInner = labelWrapper ? labelWrapper.querySelector('.tkp-labels-inner') : null;
+  if (labelWrapper && !labelsInner) {
+    labelsInner = document.createElement('div');
+    labelsInner.className = 'tkp-labels-inner';
+    labelWrapper.appendChild(labelsInner);
+  }
+
+  function buildRows() {
+    if (!labelsInner) return;
+    labelsInner.innerHTML = '';
+    keys.forEach(k => {
+      const row = document.createElement('div');
+      row.className = 'tkp-label-row';
+      const labelDiv = document.createElement('div');
+      labelDiv.className = 'tkp-label';
+      labelDiv.textContent = (tkpConfig[k] && tkpConfig[k].label) ? tkpConfig[k].label : k;
+      const valueDiv = document.createElement('div');
+      valueDiv.className = 'tkp-value';
+      valueDiv.textContent = (tkpValuesArr[k] === undefined || tkpValuesArr[k] === null || tkpValuesArr[k] === '') ? '-' : String(tkpValuesArr[k]);
+      row.appendChild(labelDiv);
+      row.appendChild(valueDiv);
+      labelsInner.appendChild(row);
+    });
+    
+    const origRows = Array.from(labelsInner.querySelectorAll('.tkp-label-row'));
+    origRows.forEach(r => labelsInner.appendChild(r.cloneNode(true)));
+  }
+  buildRows();
+
+  function syncLabelHeights() {
+    if (!labelsInner || !labelWrapper) return;
+    const firstRow = labelsInner.querySelector('.tkp-label-row');
+    const h = firstRow ? Math.ceil(firstRow.getBoundingClientRect().height) : 40;
+    labelWrapper.style.height = h + 'px';
+    labelWrapper.style.lineHeight = h + 'px';
+    labelsInner.querySelectorAll('.tkp-label-row').forEach(r => {
+      r.style.height = h + 'px';
+      r.style.lineHeight = h + 'px';
+    });
+  }
+  syncLabelHeights();
+  window.addEventListener('resize', syncLabelHeights);
+
+  const tkpSpan = document.getElementById("tkp-span");
+  const tkpContainer = document.querySelector('.tkp-container');
+
+  function formatValue(normalized) { if (normalized === undefined || normalized === null || normalized === '') return '-'; return String(normalized); }
+
+  const n = keys.length;              
+  let visiblePos = 0;                 
+  let timerId = null;
+  let paused = false;
+  let scheduledAt = null;
+  let scheduledDelay = null;
+  let remainingDelay = null;
+
+  const shownCount = new Array(n).fill(0);
+
+  const TOOLTIP_MAX_MS = 3000;
+  let autoCloseTimer = null;
+
+  function clearTimer() {
+    if (!timerId) return;
+    try {
+      if (scheduledAt != null && scheduledDelay != null) {
+        const elapsed = Date.now() - scheduledAt;
+        remainingDelay = Math.max(0, scheduledDelay - elapsed);
+      } else {
+        remainingDelay = null;
+      }
+    } catch (e) { remainingDelay = null; }
+    clearTimeout(timerId);
+    timerId = null;
+    scheduledAt = null;
+    scheduledDelay = null;
+  }
+
+  function setTranslateForPos(pos, withTransition = true) {
+    if (!labelsInner) return;
+    labelsInner.style.transition = withTransition ? 'transform 300ms ease' : 'none';
+    const row = labelsInner.querySelector('.tkp-label-row');
+    const rowHeight = row ? Math.ceil(row.getBoundingClientRect().height) : 20;
+    const y = -pos * rowHeight;
+    labelsInner.style.transform = 'translateY(' + y + 'px)';
+  }
+
+  function resetShownForOriginalIndex(origIdx) {
+    shownCount[origIdx] = 0;
+  }
+
+  function updateDisplayForVisiblePos(pos) {
+    const orig = pos % n;
+    const key = keys[orig];
+    const rawValue = tkpValuesArr[key];
+    const displayValue = formatValue(rawValue);
+    if (tkpSpan) tkpSpan.textContent = displayValue;
+    resetShownForOriginalIndex(orig);
+  }
+
+  function handlePostTransitionSnap() {
+    if (visiblePos === n) {
+      setTranslateForPos(0, false);
+      labelsInner.getBoundingClientRect();
+      labelsInner.style.transition = 'transform 300ms ease';
+      visiblePos = 0;
+    }
+  }
+
+  function startLoop(immediate = true) {
+    if (paused) return;
+    clearTimer();
+    if (!n) return;
+
+    function scheduleTick(delay) {
+      scheduledDelay = Math.max(0, Number(delay) || 0);
+      scheduledAt = Date.now();
+      timerId = setTimeout(function tick() {
+        scheduledAt = null;
+        scheduledDelay = null;
+        timerId = null;
+        if (paused) return;
+
+        visiblePos = (visiblePos + 1) % (2 * n);
+        setTranslateForPos(visiblePos, true);
+        updateDisplayForVisiblePos(visiblePos);
+
+        const orig = visiblePos % n;
+        const key = keys[orig];
+        const nextDelay = (tkpConfig[key] && tkpConfig[key].interval) ? tkpConfig[key].interval : 1000;
+
+        scheduleTick(nextDelay);
+      }, delay);
+    }
+
+    function onTransitionEnd(e) {
+      if (!e || e.propertyName !== 'transform') return;
+      handlePostTransitionSnap();
+    }
+    labelsInner.removeEventListener('transitionend', onTransitionEnd);
+    labelsInner.addEventListener('transitionend', onTransitionEnd);
+
+    if (immediate) {
+      setTranslateForPos(visiblePos, false);
+      updateDisplayForVisiblePos(visiblePos);
+
+      const origNow = visiblePos % n;
+      const keyNow = keys[origNow];
+      const delay = (tkpConfig[keyNow] && tkpConfig[keyNow].interval) ? tkpConfig[keyNow].interval : 1000;
+      scheduleTick(delay);
+    } else {
+      const origNow = visiblePos % n;
+      const defaultDelay = (tkpConfig[keys[origNow]] && tkpConfig[keys[origNow]].interval) ? tkpConfig[keys[origNow]].interval : 1000;
+      const initial = (typeof remainingDelay === 'number' && !isNaN(remainingDelay)) ? remainingDelay : defaultDelay;
+      scheduleTick(initial <= 0 ? 0 : initial);
+      remainingDelay = null;
+    }
+  }
+
+  startLoop(true);
+
+  /* ---------------- Tooltip code ---------------- */
+  const tooltip = document.createElement('div');
+  tooltip.className = 'tkp-tooltip';
+  tooltip.style.display = 'none';
+  tooltip.style.position = 'absolute';
+  tooltip.style.zIndex = 9999;
+  tooltip.style.maxWidth = '320px';
+  tooltip.style.boxSizing = 'border-box';
+  tooltip.innerHTML = '<div class="tkp-tooltip-inner-val" style="font-weight:600;margin-bottom:4px;"></div><div class="tkp-tooltip-inner"></div>';
+  document.body.appendChild(tooltip);
+  const tooltipInner = tooltip.querySelector('.tkp-tooltip-inner');
+  const tooltipInnerVal = tooltip.querySelector('.tkp-tooltip-inner-val');
+  const tkpArrow = document.querySelector('.tkp-arrow');
+
+  let hoveredLabel = false;
+  let closeTimeout = null;
+  let hoverBridgeTimer = null;
+  const HOVER_BRIDGE_DELAY = 120;
+  const HOVER_MAX = 2500;
+  let openedByTouch = false;
+
+  function clearCloseTimeout() { if (closeTimeout) { clearTimeout(closeTimeout); closeTimeout = null; } }
+  function clearHoverBridgeTimer() { if (hoverBridgeTimer) { clearTimeout(hoverBridgeTimer); hoverBridgeTimer = null; } }
+  function clearAutoCloseTimer() { if (autoCloseTimer) { clearTimeout(autoCloseTimer); autoCloseTimer = null; } }
+
+  function closeAndResume() {
+    hideTooltip();
+    clearCloseTimeout();
+    clearHoverBridgeTimer();
+    clearAutoCloseTimer();
+    openedByTouch = false;
+    paused = false;
+    if (!timerId) startLoop(false);
+  }
+
+  function scheduleBridgeCheck() {
+    clearHoverBridgeTimer();
+    hoverBridgeTimer = setTimeout(() => {
+      if (!hoveredLabel) {
+        clearCloseTimeout();
+        closeAndResume();
+      }
+    }, HOVER_BRIDGE_DELAY);
+  }
+
+  function getVisibleOriginalIndex() {
+    return visiblePos % n;
+  }
+
+  function showTooltipForCurrent(forceOpen = false) {
+    if (!keys.length) return;
+
+    const origIndex = getVisibleOriginalIndex();
+    const key = keys[origIndex];
+
+    const allowed = (tkpConfig[key] && typeof tkpConfig[key].maxOpen === 'number') ? Math.max(1, tkpConfig[key].maxOpen) : 1;
+    if (shownCount[origIndex] >= allowed) return;
+
+    shownCount[origIndex] = (shownCount[origIndex] || 0) + 1;
+
+    const tooltipVal = (tkpConfig[key] && tkpConfig[key].longLabel) ? `${tkpConfig[key].longLabel} - ${tkpValuesArr[key]}` : "";
+    const desc = (tkpConfig[key] && tkpConfig[key].description) ? tkpConfig[key].description : "";
+    tooltipInner.textContent = desc;
+    tooltipInnerVal.textContent = tooltipVal;
+
+    paused = true;
+    clearTimer();
+    positionTooltip();
+
+    try {
+      if (tkpArrow) {
+        tkpArrow.style.display = 'block';
+        const anchor = document.querySelector('#tkpLabelWrapper') || tkpContainer || document.querySelector('.tkp-element-label');
+        if (anchor && anchor.classList.contains('tkp-tooltip-flipped')) tkpArrow.classList.add('flipped'); else tkpArrow.classList.remove('flipped');
+      }
+    } catch (e) { console.error(e); }
+
+    const anchorForClass = document.querySelector('#tkpLabelWrapper') || tkpContainer || document.querySelector('.tkp-element-label');
+    if (anchorForClass) anchorForClass.classList.add('tkp-tooltip-open');
+    if (!forceOpen && !hoveredLabel && !openedByTouch) {
+      closeAndResume();
+      return;
+    }
+
+    clearCloseTimeout();
+    closeTimeout = setTimeout(closeAndResume, HOVER_MAX);
+
+    clearAutoCloseTimer();
+    autoCloseTimer = setTimeout(closeAndResume, TOOLTIP_MAX_MS);
+
+    tooltip.style.display = 'block';
+  }
+
+  function hideTooltip() {
+    const anchor = document.querySelector('#tkpLabelWrapper') || tkpContainer || document.querySelector('.tkp-element-label');
+    if (anchor) { anchor.classList.remove('tkp-tooltip-open'); anchor.classList.remove('tkp-tooltip-flipped'); }
+    if (tkpArrow) { tkpArrow.style.display = 'none'; tkpArrow.classList.remove('flipped'); }
+    tooltip.style.display = 'none';
+  }
+
+  const dynamicListeners = [];
+  function onDynamic(el, evt, fn, opts) { if (!el) return; el.addEventListener(evt, fn, opts); dynamicListeners.push({ el, evt, fn, opts }); }
+  function removeAllDynamic() { dynamicListeners.forEach(item => { try { item.el.removeEventListener(item.evt, item.fn, item.opts); } catch (e) {} }); dynamicListeners.length = 0; }
+
+  // handlers
+  function desktopClickHandler(e) {
+    e.stopPropagation();
+    if (tooltip.style.display === 'block') closeAndResume();
+    else showTooltipForCurrent(true); // force open on desktop click
+  }
+
+  function labelMouseEnter() {
+    hoveredLabel = true;
+    clearHoverBridgeTimer();
+    if (tooltip.style.display !== 'block') {
+      clearCloseTimeout();
+      closeTimeout = setTimeout(closeAndResume, HOVER_MAX);
+    }
+  }
+  function labelMouseLeave() {
+    hoveredLabel = false;
+    scheduleBridgeCheck();
+  }
+
+  function mobileTouchStartHandler(e) {
+    openedByTouch = true;
+    hoveredLabel = true;
+    showTooltipForCurrent();
+  }
+  function mobileTouchEndHandler(e) {
+    if (openedByTouch) { clearCloseTimeout(); closeAndResume(); }
+  }
+  function mobileTouchCancelOrMoveHandler() {
+    if (openedByTouch) { clearCloseTimeout(); closeAndResume(); }
+  }
+
+  function installHandlersForMode() {
+    removeAllDynamic();
+    const currentLabelAnchor = document.querySelector('#tkpLabelWrapper') || document.querySelector('.tkp-element-label');
+    const currentContainer = document.querySelector('.tkp-container');
+
+    if (isMobile()) {
+      if (currentLabelAnchor) {
+        onDynamic(currentLabelAnchor, 'touchstart', mobileTouchStartHandler, { passive: true });
+        onDynamic(currentLabelAnchor, 'touchend', mobileTouchEndHandler, { passive: true });
+        onDynamic(currentLabelAnchor, 'touchmove', mobileTouchCancelOrMoveHandler, { passive: true });
+        onDynamic(currentLabelAnchor, 'touchcancel', mobileTouchCancelOrMoveHandler, { passive: true });
+      }
+      if (currentContainer) {
+        onDynamic(currentContainer, 'touchstart', mobileTouchStartHandler, { passive: true });
+        onDynamic(currentContainer, 'touchend', mobileTouchEndHandler, { passive: true });
+        onDynamic(currentContainer, 'touchmove', mobileTouchCancelOrMoveHandler, { passive: true });
+        onDynamic(currentContainer, 'touchcancel', mobileTouchCancelOrMoveHandler, { passive: true });
+      }
+    } else {
+      if (currentContainer) onDynamic(currentContainer, 'click', desktopClickHandler);
+      if (currentLabelAnchor) { onDynamic(currentLabelAnchor, 'mouseenter', labelMouseEnter); onDynamic(currentLabelAnchor, 'mouseleave', labelMouseLeave); }
+    }
+  }
+  installHandlersForMode();
+
+  const mediaQuery = window.matchMedia("(pointer: coarse)");
+  if (mediaQuery.addEventListener) mediaQuery.addEventListener('change', installHandlersForMode);
+  else if (typeof mediaQuery.addListener === 'function') mediaQuery.addListener(installHandlersForMode);
+
+  document.addEventListener('click', function(e) {
+    if (tooltip.style.display !== 'block') return;
+    if (tooltip.contains(e.target)) return;
+    const currentLabelAnchor = document.querySelector('#tkpLabelWrapper') || document.querySelector('.tkp-element-label');
+    if (currentLabelAnchor && currentLabelAnchor.contains(e.target)) return;
+
+    hideTooltip();
+    clearCloseTimeout();
+    clearHoverBridgeTimer();
+    clearAutoCloseTimer();
+    openedByTouch = false;
+    paused = false;
+    if (!timerId) startLoop(false);
+  });
+
+  window.addEventListener('resize', function() { if (tooltip.style.display === 'block') positionTooltip(); });
+  window.addEventListener('scroll', function() { if (tooltip.style.display === 'block') positionTooltip(); }, { passive: true });
+
+  window.addEventListener('beforeunload', function () {
+    if (timerId) { clearTimeout(timerId); timerId = null; }
+    if (closeTimeout) { clearTimeout(closeTimeout); closeTimeout = null; }
+    if (hoverBridgeTimer) { clearTimeout(hoverBridgeTimer); hoverBridgeTimer = null; }
+    if (autoCloseTimer) { clearTimeout(autoCloseTimer); autoCloseTimer = null; }
+    removeAllDynamic();
+  });
+
+  function positionTooltip() {
+    const anchor = document.querySelector('#tkpLabelWrapper') || tkpContainer || document.querySelector('.tkp-element-label');
+    if (!anchor) return;
+
+    tooltip.style.display = 'block';
+    tooltip.style.visibility = 'hidden';
+    tooltipInner.style.whiteSpace = 'normal';
+
+    const rect = anchor.getBoundingClientRect();
+    const margin = 8;
+    const scrollX = window.scrollX || window.pageXOffset || 0;
+    const scrollY = window.scrollY || window.pageYOffset || 0;
+    const docLeft = rect.left + scrollX;
+    const docTop = rect.top + scrollY;
+    const docBottom = rect.bottom + scrollY;
+    const anchorCenterX = docLeft + (rect.width / 2);
+
+    const ttW = tooltip.offsetWidth;
+    const ttH = tooltip.offsetHeight;
+
+    let left = Math.round(anchorCenterX - (ttW / 2)) - 150;
+    if (window.innerWidth <= 1220) left = Math.round(anchorCenterX - (ttW / 2)) - 100;
+
+    const pageLeft = scrollX + 8;
+    const pageRight = scrollX + window.innerWidth - 8;
+    if (left < pageLeft) left = pageLeft;
+    if (left + ttW > pageRight) left = Math.round(pageRight - ttW);
+
+    let top = Math.round(docBottom + margin) - 3;
+
+    const viewportBottom = scrollY + window.innerHeight;
+    const spaceBelow = viewportBottom - docBottom;
+    const spaceAbove = docTop - scrollY;
+    if (spaceBelow < ttH + margin && spaceAbove > ttH + margin) {
+      top = Math.round(docTop - ttH - margin);
+      anchor.classList.add('tkp-tooltip-flipped');
+    } else {
+      anchor.classList.remove('tkp-tooltip-flipped');
+    }
+
+    tooltip.style.left = left + 'px';
+    tooltip.style.top = top + 'px';
+    tooltip.style.visibility = '';
+  }
+
+});
+</script>
+
+<style type="text/css">
+  .btn-header-download { border-color: #00acf0!important; border-radius: 0.5rem!important; color: #00acf0!important; }
+  .tkp-container { margin-left: 12px; padding-left: 8px; border-left: 1px solid #E0E0E0; position: relative; }
+  .tkp-element-label { overflow: hidden; display: inline-block; vertical-align: middle; height: 20px; line-height: 20px; min-width: 80px; position: relative; }
+  .tkp-labels-inner { display: block; transform: translateY(0); transition: transform 300ms ease; }
+  .tkp-label-row { display: flex; flex-direction: column; padding: 0; margin: 0; height: 40px !important; line-height: 17px !important; justify-content: center; align-items: baseline; color: #C2C2C2; font-size: 12px; text-decoration: underline; cursor: pointer; }
+  .tkp-arrow { display: none; position: absolute; width: 0; height: 0; pointer-events: none; z-index: 9998; right: 60px !important; top: 39px !important; }
+  .tkp-arrow::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 8px solid #404040; }
+  .tkp-arrow::before { content: ""; position: absolute; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-bottom: 9px solid rgba(0,0,0,0.06); top: -1px; z-index: -1; }
+  .tkp-arrow.flipped::after { border-bottom: 0; border-top: 8px solid #404040; top: auto; bottom: 0; transform: translateX(-50%) rotate(0deg); }
+  .tkp-arrow.flipped::before { border-bottom: 0; border-top: 9px solid rgba(0,0,0,0.06); top: auto; bottom: -1px; }
+  @media only screen and (max-width: 1220px) {
+    .tkp-container { margin-left: 0; padding-left: 0; border-left: 0; margin-right: 12px; padding-right: 8px; border-right: 1px solid #E0E0E0; }
+    .tkp-label-row { align-items: flex-end; }
+    .tkp-arrow { right: 25px !important; top: 39px !important; }
+  }
+  .tkp-tooltip { position: absolute; z-index: 9999; max-width: 320px; box-sizing: border-box; padding: 8px 10px; border-radius: 8px; font-size: 13px; color: #fff; line-height: 1.3; background: #404040; border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 6px 18px rgba(0,0,0,0.08); font-family: 'Nunito'; }
+  @media (max-width: 640px) { .tkp-tooltip { font-size: 12px; padding: 8px 10px; } .tkp-arrow::after { border-left-width: 7px; border-right-width: 7px; border-bottom-width: 7px; } .tkp-arrow::before { border-left-width: 8px; border-right-width: 8px; border-bottom-width: 8px; top: -1px; } .tkp-arrow.flipped::after { border-top-width: 7px; } .tkp-arrow.flipped::before { border-top-width: 8px; bottom: -1px; } }
+  @media (max-width: 400px){ .tkp-tooltip { max-width: 300px!important; } }
+  @media (max-width: 320px){ .tkp-tooltip { max-width: 250px!important; } }
+</style>
+      <div class="region region--copyright">
+    <div id="block-footer-copyright">
+  
+    
+                  <p>© 2026 JULO adalah merek milik PT. JULO Teknologi Finansial. Terdaftar pada Direktorat Jendral Kekayaan Intelektual Republik Indonesia.</p>
+      
+  </div>
+  </div>
+
+</footer>
+
+  </div>
+
+
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        let timeout = 0;
+        if (window.innerWidth <= 768) {
+            timeout = 1000;
+        }
+        setTimeout(function(){
+            let script = document.createElement('script');
+            script.src = '/themes/julo_v2/src/js/external/alpine.min.js'; // use this to set the source
+            document.body.appendChild(script);
+        }, timeout)
+        setTimeout(function(){
+            let script2 = document.createElement('script');
+            script2.src = '/themes/julo_v2/src/js/external/smartscript.js'; // use this to set the source
+            document.body.appendChild(script2);
+        }, timeout)
+        setTimeout(function(){
+            let script3 = document.createElement('script');
+            script3.src = '/themes/julo_v2/src/js/production_v0625.js'; // use this to set the source
+            document.body.appendChild(script3);
+        }, timeout+500)
+    });
+
+    //apps floating banner show after scroll
+    const appsFloatingBanner = document.querySelector('.apps-floating-banner.type_0') ||
+                            document.querySelector('.apps-floating-banner.type_1') ||
+                            document.querySelector('.apps-floating-banner.type_2');
+    const popUpFloatingBanner = document.querySelector('.apps-floating-banner.type_3');
+
+    if (popUpFloatingBanner && appsFloatingBanner && window.innerWidth < 1024 && !appsFloatingBanner.classList.contains("banner-shown")) {
+        window.addEventListener("scroll", () => {
+            const bodyHeight = document.body.scrollHeight;
+            const scrollPosition = window.scrollY;
+            if (scrollPosition >= 0.035 * bodyHeight) {
+                appsFloatingBanner.classList.add("banner-shown");
+                appsFloatingBanner.style.bottom = "0vh";
+            }
+        });
+    }
+</script>    
+
+<div class="tkp-tooltip" style="display: none; position: absolute; z-index: 9999; max-width: 320px; box-sizing: border-box;"><div class="tkp-tooltip-inner-val" style="font-weight:600;margin-bottom:4px;"></div><div class="tkp-tooltip-inner"></div></div><script src="/themes/julo_v2/src/js/external/alpine.min.js"></script><script src="/themes/julo_v2/src/js/external/smartscript.js"></script><script src="https://www.googletagmanager.com/gtag/js?id=UA-192637129-3"></script><div style="display: none; visibility: hidden;"><script>(function(){var b={"@context":"https://schema.org","@type":"Corporation",name:"JULO",alternateName:"Julo",url:"https://www.julo.co.id/",logo:"https://www.julo.co.id/themes/julo/logo.svg",contactPoint:{"@type":"ContactPoint",telephone:"+62 21 762761",contactType:"customer service",areaServed:"ID",availableLanguage:"Indonesian"},sameAs:["https://www.instagram.com/juloindonesia/","https://www.youtube.com/c/JULOIndonesia","https://www.linkedin.com/company/juloindonesia/","https://twitter.com/juloindonesia",
+"https://www.facebook.com/JULOIndonesia/"]},a=document.createElement("script");a.type="application/ld+json";a.innerHTML=JSON.stringify(b);document.getElementsByTagName("head")[0].appendChild(a)})(document);</script>
+	</div>
+  <script type="text/javascript" id="" charset="">var oneLinkURL="https://julo.onelink.me/1mYI",webReferrer="page_url",mediaSource={keys:["utm_source"],defaultValue:"website"},adSet={keys:["utm_adset"],defaultValue:"julo_blog"},custom_ss_ui={paramKey:"af_ss_ui",defaultValue:"true"},custom_ss_gtm_ui={paramKey:"af_ss_gtm_ui",defaultValue:"true"};AF_SMART_SCRIPT_RESULT=window.AF_SMART_SCRIPT.generateOneLinkURL({oneLinkURL:oneLinkURL,webReferrer:webReferrer,afParameters:{mediaSource:mediaSource,adSet:adSet,afCustom:[custom_ss_ui,custom_ss_gtm_ui]}});</script>
+<script src="/themes/julo_v2/src/js/production_v0625.js"></script><iframe id="_hjSafeContext_55045824" title="_hjSafeContext" tabindex="-1" aria-hidden="true" src="about:blank" style="display: none !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important;"></iframe></body></html>

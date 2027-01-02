@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale = 1.0,maximum-scale = 1.0" />
+
+      
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title>Kebijakan Privasi Duha Syariah | DUHASYARIAH</title>
+    <meta name="description" content="Kebijakan Privasi Duha Syariah">
+    <meta name="keywords" content="">
+
+    <link rel="shortcut icon" href="http://www.duhasyariah.com/favicon.ico">
+
+    <link rel="canonical" href="http://www.duhasyariah.com/kebijakan-privasi" />
+
+    
+    <!-- CSS -->
+<link href="http://www.duhasyariah.com/assets/frontend/css/bootstrap.min.css?v=73cdee703123bf076b32d56ab93cf007" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/custom-bootstrap-margin-padding.css?v=3781fcd64b56c6214ec12272316f3fde" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/font-awesome.min.css?v=a0e784c4ca94c271b0338dfb02055be6" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/animate.css?v=1c7ad0a97d2dc2da70b8d855ae946cae" rel="stylesheet"></link><link href="http://www.duhasyariah.com/assets/frontend/css/style.css?v=9ac93074979b74dcb56f35509802e28a" rel="stylesheet"></link>
+	
+
+    </head>
+
+<body>
+    <nav id="nav" class="nav-fixed-scroll">
+        <div class="container">
+            <div class="inline-nav">
+                <a href="http://www.duhasyariah.com">
+                    <img class="logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="logo">
+                </a>
+
+                                    <a class="help-page-link btn" href="http://www.duhasyariah.com">
+                        <img src="http://www.duhasyariah.com/assets/frontend/images/back-icon.png" />
+                        <span>Kembali ke Duha Syariah</span>
+                    </a>
+                            </div>
+        </div>
+    </nav>
+
+    <div id="vueApp">        <section id="help-content">
+        <div class="container">
+            <div class="bantuan-banner-section">
+                <img src="http://www.duhasyariah.com/assets/frontend/images/butuh-bantuan-image.png" class="img-banner" />
+
+                <div class="content-banner">
+                    <h1 class="title">Butuh Bantuan?</h1>
+                    <p class="content">Cari dan temukan semua informasi disini</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="help-content-section pt-xs-30 pb-xs-30">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 column-navigation pr-30 pr-xs-15 mb-xs-30">
+                        <ul class="nav nav-pills flex-column">
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/faq">FAQ</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/tentang-kami">Tentang Kami</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/syarat-ketentuan">Syarat dan Ketentuan</a>
+    </li>
+    <li class="nav-item active">
+        <a class="nav-link" href="http://www.duhasyariah.com/kebijakan-privasi">Kebijakan Privasi</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/margin-biaya">Margin/Biaya</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/resiko-pendanaan">Resiko Pendanaan</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/disclaimer">Disclaimer</a>
+    </li>
+    <li class="nav-item ">
+        <a class="nav-link" href="http://www.duhasyariah.com/kontak-kami">Kontak Kami</a>
+    </li>
+</ul>                    </div>
+
+                    <div class="col-md-8 column-content">
+                        <h3 class="title-content mb-20">Kebijakan Privasi Duha Syariah</h3>
+
+                        <div class="default-help-content">
+                            
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<span id="docs-internal-guid-33818a3e-7fff-0df2-6b28-20ef8213fb05"><p style="text-align: left;"><span style="text-align: justify;">PT Duha Madani Syariah (“Duha
+Syariah”) menetapkan Kebijakan Privasi ini untuk menjelaskan bagaimana kami
+menggunakan, mengungkap, mengolah, mengumpulkan data dan informasi Anda sebagai
+pengguna aplikasi Duha Syariah.</span><span style="text-align: justify;">&nbsp;</span><br></p><p style="text-align: justify;"><o:p></o:p></p><p style="text-align: left;">Dengan menggunakan layanan Duha
+Syariah maka Anda memberikan persetujuan kepada <span lang="IN" style="mso-ansi-language:
+IN">kami </span>untuk menggunakan, mengungkap, mengolah, dan mengumpulkan data
+dan informasi Anda <span lang="IN" style="mso-ansi-language:IN">terkait layanan
+yang Anda gunakan. Kami berkomitmen untuk menjaga privasi serta melindungi data
+dan informasi pribadi Anda.<span style="mso-spacerun:yes">&nbsp; </span>Oleh karena
+itu, melalui Kebijakan Privasi ini kami menjelaskan persyaratan, ketentuan, dan
+cara kerja kami terkait penggunaan data dan informasi Anda.<o:p></o:p></span></p><p style="text-align: left;"><span lang="IN" style=""><b><br></b></span></p><p style="text-align: left;"><span lang="IN" style=""><b>Cara kerja <o:p></o:p></b></span></p><p style="text-align: left;"><span lang="IN" style="mso-ansi-language:
+IN">Kami menggunakan informasi dan data yang kami peroleh pada saat Anda
+melakukan pendaftaran melalui platform kami.<o:p></o:p></span></p><p class="MsoNormal" style="text-align:justify"><span lang="IN">Kami melakukan verifikasi atas informasi dan data Anda, dan menganalisa kemampuan pembiayaan Anda melalui informasi penghasilan dan cicilan
+Anda ditempat lain.<o:p></o:p></span></p><p style="text-align: left;"><span lang="IN" style="mso-ansi-language:
+IN">Dokumen lain yang Anda unggah akan kami gunakan untuk memverifikasi kebenaran alamat domisili Anda.</span></p><p style="text-align: left;">Kami mengumpulkan informasi dan data dari akun media sosial Anda yang dapat
+diakses secara umum. Informasi dan data ini sebagai pendukung dalam melakukan
+penilaian pembiayaan Anda. Kami juga dapat meminta data tambahan untuk
+menentukan kelayakan pengajuan pinjaman Anda jika diperlukan.<br></p><p style="text-align: left;"><span lang="IN" style="mso-ansi-language:
+IN">Dalam melakukan penilaian pembiayaan, kami juga dapat meminta laporan
+pembiayaan Anda ditempat lain (jika ada) dari Biro Kredit yang resmi.&nbsp;</span></p><p style="text-align: left;"><b><br></b></p><p style="text-align: left;"><b>Notifikasi</b><br></p><p style="text-align: left;">Kami mengirimkan notifikasi <span lang="IN" style="mso-ansi-language:IN">melalui email, sms, inbox, dan telepon kepada
+Anda atas </span>transaksi Anda pada platform kami<span lang="IN" style="mso-ansi-language:IN">. Notifikasi berupa konfirmasi untuk tindakan
+pengamanan, pemberitahuan transaksi dan pembayaran.<o:p></o:p></span></p><p style="text-align: left;"><span lang="IN" style=""><b><br></b></span></p><p style="text-align: left;"><span lang="IN" style=""><b>Pengkinian Data<o:p></o:p></b></span></p><p style="text-align: left;">Kami akan<span lang="IN" style="mso-ansi-language:IN">meminta Anda untuk melakukan pengkinian data dan
+informasi dalam periode setahun sekali. Data dan Informasi yang wajib diperbahurui
+adalah </span>penghasilan Anda<span lang="IN" style="mso-ansi-language:IN"> dan
+alamat tempat tinggal</span>.<o:p></o:p></p><p style="text-align: left;"><b style="mso-bidi-font-weight:
+normal"><br></b></p><p style="text-align: left;"><b style="mso-bidi-font-weight:
+normal">Mengubah atau Menghapus Akun Anda<o:p></o:p></b></p><p style="text-align: left;">Anda dapat <span lang="IN" style="mso-ansi-language:IN">mengajukan permohonan untuk </span>menghapus akun
+Duha Syariah Anda melalui email yang dikirim ke cs@duhasyariah.com atau menghubungi call center kami di 021-29333456. Kami dapat
+menyimpan data transaksi Anda <span lang="IN" style="mso-ansi-language:IN">sesuai
+dengan ketentuan hukum</span>.<o:p></o:p></p><p style="text-align: left;"><b style="mso-bidi-font-weight:
+normal"><span lang="IN" style="mso-ansi-language:IN"><br></span></b></p><p style="text-align: left;"><span lang="IN" style=""><b>Kasus Hukum<o:p></o:p></b></span></p><p style="text-align: left;"><span lang="IN" style="mso-ansi-language:
+IN">Atas perintah kepolisian, pengadilan, dan proses hukum lainnya, kami dapat
+memberikan data transaksi Anda sesuai dengan ketentuan hukum. Kami juga dapat
+memberikan data transaksi Anda kepada otoritas keuangan dalam terjadi gagal
+bayar.<o:p></o:p></span></p><p style="text-align: left;"><b style="mso-bidi-font-weight:
+normal"><br></b></p><p style="text-align: left;"><b style="mso-bidi-font-weight:
+normal">Perubahan Kebijakan Privasi<o:p></o:p></b></p><p style="text-align: center; line-height: 1.295; margin-top: 0pt; margin-bottom: 8pt;">
+
+
+
+
+
+
+
+
+
+<!--StartFragment-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--EndFragment--></p><p style="text-align: left;"><span lang="IN" style="mso-ansi-language:
+IN">Kebijakan Privasi ini dapat mengalami perubahan dimasa depan menyesuaikan
+perkembangan bisnis dan adanya kebutuhan. </span>Dalam hal <span lang="IN" style="mso-ansi-language:IN">terjadi </span>perubahan<span lang="IN" style="mso-ansi-language:IN">, maka kami memberitahu perubahan tersebut melalui
+platform. </span>Dengan tetap menggunakan platform ini, maka <span lang="IN" style="mso-ansi-language:IN">Anda </span>dianggap telah mengetahui, memahami
+dan menyetujui perubahan atau amandemen tersebut.<o:p></o:p></p></span>
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    <footer id="footer" class="landing pb-xs-0">
+    <div class="container">
+                    <div class="row align-items-end">
+                <div class="col-md-5 mb-xs-15">
+                    <img class="footer-logo" src="http://www.duhasyariah.com/assets/frontend/images/logo.png" alt="footer logo">
+                    <p class="copyright">© 2018 PT Duha Madani Syariah. All Right Reserved</p>
+                    <p>Duha Syariah menjamin kerahasiaan data pribadi Anda</p>
+                </div>
+                <div class="col-md-7">
+                    <div class="row">
+                        <div class="col-lg-7 col-sm-12">
+                            <ul class="footer-menu">
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kebijakan-privasi">
+                                        Kebijakan Privasi
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/disclaimer">
+                                        Disclaimer
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/tentang-kami">
+                                        Tentang Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/syarat-ketentuan">
+                                        Syarat & Ketentuan
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/kontak-kami">
+                                        Kontak Kami
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="http://www.duhasyariah.com/faq">
+                                        FAQ
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-lg-5 col-sm-12">
+                            <ul class="socmed-list">
+                                <li class="item">
+                                    <a href="https://www.facebook.com/duha.syariah.9 ">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/facebook-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://twitter.com/DuhaSyariah">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/twitter-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                                <li class="item">
+                                    <a href="https://www.instagram.com/duhasyariah/">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/instagram-ico.png" alt="facebook">
+                                    </a>
+                                </li>
+                            </ul>
+
+                            
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div></footer>
+
+
+    <!-- Modal Butuh Bantuan -->
+<div class="modal fade" id="helpCenterModal" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-12">
+                          <h3 class="title-help-center">Butuh Bantuan ?</h3>
+
+                          <p class="subtitle-help-center">Customer Service dapat dihubungi dari Senin - Jumat, 08:00-20:00</p>
+                      </div>
+                    </div>
+
+                    <div class="row content-help-center">
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <span>F</span>
+                                    </div>
+
+                                    <p class="item-title">FAQ</p>
+
+                                    <div class="item-content">
+                                        <p>Punya pertanyaan tentang <b>Duha Syariah?</b></p>
+                                    </div>
+
+                                    <a href="http://www.duhasyariah.com/faq" class="item-button">
+                                        <button class="btn-orange">Baca FAQ</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-email.png" alt="Icon Email" />
+                                    </div>
+
+                                    <p class="item-title">Email</p>
+
+                                    <div class="item-content">
+                                        <p>Kirim email ke tim support kami untuk mendapatkan bantuan atas masalah Anda.</p>
+                                    </div>
+
+                                    <a href="mailto:cs@duhasyariah.com" class="item-button">
+                                        <button class="btn-orange">Kirim Email</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 content-item mb-xs-15">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div class="icon-image">
+                                        <img src="http://www.duhasyariah.com/assets/frontend/images/icon-phone.png" alt="Icon Phone" />
+                                    </div>
+
+                                    <p class="item-title">Telepon</p>
+
+                                    <div class="item-content">
+                                        <p>Hubungi kami melalui panggilan telepon di nomor ini:</p>
+                                    </div>
+
+                                    <a class="item-button">
+                                        <div class="item-text">021 2933 3456</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <!-- Start of duhasyariah Zendesk Widget script -->
+ <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=83e3074f-e7ce-4571-8ab5-f5c85c9f86a1"> </script>
+<!-- End of duhasyariah Zendesk Widget script -->
+
+<!-- JS -->
+<script src="http://www.duhasyariah.com/assets/frontend/js/jquery-3.2.1.min.js?v=473957cfb255a781b42cb2af51d54a3b"></script><script src="http://www.duhasyariah.com/assets/frontend/js/bootstrap.min.js?v=eaa8d3390abe9a7694a217ddee4ee770"></script><script src="http://www.duhasyariah.com/assets/frontend/js/script.js?v=403f874568fd74960bd0e60fd1d7b55a"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+
+
+	<script>
+		var defaultMoney = {precision: 0, thousands: ".", decimal: ","};
+	</script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue.min.js?v=3e7fd9458a2147045ce499aa4ccc27f6"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-the-mask.js?v=cd3e8740b82d0350986109749d4c01bb"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/lib/vue-money.min.js?v=0e272331d6ce92ef25cd2d4e39920e67"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.select2.js?v=b9bab7232d312bd0accf5e7705bd4a56"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.image.js?v=089c9c3edbdae3d5ab5d7c712f503bf3"></script>	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.autonumeric.js?v=46549d4d9cda200e056fe100bd685b0e"></script>
+	<script src="http://www.duhasyariah.com/assets/wvi/cmscore/js/form-engine.vue.js?v=47da9d1db0d7d5306d6325980a598ea4"></script>
+        <script>
+        var mainUrl = 'http://www.duhasyariah.com';
+    </script>
+
+</body>
+</html>

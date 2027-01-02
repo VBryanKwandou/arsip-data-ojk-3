@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+		<meta charset="UTF-8">
+		<link rel="icon" type="image/svg+xml" href="/favico.svg">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Syarat dan Ketentuan - KlikA2C</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=Geist:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+		<script src="/liveness-sdk/builder.js"></script>
+		<script type="module" crossorigin="" src="/assets/index-C5mkn8SP.js"></script>
+	<link rel="modulepreload" as="script" crossorigin="" href="/assets/bootstrap-0Lrgbhpa.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/routes-WikN0R9P.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/LandingPages--jeLVBNA.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/purify.es-CNqF_6DN.js"><link rel="modulepreload" as="script" crossorigin="" href="/assets/index-C5mkn8SP.js"><link rel="stylesheet" crossorigin="" href="/assets/LandingPages-BbNIz2kv.css"><meta name="description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."><meta property="og:title" content="Syarat dan Ketentuan - KlikA2C"><meta property="og:description" content="KlikA2C adalah platform pinjam meminjam berbasis kemitraan."></head>
+
+	<body>
+		<div id="root"><div class="landing-site"><a href="#landing-main" class="lp-skip">Lewati ke konten</a><header class="lp-header"><div class="lp-container lp-header-inner"><a aria-label="KlikA2C Beranda" href="/" data-discover="true"><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-primary.png"></a><button class="lp-menu-toggle" aria-label="Menu navigasi" aria-expanded="false" aria-controls="landing-navigation">Menu ☰</button><nav id="landing-navigation" aria-label="Navigasi utama" class=""><a href="/lender" data-discover="true">Pemberi Pinjaman</a><a href="/borrower" data-discover="true">Penerima Pinjaman</a><a href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/hubungi-kami" data-discover="true">Hubungi Kami</a><a class="lp-auth-button" href="/auth/login">Masuk / Daftar</a></nav><div class="lp-tkb" role="region" aria-label="Indikator TKP" aria-busy="false"><span class="lp-tkb-label">Macet</span><strong>3,99%</strong><div class="lp-tkb-dots"><button aria-label="Tampilkan Lancar" aria-pressed="false"></button><button aria-label="Tampilkan Dalam Perhatian Khusus" aria-pressed="false"></button><button aria-label="Tampilkan Kurang Lancar" aria-pressed="false"></button><button aria-label="Tampilkan Diragukan" aria-pressed="false"></button><button aria-label="Tampilkan Macet" aria-pressed="true"></button></div></div></div></header><main id="landing-main" tabindex="-1"><article class="lp-container lp-legal"><nav class="lp-breadcrumb" aria-label="Breadcrumb"><a href="/" data-discover="true">Beranda</a><span aria-hidden="true">/</span><span aria-current="page">Syarat dan Ketentuan</span></nav><h1>Syarat dan Ketentuan</h1><button class="lp-text-button lp-no-print">Cetak / simpan PDF</button><div class="">
+  <div style="text-align: justify;">
+      <p>
+        Selamat datang dan Terima kasih telah mengunjungi situs kami Klika2c.co.id,
+        sebelum menggunakan, mengakses atau memanfaatkan Platform ini, pastikan anda
+        sudah membaca dengan baik seluruh Syarat dan Ketentuan ini.
+      </p>
+      <p>
+        Syarat dan Ketentuan ini berisi mengenai aturan, panduan, pemberitahuan,
+        kebijakan dan instruksi yang berkaitan dengan Pengguna yang menggunakan
+        Layanan, baik sebagai Pemberi Dana ataupun Penerima Pinjaman. Dengan tetap
+        mengakses dan menggunakan Platform serta melakukan registrasi sebagai
+        Pengguna, anda menyatakan bahwa anda telah membaca, memahami dan menyetujui
+        setiap dan seluruh isi Syarat dan Ketentuan ini.
+      </p>
+      <p>
+        Kami akan mempublikasikan setiap perubahan atau amandemen yang bersifat
+        substansial dari Syarat dan Ketentuan ini (apabila ada) melalui Platform
+        dan anda diwajibkan untuk membaca dengan baik setiap perubahan atau amandemen
+        tersebut sehingga apabila anda tetap menggunakan, mengakses atau memanfaatkan
+        Platform, anda dianggap telah mengetahui, memahami dan menyetujui perubahan
+        atau amandemen tersebut.
+      </p>
+
+      <h4>1. Tentang Kami</h4>
+      <p>KlikA2C didirikan oleh PT Aman Cermat Cepat,
+        sebuah perusahaan yang didirikan berdasarkan
+        hukum yang berlaku di Indonesia dan beralamat
+        di Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Rukun Tetangga 003, Rukun Warga 002, Kelurahan Karet Tengsin, Kecamatan Tanah Abang, Jakarta Pusat, Provinsi Daerah Khusus Ibukota Jakarta, kode pos 10220.</p>
+
+      <p>Ketentuan penggunaan yang tercantum dalam halaman ini dilindungi
+        oleh hak cipta. Segala penggunaan sebagian seluruh ketentuan penggunaan
+        ini oleh pihak ketiga tidak diperbolehkan, kecuali seizin kami dan
+        diperbolehkan berdasarkan peraturan perundang-undangan yang berlaku
+        di Indonesia.</p>
+
+      <h4>2. Definisi</h4>
+      <p>
+        Kecuali konteksnya menentukan lain, istilah-istilah
+        dalam Syarat dan Ketentuan di bawah ini akan
+        memiliki arti sebagai berikut:
+      </p>
+      <ol type="a">
+        <li>Perusahaan atau kami adalah PT Aman Cermat Cepat suatu perusahaan yang
+          menyediakan Platform dalam rangka melaksanakan kegiatan pinjaman
+          secara peer to peer (peer to peer lending);</li>
+        <li>"Platform" adalah situs web KlikA2C
+          pada www.KlikA2C.com ataupun www.KlikA2C.co.id;</li>
+        <li>Data Pribadi adalah informasi atau data yang dapat
+          digunakan untuk mengidentifikasi secara langsung atau
+          tidak langsung seorang individu yang merupakan orang
+          perseorangan;</li>
+        <li>Konten adalah arti semua konten pada
+          Situs Web dan/atau Layanan kami, secara
+          keseluruhan atau setiap bagian, termasuk
+          tetapi tidak terbatas pada desain, teks,
+          gambar grafis, foto, gambar, citra, video,
+          perangkat lunak, musik, suara dan file
+          lain, peringkat kredit, tarif, biaya,
+          kuotasi, data historis, grafik, statistik,
+          artikel, informasi kontak kami, setiap
+          informasi lain, dan pemilihan dan
+          pengaturannya;</li>
+        <li>Layanan adalah jasa penyediaan ruang yang
+          disediakan oleh Perusahaan pada Platform untuk
+          mempertemukan Pendana dan Penerima Pinjaman dalam
+          rangka melaksanakan kegiatan pinjam meminjam uang
+          berbasis teknologi informasi (<i>peer-to-peer lending</i>);</li>
+        <li>Pemberi Pinjaman adalah Pengguna yang menggunakan
+          Layanan yang bermaksud untuk memberikan Pinjaman
+          melalui Platform;</li>
+        <li>Penerima Pinjaman adalah setiap Pengguna yang menggunakan
+          Layanan yang bermaksud untuk menerima Pinjaman melalui Platform;</li>
+        <li>Pengguna adalah setiap orang yang mengunjungi,
+          mengakses dan/atau menggunakan Platform;</li>
+        <li>Perjanjian Pinjaman adalah Perjanjian pinjam meminjam
+          antara Pemberi Pinjaman dan Penerima Pinjaman sehubungan
+          dengan layanan transaksi pinjaman yang diberikan oleh
+          Perusahaan; dan</li>
+        <li>Rekening adalah rekening khusus untuk transaksi peer to peer
+          lending dalam bentuk escrow account yang di dalamnya memuat
+          virtual account milik Pengguna.</li>
+      </ol>
+      <p>
+        Untuk keperluan Ketentuan Penggunaan ini, anda dan kami
+        secara bersama-sama disebut dengan “Para Pihak” dan
+        secara masing-masing disebut dengan “Pihak”.
+      </p>
+
+      <h4>3. Syarat Pengguna</h4>
+      <p>Dalam mengakses dan menggunakan Layanan sebagai Pengguna,
+        Pengguna menyatakan dan menjamin bahwa:</p>
+      <ol type="a">
+        <li>
+          Untuk dapat menggunakan Layanan dan Situs Web kami, anda
+          harus berusia lebih dari 21 (dua puluh satu) tahun dan
+          cakap secara hukum untuk terikat pada Syarat dan Ketentuan
+          ini dan segala perjanjian lain dengan Perusahaan dan/atau
+          pihak lainnya terkait penggunaan Layanan;
+        </li>
+        <li>
+          Pengguna merupakan Warga Negara Indonesia dan berdomisili di Indonesia;
+        </li>
+        <li>
+          Uang yang Pengguna gunakan untuk pemberian Pinjaman (dalam hal
+          Pengguna merupakan Pemberi Dana) bukan merupakan hasil
+          pelanggaran hukum dan peraturan perundang-undangan yang berlaku;
+        </li>
+        <li>
+          Pengguna bersedia untuk memberikan kuasa kepada Perusahaan untuk
+          menandatangani seluruh formulir aplikasi, dokumen, korespondensi
+          dan hal-hal lain yang diperlukan dengan Pemberi Dana dan/atau
+          pihak lainnya dalam rangka pelaksanaan Layanan; dan
+        </li>
+        <li>
+          Apabila pengguna sudah menikah dan tidak memiliki perjanjian
+          pra-nikah, Pengguna telah mendapat persetujuan dari pasangan
+          untuk menggunakan Layanan sebagai Pengguna.
+        </li>
+      </ol>
+
+      <h4>4. Layanan Kami</h4>
+      <ol>
+        <li>Dalam Situs Web, kami menyediakan Layanan
+          berupa:
+          <ol type="a">
+            <li>Menyediakan wadah bagi calon Penerima
+              Pinjaman untuk mencari pinjaman dan
+              calon Pemberi Pinjaman untuk
+              berinvestasi dengan memberikan
+              pinjaman;</li>
+            <li>Menyediakan ruang eksklusif dan
+              mempertemukan antara calon Penerima Pinjaman
+              dan Pemberi Pinjaman dalam Situs
+              Web agar kerjasama pinjam meminjam
+              dapat terlaksana;</li>
+            <li>Menyeleksi, menganalisa dan
+              menyetujui aplikasi pinjaman yang
+              diajukan oleh calon Penerima Pinjaman agar
+              investor dapat memperoleh investasi
+              yang berkualitas; dan</li>
+            <li>Menyediakan rekening penampung untuk menampung
+              dana pinjaman dari Pemberi Pinjaman sebelum
+              disalurkan kepada Penerima Pinjaman, guna
+              memfasilitasi hubungan dan transaksi antara
+              kedua belah pihak.</li>
+          </ol>
+        </li>
+        <li>Dalam menyediakan Layanan, kami menegaskan
+          sebagai berikut:
+          <ol type="a">
+            <li>Kami tidak menjamin bahwa Penerima Pinjaman
+              akan mematuhi dan mengembalikan
+              pinjaman kepada Pemberi Pinjaman
+              sesuai dengan ketentuan dalam
+              Perjanjian Pinjaman;</li>
+            <li>Kegiatan kami didasarkan pada
+              Peraturan Otoritas Jasa Keuangan
+              Indonesia Nomor 40 Tahun 2024
+              tentang Layanan Pinjam Meminjam Uang
+              Berbasis Teknologi Informasi.</li>
+            <li>Kami hanya bertindak sebagai perantara
+              dan kuasa Pemberi Pinjaman, antara Penerima
+              Pinjaman dan Pemberi Pinjaman;</li>
+            <li>Isi, informasi dan materi yang kami
+              berikan dalam Situs Web dan Layanan
+              ini hanya dimaksudkan untuk
+              memberikan informasi dan tidak
+              dianggap sebagai sebuah penawaran,
+              permohonan, undangan, saran atau
+              rekomendasi untuk membeli atau
+              menjual investasi, sekuritas atau
+              produk pasar modal atau jasa
+              keuangan lainnya;</li>
+            <li>Kami hanya memberikan Layanan
+              berupa fungsi administratif saja
+              dan tidak dapat dianggap sebagai
+              namun tidak terbatas pada konsultan
+              investasi atau manajer investasi
+              dan kami tidak dan tidak akan
+              memberikan saran, memberi kewajiban
+              atau kewajiban lainnya untuk
+              Layanan selain dari yang ditegaskan
+              di Ketentuan Penggunaan ini, dan
+              Perjanjian Pinjaman;</li>
+            <li>Dana yang ditempatkan di rekening
+              kami tidak akan dianggap sebagai
+              simpanan yang diselenggarakan oleh
+              perusahaan seperti yang diatur
+              dalam peraturan perundang-undangan
+              tentang perbankan di Indonesia;</li>
+            <li>Baik perusahaan kami atau setiap
+              Direktur, pegawai, karyawan, wakil,
+              afiliasi-afiliasi atau agen-agennya
+              tidak memiliki tanggung jawab
+              terkait setiap gangguan atau
+              masalah yang terjadi atau dianggap
+              terjadi, yang disebabkan atau
+              karena kekurangan dari persiapan
+              atau publikasi dari materi dan
+              informasi yang tercantum dalam
+              Situs Web kami; dan</li>
+            <li>Semua informasi dan data yang
+              didapatkan dari Situs Web kami akan
+              disimpan oleh kami sesuai dengan
+              ketentuan Undang-Undang Nomor 11
+              Tahun 2008 tentang Informasi dan
+              Transaksi Elektronik beserta
+              peraturan turunannya.</li>
+          </ol>
+        </li>
+      </ol>
+
+      <h4>5. Pernyataan dan Jaminan dari Anda</h4>
+      <p>Anda dengan tanpa syarat dan tidak dapat ditarik
+        kembali menyatakan dan menjamin bahwa:</p>
+      <ol>
+        <li>Anda menjamin bahwa Anda sebagai Penerima
+          Pinjaman tidak menerima Pinjaman melalui lebih
+          dari 3 (tiga) Penyelenggara, termasuk KlikA2C;</li>
+        <li>Anda telah membaca dan menyetujui Ketentuan
+          Penggunaan ini;</li>
+        <li>Anda memiliki hak hukum penuh, kapasitas
+          dan kewenangan secara hukum untuk mengakses
+          Situs Web dan menggunakan Layanan kami;</li>
+        <li>Anda memiliki itikad baik dalam menggunakan
+          Situs Web dan Layanan kami dan akan
+          menggunakan Situs Web dan Layanan kami
+          untuk tujuan yang sah dan tidak
+          bertentangan dengan peraturan
+          perundang-undangan;</li>
+        <li>Penggunaan Situs Web dan Layanan Kami oleh
+          anda tidak melanggar kewajiban-kewajiban
+          anda yang telah ada dan yang akan ada,
+          termasuk namun tidak terbatas pada
+          kewajiban yang terdapat pada perjanjian
+          anda dengan pihak ketiga lainnya;</li>
+        <li>Bahwa seluruh informasi serta data yang
+          telah atau akan anda sampaikan kepada kami
+          adalah akurat, lengkap, dan tidak mengandung
+          unsur yang dapat menyesatkan dalam bentuk apapun;</li>
+        <li>Anda mengetahui, bersedia, dan mengizinkan bahwa kami akan menggunakan data-data yang anda berikan atau akan
+          berikan kepada kami untuk, termasuk namun tidak terbatas pada, melakukan pemeriksaan latar belakang kriminal
+          (criminal check) pada data Biro Kredit, maupun pemeriksaan dengan pihak ketiga lainnya dengan tujuan untuk
+          menentukan kelayakan anda sebagai calon Penerima Pinjaman ataupun calon Pemberi Pinjaman pada Platform kami;</li>
+        <li>Tidak ada materi informasi atau data apapun yang disampaikan melalui akun Anda atau yang diposting atau
+          dibagikan oleh Anda melalui Situs Web dan/atau, Layanan Kami yang akan melanggar atau menyalahi hak-hak dari
+          pihak ketiga manapun, termasuk hak privasi, hak cipta, merek dagang, publisitas atau hak-hak kepemilikan atau
+          pribadi lainnya; atau mengandung fitnah, pencemaran nama atau materi yang melanggar hukum;</li>
+        <li>Setiap pernyataan dan jaminan tersebut di atas dibuat dengan sebenar-benarnya, tanpa menyembunyikan fakta dan
+          hal material apapun, dan dengan demikian Anda akan bertanggung jawab sepenuhnya atas kebenaran dari hal-hal yang
+          telah dinyatakan di atas, demikian pula akan bersedia bertanggung jawab baik secara perdata maupun pidana,
+          apabila pernyataan dan jaminan ini tidak sesuai dengan keadaan sebenarnya.</li>
+      </ol>
+
+      <h4>6. Kewajiban Anda Dalam Penggunaan Situs Web
+        dan Layanan</h4>
+      <ol>
+        <li>Dalam menggunakan Situs Web dan Layanan,
+          anda dengan ini setuju untuk:
+          <ol type="a">
+            <li>Menggunakan Situs Web dan Layanan
+              sesuai dengan Ketentuan Penggunaan,
+              Perjanjian Pinjaman dan peraturan
+              perundang-undangan yang berlaku;</li>
+            <li>Tidak melakukan penipuan yang
+              menyebabkan pihak yang menyediakan
+              pinjaman kepada anda atau pihak
+              yang meminjam kepada anda atau kami
+              dalam Perjanjian Kredit mengalami
+              kerugian;</li>
+            <li>Tidak menggunakan informasi dan
+              data yang anda terima terkait
+              dengan Layanan untuk tujuan selain
+              dari yang ditentukan dalam
+              Ketentuan Penggunaan dan perjanjian
+              penyediaan kredit anda;</li>
+            <li>Tidak memposting materi dan data
+              apapun yang mengandung virus,
+              Trojan horse, worm, time-bomb,
+              keystroke logger, spyware, adware
+              atau kode komputer berbahaya lain
+              atau yang serupa, file atau program
+              yang dirancang untuk menginterupsi,
+              mempengaruhi, merusak atau
+              membatasi fungsionalitas setiap
+              perangkat lunak atau perangkat
+              keras komputer atau peralatan
+              telekomunikasi;</li>
+            <li>Tidak mengakses tanpa wewenang,
+              meretas (<em>hack</em>), menghalangi,
+              mengganggu, menonaktifkan,
+              membebani dengan berlebihan atau
+              mengganggu kerja atau tampilan yang
+              layak dari Situs Web atau Layanan,
+              yang termasuk tetapi tidak terbatas
+              pada serangan penolakan layanan
+              (<em>denial-of-service</em>), serangan
+              <em>spoof</em>, sesi peretasan, gangguan
+              rekayasa terbalik, pemrograman
+              ulang, atau pemanfaatan setiap
+              teknik framing untuk melampirkan
+              setiap konten atau informasi
+              kepemilikan lainnya;</li>
+            <li>Tidak memposting informasi pribadi
+              apapun dari pihak ketiga manapun
+              pada Situs Web, termasuk tetapi
+              tidak terbatas pada, alamat, nomor
+              telepon, alamat email, nomor kartu
+              identitas atau jaminan sosial dan
+              nomor kartu kredit;</li>
+            <li>Tidak menggunakan konten atau
+              informasi yang apabila diposting,
+              dibagikan, digunakan atau diunggah
+              melaui Situs Web dan Layanan oleh
+              anda akan menyebabkan dilanggarnya
+              hak pihak ketiga lainnya;</li>
+            <li>Tidak memposting, atau memastikan
+              pengiriman iklan, permintaan,
+              materi promosi, <i>"junk mail",
+              "spam", "chain letters", "pyramid
+              schemes"</i> yang tidak diminta atau
+              tidak sah atau bentuk permintaan
+              apapun lainnya;</li>
+            <li>Tidak menggunakan script otomatis,
+              terlibat dalam praktek <i>"screen
+              scraping", "database scraping"</i> atau
+              aktivitas lain dengan tujuan untuk
+              mendapatkan persetujuan atau
+              informasi lain dari Situs Web,
+              Konten dan Layanan atau untuk
+              tujuan lain tanpa seizin kami;</li>
+            <li>Tidak berpura-pura memiliki
+              identitas yang bukan merupakan
+              identitas diri anda sebenarnya atau
+              merepresentasikan diri anda tidak
+              sesuai dengan kondisi dan identitas
+              anda sebenarnya;</li>
+            <li>Menggunakan koneksi internet dan
+              perangkat-perangkat yang aman dan
+              terpercaya sehingga keamanan dan
+              kelancaran Situs Web dan Layanan
+              tidak terganggu;</li>
+            <li>Tetap mendaftar dan menggunakan 1
+              (satu) Akun, kecuali dengan seizin
+              kami terlebih dahulu;</li>
+            <li>Tidak mengelakkan atau mencoba
+              mengelakkan, cara pengamanan apapun
+              dari Situs Web;</li>
+            <li>Menjaga keamanan akun anda,
+              termasuk kata sandi unik, password
+              dan keterangan unik lainnya yang
+              identik dengan akun anda dan tetap
+              bertanggung jawab atas penggunaan
+              akun oleh orang lain selain dari
+              anda; dan</li>
+            <li>Mengizinkan pihak ketiga lainnya
+              untuk melakukan hal yang dilarang
+              dalam Ketentuan Penggunaan dan
+              Perjanjian Pinjaman.</li>
+          </ol>
+        </li>
+        <li>Kami memiliki hak untuk menonaktifkan Akun
+          anda setiap saat, jika menurut kami anda
+          telah gagal untuk mematuhi mana saja
+          ketetapan dari persyaratan ini.</li>
+      </ol>
+
+      <h4>7. Hubungan Kami dengan Anda</h4>
+      <ol>
+        <li>Dalam kaitannya dengan Layanan, kami
+          hanyalah sebatas Pihak yang menyediakan
+          Layanan, perantara dan Pihak yang
+          mempertemukan anda dengan pihak lainnya
+          untuk melakukan pinjam meminjam uang. Kami
+          tidak bertanggung jawab atas kerugian yang
+          timbul terkait dengan perikatan anda dengan
+          pihak Penerima Pinjaman atau Pemberi Pinjaman atau
+          pihak ketiga lainnya.</li>
+        <li>Tidak ada ketentuan dalam Syarat dan Ketentuan ini
+          yang akan membuat atau dianggap menciptakan
+          hubungan kemitraan, agen, atau hubungan pemberi
+          kerja dan pekerja antara anda dan kami.</li>
+      </ol>
+
+      <h4>8. Penangguhan, Pembatalan atau Penghentian</h4>
+      <p>Seluruh jumlah Pinjaman dan biaya yang belum
+        dilunasi dan menjadi jatuh tempo setelah adanya
+        pengakhiran harus tetap dibayar Penerima Pinjaman.</p>
+      <p>Apabila, untuk alasan apa pun, Pengguna tidak
+        dapat memenuhi Syarat dan Ketentuan ini termasuk
+        apabila Pengguna menyalahgunakan Rekening dengan cara
+        apapun atau tidak membayar tagihan pada tanggal jatuh
+        tempo, Perusahaan dapat menangguhkan Rekening kapan saja
+        tanpa pemberitahuan sebelumnya atau mengakhiri Perjanjian
+        dengan Pengguna diikuti dengan penagihan jumlah yang belum
+        dilunasi. Untuk itu Perusahaan atau pihak ketiga yang
+        secara resmi ditunjuk Perusahaan berhak untuk:</p>
+      <ol type="a">
+        <li>Menelepon Pengguna dan keluarganya yang menjadi referensi;</li>
+        <li>Mengirim email/SMS notifikasi dalam aplikasi meminta pembayaran;</li>
+        <li>Mengirim surat peringatan melalui pihak ketiga dan/atau
+          tindakan sesuai dengan hukum yang berlaku di Indonesia; dan</li>
+        <li>Memverifikasi alamat atau rincian kontak Pengguna.</li>
+      </ol>
+
+      <h4>9. Keterbukaan Informasi</h4>
+      <p>Perusahaan tidak akan memberikan informasi tentang Pengguna
+        kepada pihak-pihak lainnya tanpa persetujuan sebelumnya dari
+        Pengguna. Dengan menggunakan Layanan sebagai Pengguna berhak untuk:</p>
+      <ol type="a">
+        <li>memperoleh informasi mengenai produk Perusahaan melalui Platform; dan</li>
+        <li>mengakses riwayat angsuran Pinjaman yang terdapat pada
+          Perusahaan melalui Platform.</li>
+      </ol>
+
+      <h4>10. Rekening</h4>
+      <p>Untuk transaksi pinjam meminjam uang berbasis teknologi informasi
+      (peer-to-peer lending) yang terjadi dalam Platform, Perusahaan
+      akan menyediakan escrow account yang di dalamnya memuat virtual
+      account milik Pengguna.</p>
+
+      <h4>11. Ketentuan Pajak</h4>
+      <p>Pengguna memahami bahwa Pengguna memiliki kewajiban pajak untuk
+        setiap transaksi yang Pengguna lakukan melalui Platform berdasarkan
+        peraturan perundang-undangan yang berlaku. Perusahaan tidak
+        memberikan nasihat pajak atau hukum kepada Pengguna sehubungan
+        dengan Pinjaman.</p>
+
+      <h4>12. Perubahan atas Syarat dan Ketentuan</h4>
+      <p>Perusahaan berhak untuk mengubah Syarat dan Ketentuan ini atas
+        kebijakannya sendiri dari waktu ke waktu. Segala perubahan atas
+        Syarat dan Ketentuan ini akan berlaku serta merta setelah
+        Perusahaan mencantumkannya pada Platform. Perusahaan akan
+        mencantumkan tanggal perubahan terakhir atas Syarat dan Ketentuan
+        pada halaman depan Platform dan menginformasikan kepada Pengguna
+        melalui akun Pengguna. Pengguna dapat menghentikan keanggotaannya
+        pada Platform apabila Pengguna tidak menyetujui Perubahan atas
+        Syarat dan Ketentuan ini.</p>
+      <p>Apabila setelah tanggal Perubahan Syarat dan Ketentuan,
+        Pengguna tidak memberikan respon dan/atau tetap melakukan
+        transaksi pada Platform, maka Pengguna dianggap memahami dan
+        menyetujui bahwa ketika Pengguna melanjutkan penggunaan Platform
+        dan tetap melakukan kegiatan sebagai Pengguna setelah dilakukan
+        perubahan atas Syarat dan Ketentuan ini menjadikan Pengguna tunduk dan
+        terikat pada Syarat dan Ketentuan Pengguna yang baru.</p>
+
+      <h4>13. Ganti Rugi</h4>
+      <p>Pengguna sepakat untuk melepaskan, membebaskan dan mengganti kerugian
+        Perusahaan, afiliasinya, pemegang sahamnya, direktur, komisaris,
+        karyawan, subkontraktor, pemasok, agen dari dan atas segala
+        bentuk tuntutan, gugatan, klaim, kerugian, ganti rugi, termasuk
+        biaya konsultan hukum, yang disebabkan oleh pelanggaran Syarat dan
+        Ketentuan ini oleh Pengguna dan ketentuan lain yang ditetapkan oleh
+        Perusahaan.</p>
+
+      <h4>14. Layanan dengan Upaya Terbaik oleh Perusahaan</h4>
+      <p>Pengguna memahami bahwa Perusahaan telah berupaya dan terus berupaya
+        semaksimal mungkin untuk memberikan Layanan kepada Pengguna melalui
+        Platform, termasuk namun tidak terbatas dalam memberikan pinjaman
+        dengan mempertimbangkan risiko berdasarkan analisa kredit Perusahaan.</p>
+
+      <h4>15. Layanan dan Keamanan Platform</h4>
+      <p>Perusahaan selalu memberikan perhatian dan usaha penuh dalam
+        rangka memberikan keamanan dan layanan terbaik kepada Pengguna
+        melalui Platform. Namun demikian, dalam hal terjadi masalah-masalah
+        pada Platform di luar kendali Perusahaan, termasuk namun tidak
+        terbatas pada kejahatan cyber, server bermasalah, malware, dsb.,
+        anda selaku Pengguna Layanan sepakat untuk melepaskan dan
+        membebaskan Perusahaan untuk bertanggung jawab terhadap klaim
+        atas hal-hal tersebut.</p>
+      <p>Dalam hal terjadi masalah-masalah pada Platform di luar kendali
+        Perusahaan, termasuk namun tidak terbatas pada kejahatan cyber,
+        server bermasalah dan malware, Perusahaan akan memperbaiki Platform
+        dalam rangka menjaga keamanan data-data Pengguna dan Layanan.
+        Untuk tujuan tersebut, dapat dimungkinkan bahwa Platform akan
+        terhenti sementara dan/atau mengalami keterlambatan dalam proses
+        Layanan. Pengguna sepakat untuk melepaskan dan membebaskan Perusahaan
+        dari segala kerugian yang timbul sehubungan dengan proses perbaikan
+        tersebut.</p>
+      <p>Anda selaku Pengguna bertanggung jawab untuk menjaga kerahasiaan
+        informasi pribadi Pengguna yang dibutuhkan dalam proses verifikasi
+        setiap akun Pengguna, baik melalui email maupun handphone Pengguna.
+        Setiap kelalaian terhadap kerahasiaan informasi pribadi tersebut
+        merupakan tanggung jawab masing-masing Pengguna, dan bukan merupakan
+        tanggung jawab Perusahaan.</p>
+
+      <h4>16. Batasan Tanggung Jawab</h4>
+      <p>Sesuai dengan peraturan perundang-undangan yang berlaku, Perusahaan
+        hanya menyediakan, mengelola, dan mengoperasikan layanan pinjam
+        meminjam uang berbasis teknologi informasi dengan menggunakan Layanan,
+        dan dengan demikian: (a) Perusahaan tidak akan memberikan dana dalam
+        bentuk apapun kepada Pengguna; (b) Perusahaan tidak akan memberikan
+        rekomendasi apapun kepada Pengguna atas setiap hal sehubungan dengan
+        Layanan; (c) Perusahaan memiliki hak berdasarkan kebijaksanaannya sendiri
+        untuk: - menolak permohonan pendaftaran calon Pengguna; - menolak/membatalkan/menunda
+        permohonan Pengguna untuk mengikuti Layanan dan/atau berpartisipasi dalam Layanan.</p>
+      <p>Terkait paragraf di atas, setiap Pengguna setuju untuk melepaskan segala
+        hak tuntutan kepada Perusahaan dan Perusahaan dapat memberikan (bukan kewajiban)
+        untuk menginformasikan calon Pengguna atas alasan penolakan, penundaan,
+        atau pembatalan tersebut kecuali diatur lain oleh ketentuan hukum dan
+        peraturan perundang-undangan yang berlaku.</p>
+      <p>Pengguna selaku Pemberi Dana memahami bahwa terdapat risiko gagal
+        bayar oleh Penerima Pinjaman dan memahami bahwa kegagalan tersebut
+        sepenuhnya adalah risiko dari Pendana. Namun, Perusahaan sesuai instruksi
+        dari Pengguna selaku Pendana dapat melakukan tindakan penagihan (bekerja
+        sama dengan penyedia jasa penagihan pihak ketiga) untuk menagih Pinjaman
+        yang gagal bayar tersebut.</p>
+      <p>Sebagai penyedia Platform, tanggung jawab Perusahaan hanya sebatas memfasilitasi
+        kebutuhan dan keluhan antar masing-masing Pengguna (antara Pendana dengan Penerima
+        Pinjaman). Perusahaan menyediakan fasilitas Customer Service dalam waktu kerja Senin
+        sampai dengan Jumat pukul 09.00 s/d 17.00 Waktu Indonesia Barat (WIB) untuk
+        melayani Pengguna dalam Layanan yang diberikan melalui Platform.</p>
+
+      <h4>17. Hukum yang Berlaku</h4>
+      <p>Syarat dan Ketentuan ini diatur oleh dan ditafsirkan sesuai dengan
+        hukum Republik Indonesia. Pengguna sepakat bahwa tindakan hukum apapun
+        atau sengketa yang mungkin timbul dari, berhubungan dengan, penggunaan
+        Platform akan diselesaikan secara eksklusif dalam yurisdiksi Pengadilan
+        Negeri Jakarta Pusat Republik Indonesia.</p>
+
+      <h4>18. Pengalihan</h4>
+      <p>Anda sepakat bahwa hak dan kewajiban masing-masing anda dalam
+        ketentuan penggunaan ini tidak dapat dialihkan kepada pihak ketiga
+        lainnya, selain ketentuan-ketentuan yang telah disebutkan di dalam
+        ketentuan penggunaan ini.</p>
+
+      <h4>19. Tanda Tangan Elektronik Perjanjian Pinjaman</h4>
+      <p>Apabila diperlukan, maka penandatanganan Perjanjian Pinjaman
+        beserta dokumen turunannya dapat dilaksanakan melalui tanda
+        tangan elektronik yang memiliki kekuatan dan nilai yang sama
+        dengan tanda tangan fisik di antara Para Pihak.</p>
+
+      <h4>20. Catatan</h4>
+      <p>Saat ini KlikA2C hanya melayani pinjaman kepada
+        individu yang tergabung pada jaringan ritel para mitra.
+        Anda dapat mendaftarkan diri untuk berkolaborasi
+        menjadi mitra KlikA2C melalui situs kami</p>
+      <p>Pelaku kolaborasi pada platform KlikA2C:<br>
+        </p><ol>
+          <li>Peminjam : https://klika2c.co.id/borrower</li>
+          <li>Pemberi Pinjaman : https://klika2c.co.id/lender</li>
+        </ol>
+      <p></p>
+      <p>Informasi Pinjaman:<br>
+        Tenor yang diberikan oleh KlikA2C mulai dari 3 sampai 12 bulan,
+        dengan biaya layanan 1 sampai 2% per tahun,
+        serta beban bunga (APR) antara 6 sampai 24% per tahun.</p>
+      <p>Contoh pinjaman di KlikA2C (Data merupakan data simulasi):<br>
+        Nilai Pinjaman : Rp 200.000.000<br>
+        Tenor : 3 bulan<br>
+        Beban Bunga : 24% per tahun (2% per bulan)<br>
+        Biaya Layanan : 1%</p>
+      <p>Maka rincian pinjaman:<br>
+        Cicilan pokok : Rp 66.666.666,67 per bulan<br>
+        Beban Bunga : Rp 4.000.000 per bulan<br>
+        Biaya Layanan : Rp 2.000.000<br>
+        Total Biaya dan Bunga : Rp 14.000.000<br>
+        Estimasi nilai cicilan yang harus dibayar : Rp 71.333.333,33 per bulan<br>
+        Total yang harus dibayar : Rp 214.000.000</p>
+  </div>
+</div></article></main><footer class="lp-footer"><div class="lp-container"><div class="lp-footer-grid"><div><img alt="KlikA2C" class="lp-logo" src="/landing-assets/images/logo-white.png"><p>PT Aman Cermat Cepat</p><p>Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Jakarta 10220 – Indonesia</p><a href="mailto:support@klika2c.com">support@klika2c.com</a></div><nav aria-label="Informasi"><a href="/tentang-kami" data-discover="true">Tentang Kami</a><a href="/cara-bayar" data-discover="true">Cara Bayar</a><a href="/hubungi-kami" data-discover="true">Bantuan</a><a href="/wbs" data-discover="true">Whistleblowing</a><a href="/landing-assets/documents/RIPLAY.pdf">RIPLAY</a></nav><nav aria-label="Kebijakan"><a href="/syarat-ketentuan" data-discover="true">Syarat dan Ketentuan</a><a href="/kebijakan-privasi" data-discover="true">Kebijakan Privasi</a><button>Pengumuman &amp; risiko</button></nav></div><p class="lp-copyright">Copyright KlikA2C 2026</p></div></footer><a class="lp-whatsapp" href="https://wa.me/628113035555" target="_blank" rel="noopener noreferrer" aria-label="Hubungi CS KlikA2C melalui WhatsApp"><img alt="" src="/landing-assets/images/whatsapp-new.png"></a><dialog id="lp-disclaimer" class="lp-dialog" aria-labelledby="lp-disclaimer-title"><img alt="" width="64" src="/landing-assets/images/warning-icon.png"><h2 id="lp-disclaimer-title">Pengumuman</h2><div class=""><p>
+                  KlikA2C adalah penyelenggara layan pendanaan bersama berbasis teknologi yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan ("OJK") berdasarkan surat izin usaha Nomor KEP-87/D.05/2019 pada tanggal 30 September 2019.
+                  <br>
+                  Hati - hati terhadap akun atau aplikasi palsu yang memakai nama Klika2c atau menawarkan fasilitas pinjaman atas nama KlikA2C. KlikA2C tidak bertanggung jawab baik secara langsung maupun tidak langsung atas kerugian atau dampak yang ditimbulkan baik materi maupun non materi terkait setiap tindakan penipuan, pencatutan nama atau sebagai akibat dari transaksi yang dilakukan.
+                  <br>
+                  Cek kebenaran informasi yang kamu terima melalui kontak resmi kami :
+                  <br>
+                  </p><ul>
+                    <li>Nomor Telpon: +62811303555 / +6281585630323</li>
+                    <li>Email : support@klika2c.com</li>
+                  </ul>
+                <p></p>
+                <p class="font-weight-bold text-center">"HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERHUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI"</p></div><button class="lp-button">Saya mengerti</button></dialog></div></div>
+	
+
+</body></html>

@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   <meta charset="utf-8">
+   <meta name="description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat.">
+   <meta name="keywords" content="P2P Lending, cara investasi, Investasi Online, Investasi, peer to peer lending, financial technology, otoritas layanan keuangan, Pemberi Modal Usaha, Fintech OJK P2P Indonesia, inklusi keuangan">
+   
+
+    <meta content="https://estakapital.co.id/assets/img/logo-dark1.png" property="og:image" />
+    <meta property="og:site_name" content="Estakapital" />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="all" />
+    <meta property="og:url" content="https://estakapital.co.id" />
+    <meta property="og:title" content="Investasi Terarah Pada UMKM Untuk Ekonomi Indonesia Yang Lebih Merata" />
+    <meta content="id_ID" property="og:locale">
+    <meta content="website" property="og:type">
+    <meta property="og:description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat." />
+
+   <meta name="author" content="PT Esta Kapital Fintek">
+   <meta name="theme-color" content="#ec971f" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="csrf-token" content="SubjQMFMpkXjf8iwo8SSHcZKSzX4WW80r50UnCJS">
+   <link rel="icon" href="https://estakapital.co.id/assets/front2019/images/favicon.png" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+   <title>Esta Kapital Fintek | Fintech P2P Lending Indonesia</title>
+   <!-- Styles -->
+   <link href="https://estakapital.co.id/assets/front2019/css/bootstrap.min.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/fontawesome/all.min.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/fonts/icomoon/style.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/app.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/carousel.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/aos.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/main.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/custom.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/colorbox.css?v=1.2" rel="stylesheet">
+   <link href="https://estakapital.co.id/assets/front2019/css/mediaQuery.css?v=1.2" rel="stylesheet">
+            <link href="https://estakapital.co.id/assets/front2019/css/zigzag-timeline.css" rel="stylesheet">
+   <style>
+     .ch-grid {
+          margin: 20px 0 0 0;
+          padding: 0;
+          list-style: none;
+          display: block;
+          /* text-align: center; */
+          text-align: left;
+          width: 100%;
+      }
+      .ch-grid li {
+          width: 250px;
+          height: 250px;
+          display: inline-block;
+          margin: 16px;
+      }
+      
+      .ch-item {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        position: relative;
+        cursor: default;
+        box-shadow: inset 0 0 0 16px rgba(255,255,255,0.6), 0 1px 2px rgba(0,0,0,0.1);
+        -webkit-transition: all 0.4s ease-in-out;
+        -moz-transition: all 0.4s ease-in-out;
+        -o-transition: all 0.4s ease-in-out;
+        -ms-transition: all 0.4s ease-in-out;
+        transition: all 0.4s ease-in-out;
+    }
+    .ch-info {
+        position: absolute;
+        background: rgba(243, 183, 15, 0.8);
+        width: inherit;
+        height: inherit;
+        border-radius: 50%;
+        opacity: 0;
+        -webkit-transition: all 0.4s ease-in-out;
+        -moz-transition: all 0.4s ease-in-out;
+        -o-transition: all 0.4s ease-in-out;
+        -ms-transition: all 0.4s ease-in-out;
+        transition: all 0.4s ease-in-out;
+        -webkit-transform: scale(0);
+        -moz-transform: scale(0);
+        -o-transform: scale(0);
+        -ms-transform: scale(0);
+        transform: scale(0);
+        -webkit-backface-visibility: hidden;
+    }
+
+    #speakers h3 {
+          font-size: 18px;
+          margin-bottom: 0px;
+      }
+      .ch-info h3 {
+          color: #fff;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+          font-size: 22px;
+          margin: 0 30px;
+          padding: 45px 0 0 0;
+          height: 140px;
+          font-family: 'Open Sans', Arial, sans-serif;
+          text-shadow: 0 0 1px #fff, 0 1px 2px rgba(0,0,0,0.3);
+          text-align: center;
+      }
+      .ch-info p {
+          color: #fff;
+          /* padding: 10px 5px; */
+          font-style: italic;
+          margin: 0 20px;
+          font-size: 12px;
+          border-top: 1px solid rgba(255,255,255,0.5);
+          opacity: 0;
+          -webkit-transition: all 1s ease-in-out 0.4s;
+          -moz-transition: all 1s ease-in-out 0.4s;
+          -o-transition: all 1s ease-in-out 0.4s;
+          -ms-transition: all 1s ease-in-out 0.4s;
+          transition: all 1s ease-in-out 0.4s;
+          text-align: center;
+      }
+      .ch-item:hover {
+          box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1), 0 1px 2px rgba(0,0,0,0.1);
+      }
+      .ch-item:hover .ch-info {
+          -webkit-transform: scale(1);
+          -moz-transform: scale(1);
+          -o-transform: scale(1);
+          -ms-transform: scale(1);
+          transform: scale(1);
+          opacity: 1;
+      }
+      .ch-item:hover .ch-info p {
+          opacity: 1;
+      }
+      .ch-grid li h5 {
+        text-align: center;
+          font-weight: 700;
+          color: #fff;
+          line-height: 1.4;
+          margin: 0 0 15px;
+          background-color: #ff9607;
+          border-radius: 10px;
+          font-size: 14px;
+      }
+
+      .scroll-data::-webkit-scrollbar {
+          width: 0.5em;
+      }
+      
+      .scroll-data::-webkit-scrollbar-track {
+          -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+      }
+      
+      .scroll-data::-webkit-scrollbar-thumb {
+        background-color: #cd7701;
+        
+        outline: 1px solid #ff9607;
+      }
+
+      .btn-light {
+          color: #212529;
+          background-color: transparent;
+          border-color: #f8f9fa;
+          color: #fff;
+          border: 1px solid #fff;
+          text-align: left;
+      }
+      .btn-light:hover {
+        color: #ffffff;
+        background-color: #ff9300;
+        border-color: #ffffff;
+      }
+
+      .btn-light:not(:disabled):not(.disabled):active, .btn-light:not(:disabled):not(.disabled).active, .show > .btn-light.dropdown-toggle {
+        color: #ffffff;
+        background-color: #9e5b00;
+        border-color: #ab6200;
+      }
+      .btn-light:focus, .btn-light.focus {
+          box-shadow: 0 0 0 0.2rem rgb(249, 158, 33);
+      }
+   </style>
+
+    <style>
+      .dark {
+          background-color: #222;
+          color: #e6e6e6;
+          border-color: #e6e6e6;
+      }
+      .card .dark {
+        background-color: #3e3e3e;
+        color: #101010;
+      }
+      #overlay{
+        position:fixed;
+        z-index:99999;
+        top:0;
+        left:0;
+        bottom:0;
+        right:0;
+        background:#fff;
+        /* background:rgba(0,0,0,0.9); */
+        transition: 1s 0.4s;
+      }
+      #progress{
+        height:1px;
+        background:#ff9607;
+        position:absolute;
+        width:0;
+        top:50%;
+      }
+      #progstat{
+        font-size:0.7em;
+        letter-spacing: 3px;
+        position:absolute;
+        top:50%;
+        margin-top:-40px;
+        width:100%;
+        text-align:center;
+        color:#ff9607;
+      }
+      #whatsapp-cs {
+        box-sizing: content-box;
+        padding: 5px 0px 0px 5px;
+        font-family: arial;
+        font-size: 12px;
+        transition: 1s;
+        position: fixed;
+        /* bottom: 55px;
+        right: 5px; */
+        bottom: 92px;
+        right: 10px;
+        z-index: 9000;
+      }
+      #whatsapp-cs #icon-wa {
+        background: url('assets/front2019/images/icons/CS-icon.png') no-repeat center;
+      }
+      #whatsapp-cs .wacs-icon {
+        -webkit-border-radius: 47px;
+        /* border-radius: 47px; */
+        /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+        /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        text-decoration: none;
+        height: 60px;
+        width: 60px;
+        font-weight: bold;
+        /* color: #ffffff; */
+        display: block;
+        padding: 10px;
+      }
+      .triggerButton + label {
+        background: url('assets/img/icon/customer-service.png') no-repeat center;
+        cursor: pointer;
+        background-size: cover;
+        position: relative;
+        right: 5px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        z-index: 2147483648;
+      }
+      .triggerButton {
+        display: none;
+      }
+      #faq_floating_fab {
+        box-sizing: content-box;
+        padding: 5px 0px 0px 5px;
+        font-family: arial;
+        font-size: 12px;
+        transition: 1s;
+        position: fixed;
+        bottom: 40px;
+        right: 10px;
+        z-index: 9000;
+      }
+      #faq_floating_fab #icon {
+        background: url('assets/img/icon/faq.png') no-repeat center;
+      }
+      #faq_floating_fab .faq-icon {
+        -webkit-border-radius: 47px;
+        /* border-radius: 47px; */
+        /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+        /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        text-decoration: none;
+        height: 60px;
+        width: 60px;
+        font-weight: bold;
+        /* color: #ffffff; */
+        display: block;
+        padding: 10px;
+      }
+      .triggerButton:checked ~ .one {
+          background: url('assets/img/icon/whatsapp-cs.png') no-repeat center;
+          transform: translateX(-5em);
+          transition-delay: .2s;
+      }
+      .triggerButton:checked ~ .one, .triggerButton:checked ~ .two, .triggerButton:checked ~ .three {
+          opacity: 1;
+      }
+      .one, .two, .three {
+        cursor: pointer;
+        position: absolute;
+        right: 1em;
+        bottom: 1em;
+        padding: 1em;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        opacity: 0;
+        z-index: 1;
+        transform: rotateZ(90deg);
+        font-size: 1em;
+        color: #fff;
+        transition-property: all;
+        transition-duration: .35s;
+        transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      .triggerButton:checked ~ .two {
+        background: url('assets/img/icon/call-cs.png') no-repeat center;
+        transform: translateX(-3.5em) translateY(-4.2em);
+        transition-delay: .1s;
+        background-size: 44px;
+      }
+      .site-navbar .site-navigation .site-menu > li > a {
+        padding: 4px 10px !important;
+      }
+      .site-navbar .site-navigation .site-menu .has-children > a::before {
+        left: 90%;
+        right: unset !important;
+      }
+      @media (min-width: 481px) and (max-width: 767px) {
+        .site-mobile-menu .site-mobile-menu-header {
+          padding-left: 13% !important;
+        }
+        .site-mobile-menu .site-mobile-menu-header .site-mobile-menu-close span {
+          font-size: 22px !important;
+          text-align: center !important;
+          vertical-align: middle !important;
+        }
+        .site-mobile-menu .site-nav-wrap .arrow-collapse:hover {
+          color: #ff9607;
+        }
+      }
+      @media (min-width: 320px) and (max-width: 480px) {
+        .site-mobile-menu .site-mobile-menu-header {
+          padding-left: 13% !important;
+        }
+        .site-mobile-menu .site-mobile-menu-header .site-mobile-menu-close span {
+          font-size: 22px !important;
+          text-align: center !important;
+          vertical-align: middle !important;
+        }
+        .site-mobile-menu .site-nav-wrap .arrow-collapse:hover {
+          color: #ff9607;
+        }
+      }
+    </style>
+</head>
+
+<body>
+    <div id="whatsapp-cs">
+        <input id="triggerButton" class="triggerButton" type="checkbox" />
+      <label for="triggerButton"></label>
+      <div class="one" onclick="window.open('https://api.whatsapp.com/send?phone=6282213366783', '_blank')"></div>
+      <div class="two" onclick="window.open('tel:+6282123560303', '_blank')"></div>
+      
+    </div>
+    <div id="faq_floating_fab">
+      <a id="icon" class="faq-icon" href="./faq"></a>
+    </div>
+
+      <div id="overlay">
+            <div id="progstat"></div>
+            <div id="progress"></div>
+          </div>
+   <header class="header_area">
+         <div class="site-mobile-menu">
+   <div class="site-mobile-menu-header">
+      
+            
+         <a href="https://estakapital.co.id/login"><button class="btn border border-warning rounded" style="">Masuk</button></a>
+         <a href="https://estakapital.co.id/registrasi-lender"><button class="btn border border-warning rounded" style="background-color: #ff9607;color: #fff !important;">Daftar</button></a>
+            <div class="site-mobile-menu-close mt-3">
+         <span class="icon-close2 js-menu-toggle"></span>
+      </div>
+   </div>
+   <div class="site-mobile-menu-body"></div>
+</div>
+<!-- .site-mobile-menu -->
+
+<div class="site-navbar-wrap js-site-navbar">
+      <div class="site-navbar">
+         <nav class="navbar fixed-top site-navigation text-right">
+            <div class="navbar-brand">
+                  <a  href="https://estakapital.co.id">
+                     <img width="100" class="logo-img logo-img-active" src="https://estakapital.co.id/assets/front2019/images/logo-dark1.png" alt="Esta Kapital Fintek">
+                  </a>
+                  <img width="150" class="logo-img logo-img-active" src="https://estakapital.co.id/assets/front2019/images/portrait/terdaftar-dan-diawasi-ojk.png" alt="Esta Kapital Fintek">
+            </div>
+            
+            <div class="d-inline-block d-lg-none py-3">
+               <a href="javascript:void(0)" class="site-menu-toggle js-menu-toggle text-black"><span class="icon-menu h3"></span></a>
+            </div>
+
+            <ul class="site-menu js-clone-nav d-none d-lg-block">
+               <li class="has-children active">
+                  <a href="#">Pendanaan</a>
+                  <ul class="dropdown arrow-top">
+                     <li><a href="https://estakapital.co.id/individu">Individu</a></li>
+                     <li><a href="https://estakapital.co.id/institusi">Institusi</a></li>
+                     <li><a href="https://estakapital.co.id/kemitraan">Kemitraan</a></li>
+                  </ul>
+               </li>
+               <li><a href="https://estakapital.co.id/tentang-kami">Profile</a></li>
+               
+               <li><a href="https://estakapital.co.id/hubungi-kami">Hubungi Kami</a></li>
+                                                            </ul>
+         </nav>
+      </div>
+</div>
+   </header>
+
+      <div id="myCarousel" class="owl-carousel owl-theme"> 
+        <img class="img-wrap" src="https://estakapital.co.id/assets/front2019/images/background/background_profile.jpg">
+</div>   
+<div class="container-fluid p-4">
+   <div class="row justify-content-center">
+     <div class="col-md-12 col-lg-12">
+       <h1 class="underline text-center">Visi & Misi</h1>
+       <h1 class="text-center">"Membangun Komunitas Tanpa Kemiskinan"</h1>
+     </div>
+   </div>
+</div>
+
+<div class="container-fluid">
+   <div class="row justify-content-center">
+     <div class="col-md-12 col-lg-6 text-center">
+      <img src="https://estakapital.co.id/assets/front2019/images/team/visimisi.png" class="img-fluid" alt="Responsive image">
+     </div>
+     <div class="col-md-12 col-lg-6">
+       <ul class="checklist">
+          <li>
+             <h4 class="text-warning"><strong>Menjangkau semua kalangan</strong></h4>
+             Memberi Kemudahan Kepada orang-orang yang Memiliki Keterbatasan Finansial.
+          </li>
+          <li>
+             <h4 class="text-warning"><strong>Merangkul tanpa membedakan</strong></h4>
+            Micro Lending Community yang Menggabungkan Pemberi Pinjaman dan Penerima Pinjaman Tanpa Adanya Batasan Jarak atau Perbedaan.
+         </li>
+         <li>
+            <h4 class="text-warning"><strong>Membangun cita-cita</strong></h4>
+            Menjadi Perusahaan Finansial  Teknologi yang Inovatif dan Terpercaya di Indonesia.
+         </li>
+       </ul>
+     </div>
+   </div>
+</div>
+
+<div class="container-fluid bg-light p-4">
+   <h1 class="underline text-center">Sejarah Perusahaan</h1>
+   <img src="https://estakapital.co.id/assets/front2019/images/icon/timeline.jpg" class="img-fluid">
+</div>
+
+
+<div class="container" style="padding-top: 4%; padding-bottom: 4%;">
+    <div class="row justify-content-center overlap-section overlap-counting py-3 couterMobile"> 
+      <div class="col-md-3 text-center tron tronAkumulasi" style="border-right-color: #ff9607; color: #515769; font-weight: 600;">
+         <h1 style="font-weight: 600;">
+            <i class="far fa-credit-card" style="color:#515769;"></i>
+                        <span class="count" data-timer="2000" data-prefix="M" data-val="42.09" style="color:#515769; font-weight: unset;"></span>
+         </h1>
+         TOTAL AKUMULASI PINJAMAN 2019
+      </div>
+      <div class="col-md-3 text-center tron tronAkumulasi" style="border-right-color: #ff9607; color: #515769; font-weight: 600;">
+         <h1 style="font-weight: 600;" >
+            <i class="far fa-credit-card" style="color:#515769;"></i>  
+            <span class="count" data-timer="2000" data-prefix="M" data-val="16.95"   style="color:#515769; font-weight: unset;"></span>
+        </h1> 
+         TOTAL OUTSTANDING PINJAMAN
+      </div>
+      <div class="col-md-3 text-center tron tronAkumulasi" style="border-right-color: #ff9607; color: #515769; font-weight: 600;">
+         <h1 style="font-weight: 600;">
+            <i class="fas fa-users" style="color:#515769;"></i>   
+          <span  class="count" data-timer="2000" data-val="19982" style="color:#515769; font-weight: unset;"></span>
+         </h1>
+         JUMLAH AKUMULASI BORROWER <br> ( INDIVIDU )
+      </div>
+      <div class="col-md-3 text-center tron tronAkumulasi" style="border-right-color: #ff9607; color: #515769; font-weight: 600;">
+        <h1 style="font-weight: 600;" >
+            <i class="fas fa-users" style="color:#515769;"></i>
+            <span class="count" data-timer="2000" data-val="7025" style="color:#515769; font-weight: unset;"></span>
+        </h1>
+        JUMLAH BORROWER AKTIF (INDIVIDU)
+      </div>
+   </div>
+  </div>
+
+<div class="container-fluid p-4">
+   <h1 class="underline text-center">Nilai Dasar</h1>
+   <div class="row justify-content-center">
+      <div class="col-lg-2 text-center" >
+         <img src="https://estakapital.co.id/assets/front2019/images/team/I.png" class="img-fluid" style="border-radius: 50%;padding: 0 20px;">
+         <i class="fas fa-caret-down" style="font-size:50px;color: #766c63;"></i>
+         <h5 class="text-warning" style="height: 40px;"><strong>I</strong><strong class="text-brown">NTEGRITY</strong></h5>
+         <p><strong>BERTANGGUNG JAWAB & JUJUR</strong></p>
+      </div>
+      <div class="col-lg-2 text-center" >
+         <img src="https://estakapital.co.id/assets/front2019/images/team/B.png" class="img-fluid" style="border-radius: 50%;padding: 0 20px;">
+         <i class="fas fa-caret-down" style="font-size:50px;color: #766c63;"></i>
+         <h5 class="text-warning" style="height: 40px;"><strong>B</strong><strong class="text-brown">EST EFFORT</strong></h5>
+         <p><strong>MEMBERIKAN POTENSI TERBAIK</strong></p>
+      </div>
+      <div class="col-lg-2 text-center" >
+         <img src="https://estakapital.co.id/assets/front2019/images/team/E.png" class="img-fluid" style="border-radius: 50%;padding: 0 20px;">
+         <i class="fas fa-caret-down" style="font-size:50px;color: #766c63;"></i>
+         <h5 class="text-warning" style="height: 40px;"><strong>E</strong><strong class="text-brown">XCELLENT<br/>SERVICE</strong></h5>
+         <p><strong>MEMBERIKAN PELAYANAN TERBAIK</strong></p>
+      </div>
+      <div class="col-lg-2 text-center" >
+         <img src="https://estakapital.co.id/assets/front2019/images/team/S.png" class="img-fluid" style="border-radius: 50%;padding: 0 20px;">
+         <i class="fas fa-caret-down" style="font-size:50px;color: #766c63;"></i>
+         <h5 class="text-warning" style="height: 40px;"><strong>S</strong><strong class="text-brown">OP IS<br/>NUMBER 1</strong></h5>
+         <p><strong>MEMATUHI SOP YANG TELAH DITERAPKAN</strong></p>
+      </div>
+      <div class="col-lg-2 text-center" >
+         <img src="https://estakapital.co.id/assets/front2019/images/team/T.png" class="img-fluid" style="border-radius: 50%;padding: 0 20px;">
+         <i class="fas fa-caret-down" style="font-size:50px;color: #766c63;"></i>
+         <h5 class="text-warning" style="height: 40px;"><strong>T</strong><strong class="text-brown">RUST &<br/>RESPECT</strong></h5>
+         <p><strong>SALING PERCAYA & MENGHORMATI</strong></p>
+      </div>
+   </div>
+</div>
+
+<div class="container-fluid bg-light">
+   <h1 class="underline text-center" style="padding-top: 22px; ">Pemegang Saham</h1>
+   <div class="row justify-content-center" style="padding: 1.5% 5% 1.5% 5%;">
+          <div class=" col-lg-6 col-md-6 col-xs-12  no-gutters" style="padding-bottom: 4%;">
+        
+
+       <div class="card" style="width: auto; min-height: auto;">
+          <div class="row no-gutters">
+            <div class="col-md-6 col-xs-12">
+              <img src="https://estakapital.co.id/assets/front2019/images/team/melvin.jpg" class="card-img" alt="...">
+            </div>
+            <div class="col-md-6 col-xs-12" style="background-color: #ff9607; color: #fff;">
+              <div class="card-body scroll-data">
+                <h5 class="card-title" style="font-weight: 600;">Melvin Wangkar</h5>
+                <p class="card-text" style="font-size: 14px;">Melvin Wangkar lahir pada tahun 1990, berdomisili di Jakarta Pusat. Beliau mendapatkan gelar Bachelor of Finance dari Indiana University Kelly School of Business pada tahun 2012. Beliau merupakan Pemegang Saham Pengendali PT Esta Kapital Fintek yang mewakili PT Esta Kapital Investama sebagai Pemegang Saham Utama PT Esta Kapital Fintek. Beliau telah memiliki pengalaman pada bidang keuangan sejak tahun 2013.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+       </div>
+</div>
+
+<div class="container-fluid bg-light" style="margin-bottom: 40px; background-color: #fff !important;">
+   <h1 class="underline text-center" style="padding-top: 22px;  ">Dewan Komisaris</h1>
+   <div class="row  " style="padding: 1.5% 12% 1.5% 12%; background-color: #fff !important;">
+          <div class=" col-lg-6 col-md-6 col-xs-6   " style="padding: 0% 8%;">
+        
+
+       <div class="card text-white bg-warning">
+        <img src="https://estakapital.co.id/assets/front2019/images/team/lukmanxxx.jpg" style="height: 350px; object-fit: cover;"class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title" style='font-family: "Nunito", sans-serif; font-weight: 600;'>LUKMAN NELAM</h5>
+          
+          <a href="javascript:;" data-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample" class="btn btn-block btn-light collapse-komisaris" data-id="LUKMAN NELAM" data-bio="Lukman Nelam berperan sebagai Komisaris Utama di PT Esta Kapital Fintek. Berkelahiran tahun 1965 di Pekanbaru, beliau menitis karirnya sejak memperoleh gelar Sarjana dari jurusan Manajemen di Universitas Lancang Kuning pada tahun 1995 hingga 2018 saat menjabat sebagai Senior Vice President di BFI Finance. Dengan  pengalaman puluhan tahun di bidang keuangan, terutama pembiayaan, bersama PT BFI Finance Indonesia Tbk, beliau membawa profesionalisme dan keahlian dalam membentuk tim dan memberikan pengawasan di setiap proses bisnis Esta Kapital. Beliau memberikan dampak positif kepada Esta Kapital dengan keahliannya di bidang IT, Human Capital &amp; Strategic Decision." data-title="Komisaris Utama"> Komisaris Utama <span class="text-right" style="float: right;" id="carret-right-LUKMAN_NELAM"><span class="fa fa-angle-right"></span></span></a>
+        </div>
+      </div>
+       
+        
+      </div>
+            
+          <div class=" col-lg-6 col-md-6 col-xs-6   " style="padding: 0% 8%;">
+        
+
+       <div class="card text-white bg-warning">
+        <img src="https://estakapital.co.id/assets/front2019/images/team/ronixxx.jpg" style="height: 350px; object-fit: cover;"class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title" style='font-family: "Nunito", sans-serif; font-weight: 600;'>RONY HARIANTO</h5>
+          
+          <a href="javascript:;" data-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample" class="btn btn-block btn-light collapse-komisaris" data-id="RONY HARIANTO" data-bio="Rony Harianto merupakan Komisaris PT Esta Kapital Fintek. Lahir tahun 1977, beliau mendapatkan gelar Sarjana dari jurusan Akuntansi di Universitas Tarumanegara pada tahun 2000. Memiliki kemampuan dalam bidang operasional dan keuangan berkat pengalamannya sebagai auditor di KAP Utoyo dan Sugito pada tahun 2001, beliau memulai karirnya pada bidang keuangan dan pembiayan bersama PT BFI Finance Indonesia Tbk hingga tahun 2014 sebagai Dept. Head Product Mortgage. Saat ini beliau juga menjabat sebagai Direktur Utama PT Esta Dana Ventura, yang membuatnya semakin ahli dalam bidang operasional penyaluran pinjaman produktif. Berkat perjalanan karir yang panjang tersebut, beliau dapat memberikan bimbingan hingga perencanaan teknis untuk proses bisnis Esta Kapital." data-title="Komisaris"> Komisaris <span class="text-right" style="float: right;" id="carret-right-RONY_HARIANTO"><span class="fa fa-angle-right"></span></span></a>
+        </div>
+      </div>
+       
+        
+      </div>
+            
+              <div class="col-md-12 col-xs-12" style="padding: 2% 8%;">
+        <div class="collapse" id="collapse-bio">
+          <div class="card card-body">
+            <h5 class="card-title" id="content-name" style='font-family: "Nunito", sans-serif; font-weight: 600;'>Special title treatment</h5>
+            <h6 class="card-title" id="content-title" style='font-family: "Nunito", sans-serif; font-weight: 600;'>Special title treatment</h6>
+            <p class="card-text" id="content-bio">With supporting text below as a natural lead-in to additional content.</p>
+            <input type="hidden" name="firstInput">
+          </div>
+        </div>
+    </div>
+       </div>
+</div>
+
+<div class="container-fluid bg-light" style="margin-bottom: 40px; background-color: #f8f9fa !important;">
+   <h1 class="underline text-center" style=" padding-top: 3%; background-color: #f8f9fa; ">Direksi</h1>
+   <div class="row justify-content-center" style="padding: 3% 5% 3% 5%;">
+         <div class=" col-lg-6 col-md-6 col-xs-12 ">
+        
+
+       <div class="card" style="width: auto; min-height: auto;">
+          <div class="row no-gutters">
+            <div class="col-md-6 col-xs-12">
+              <img src="https://estakapital.co.id/assets/front2019/images/team/yefta-surya.jpg" class="card-img" alt="...">
+            </div>
+            <div class="col-md-6 col-xs-12" style="background-color: #ff9607; color: #fff;">
+              <div class="card-body">
+                <h5 class="card-title" style="font-weight: 600;">YEFTA SURYA GUNAWAN</h5>
+                <h5 class="card-title">Direktur Utama</h5>
+                <p class="card-text" style="font-size: 13px;">Warga negara Indonesia, lahir pada tahun 1991, berdomisili di Jakarta Barat. Beliau menjabat sebagai Direktur Utama PT. Esta Kapital Fintek. Sebelumnya beliau pernah menjabat sebagai Direktur Membership di Keiretsu Forum, sebuah grup Angel Investor, di Seattle tahun 2017. Beliau mendapatkan gelar MBA di Seattle University Albers School of Business pada tahun 2017 dan Bachelor of Finance di Indiana University Kelley School of Business pada tahun 2012.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+       </div>
+</div>
+
+<div class="container-fluid bg-light" style="background-color: #fff !important; padding-right: 0;padding-left: 0;margin-bottom: 40px;">
+   <h1 class="underline text-center" style="padding-top: 20px;">Tim Kami</h1>
+   <div class="row" style="display: unset !important; flex-wrap: unset;">
+      <ul class="ch-grid">
+          <div class="col-lg-12" style="text-align:center;">
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/ervin.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>YOSEF ERVIN RIADI</h3>
+                          <p>Memiliki keahlian dan pengalaman profesional dalam bidang perpajakan selama lebih dari 9 tahun sebelum bergabung dengan Esta Kapital.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>GENERAL MANAGER</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/yohanes.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>YOHANES HANDOKO</h3>
+                          <p>Sebelum bergabung dengan Esta Kapital, telah memiliki pengalaman profesional di bidang IT selama lebih dari 10 tahun.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>HEAD of IT FINTECH</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/mutiara.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>MUTIARA MAULIDA SARI</h3>
+                          <p>Sebelum bergabung dengan Esta Kapital memiliki pengalaman lebih dari 5 tahun di bidang marketing.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>BUSINESS DEVELOPMENT</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/deven.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>DEVEN PRAWITO</h3>
+                          <p>Memiliki pengalaman profesional sebagai System Analyst selama 7 tahun, sebelum bergabung dengan Esta Kapital.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>IT SYSTEM ANALYST</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/kistanto.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>KISTANTO</h3>
+                          <p>Sebelum bergabung dengan Esta Kapital, telah memiliki pengalaman profesional lebih dari 4 tahun dalam pengembangan aplikasi perbankan.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>HEAD of IT DEVELOPER</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/jessy.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>JESSY NUR APRILIANTI</h3>
+                          <p>Sarjana akuntansi perpajakan dari STIE Ahmad Dahlan. Memiliki pengalaman lebih dari 3 tahun di bagian keuangan &amp; perpajakan.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>FINANCE SPECIALIST</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/budi.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>RONI BUDI</h3>
+                          <p>Sarjana Administrasi Publik Universitas Diponegoro dan telah aktif sebagai freelance content writer sebelum bergabung dengan Esta Kapital</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>CONTENT WRITER</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/dika.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>CHANDIKA KHOLBI</h3>
+                          <p>Lulusan Akuntansi Perbanas Institute yang telah memiliki pengalaman selama 4 tahun sebelum bergabung dengan Esta Kapital.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>ACCOUNTING</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/irene.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>IRENE PUTRI W.</h3>
+                          <p>Lulus sebagai Ahli Madya dari Akademi Sekretari di Perguruan Tinggi Lepisi. Telah memiliki pengalaman selama 2 tahun sebagai Customer Service.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>COSTUMER SERVICE</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/bian.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>BIAN PRAMANA PUTRA</h3>
+                          <p>Bachelor of Information Technology STMIK Raharja dan memiliki pengalaman sebagai desain grafis.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>GRAPHIC DESIGNER</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/sultan.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>UU SUNANDAR</h3>
+                          <p>Telah memiliki 20 tahun pengalaman sebagai IT Infrastructure di berbagai perusahaan, sebelum memutuskan bergabung dengan Esta Kapital.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>IT INFRASTRUCTURE</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/havies.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>TEUKU AVIESHENA</h3>
+                          <p>Sebelum bergabung dengan Esta Kapital, telah memiliki pengalaman kurang lebih 3 tahun sebagai Data Warehouse, dan IT Operasional.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>IT OPERATIONAL</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/arfan.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px; " onclick="">
+                      <div class="ch-info">
+                          <h3>ARFAN AZHARI</h3>
+                          <p>Memiliki pengalaman sebagai developer.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>DEVELOPER</h5>
+              </li>
+                          <li>
+                  <div class="ch-item ch-img-1" style="background-image: url('https://estakapital.co.id/assets/front2019/images/team/iqbal.png'); background-repeat: no-repeat; object-fit: cover; background-size: 280px;  background-position-y: 20px; " onclick="">
+                      <div class="ch-info">
+                          <h3>M. IQBAL</h3>
+                          <p>Telah memiliki pengalaman selama 2 tahun sebagai Mobile Developer sebelum bergabung dengan Esta Kapital.</p>
+                      </div>
+                  </div>
+                  <br>
+                  <h5>MOBILE DEVELOPER</h5>
+              </li>
+                      </div>
+      </ul>
+  </div>
+   
+    
+    
+      
+        
+
+
+       
+       <!-- Card Regular -->
+        
+        <!-- Card Regular -->
+
+        
+
+        
+        
+        
+      
+      
+   
+</div>
+   <div class="modal" id="myModalLoader" role="dialog" style="z-index: 10050;opacity:1;" style="padding-top: 300px !important;">
+   
+</div> 
+   <footer class="footer text-center">
+      <div class="container">
+   <div class="row">
+      <div class="col-12 col-sm-6 col-lg-4">
+         <h6>PT Esta Kapital Fintek telah<br/>terdaftar dan diawasi oleh:</h6>
+         <div class="text-center">
+            <a href="https://www.ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/OJK-Certifies-Esta-Kapital-Fintek-as-Registered-IT-Based-Money-Lending-Services-Provider.aspx"
+               target="_blank">
+               <img src="https://estakapital.co.id/assets/front2019/images/mitra/ojk.png" alt="OJK" width="180" class="img-fluid">
+               <h6 class="text-white">S-5961/NB.111/2017</h6>
+            </a>
+            <ul class="media-sosial text-center p-0">
+               <li><a class="text-white fab fa-facebook-f fb" target="_blank" href="https://www.facebook.com/estakapitalfintek/"></a></li>
+               <li><a class="text-white fab fa-instagram ig" target="_blank" href="https://www.instagram.com/estakapitalfintek/"></a></li>
+               <li><a class="text-white fab fa-youtube yt" target="_blank" href="https://www.youtube.com/channel/UCHyCdsmXOU56X89Vz2_4NWQ"></a></li>
+            </ul>
+         </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 px-5 text-left">
+         <h5>HUBUNGI KAMI</h5>
+         <div class="row">
+            <div class="col-1" style="padding-right:0"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="col-11" style="padding:0 1rem">Wisma D'Esta Komplek Komersial Sektor II Blok AH No. 7A BSD City Tangerang Selatan 15318.</div>
+         </div>
+         <div class="row">
+            <div class="col-1" style="padding-right:0"><i class="fas fa-phone-office"></i></div>
+            <div class="col-11" style="padding:0 1rem">021-80634563</div>
+         </div>
+         <div class="row">
+            <div class="col-1" style="padding-right:0"><i class="fas fa-phone"></i></div>
+            <div class="col-11" style="padding:0 1rem">082123560303</div>
+         </div>
+         <div class="row">
+            <div class="col-1" style="padding-right:0"><i class="fab fa-whatsapp"></i></div>
+            <div class="col-11" style="padding:0 1rem">082213366783</div>
+         </div>
+         <div class="row">
+            <div class="col-1" style="padding-right:0"><i class="far fa-envelope"></i></div>
+            <div class="col-11" style="padding:0 1rem">support@estakapital.co.id</div>
+         </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 px-5 text-left">
+         <img src="https://estakapital.co.id/assets/front2019/images/mitra/afpi_Asosiasi_Fintech_Pendanaan_Bersama_Indonesia.png" alt="AFPI" width="225" class="img-fluid">
+         <img src="https://estakapital.co.id/assets/front2019/images/mitra/SSL-Secure-Connection.png" alt="SSL Secure Connection" width="225" class="img-fluid">
+      </div>
+   </div>
+</div>
+
+<div class="container line mb-3"></div>
+<div class="container">
+   <div class="text-justify" style="padding-right: 15px;padding-left: 15px;">
+      <h6>Perhatian:</h6>
+      <p>Biaya-biaya (flat p.a.): Bunga Bersih: 8-12%, Biaya Jasa Platform: 1%, Collection Fee : 10-14%, Admin Fee : 8-10%, Training Fee : 8-13%</p>
+      
+      <ol class="">
+         <li>Layanan Pinjam-Meminjam melalui Teknologi Informasi (online) ini merupakan kesepakatan perdata dan keputusan antara
+            Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko dan akibat hukum sepenuhnya ditanggung oleh
+            masing-masing pihak.</li>
+         <li>Risiko kredit atau gagal bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam-meminjam sepenuhnya
+            ditanggung oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal
+            bayar yang terjadi.</li>
+         <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi pinjaman dan/atau Penerima pinjaman) mengakses,
+            memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di
+            dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun
+            lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna,
+            dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan
+            sebelum memperoleh persetujuan yang dimaksud.</li>
+         <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman mengenai pinjam-meminjam yang memadai disarankan
+            untuk tidak menggunakan layanan ini.
+         </li>
+         <li>Penerima Pinjaman wajib mempertimbangkan tingkat suku bunga pinjaman berikut biaya-biaya lain sesuai dengan kemampuan
+            dalam melunasi pinjaman.
+         </li>
+         <li>Setiap kecurangan yang terjadi atau dilakukan secara sengaja akan tercatat secara digital di dunia maya dan berpotensi
+            dapat diketahui masyarakat luas, serta dapat menjadi alat bukti hukum yang sah menurut peraturan mengenai informasi
+            dan transaksi elektronik dalam proses hukum.
+         </li>
+         <li>Pengguna layanan ini disarankan untuk terlebih dahulu membaca dan memahami seluruh informasi yang diberikan sebelum
+            membuat keputusan untuk bergabung menjadi Pemberi atau Penerima Pinjaman.
+         </li>
+         <li>Pemerintah dalam hal ini Otoritas Jasa Keuangan (OJK), tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan
+            oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna)
+            terhadap ketentuan Perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi pinjaman
+            dan/atau Penerima pinjaman.
+         </li>
+         <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau
+            yang melibatkan Penyelenggara, Pemberi pinjaman dan/atau Penerima pinjaman wajib dilakukan melalui escrow account
+            dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016
+            tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap
+            ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara
+            wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran
+            hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum
+            Perdata.
+         </li>
+      </ol>
+      <p>
+         PT Esta Kapital Fintek merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia, sebagai penyelenggara layanan
+         pinjam-meminjam uang berbasis teknologi informasi, atau Peer to Peer (P2P) Fintech Lending, telah terdaftar secara
+         resmi di Otoritas Jasa Keuangan (OJK) dengan nomor registrasi S-5961/NB.111/2017 , pada 8 Desember 2017.
+      </p>
+      <p>
+         Dengan demikian, pelaksanaan kegiatannya diawasi secara ketat berdasarkan Peraturan OJK Nomor 77/01-2016 mengenai Layanan
+         Pinjam-Meminjam Uang Berbasis Teknologi Informasi.
+      </p>
+      <p>
+         Pendanaan dan pinjaman yang ditempatkan di rekening Esta Kapital Fintek adalah tidak dan tidak akan dianggap sebagai simpanan
+         yang diselenggarakan oleh Esta Kapital Fintek seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan
+         di Indonesia. Esta Kapital Fintek tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang
+         terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs estakapital.co.id.
+      </p>
+   </div>
+</div>
+<div class="container line thin mb-2"></div>
+<div class="container text-left">&copy; 2019 PT. Esta Kapital Fintek. All Rights Reserved.
+</div>   </footer>
+
+   <a href="javascript:void(0);" class="js-back-to-top back-to-top back-to-top-is-visible"><i style="font-size:25px;color:grey;" class="fa"></i></a>
+  
+   <!-- Bootstrap core JavaScript  -->
+   
+   <script src="https://estakapital.co.id/assets/front2019/js/jquery-3.3.1.min.js" type="text/javascript"></script>
+      <script src="https://estakapital.co.id/assets/front2019/js/bootstrap.min.js" type="text/javascript"></script>
+   <script src="https://estakapital.co.id/assets/front2019/js/aos.js" type="text/javascript"></script>
+   <script src="https://estakapital.co.id/assets/front2019/js/main.js" type="text/javascript"></script>
+   <script src="https://estakapital.co.id/assets/front2019/js/custom.js" type="text/javascript"></script>
+   <script src="https://estakapital.co.id/assets/vendor/jquery.back-to-top.js" type="text/javascript"></script>
+   <script src="https://estakapital.co.id/assets/front2019/js/jquery.colorbox.js" type="text/javascript"></script>
+   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-117437879-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-117437879-1');
+  </script>
+   <script>
+      $(function() {
+         $(".ajax").colorbox();
+         $(".iframe").colorbox({iframe:true, width:"80%", height:"80%"});
+      });
+
+   </script>
+
+   <script>
+   ;(function(){
+  function id(v){return document.getElementById(v); }
+  function loadbar() {
+    var ovrl = id("overlay"),
+        prog = id("progress"),
+        stat = id("progstat"),
+        img = document.images,
+        c = 0;
+        tot = img.length;
+
+    function imgLoaded(){
+      c += 1;
+      var perc = ((100/tot*c) << 0) +"%";
+      prog.style.width = perc;
+      stat.innerHTML = "Loading "+ perc;
+      if(c===tot) 
+      
+      return doneLoading();
+    }
+    function doneLoading(){
+      ovrl.style.opacity = 0;
+      setTimeout(function(){ 
+        ovrl.style.display = "none";
+      }, 1200);
+    }
+    for(var i=0; i<tot; i++) {
+      var tImg     = new Image();
+      tImg.onload  = imgLoaded;
+      tImg.onerror = imgLoaded;
+      tImg.src     = img[i].src;
+    }    
+  }
+  document.addEventListener('DOMContentLoaded', loadbar, false);
+}());
+   </script>
+   <script src="https://estakapital.co.id/assets/front2019/js/owl.carousel.min.js"></script>
+<script>
+$(document).ready(function(e) {
+      $('.collapse-komisaris').on('click', function(e) {
+      var check = $('[name="firstInput"]').val();
+      var nama = $(this).data('id');
+      var bio = $(this).data('bio');
+      var title = $(this).data('title');
+      var mobile = nama.replace(' ', '_');
+      if($('[name="firstInput"]').val()) {
+
+      } else {
+        $('[name="firstInput"]').val(nama);
+      }
+      if(check === nama) {
+        $('#carret-right-'+mobile).hide().html('<span class="fa fa-angle-right"></span>').fadeIn('slow');
+        $('#collapse-bio').removeClass('show');
+        $('[name="firstInput"]').val('');
+      } else {
+        $('#carret-right-'+mobile).hide().html('<span class="fa fa-angle-down"></span>').fadeIn('slow');
+        if($('#collapse-bio').hasClass('show')) {
+          $('#collapse-bio').removeClass('show');
+          $('#collapse-bio').addClass('show');
+        } else {
+          $('#collapse-bio').addClass('show');
+        }
+        $('#content-name').hide().html(nama).fadeIn('slow');
+        $('#content-title').hide().html(title).fadeIn('slow');
+        $('#content-bio').hide().html(bio).fadeIn('slow');
+      }
+    })
+    
+  $('.infotkb90').mouseover(function(){
+      $('.infotkb').show();
+      });
+      $('.infotkb90').mouseout(function(){
+        $('.infotkb').hide();
+      });
+    $('.count').not('finish').each(function() {
+    var $this = $(this),
+        countTo = $this.data('val') || $this.text();
+        prefix = $this.data('prefix') || '';
+        durasi = parseFloat($this.data('timer') || 3000);
+
+        countTo=$this.data('real') || countTo;
+    $({ countNum:0}).animate({
+      countNum: countTo
+    },
+    {
+      duration: durasi,
+      easing:'linear',
+      step: function() {
+        $this.text(Math.floor(this.countNum));
+      },
+      complete: function() {
+        var countNum = this.countNum;
+        $this.fadeIn('slow',function(){
+          $this.text($this.data('val') + ' '+ ($this.data('prefix') || ''))
+        })
+      }
+    });
+  });
+});
+</script>
+<script>
+$(document).ready(function() {
+  $('.timkami')
+  .mouseover(function(){
+    $( '.timkami-bio', this ).show();
+    $( '.timkami-desc', this ).css('top', '50px');
+  })
+  .mouseout(function(){
+    $( '.timkami-bio', this ).hide();
+    $( '.timkami-desc', this ).css('top', '200px');
+  });
+
+  $('.komdir')
+  .mouseover(function(){
+    $( '.komdir-bio', this ).show();
+    $( '.komdir-desc', this ).css('top', '10px');
+  })
+  .mouseout(function(){
+    $( '.komdir-bio', this ).hide();
+    $( '.komdir-desc', this ).css('top', '150px');
+  });
+  // $("#myCarousel").owlCarousel({
+  //       items:1,
+  //       nav:false,
+  //       autoPlay:true
+  // });
+  
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,477 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="I&ccedil;erik-Tip" content="text/html; charset=iso-8859-1" />
+<title>www.cankul.com</title>
+<style type="text/css">
+<!--
+-->
+</style>
+<style type='text/css'>
+<!-- TextRollover-1 -->
+a:hover { color:#3333FF; text-decoration:underline; cursor:default; background:#00FFFF}
+.dikey {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+</style>
+<script type="text/javascript">
+<!--
+function mmLoadMenus() {
+  if (window.mm_menu_0511033816_0) return;
+  window.mm_menu_0511033816_0 = new Menu("root",60,18,"",12,"#FF0000","#333333","#F2F7E1","#FFFFCC","left","middle",3,0,1000,-5,7,true,false,true,0,true,true);
+  mm_menu_0511033816_0.addMenuItem("egitim","location='egitim.html'");
+  mm_menu_0511033816_0.addMenuItem("görsel","location='egitim.html'");
+  mm_menu_0511033816_0.addMenuItem("yazili","location='egitim.html'");
+  mm_menu_0511033816_0.addMenuItem("sesli","location='egitim.html'");
+   mm_menu_0511033816_0.hideOnMouseOut=true;
+   mm_menu_0511033816_0.bgColor='#555555';
+   mm_menu_0511033816_0.menuBorder=1;
+   mm_menu_0511033816_0.menuLiteBgColor='#FFFFFF';
+   mm_menu_0511033816_0.menuBorderBgColor='#777777';
+   mm_menu_0511033816_0.writeMenus();
+} // mmLoadMenus()
+function MM_displayStatusMsg(msgStr) { //v1.0
+  status=msgStr;
+  document.MM_returnValue = true;
+}
+//-->
+</script>
+<!-- TemplateParam name="egitim" type="boolean" value="true" -->
+<script language="JavaScript" src="mm_menu.js" type="text/javascript"></script>
+<style type='text/css'>
+<!-- TextRollover-1 -->
+a:hover { color:#FF0000; text-decoration:underline; cursor:default}
+a.main:link {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.main:visited {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.main:hover {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.dikey:link {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.dikey:visited {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.dikey:hover {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+a.dikey:active {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #CCCCCC;
+	text-decoration: none;
+	background-color: #666666;
+	background-position: center center;
+}
+body,td,th {
+	font-size: 15px;
+	color: #333333;
+}
+.style8 {font-size: 9piksel; font-family: Georgia, "Times New Roman", Times, serif;}
+.style15 {
+	font-size: 12;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #CCCCCC;
+}
+.style16 {font-family: "Times New Roman", Times, serif}
+.style14 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #FFFFFF;
+}
+.style24 {color: #FFFFFF}
+.style25 {color: #66FFFF}
+.style26 {
+	color: #CCCCCC;
+	font-weight: bold;
+}
+.style27 {
+	font-family: "Times New Roman", Times, serif;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+body {
+	background-color: #D0E8E8;
+	background-image: url(resimler/arka%20plan%20reimleri/95669804yo1.jpg);
+}
+.style33 {
+	font-size: 12px;
+	font-weight: bold;
+	color: #0000FF;
+}
+.style39 {
+	font-size: 24px;
+	color: #FF3300;
+	font-weight: bold;
+}
+.style28 {	font-size: 12px;
+	font-weight: bold;
+}
+.style29 {	font-size: 14px;
+	font-weight: bold;
+}
+.style40 {
+	color: #FF6600;
+	font-weight: bold;
+}
+.style41 {
+	font-size: 24px;
+	font-weight: bold;
+	color: #FF0000;
+}
+.style42 {
+	color: #FF0000;
+	font-weight: bold;
+}
+.style36 {	font-size: 16px;
+	color: #000066;
+	font-weight: bold;
+}
+.style44 {font-size: 14px}
+.style45 {
+	color: #000066;
+	font-weight: bold;
+}
+</style>
+<meta http-equiv="I&ccedil;erik-Tip" content="text/html; charset=" /><meta http-equiv="I&ccedil;erik-Tip" content="text/html; charset=" /><meta http-equiv="Content-Type" content="text/html; charset=" /></head>
+<body>
+
+
+  <div align="center">
+        <script language="JavaScript1.2" type="text/javascript">mmLoadMenus();</script>
+        <img src="dambil/dambil.jpg" width="1001" height="206" />
+        <div align="center">
+      <table width="1005" border="0">
+        <tr>
+          <td width="99" height="25" bgcolor="#666666" class="main"><div align="center"><a href="index.html" class="main">Anasayfa</a></div></td>
+        <td width="104" height="25" bgcolor="#666666" class="main"><div align="center"><a href="belgeseler.html" class="main">Belgeseller</a></div></td>
+        <td width="90" height="25" bgcolor="#666666" class="main"><div align="center"><a href="egitim.html" class="main">E&#287;itim</a></div></td>
+        <td width="99" height="25" bgcolor="#666666" class="main"><div align="center"><a href="cizgifilim.html" class="main">Cizgifilim</a></div></td>
+        <td width="106" height="25" bgcolor="#666666" class="main"><div align="center"><a href="programlar.html" class="main">Programlar</a></div></td>
+        <td width="92" height="25" bgcolor="#666666" class="main"><div align="center"><a href="ezgiler.html" class="main">Ezgiler</a></div></td>
+        <td width="98" height="25" bgcolor="#666666" class="main"><div align="center"><a href="resimler.html" class="main">Resimler</a></div></td>
+        <td width="95" height="25" bgcolor="#666666" class="main"><div align="center"><a href="kitaplar.html" class="main">Kitaplar</a></div></td>
+        <td width="100" height="25" bgcolor="#666666" class="main"><div align="center"><a href="forum.html" class="main">Forum</a></div></td>
+        <td width="69" height="25" bgcolor="#666666" class="main"><div align="center"><a href="aile.html" class="main">Aile</a></div></td>
+      </tr>
+    </table>
+      <table width="1007" height="1978" border="0" bordercolor="#5999E0">
+        <tr bordercolor="0">
+          <td width="234" height="679" align="center" valign="top" bgcolor="#408080"><blockquote>
+            <table width="150" height="295" border="0" bordercolor="#408080" bgcolor="#408080" class="main">
+              <tr class="dikey"> </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="spor.html" class="main">Spor</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="namazvakitleri.html" class="main">Namaz Vakti </a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="faydalilinkler.html" class="main">Faydali Linkler</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="mansetler.html" class="main">Man&#351;etler</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="anket.html" class="main">Anket</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="havadurumu.html" class="main">Hava Durumu </a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="piyasalar.html" class="main">Piyasalar</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="beslenme.html" class="main">Beslenme</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="baglantilar.html" class="main">Ba&#287;lant&#305;lar</a></div></td>
+              </tr>
+              <tr>
+                <td width="200" height="25" class="dikey"><div align="center"><a href="dini filimler.html"></a><a href="dinifilimler.html" class="main">Dini filimler </a></div></td>
+              </tr>
+              <tr>
+                <td height="25" bordercolor="#FFFFFF" bgcolor="#CCCCCC" class="dikey"><div align="center"><a href="hesapmakinasi.html" class="main">Hesap makinasi </a></div></td>
+              </tr>
+            </table>
+            <p><script language="JavaScript" type="text/javascript" src="http://webmasterim.com/piyasa_bilgi/piyasa_bilgi.php?t_r_1=DCDCDC&t_r_2=F5F5F5&y_g=verdana&y_b=1&y_r=000000"></script>
+            
+            <noscript>
+            </noscript>
+            <p><small><a href="http://cankul.sitemynet.com"></a></small>
+&nbsp;  </p>
+            </p>
+            <img src="http://beta.easyhitcounters.com/counter/index.php?u=cankul.com"></p>
+            <p>&nbsp;</p>
+          </blockquote>
+            <table width="200" height="338" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td width="168" height="148"><p align="center"><a href="yuvalicinar.html"><img src="yuvalicinar/yuvali-cinar.jpg" width="200" height="201" /></a></p>
+                  <p align="center" class="style26">YUVALI&Ccedil;INAR A&#304;LE PASTANES&#304;&amp;D&#304;NLENME YER&#304; </p>
+                  <p align="center"><span class="style15">Nefis K.Maras Dondurmasi, her t&uuml;rl&uuml; mesrubat, &ccedil;ay... m&uuml;sterilerimize servis yapilmaktadir...</span></p>
+                <div align="center"></div></td>
+              </tr>
+            </table>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p align="center"><a href="sima.html"></a><marquee>
+            <span class="style24">Hos geldiniz</span>
+            </marquee></p>
+            <p align="center">&nbsp;</p>
+            <p align="center">&nbsp;</p>
+            <p align="center">&nbsp;<embed type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" name="flashplayer" src="http://www.wishafriend.com/calendars/swf/dogs1.swf" quality="high" width="200" height="272" swliveconnect="true" allowscriptaccess="samedomain"></embed>
+            <p align="center">
+            <p align="center">
+            <p align="center"><!-- Dünya Dinleri Rüya Tabiri Kodu Baslangici --><iframe frameborder=0 height=190 width=200 marginheight=0 marginwidth=0 scrolling=no src="http://www.dunyadinleri.com/bedavaweb/bilgisayar/bilgisayar.asp" > </iframe><!-- Dünya Dinleri Rüya Tabiri Kodu Bitisi -->          
+            <p align="center"><script language="javascript" src="http://in.sitekodlari.com/namaz.js"></script>
+            <p align="center">
+              <iframe src="http://www.namazzamani.net/haber_namaz.htm" height="189" width="200" hspace="0" vspace="0" frameborder="0" marginheight="0" marginwidth="0" scrolling="no"></iframe>
+            <p align="center">
+            <p align="center"><a href="http://www.facebook.com/home.php?#!/profile.php?id=100000852674483" target=new><img src="http://in.sitekodlari.com/fb/facebook3.jpg" border="0"></a> </p>
+            <p align="center"><!-- www.sitekodlari.com Kod Baslangici --><form action="http://www.google.com/search" method="get"> <input type="text" value="" maxlength="230" size="20" name="q" /><br /> <input type="submit" value="ARA" /><br /> <input type="radio" value="" name="sitesearch" />
+Google Arama
+<br>
+<input type="radio" checked="" value="cankul.com" name="sitesearch" />
+Sitemde Arama <br /> </form></td>
+          <td width="545" align="center" valign="top" bordercolor="1" bgcolor="#C6E8FF"><p align="center">&nbsp;</p>
+            
+            
+            <p align="center"><span class="style39">SIZLER I&Ccedil;IN SE&Ccedil;TIKLERIMIZ</span>
+            <p align="center" class="style40">M&Uuml;ZIK
+            <table width="547" height="56" border="3" bordercolor="#000000">
+              <tr>
+                <td width="130"><div align="center"><span class="style29"><a href="muratg&ouml;gebakan.html" class="style44">MURAT G&Ouml;GEBAKAN </a></span></div></td>
+                <td width="128"><div align="center"><a href="orhan hakalmaz.html"><strong>ORHAN HAKALMAZ</strong></a></div></td>
+                <td width="129"><div align="center"><a href="esat kabakli.html"><strong>ESAT KABAKLI</strong></a></div></td>
+                <td width="128"><div align="center"><a href="dursun ali.html"><strong>DURSUN ALI ERZINCANLI</strong></a></div></td>
+              </tr>
+            </table>
+            <table width="527" height="154" border="3" bordercolor="#000000">
+              <tr>
+                <td width="124" height="148"><p class="style29"><a href="muratg&ouml;gebakan.html"><img src="resimler/muruat-g&ouml;gebakan.jpg" width="125" height="140" /></a></p>
+                </td>
+                <td width="131"><p align="center" class="style44"><a href="orhan hakalmaz.html"></a><a href="orhan hakalmaz.html"><img src="resimler/orhan-hakalmaz.jpg" width="125" height="140" /></a></p>
+                </td>
+                <td width="125"><p class="style44"><a href="esat kabakli.html"></a><a href="esat kabakli.html"><img src="resimler/esat-kabakli.jpg" width="125" height="140" /></a></p>
+                </td>
+                <td width="113"><p class="style44"><a href="dursun ali.html"></a><a href="dursun ali.html"><img src="resimler/xaedd6_dursun.jpg" width="125" height="140" /></a></p>
+                </td>
+              </tr>
+            </table>
+            <table width="101" border="0">
+              <tr>
+                <td width="95"><div align="center"><a href="dursun ali.html"></a><a href="ugur isilak.html"><span class="style29">UGUR ISILAK</span></a></div></td>
+              </tr>
+            </table>
+            <table width="132" height="162" border="3" bordercolor="#000000">
+              <tr>
+                <td width="140" height="153"><p align="center"><a href="ugur isilak.html"></a><a href="dursun ali.html"></a><a href="ugur isilak.html"><img src="resimler/ugur-isilak.jpg" width="125" height="140" /></a></p></td>
+              </tr>
+            </table>
+            <p class="style41">SIZIN I&Ccedil;IN SE&Ccedil;TIKLERIMIZ</p>
+            <p class="style42">DINI</p>
+            <table width="546" height="59" border="3" bordercolor="#000000">
+              <tr bordercolor="#000000">
+                <td width="130"><div align="center"><a href="cehennem.html"><strong>CEHENNEM</strong></a></div></td>
+                <td width="126"><div align="center"><a href="seytanin namaz ile ilgili hilesi.html"><strong>SEYTANIN NAMAZ ILE ILGILI HILESI </strong></a></div></td>
+                <td width="127"><div align="center"><a href="&ouml;l&uuml;m&uuml;n dehseti.html"><strong>HER NEFIS &Ouml;L&Uuml;M&Uuml; TADADAK</strong></a></div></td>
+                <td width="131"><div align="center"><a href="sirat k&ouml;pr&uuml;s&uuml;.html"><strong>SIRAT K&Ouml;PR&Uuml;S&Uuml; </strong></a></div></td>
+              </tr>
+            </table>
+            <table width="510" height="154" border="3" bordercolor="#000000">
+              <tr>
+                <td width="133" height="148"><a href="cehennem.html"></a><a href="cehennem.html"><img src="resimler/cehennem.jpg" width="125" height="140" /></a></td>
+                <td width="127"><p align="center"><a href="seytanin namaz ile ilgili hilesi.html"></a><a href="seytanin namaz ile ilgili hilesi.html"><img src="resimler/seytanin-hilesi.jpg" width="125" height="140" /></a></p>
+                </td>
+                <td width="130"><p align="center" class="style36"><a href="&ouml;l&uuml;m&uuml;n dehseti.html"></a><a href="&ouml;l&uuml;m&uuml;n dehseti.html"><img src="resimler/her-nefis-&ouml;l&uuml;m&uuml;-tadacak.jpg" width="125" height="140" /></a><a href="&ouml;l&uuml;m&uuml;n dehseti.html"></a></p>                </td>
+                <td width="92"><a href="sirat k&ouml;pr&uuml;s&uuml;.html"><img src="resimler/sirat-k&ouml;pr&uuml;s&uuml;.jpg" width="125" height="140" /></a></td>
+              </tr>
+            </table>
+            <table width="265" height="224" border="3" bordercolor="#000000">
+              <tr>
+                <td width="131"><div align="center"><a href="&ouml;l&uuml;m kiyamet ve ahiret.html"><strong>&Ouml;L&Uuml;M KIYAMET VE AHITET </strong></a></div></td>
+                <td width="118"><div align="center"><strong><a href="namaziterketmeninkorkuncsonucu.html">NAMAZI TERKIN </a></strong><a href="namaziterketmeninkorkuncsonucu.html"><strong>KORKUN&Ccedil; SONUCU</strong></a></div></td>
+              </tr>
+              <tr>
+                <td height="144"><img src="resimler/olum-kiyamet-ahiret.jpg" width="125" height="140" /></td>
+                <td><img src="resimler/namazkilmayanin.jpg" width="125" height="140" /></td>
+              </tr>
+            </table>
+            <p class="style42">CENNET</p>
+            <table width="133" border="3">
+              <tr>
+                <td><div align="center"><a href="cennet.html"><span class="style45">CENNET HAYATI </span></a></div></td>
+              </tr>
+              <tr>
+                <td><a href="cennet.html"><img src="resimler/Cennet.jpg" width="125" height="140" /></a></td>
+              </tr>
+            </table>
+            <p class="style42">&nbsp;</p>
+            <p align="center"><strong>TURIZIM</strong></p>
+            <p><a href="T&uuml;rkiye turuzim.html"><span class="style28">IL IL T&Uuml;RKIYE TANITIM</span></a></p>
+            <table width="200" height="46" border="3" bordercolor="#000000">
+              <tr>
+                <td><img src="resimler/ililt&uuml;rkile-gezi.jpg" width="190" height="140" /></td>
+              </tr>
+            </table>
+            <p align="center">
+            
+            <p align="center"><a href="ingilizce ceviri.html"><strong>HER DILDE  &Ccedil;EVIRI</strong></a>
+            <p align="center"><img src="resimler/herdilde ceviri.jpg" width="199" height="169" /> 
+            
+            <p align="center">
+            <p align="center">            
+            <p align="center">            
+            <p align="center">
+            <p align="center">&nbsp;</p>
+          <p align="center"></td>
+        <td width="214" align="center" valign="top" bordercolor="#ECE9D8" bgcolor="#408080"><p><script type="text/javascript" src="http://kod.anime.web.tr/turkiye.js"></script><!-- www.cankul.com Kod Baslangici -->
+		
+          <noscript><a href="http://www.venus.gen.tr/ekle/"></a></noscript>
+          <p><span class="style24"><b>Online Ziyaretci:</b></span> 
+            <script src="http://fastonlineusers.com/online.php?d=http://cankul.com"></script>
+          <p><script type="text/javascript" src="http://widgets.amung.us/classic.js"></script><script type="text/javascript">WAU_classic('2mxfrqo49kon')</script>
+          <noscript>
+          <p><a href="http://www.venus.gen.tr/ekle/"></a>          </p>
+          </noscript>
+          <p>
+            <embed allowscriptaccess="never" pluginspage="http://www.macromedia.com/go/getflashplayer" src="http://poq-space.com/Files/clocks/clock129.swf" width="160" height="210" wmode="transparent" type="application/x-shockwave-flash" quality="high"></embed>
+          </p>
+          <noscript>
+          <p>&nbsp;</p>
+          <p><a href="http://www.venus.gen.tr/ekle/"></a></p>
+          </noscript>
+          <table width="160" height="250" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+              <td width="200" height="250"><p align="center" class="style16"><a href="akvaryum.html"><img src="akvaryum/internet/3.jpg" width="154" height="80" align="top" /></a></p>
+                  <p align="center" class="style27">AKVARYUM</p>
+                <p class="style16 style8 style24">Her t&uuml;rl&uuml; akvaryum bal&#305;&#287;&#305;, yavru ve b&uuml;y&uuml;k bal&#305;k sat&#305;&#351;lar&#305;m&#305;z mevcuttur </p>
+                <p class="style16  style8">&nbsp;</p></td>
+            </tr>
+          </table>
+          <p><br />
+            <iframe src="http://www.samanyoluhaber.com/sondakika_dikey.php" width="160" height="250" hspace="0" vspace="0" scrolling="no" frameborder="0"></iframe><br /></p>
+          <table width="160" height="306" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+              <td width="160" height="170"><p align="center"><a href="murat.html" target="_blank"><img src="ali/1.JPG" width="160" height="155" longdesc="murat.html" /></a></p>
+              <p align="center" class="style24"><strong>FOTO MURAT </strong></p>
+              <div align="center" class="style24"></div>
+              <span class="style14">Orkestra ve Kamera &Ccedil;ekimiyle &Ouml;zel G&uuml;nlerinizde Hizmetinizde...<br />
+              Adres: Eski Adana Yolu &Uuml;zeri &Ccedil;ar&#351;&#305; No:62/B Beyo&#287;lu/K.Mara&#351;</span></td>
+            </tr>
+          </table>
+        <p><!-----UzmanWeb Günün Sözü Basla----><!-----UzmanWeb Günün Sözü Bitir---->&nbsp;      </p>
+        <p>
+          <script type="text/javascript"  src="http://www.sitearaclari.com/servis_sozler.php?sozler=11111&servis_arka=333333&servis_yazirenk=ffffff&sozler_yaziboyut=12"></script>
+          </p>
+        <p><!-----UzmanWeb Günün Sözü Basla---->
+  <iframe src="http://www.uzmanweb.gen.tr/gununsozu.php" width="160" height="153" marginwidth="1" marginheight="1" scrolling="no" frameborder="0" name="Günün Sözü"></iframe>
+  <!-----UzmanWeb Günün Sözü Bitir---->&nbsp; </p>
+        <p><script language="javascript" src="http://in.sitekodlari.com/hesap.js"></script>
+        </p>
+        <p>&nbsp;<script language="javascript" src="http://kod.anime.web.tr/gazeteler.js"></script><script language="javascript" src="http://kod.anime.web.tr/meteor2.js"></script><noscript>
+        <p><a href="http://www.venus.gen.tr/ekle"></a></p>
+        </noscript>
+        <p><br />
+            <a href="http://saatbaba.com/" _fcksavedurl="http://saatbaba.com/"></a>          </p>
+        </p>
+        <p class="style33">ILLER ARASI MESAFE &Ouml;LC&Uuml;M&Uuml;
+        <table width="160" border="0" cellspacing="0" cellpadding="0">
+
+
+<tr>
+<th scope="col"><iframe src="http://www.illerarasimesafe.com/webmasters.php?background-color=000000&color=fff&font-size=12px&sonuc-color=f00&sonuc-font-size=14px" frameborder="0" height="130" width="160"></iframe> </th> </tr> <tr>
+<td height="17" align="left">&nbsp;</td>
+</tr>
+</table>        
+                 </p></td>
+        </tr>
+        <tr bordercolor="0">
+          <td height="20" align="center" valign="top" background="resimler/arka plan reimleri/imagesCAIHHANU.jpg" bgcolor="#408080">&nbsp;</td>
+        <td align="center" valign="top" bordercolor="#DC98C9" background="resimler/arka plan reimleri/imagesCAIHHANU.jpg" bgcolor="#408080">&nbsp;</td>
+        <td align="center" valign="top" bordercolor="#D6FEE0" background="resimler/arka plan reimleri/imagesCAIHHANU.jpg" bgcolor="#408080">&nbsp;</td>
+      </tr>
+          </table>
+      <table width="1007" border="0">
+        <tr>
+          <td width="75" height="25" class="dikey"><div align="center"><a href="videolar.html" class="dikey">Videolarim</a></div></td>
+        <td width="46" height="25" class="dikey"><div align="center"><a href="klipler.html" class="dikey">Klipler</a><a href="klipler.html"></a></div></td>
+        <td width="72" height="25" class="dikey"><div align="center"><a href="televizyon.html" class="dikey">Televizyon</a></div></td>
+        <td width="39" height="25" class="dikey"><div align="center"><a href="mobil.html" class="dikey">Mobil</a></div></td>
+        <td width="42" height="25" class="dikey"><div align="center"><a href="siirler.html" class="dikey">Siirler</a></div></td>
+        <td width="83" height="25" class="dikey"><div align="center"><a href="ceptelefonu.html" class="dikey">Ceptelefonu </a></div></td>
+        <td width="77" height="25" class="dikey"><div align="center"><a href="yuvalicinar.html" class="dikey">Yuvalicinar</a></div></td>
+        <td width="56" class="dikey"><div align="center"><a href="iletisim.html" class="main">iletisim</a></div></td>
+        <td width="117" class="dikey"><div align="center"><a href="beyoglukasabasi.html" class="dikey">Beyoglukasabasi </a></div></td>
+        <td width="60" class="dikey"><div align="center"><a href="oyunlar.html" class="dikey">Oyunlar</a></div></td>
+        <td width="40" class="dikey"><div align="center"><a href="dinibilgiler.html" class="main">Dini</a></div></td>
+        <td width="48" class="dikey"><div align="center"><a href="cocuk.html" class="main">Cocuk</a></div></td>
+        <td width="48" class="dikey"><div align="center"><a href="anket.html" class="dikey">Anket </a></div></td>
+        <td width="146" class="dikey"><div align="center"><a href="uydu.html" class="main">Resimli uydu ayari </a></div></td>
+      </tr>
+    </table>
+      <table width="1004" border="0">
+        <tr>
+          <td width="992" height="40" background="resimler/arka plan reimleri/imagesCAIHHANU.jpg" bgcolor="#408080"><div align="left" class="style25">
+              <h5><span class="style24">UYAR&#304; VE ONER&#304;LER&#304;N&#304;Z B&#304;Z&#304;M &#304;&Ccedil;&#304;N YOL GOSTER&#304;C&#304;  OLACAKT&#304;R</span>  <a href="mailto:candan@cankul.com" class="style25"> iletisim kur</a><a href="cankatdan@hotmail.com" target=new>&nbsp;</td>
+        </tr>
+    </table>
+</div>
+</div>
+<p align="center"><script language="javascript" src="http://kod.anime.web.tr/bookmark.js"></script>
+
+<col valign="top" />
+<tbody>
+            <tr>
+                <td background="resimler/arka plan reimleri/95669804yo1.jpg">
+                    <!-- Belge:20.9.9.1 -->
+                    <noscript><a href="http://www.venus.gen.tr/ekle/"></a></noscript>&nbsp;</p>
+</body>
+</html>

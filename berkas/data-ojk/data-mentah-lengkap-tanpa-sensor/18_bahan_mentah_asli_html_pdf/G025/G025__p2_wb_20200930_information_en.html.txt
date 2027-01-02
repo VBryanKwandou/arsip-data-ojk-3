@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Information</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="css/information.css">
+	</head>
+
+	<body>
+		<div class="bg">
+			<div class="headTop">
+				<div class="w">
+					<div class="blWord"><!--<span class="blink">We are in the process of registering OJK</span>--></div>
+					<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+						<p>TKB90=<span>100%</span></p>
+					</div>
+				</div>
+			</div>
+			<div class="w">
+				<div class="head">
+					<a href="index.html" alt="" title="">
+						<div class="logo fl">
+						</div>
+					</a>
+					<ul class="navlist">
+						<li class="navitem">
+							<a class="navlink" href="borrow.html">Borrower</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="manageMoney.html">Lender</a>
+						</li>
+						<li class="navitem active">
+							<a class="navlink" href="information.html">Information</a>
+						</li>
+						<li class="navitem">
+							<a class="navlink" href="problem.html">FAQ</a>
+						</li>
+						<li class="navitem contactus">
+							<a class="navlink" href="javascript:;">About us</a>
+
+							<ul class="contactlist">
+								<li class="contactitem">
+									<a class="contactlink" href="team.html">
+										Jayindo team
+									</a>
+								</li>
+								<li class="contactitem">
+									<a class="contactlink" href="contactUs.html">
+										Contact us
+									</a>
+								</li>
+							</ul>
+						</li>
+						<!--<li class="navitem">
+							<a class="navlink" href="login.html">Sign up</a>
+						</li>-->
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="w">
+				<div class="img">
+					<img src="img/font_information.png" alt="">
+				</div>
+			</div>
+		</div>
+		<div class="main">
+			<ul>
+				<li>
+					<p class="w title">Total Loan Disbursement since operating the business</p>
+					<p class="w number" id="totalLoanAmount">0</p>
+				</li>
+				<li>
+					<p class="w title">Total Loan Disbursement for current year (Year to Date)</p>
+					<p class="w number" id="thisYearLoanAmount">0</p>
+				</li>
+				<li>
+					<p class="w title">Total Outstanding Loan</p>
+					<p class="w number" id="totalOverdueAmount">0</p>
+				</li>
+				<li>
+					<p class="w title">Total accumulated number of borrowers (institution and individual)</p>
+					<p class="w number" id="totalLoanUserCount">0</p>
+				</li>
+				<li>
+					<p class="w title">Total number of active borrowers (institution and individual)</p>
+					<p class="w number" id="nowLoanUserCount">0</p>
+				</li>
+				<li>
+					<p class="w title">Total Fee Amount (including interest rate & other fees)</p>
+					<p class="w number" id="totalFee">0</p>
+				</li>
+				<li>
+					<p class="w title">Lowest Loan Amount</p>
+					<p class="w number" id="minLoanAmount">0</p>
+				</li>
+				<li>
+					<p class="w title">Highest Loan Amount</p>
+					<p class="w number" id="maxLoanAmount">0</p>
+				</li>
+			</ul>
+		</div>
+		<!-- 底部  -->
+		<div class="foot">
+			<span>Copyright © 2018 Jayindo</span>
+		</div>
+
+		
+		<script>
+			(function(window, undefined) {
+
+				function render(data) {
+					for (var i in data) {
+						var el = document.getElementById(i);
+						var option;
+						if (el) {
+							if (['totalLoanUserCount', 'nowLoanUserCount'].indexOf(i) > -1) option = {}; 
+							else option = { style: 'currency', currency: 'IDR' };
+							el.innerHTML = new Intl.NumberFormat('id', option).format(data[i]); 
+						} 
+					}
+				}
+
+				function getRealTimeData() {
+					
+					var request  = new XMLHttpRequest();
+					request.open('GET', 'http://borrowapi.zeroindo.com/official/realtimeData', true)
+
+					request.onload = function() {
+						if (this.status >= 200 && this.status < 400) {
+							// Success!
+							var resp = this.response;
+
+							if (typeof resp === 'string') {
+								resp = JSON.parse(resp)
+							}
+
+							render(resp)
+						} 
+						else {
+							// We reached our target server, but it returned an error
+						}
+					}
+
+					request.onerror = function() {
+						// There was a connection error or some sort
+					}
+					
+					// request.setRequestHeader('Content-Type', 'application/json; charset=UTF-8')
+					request.send();
+				};
+
+
+				getRealTimeData();
+
+			})(window);
+		</script>
+		
+		<!-- Start of jayindosupport Zendesk Widget script -->
+		<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+		</script>
+		<!-- End of jayindosupport Zendesk Widget script -->
+		<script type="text/javascript">
+			zE('webWidget', 'setLocale', 'en');
+		</script>
+	</body>
+
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-129172100-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-129172100-1');
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '263434337628891');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height=""1"" width=""1"" style=""display:none""
+  src=""https://www.facebook.com/tr?id=263434337628891&ev=PageView&noscript=1""
+/></noscript>
+<!-- End Facebook Pixel Code -->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="7sztBKC6eQfehtf0x1pfjTgngHTzLlrWqAHBFbjc42I" />
+<meta name="description" content="PT. Oriente Mas Sejahtera (FINMAS) adalah perusahaan pemberi pinjaman peer-to-peer yang terdaftar pada Otoritas Jasa Keuangan. Finmas bertujuan menjadi perusahaan platform lending online terkemuka di Indonesia dan berkomitmen untuk membangun masa depan yang lebih inklusif secara keuangan bagi semua orang Indonesia"/>
+
+<!-- OPENGRAPH -->
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="BERGABUNG BERSAMA FINMAS - Sahabat Finansial Indonesia" />
+<meta property="og:description" content="Sahabat Finansial Indonesia" />
+<meta property="og:url" content="https://www.finmas.co.id/karir" />
+<meta property="og:site_name" content="Finmas" />
+<meta property="og:image" content="https://www.finmas.co.id/media/images/original/" />
+<meta property="og:image:width" content="600" />
+<meta property="og:image:height" content="400" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Sahabat Finansial Indonesia" />
+<meta name="twitter:title" content="Finmas - Sahabat Finansial Indonesia" />
+<script type='application/ld+json'>{"@context":"https:\/\/schema.org","@type":"WebSite","@id":"#website","url":"https:\/\/www.finmas.co.id\/","name":"Finmas","potentialAction":{"@type":"SearchAction","target":"https:\/\/www.finmas.co.id\/?s={search_term_string}","query-input":"required name=search_term_string"}}</script>
+
+<title>BERGABUNG BERSAMA FINMAS - Sahabat Finansial Indonesia</title>
+
+<!-- FAVICON -->
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-32x32.png" sizes="32x32" />
+<link rel="icon" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-180x180.png" />
+<meta name="msapplication-TileImage" content="/assets/themes/default/assets/images/favicon/cropped-finmas-icon-transparent-270x270.png" />
+
+<!-- GENERAL CSS -->
+<link href="/assets/themes/default/assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="/assets/themes/default/assets/plugins/slick/slick-theme.css"/>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+<link href="/assets/themes/default/assets/css/style.css?v=7.4" rel="stylesheet">
+    <link href="https://www.finmas.co.id/assets/themes/default/assets/css/category.css?v=3.4" rel="stylesheet">
+
+</head>
+<body>
+	<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="/">
+        <img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo.png" alt="" class="img-responsive">
+      </a>
+      <div class="tkb90 visible-xs-inline-block">TKB90=100.00%</div>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+                  <li class="">
+          <a href="https://www.finmas.co.id/">
+            Beranda          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/mengapa-finmas">
+            Produk          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/lender">
+            PENDANAAN          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/tentang-kami">
+            Tentang Kami          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/category/berita">
+            Berita          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/category/kegiatan">
+            Kegiatan          </a>
+        </li>
+
+                  <li class="visible-xs ">
+          <a href="https://www.finmas.co.id/category/blog">
+            Blog          </a>
+        </li>
+
+                  <li class="active">
+          <a href="https://www.finmas.co.id/karir">
+            Karir          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/faq">
+            FAQ          </a>
+        </li>
+
+                  <li class="">
+          <a href="https://www.finmas.co.id/hubungi-kami">
+            Hubungi Kami          </a>
+        </li>
+
+                <div class="tkb90">TKB90=100.00%</div>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+	<section id="category">
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="head_tittle">
+						<h2>BERGABUNG DENGAN FINMAS</h2>
+					</div>
+				</div>
+			</div>
+
+			<div class="row blog-post">
+				<div class="col-md-8 col-md-offset-2">
+						<p class="text-center">Jika Anda ingin membuat hasil yang nyata setiap hari, bekerja di lingkungan yang menyenangkan dan menantang, dan berkolaborasi dengan rekan kerja yang akan membantu Anda berkembang, pelajari peluang untuk bergabung dengan kami sekarang.</p>
+						<!--urban hire-->
+						<div id="UrbanhireWidget" data-initial="job" data-grouping="false" data-view-detail="false" data-location="country_code"></div><script>
+					 		window.UrbanhireClientId='5a77f8114998c95872d5fd9d';(function(){
+					 		var uh = document.createElement('script');
+					 		uh.type = 'text/javascript';
+					 		uh.async = true;
+					 		uh.src = 'https://cdn.urbanhire.com/assets/js/urban-widget.js';
+					 		(document.getElementsByTagName('HEAD')[0] || document.getElementsByTagName('BODY')[0]).appendChild(uh);}());
+					 	    </script>
+					         </div>
+						<!--urban hire-->
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="footer_section">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_link hidden-xs">
+						<div class="btn_nav"><a href="/category/blog" title="">BLOG</a></div>
+						<div class="btn_nav"><a href="/kebijakan-privasi" title="">KEBIJAKAN PRIVASI</a></div>
+						<div class="btn_nav"><a href="/syarat-ketentuan" title="">SYARAT DAN KETENTUAN</a></div>
+						<div class="btn_nav"><a href="/ojk-disclaimer" title="">OJK DISCLAIMER</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12 col-md-4">
+				<div class="address_wrap">
+					<div class="middle_tittle">
+						<span>PT. ORIENTE MAS SEJAHTERA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+					<table>
+						<tr>
+							<td>Address:</td>
+							<td>
+								Co-Hive, Lantai 3A
+								<br>Jl. Timor no. 16, Gondangdia, Menteng
+								<br>Jakarta Pusat, DKI Jakarta, Indonesia
+							</td>
+						</tr>
+						<tr>
+							<td>Phone:</td>
+							<td>021 - 278 996 66</td>
+						</tr>
+						<tr>
+							<td>Email:</td>
+							<td>cs@ﬁnmas.co.id</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-3">
+				<div class="sosmed_wrap">
+					<div class="middle_tittle">
+						<span>SOCIAL MEDIA</span>
+						<span class="line hidden-xs hidden-sm"></span>
+					</div>
+				<!--	<div class="desc">
+						Lorem Ipsum is simply dummy text of the printing and typesetting industry
+					</div>-->
+					<div class="link_sosmed">
+							<a href="https://www.facebook.com/finmasid" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/fb.png" alt="" class="img_link">
+						</a>
+						<a href="https://twitter.com/finmascare" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/twitter.png" alt="" class="img_link">
+						</a>
+							<a href="https://www.instagram.com/finmasid/" title="" target="_blank">
+							<img src="https://www.finmas.co.id/assets/themes/default/assets/images/ig.png" alt="" class="img_link">
+						</a>
+					</a>
+						<a href="https://www.linkedin.com/company/finmas-id/" title="" target="_blank">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/linkedin.png" alt="" class="img_link">
+					</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-xs-12 col-md-5">
+				<div class="ojk_wrap">
+					<div class="middle_tittle">
+						<span>TERDAFTAR DAN DIAWASI OLEH</span>
+					</div>
+					<div class="desc">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-AFPI.jpg" alt="" class="img-kominfo">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-ojk_rounded.jpg" alt="" class="img-kominfo">
+						<img src="https://www.finmas.co.id/assets/themes/default/assets/images/logo-kominfo_rounded.jpg" alt="" class="img-kominfo">
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row">
+			<div class="col-xs-12">
+				<div class="bottom_wrap">
+					<div class="tittle">
+						PERHATIAN
+					</div>
+					<ul class="desc">
+						<li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+						<li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+						<li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware)  maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+						<li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan FINMAS ini.</li>
+						<li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+						<li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+						<li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+						<li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “FINMAS”) dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+						<li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan FINMAS, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh FINMAS sehingga FINMAS wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<script src="https://www.finmas.co.id/assets/themes/default/assets/js/jquery-3.3.1.min.js" type="text/javascript"></script>
+<script src="https://www.finmas.co.id/assets/themes/default/assets/plugins/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/jquery-migrate-1.2.1.min.js"></script>
+<script type="text/javascript" src="https://www.finmas.co.id/assets/themes/default/assets/plugins/slick/slick.min.js"></script>
+<script>
+$('ul.nav li.dropdown').hover(function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+}, function() {
+  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+});
+</script>
+</body>
+</html>

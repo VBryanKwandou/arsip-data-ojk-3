@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    name="viewport">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+    <style>
+        html,
+        body,
+        div,
+        span,
+        applet,
+        object,
+        iframe,
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        p,
+        blockquote,
+        pre,
+        a,
+        abbr,
+        acronym,
+        address,
+        big,
+        cite,
+        code,
+        del,
+        dfn,
+        em,
+        img,
+        ins,
+        kbd,
+        q,
+        s,
+        samp,
+        small,
+        strike,
+        strong,
+        sub,
+        sup,
+        tt,
+        var,
+        b,
+        u,
+        i,
+        center,
+        dl,
+        dt,
+        dd,
+        ol,
+        ul,
+        li,
+        fieldset,
+        form,
+        label,
+        legend,
+        table,
+        caption,
+        tbody,
+        tfoot,
+        thead,
+        tr,
+        th,
+        td,
+        article,
+        aside,
+        canvas,
+        details,
+        embed,
+        figure,
+        figcaption,
+        footer,
+        header,
+        hgroup,
+        menu,
+        nav,
+        output,
+        ruby,
+        section,
+        summary,
+        time,
+        mark,
+        audio,
+        video {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            font-size: 100%;
+            font: inherit;
+            vertical-align: baseline;
+            text-decoration: none;
+            font-style: normal;
+        }
+
+        /* HTML5 display-role reset for older browsers */
+        article,
+        aside,
+        details,
+        figcaption,
+        figure,
+        footer,
+        header,
+        hgroup,
+        menu,
+        nav,
+        section {
+            display: block;
+        }
+
+        body {
+            line-height: 1;
+        }
+
+        ol,
+        ul {
+            list-style: none;
+        }
+
+        blockquote,
+        q {
+            quotes: none;
+        }
+
+        blockquote:before,
+        blockquote:after,
+        q:before,
+        q:after {
+            content: '';
+            content: none;
+        }
+
+        table {
+            border-collapse: collapse;
+            border-spacing: 0;
+        }
+
+        .wrap {
+            width: 1200px;
+            height: 100%;
+            margin: 0 auto;
+        }
+
+        header,
+        nav,
+        .content,
+        footer {
+            width: 100%;
+        }
+
+        header {
+            width: 100%;
+            height: 554px;
+            background: url('./asset/part0@3x.png') no-repeat center;
+            background-size: cover;
+            overflow: hidden;
+        }
+
+        nav .logo-img {
+            width: 156px;
+            height: 50px;
+            margin-top: 9px;
+            float: left;
+        }
+
+        nav .logo-img img {
+            line-height: 68px;
+            width: 170px;
+        }
+
+        nav .wrap>ul {
+            width: 970px;
+            float: left;
+            margin-top: 9px;
+            margin-left: 54px;
+        }
+
+        nav .wrap>ul>li {
+            float: left;
+            line-height: 50px;
+            margin-left: 43px;
+        }
+
+        nav .wrap>ul>li>a {
+            font-size: 14px;
+            color: #fff;
+        }
+
+        nav .wrap>ul>li>a.home {
+            font-weight: bold;
+        }
+
+        nav .wrap>ul>li>a.home::after {
+            content: '';
+            display: block;
+            width: 106px;
+            margin-top: -12px;
+            height: 2px;
+            background: #F99B00;
+        }
+
+        .banner-text {
+            font-family: Code-Light;
+            font-size: 56px;
+            color: #FFFFFF;
+            text-align: left;
+            margin-top: 33px;
+        }
+
+        .play_btn a:hover,
+        .play_btn1 a:hover,
+        .play_btn2 a:hover {
+            background-color: #DD6702;
+        }
+
+        .play_btn a:active,
+        .play_btn1 a:active,
+        .play_btn2 a:active {
+            background-color: #ff7043;
+        }
+
+        .play_btn a {
+            float: left;
+            width: 100%;
+            height: 100%;
+            line-height: 50px;
+            font-size: 16px;
+            color: #fff;
+            background: #F99B00;
+            border-radius: 24px;
+        }
+
+        .play_btn {
+            float: left;
+            width: 308px;
+            height: 50px;
+            background: #F99B00;
+            border-radius: 24px;
+            margin-top: 29px;
+        }
+
+        .play_btn a span {
+            float: left;
+            width: 24px;
+            height: 24px;
+            margin: 12.5px 8px 13.5px 20px;
+            background-image: url("./asset/GP.svg");
+            background-repeat: no-repeat;
+        }
+
+        .content1 {
+            width: 1200px;
+            height: 789px;
+            margin: 0 auto;
+        }
+
+        .content1-title {
+            margin: 80px 0 32px 0;
+            font-family: Roboto-Medium;
+            font-size: 28px;
+            color: #000;
+            text-align: center;
+        }
+
+        .content1 .event_list {
+            overflow: hidden;
+            width: 984px;
+            margin: 0 auto;
+        }
+
+        .content1 .event_list>li {
+            float: left;
+            width: 228px;
+            height: 182px;
+        }
+
+        .content1 .event_list li div {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto;
+            margin-bottom: 21px;
+        }
+
+        .content1 .event_list li p {
+            font-size: 11px;
+            font-family: Roboto-Regular;
+            font-size: 11px;
+            color: #000;
+            text-align: center;
+        }
+
+        .download {
+            background: url('./asset/download copy 2@1x.png') no-repeat
+        }
+
+        .apply {
+            background: url('./asset/apply copy 2@1x.png') no-repeat
+        }
+
+        .receive {
+            background: url('./asset/receive copy 2@1x.png') no-repeat
+        }
+
+        .repay {
+            background: url('./asset/repay copy 4@1x.png') no-repeat
+        }
+
+        .next-img {
+            float: left;
+            width: 24px;
+            height: 24px;
+            margin-top: 22px;
+            background-image: url('./asset/ic_expand_more_black_24px.svg');
+            background-repeat: no-repeat;
+        }
+
+        .content1 .img-con1 {
+            width: 1200px;
+            height: 520px;
+            margin: 0 auto;
+        }
+
+        .content1 .img-con1>div {
+            float: left;
+            width: 600px;
+            height: 520px;
+        }
+
+        .content1 .img-con1>div.img1 {
+            background: url('./asset/index-part2@1x.png') no-repeat;
+        }
+
+        .content1 .img-con1>div.text {
+            background: #F4F3F1;
+        }
+
+        .content1 .img-con1>div.text>div {
+            width: 420px;
+            height: 100px;
+            margin: 67px 0 0 156px;
+        }
+
+        .content1 .img-con1>div.text>div p {
+            font-family: Roboto-Black;
+            font-size: 28px;
+            color: #A58D6F;
+            line-height: 33px;
+            font-weight: bold;
+        }
+
+        .img-con1 .img-con1-toGP{
+            display: inline-block;
+            margin-left: 188px;
+            width: 226px;
+            height: 50px;
+            background: url("./asset/home/toGP.png") center center no-repeat;
+            background-size: contain;
+        }
+
+        .img-con1 .text>ul {
+            margin-left: 188px;
+        }
+
+        .img-con1 .text>ul>li {
+            overflow: hidden;
+            margin: 31px 0px
+        }
+
+        .img-con1 .text>ul>li>span {
+            color: #A58D6F;
+            font-weight: bold;
+            font-size: 24px;
+            float: left;
+            width: 24px;
+            height: 40px;
+            background: url('./asset/no3@1x.png') no-repeat;
+        }
+
+        .img-con1 .text>ul>li>.span1 {
+            background: url('./asset/no1@1x.png') no-repeat;
+        }
+
+        .img-con1 .text>ul>li>.span2 {
+            background: url('./asset/no2@1x.png') no-repeat;
+        }
+
+        .img-con1 .text>ul>li>div {
+            margin-left: 39px;
+        }
+
+        .img-con1 .text>ul>li>div p {
+            font-family: Roboto-Medium;
+            font-size: 18px;
+            color: #A58D6F;
+            height: 40px;
+            line-height: 40px;
+        }
+        .img-con1 .text>ul>li>div p.line_height20{
+            line-height: 20px;
+        }
+
+        .img-con1 .text>ul>li>div span {
+            font-family: Roboto-Regular;
+            font-size: 12px;
+            color: #989898;
+            line-height: 20px;
+        }
+
+        .content1 .img-con1>div.text>div.play_btn1 {
+            width: 320px;
+            height: 50px;
+            margin-top: 29px;
+        }
+
+        .play_btn1 a {
+            float: left;
+            width: 100%;
+            height: 100%;
+            line-height: 50px;
+            font-size: 16px;
+            color: #fff;
+            background: #F99B00;
+            border-radius: 24px;
+        }
+
+        .play_btn1 a span {
+            float: left;
+            width: 24px;
+            height: 24px;
+            margin: 12.5px 8px 13.5px 20px;
+            background-image: url("./asset/GP.svg");
+            background-repeat: no-repeat;
+        }
+
+        .content2 {
+            width: 100%;
+            height: 386px;
+            background: #FAFAFA;
+            margin-top: 73px;
+        }
+
+        .content2 p.title {
+            margin-top: 100px;
+            font-family: Roboto-Medium;
+            font-size: 28px;
+            color: #2D3639;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .content2 .event_list {
+            overflow: hidden;
+            width: 1000px;
+            margin: 0 auto;
+            margin-top: 42px;
+        }
+
+        .content2 .event_list>li {
+            float: left;
+            width: 200px;
+            height: 182px;
+        }
+
+        .content2 .event_list li div {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto;
+            margin-bottom: 21px;
+        }
+
+        .content2 .event_list li p {
+            font-family: Roboto-Regular;
+            font-size: 11px;
+            color: #25292D;
+            text-align: center;
+            line-height: 13px;
+        }
+
+        .item1 {
+            background: url('./asset/home/item1.png') no-repeat;
+            background-size: contain;
+        }
+
+        .item2 {
+            background: url('./asset/home/item2.png') no-repeat;
+            background-size: contain;
+        }
+
+        .item3 {
+            background: url('./asset/home/item3.png') no-repeat;
+            background-size: contain;
+        }
+
+        .item4 {
+            background: url('./asset/home/item4.png') no-repeat;
+            background-size: contain;
+        }
+
+        .item5 {
+            background: url('./asset/home/item5.png') no-repeat;
+            background-size: contain;
+        }
+
+        .content3 {
+            height: 808px;
+            width: 1200px;
+            margin: 0 auto;
+        }
+
+        .content3>.fix-box {
+            width: 832px;
+            height: 360px;
+            margin: 0 auto;
+            box-shadow: 0 0 15px #ddd;
+            position: relative;
+            top: -110px;
+        }
+
+        .content3>.fix-box>div.img1 {
+            float: left;
+            width: 416px;
+            height: 360px;
+            background: url('./asset/home_cir.png') no-repeat;
+        }
+
+        .content3>.fix-box>div.text {
+            float: left;
+            width: 416px;
+            height: 360px;
+            background: #fff;
+        }
+
+        .content3>.fix-box>div.text>p.title {
+            width: 336px;
+            height: 66px;
+            margin: 0 auto;
+            margin-top: 40px;
+            font-family: Roboto-Black;
+            font-size: 28px;
+            color: #374353;
+        }
+
+        .content3>.fix-box>div.text>p.textInfo {
+            width: 348px;
+            line-height: 26px;
+            color: #a4a4a4;
+            margin-top: 20px;
+            margin-left: 40px;
+        }
+
+        .content3 .play_btn2 {
+            float: right;
+            width: 306px;
+            height: 50px;
+            margin-top: 32px;
+            margin-right: 40px;
+        }
+
+        .play_btn2 a {
+            float: left;
+            width: 100%;
+            height: 100%;
+            line-height: 50px;
+            font-size: 16px;
+            color: #fff;
+            background: #F99B00;
+            border-radius: 24px;
+        }
+
+        .play_btn2 a span {
+            float: left;
+            width: 24px;
+            height: 24px;
+            margin: 12.5px 8px 13.5px 20px;
+            background-image: url("./asset/GP.svg");
+            background-repeat: no-repeat;
+        }
+
+        .content3 div.listImg p.title {
+            font-family: Roboto-Medium;
+            font-size: 28px;
+            color: #2D3639;
+            text-align: center;
+        }
+
+        .content3 div.listImg ul.list-img-box {
+            width: 832px;
+            height: 309px;
+            margin: 0 auto;
+            margin-top: 36px;
+        }
+
+        .content3 div.listImg ul.list-img-box li {
+            float: left;
+            width: 260px;
+            height: 309px;
+        }
+
+        .content3 div.listImg ul.list-img-box li>div {
+            width: 260px;
+            height: 203px;
+            background: #fd6a54;
+        }
+
+        .content3 div.listImg ul.list-img-box li>p {
+            width: 228px;
+            margin: 0 auto;
+            margin-top: 16px;
+            margin-bottom: 12px;
+            font-family: Roboto-Medium;
+            font-size: 16px;
+            color: #4C4C4C;
+            line-height: 20px;
+        }
+
+        .content3 div.listImg ul.list-img-box li>span {
+            display: block;
+            width: 228px;
+            margin: 0 auto;
+            font-family: Roboto-Regular;
+            font-size: 12px;
+            color: #989898;
+            line-height: 20px;
+        }
+
+        .content4 {
+            width: 100%;
+            height: 128px;
+            text-align: center;
+            background-image: linear-gradient(-135deg, #FA0E6A 0%, #FAC738 100%);
+        }
+
+        .content4 a {
+            font-family: Roboto-Medium;
+            font-size: 20px;
+            color: #FFFFFF;
+            line-height: 20px;
+            margin-bottom: 15px;
+        }
+
+        .content4 .play_btn3 {
+            width: 258px;
+            height: 76px;
+            display: inline-block;
+            background: url("./asset/home/GP.png") center center no-repeat;
+            background-size: contain;
+            margin-top: 26px;
+        }
+
+        .play_btn3 a {
+            float: left;
+            width: 100%;
+            height: 100%;
+            line-height: 50px;
+            font-size: 16px;
+            color: #fff;
+        }
+
+        .play_btn3 a span {
+            float: left;
+            width: 24px;
+            height: 24px;
+            margin: 12.5px 8px 13.5px 20px;
+            background-image: url("./asset/GP.svg");
+            background-repeat: no-repeat;
+        }
+
+        footer {
+            height: 68px;
+            background: #444;
+        }
+
+        footer>div {
+            width: 832px;
+            height: 68px;
+            margin: 0 auto;
+        }
+
+        footer>div a.logo {
+            float: left;
+            width: 168px;
+            height: 50px;
+            margin-top: 9px;
+            background: url('./asset/logo@1x.png') no-repeat;
+            background-size: contain;
+        }
+
+        footer>div>div.link {
+            float: left;
+            margin-left: 10px;
+        }
+
+        footer>div>div.link a {
+            float: left;
+            margin-top: 27px;
+            font-family: RobotoCondensed-Regular;
+            font-size: 14px;
+            color: #FFF;
+            line-height: 16px;
+        }
+
+        footer>div>div.link a:hover {
+            color: #8E8D8F;
+        }
+
+        footer>div>div.link a span {
+            padding: 2px 12px;
+            background-image: url('./asset/baseline-email-24px.svg')
+        }
+
+        footer>div>ul {
+            float: right;
+        }
+
+        footer>div>ul>li {
+            float: left;
+            margin-left: 8px;
+            width: 24px;
+            height: 24px;
+            margin-top: 22px;
+        }
+
+        footer>div>ul>li a {
+            float: left;
+            width: 24px;
+            height: 24px;
+        }
+
+        a.ins_link {
+            background-image: url('./asset/ins.svg')
+        }
+
+        a.facebook_link {
+            background-image: url('./asset/2.svg')
+        }
+
+        a.line_link {
+            background-image: url('./asset/line.svg')
+        }
+
+        .capital {
+            text-transform: Uppercase;
+            font-size: 43px;
+            line-height: 58px;
+        }
+
+        .captial-img{
+            margin-top: 40px;
+        }
+
+        .captial-ojk{
+            display: inline-block;
+            width: 80px;
+        }
+
+        .captial-toGP{
+            display: inline-block;
+            width: 250px;
+            height: 50px;
+            background: url("./asset/home/toGP.png") center center no-repeat;
+            background-size: contain;
+            margin-left: 30px;
+        }
+
+        .captial-toGP:hover{
+            background: url("./asset/home/toGP_hover.png") center center no-repeat;
+            background-size: contain;
+        }
+
+        .captial-toGP:visited{
+            background: url("./asset/home/toGP_down.png") center center no-repeat;
+            background-size: contain;
+        }
+
+        .d_nav li:not(4) {
+            opacity: 0.6;
+        }
+
+        .d_nav {
+            position: relative;
+        }
+
+        /* .d_nav .fr {
+            position: absolute;
+            top: 0;
+            right: 0;
+            z-index: 5;
+        } */
+
+        .lan li {
+            /* width: 120px; */
+        }
+
+        .lan li a {
+            list-style: none;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .lan li:last-child {
+            display: none;
+            line-height: 38px !important;
+        }
+
+        .lan li:hover {
+            opacity: 0.6;
+        }
+
+        /* add 5.23 css */
+        .add-desc-wra {
+            width: 100%;
+            padding: 104px 0;
+            color: #25292D;
+        }
+
+        .add-desc-con {
+            width: 1200px;
+            font-size: 12px;
+            margin: 0 auto;
+            line-height: 14px;
+        }
+
+        .add-desc-con p.add-desc-title {
+            line-height: 30px;
+            width: 100%;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .add-desc-con p.add-desc-detial {
+            line-height: 16px;
+            font-size: 14px;
+            margin-top: 32px;
+        }
+
+        /* 关于dashbord增加的css */
+        .lan-before {
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+
+        .dashboard-bofore {
+            display: none;
+        }
+
+        .lan-after {
+            position: absolute;
+            top: 0;
+            right: 300px;
+        }
+
+        .dashboard-after {
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+
+        .common-logout {
+            position: absolute;
+            right: 0;
+            top: 0;
+            color: #ffffff;
+        }
+
+        .logout {
+            cursor: pointer;
+        }
+
+        .dn {
+            display: none;
+        }
+
+        /* 首页添加登录框 add css */
+        input::-webkit-input-placeholder {
+            font-size: 16px;
+            color: #B2B2B2;
+
+        }
+
+        input::-moz-input-placeholder {
+            font-size: 16px;
+            color: #B2B2B2;
+        }
+
+        input::-ms-input-placeholder {
+            font-size: 16px;
+            color: #B2B2B2;
+        }
+
+        .login-box {
+            width: 378px;
+            padding: 36px 24px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            background-color: #FFFFFF;
+            position: absolute;
+            right: 18%;
+            top: 140px;
+        }
+
+        .login-txt {
+            width: 100%;
+            text-align: center;
+            font-size: 24px;
+            color: #FAAF42;
+            padding-bottom: 29px;
+        }
+
+        .login-ul {
+            width: 100%;
+
+        }
+
+        .email-li,
+        .pwd-li {
+            width: 100%;
+            padding-left: 64px;
+            box-sizing: border-box;
+            height: 40px;
+            border: 1px solid #979797;
+            border-radius: 20px;
+            background-repeat: no-repeat;
+            background-position: 20px center;
+            background-size: 24px;
+
+        }
+
+        .email-li input,
+        .pwd-li input {
+            background: none;
+            outline: none;
+            border: none;
+            height: 40px;
+            font-size: 16px;
+            color: #373737;
+        }
+
+        .email-li {
+            margin-bottom: 16px;
+            background-image: url(asset/images/T2424/baseline-email-24px-black.png);
+        }
+
+        .pwd-li {
+            margin-bottom: 30px;
+            background-image: url(asset/images/T2424/baseline-lock-24px.png);
+
+        }
+
+        .to-login {
+            width: 100%;
+            background-color: #FAAF42;
+            color: #ffffff;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .lan .user-name {
+            min-width: 132px;
+            text-align: center;
+            color: #ffffff;
+            font-size: 14px;
+            padding-right: 30px;
+            background-image: url('asset/images/T2424/ic_down.png');
+            background-repeat: no-repeat;
+            background-position: right center;
+            background-size: 15px;
+        }
+
+        .dashboard-con {
+            display: none;
+            background-color: #ffffff;
+            border-radius: 10px;
+            width: 162px;
+            padding: 0 8px;
+            box-sizing: border-box;
+            margin-top: 10px;
+            position: relative;
+
+
+        }
+
+        .triangle-top {
+            position: absolute;
+            top: -11px;
+            left: 100px;
+        }
+
+        .dashboard-con span a {
+            display: block;
+            height: 35px;
+            line-height: 35px;
+            font-size: 12px;
+            color: #373737;
+            width: 100%;
+            text-align: center;
+
+        }
+
+        .dashboard-con span:nth-of-type(1) a {
+            border-bottom: 2px solid #D7D7D7;
+        }
+    </style>
+    <link rel="stylesheet" href="./asset/css/add.css" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="wrap">
+                <div class="logo-img">
+                    <a href="#">
+                        <img src="./asset/logo@1x.png" alt="">
+                        <p class="nav-title">TKB90=100.00%</p>
+                    </a>
+                </div>
+                <ul class="d_nav">
+                    <li><a class="home" href="home.html">Halaman Utama</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="news.html">Berita</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li id="lan-box" class="lan-before">
+                        <ul class="lan" id="lan">
+                            <li><a href="home.html">Bahasa</a></li>
+                            <li><a href="homeEn.html">English</a></li>
+                        </ul>
+                    </li>
+                    <!-- T2424 增加dashbord入口 -->
+                    <li id="dashboad-box" class="dashboard-bofore">
+                        <ul class="lan" id="dashboard">
+                            <li class="user-name"><a id="user-name">87298747</a></li>
+                            <div class="dashboard-con">
+                                <img class="triangle-top" src="asset/images/T2424/sanjiao.png" alt="">
+                                <span id="dashBoard-enter" class="dashboard-enter"><a
+                                        href="dashboard.html">DashBoard</a></span>
+                                <span class="logout"><a>Keluar</a></span>
+                            </div>
+                            <!-- <li><a href="./asset/privacy.pdf">pdf</a></li> -->
+                        </ul>
+                    </li>
+                </ul>
+                <div style="clear: both;padding-top: 41px">
+
+                    <div class="banner-text">
+                        <p class="capital">
+                            SIAP MEMBERIKAN<br>
+                            PELAYANAN BERKUALITAS<br>
+                            UNTUK ANDA
+                        </p>
+                        <p class="captial-img">
+                            <img class="captial-ojk" src="./asset/home/ojk.png" alt="">
+                            <a class="captial-toGP" target="_blank" href="https://play.google.com/store/apps/details?id=com.loan.cash.pinjaman.uang.kredit.optima.mudah.cepat.pinjam.dana"></a>
+                        </p>
+                    </div>
+                    <!-- T2424 增加登录框 -->
+                    <!-- html -->
+                    <div id="login-box" class="login-box dn">
+                        <p class="login-txt">Welcome to Optima</p>
+                        <ul class="login-ul">
+                            <li class="email-li">
+                                <input id="email" type="text" placeholder="E-mail Address">
+                            </li>
+                            <li class="pwd-li">
+                                <input id="password" type="password" placeholder="Password">
+                            </li>
+                            <li class="to-login" id="to-login">
+                                MASUK
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="content">
+        <div class="content1">
+            <div></div>
+            <p class="content1-title">Yuk jadi nasabah di Optima!</p>
+            <ul class="event_list">
+                <li>
+                    <div class="download"></div>
+                    <p>Unduh</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="apply"></div>
+                    <p>Ajukan Pinjaman!</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="receive"></div>
+                    <p>Dapatkan pinjaman Anda</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="repay"></div>
+                    <p>Mengembalikan pinjaman Anda</p>
+                </li>
+            </ul>
+            <div class="img-con1">
+                <div class="text">
+                    <div>
+                        <p>Memberikan Solusi Finansial Terbaik dan Berkualitas untuk Anda</p>
+                    </div>
+                    <ul>
+                        <li>
+                            <span class="span1"></span>
+                            <div>
+                                <p>Fokus dan profesional</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="span2"></span>
+                            <div>
+                                <p class="line_height20">Cepat dan terus beradaptasi untuk menjadi lebih baik</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span></span>
+                            <div>
+                                <p>Bunga rendah</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a class="img-con1-toGP" target="_blank" href="https://play.google.com/store/apps/details?id=com.loan.cash.pinjaman.uang.kredit.optima.mudah.cepat.pinjam.dana"></a>
+                </div>
+                <div class="img1"></div>
+            </div>
+        </div>
+        <div class="content2">
+            <div class="wrap">
+                <div style="height:1px;"></div>
+                <p class="title">Mengapa Pilih Optima? </p>
+                <ul class="event_list">
+                    <li>
+                        <div class="item1"></div>
+                        <p>Verifikasi cepat</p>
+                    </li>
+                    <li>
+                        <div class="item2"></div>
+                        <p>Tanpa jaminan</p>
+                    </li>
+                    <li>
+                        <div class="item3"></div>
+                        <p>Siap 24/7 melayani Anda</p>
+                    </li>
+                    <li>
+                        <div class="item4"></div>
+                        <p>Tim yang profesional</p>
+                    </li>
+                    <li>
+                        <div class="item5"></div>
+                        <p>Aman Terpercaya</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- <div class="content3">
+            <div class="fix-box">
+                <div class="img1"></div>
+                <div class="text">
+                    <p class="title">Dipercaya oleh ribuan orang Nigeria</p>
+                    <p class="textInfo">Lini bisnis produk Optima sangat beragam dan memiliki berbagai produk unggulan.
+                        Anda dapat meminjam sejumlah RP 600,000 atau Rp2,000,000 dengan lama pinjaman 7 hari,14 hari
+                        atau 28 hari dengan</p>
+                    <div class="play_btn2">
+                        <a href="">
+                            <span></span>
+                            Dapatkan di Google Play Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="listImg">
+                <p class="title">
+                    Berita dan Informasi
+                </p>
+                <ul class="list-img-box">
+                    <li>
+                        <div><a href="news1.html"><img src="asset/home_new1.png" alt=""></a> </div>
+                        <p>Telat mengembalikan ...</p>
+                        <span>Dari mana sumber skor kredit Anda?...</span>
+                    </li>
+                    <li style="margin: 0 26px;">
+                        <div><a href="news2.html"><img src="asset/home_new2.png" alt=""></a> </div>
+                        <p>Apa Saja Karakteristik...</p>
+                        <span>Tahap-tahap penting dari penipuan:...</span>
+                    </li>
+                    <li>
+                        <div><a href="news3.html"><img src="asset/home_new3.png" alt=""></a> </div>
+                        <p>Bisakah Tuna Karya / Tidak...</p>
+                        <span>Bila Anda tidak memiliki pekerjaan...</span>
+                    </li>
+                </ul>
+            </div>
+        </div> -->
+        <!-- add 5.23 html -->
+        <div class="add-desc-wra">
+            <div class="add-desc-con">
+                <p class="add-desc-title">PERHATIAN</p>
+                <p class="add-desc-detial">
+                Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman
+                dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya
+                oleh masing-masing pihak. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak
+                ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini. Penyelenggara dengan
+                persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh,
+                menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam
+                benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun
+                lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai
+                Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang
+                bersangkutan sebelum memperoleh persetujuan yang dimaksud. Pemberi Pinjaman yang belum memiliki pengetahuan
+                dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan OPTIMA ini. Penerima Pinjaman
+                harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi
+                pinjaman. Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di
+                media sosial. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi
+                Pinjaman atau Penerima Pinjaman. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung
+                jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima
+                Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan
+                maupun kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “OPTIMA”) dengan Pemberi
+                Pinjaman dan/atau Penerima Pinjaman. Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan
+                kesepakatan mengenai pinjam meminjam antara atau yang melibatkan OPTIMA, Pemberi Pinjaman dan/atau Penerima
+                Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan
+                Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis
+                Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah
+                terjadinya pelanggaran hukum oleh OPTIMA sehingga OPTIMA wajib menanggung ganti rugi yang diderita oleh
+                masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak
+                Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata
+                </p>
+            </div>
+        </div>
+        <div class="content4">
+            <a class="play_btn3" target="_blank" href="https://play.google.com/store/apps/details?id=com.loan.cash.pinjaman.uang.kredit.optima.mudah.cepat.pinjam.dana"></a>
+        </div>
+    </div>
+    <footer>
+        <div>
+            <a class="logo" href="#"></a>
+            <div class="link">
+                <a href="#"><span></span>&nbsp;&nbsp;&nbsp; cs@optimaapp.co.id</a>
+                <a style="margin: 27px 64px;" href="term.html">Syarat ketentuan</a>
+                <a href="privacy.html"> Kebijakan Privasi</a>
+            </div>
+            <ul class="share_box">
+                <li><a class="ins_link" href="https://instagram.com/optimaapp"></a></li>
+                <li><a class="facebook_link" href="https://www.facebook.com/optimaapp"></a></li>
+                <li><a class="line_link" href="http://line.me/ti/p/~@optimaapp"></a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/public.js"></script>
+    <script>
+        window.onload = function () {
+            var login = {
+                init: function () {
+                    this.initShow();
+                    this.toLogin();
+                    this.logout();
+                },
+                initShow: function () {
+                    if (localStorage.getItem('loginState')) {
+                        // 读取本地缓存的email地址
+                        var userName = localStorage.getItem('user-name');
+                        $('#user-name').text(userName);
+                        $('#lan-box').removeClass('lan-bofore').addClass('lan-after');
+                        if (localStorage.getItem('loginState')) {
+                            $('#dashboad-box').removeClass('dashboard-bofore').addClass('dashboard-after');
+                        }
+                        if (localStorage.getItem('loginState') === 'unvisible') {
+                            $('#dashBoard-enter').addClass('dn');
+                        }
+                    }else{
+                        $('#login-box').removeClass('dn')
+                    }
+                },
+                toLogin: function () {
+                    var _this = this;
+                    $('#to-login').on('click', function () {
+                        var email = $('#email').val();
+                        var pwd = $('#password').val();
+                        if (email && pwd) {
+                            $('#lan-box').removeClass('lan-bofore').addClass('lan-after');
+                            $('#login-box').hide();
+                            $('#dashboad-box').removeClass('dashboard-bofore').addClass('dashboard-after');
+                            // 本地缓存email地址
+                            if (email === 'gracecute7@gmail.com' && pwd === 'cuteGrace7*') {
+                                localStorage.setItem('loginState', 'visible');
+                            } else {
+                                localStorage.setItem('loginState', 'unvisible');
+                                $('#dashBoard-enter').addClass('dn');
+                            }
+                            if (email.indexOf('@') > -1) {
+                                email = _this.deSensitiEmail(email);
+                            }
+                            $('#user-name').text(email);
+                            localStorage.setItem('user-name', email);
+                        }
+
+                    })
+                },
+                logout: function () {
+                    $('.logout').on('click', function () {
+                        if (localStorage.getItem('loginState')) {
+                            // 清空缓存里的登录状态 以及 email地址
+                            localStorage.setItem('user-name', '');
+                            localStorage.setItem('loginState', '');
+                            $('#login-box').removeClass('dn');
+                            $('#email').val('');
+                            $('#password').val('');
+                            window.location.reload();
+                        }
+                    })
+
+                },
+                // email做脱敏处理
+                // 比如：blursky@sky.com 处理成 blu****@sky.com
+                deSensitiEmail: function (str) {
+                    var emailArr = [];
+                    emailArr = str.split('@');
+                    var emailArrHead = emailArr[0].split('');
+                    var emailHead = '';
+                    emailArrHead.forEach(function (el, i) {
+                        if (i <= 2) {
+                            emailHead += el
+                        } else {
+                            emailHead += '*'
+                        }
+                    });
+                    var newEmail = emailHead + '@' + emailArr[1];
+                    return newEmail;
+                }
+
+            }
+
+            login.init();
+
+        }
+
+
+    </script>
+</body>
+
+</html>

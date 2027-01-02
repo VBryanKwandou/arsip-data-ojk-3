@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#" class="no-js">
+    <head>
+        
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+
+        <script type="text/javascript">
+            $( document ).ready(function() {
+                $('#loader').css({'display':'block'});
+                console.log( "document loaded" );});
+            $( window ).on( "load", function() {
+                $('#loader').fadeOut("slow");
+                $('body').removeClass('loading');
+                console.log( "window loaded" );});
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-134129307-1"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'UA-134129307-1');
+        </script>
+
+        <!--trustlogo.com-->
+        <script type="text/javascript"> //<![CDATA[ 
+        var tlJsHost = ((window.location.protocol == "https:") ? "https://secure.trust-provider.com/" : "http://www.trustlogo.com/");
+        document.write(unescape("%3Cscript src='" + tlJsHost + "trustlogo/javascript/trustlogo.js' type='text/javascript'%3E%3C/script%3E"));
+        //]]>
+        </script>
+
+        <!--sharethis-->
+        <script type='text/javascript' src='https://platform-api.sharethis.com/js/sharethis.js#property=5d9ef47ebfe47300125724e5&product=inline-share-buttons' async='async'></script>
+        
+        <script>
+			// document.onkeydown = function(e) {
+			// if(event.keyCode == 123) {
+			// return false;
+			// }
+			// if(e.ctrlKey && e.shiftKey && e.keyCode == ‘I’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// if(e.ctrlKey && e.shiftKey && e.keyCode == ‘J’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// if(e.ctrlKey && e.keyCode == ‘U’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// }
+		</script>
+
+
+        
+<!-- This site is optimized with the Yoast SEO plugin v7.8 - https://yoast.com/wordpress/plugins/seo/ -->
+<title>Financial Statements - Aktivaku</title>
+<meta name="description" content="Aktivaku -"/>
+<link rel="canonical" href="https://aktivaku.com/en/laporan-keuangan/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Financial Statements - Aktivaku" />
+<meta property="og:description" content="Aktivaku -" />
+<meta property="og:url" content="https://aktivaku.com/en/laporan-keuangan/" />
+<meta property="og:site_name" content="Aktivaku" />
+<meta property="fb:app_id" content="1054440425358442" />
+<meta property="og:image" content="https://aktivaku.com/wp-content/uploads/2021/09/aktivaku-icon-180x180.png" />
+<meta property="og:image:secure_url" content="https://aktivaku.com/wp-content/uploads/2021/09/aktivaku-icon-180x180.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="Aktivaku -" />
+<meta name="twitter:title" content="Financial Statements - Aktivaku" />
+<meta name="twitter:image" content="https://aktivaku.com/wp-content/uploads/2021/09/aktivaku-icon-180x180.png" />
+<script type='application/ld+json'>{"@context":"https:\/\/schema.org","@type":"Organization","url":"https:\/\/aktivaku.com\/en\/","sameAs":[],"@id":"https:\/\/aktivaku.com\/en\/#organization","name":"Aktivaku Investama Teknologi","logo":"https:\/\/aktivaku.com\/wp-content\/uploads\/2021\/09\/aktivaku-icon-180x180.png"}</script>
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/2.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/aktivaku.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=4.9.2"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55358,56794,8205,9794,65039],[55358,56794,8203,9794,65039]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+<link rel='stylesheet' id='bootstrap-css'  href='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-select-css'  href='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-select/1.12.4/css/bootstrap-select.min.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='slick-theme-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/assets/css/slick-theme.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='fontawesome-all.min-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/assets/css/fontawesome-all.min.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='slick-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/assets/css/slick.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='swiper-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/assets/css/swiper.min.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='aktivaku-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/assets/css/aktivaku.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-style-css'  href='https://aktivaku.com/wp-content/themes/aktivaku/style.css?ver=1.0.20' type='text/css' media='all' />
+<link rel='stylesheet' id='es-widget-css-css'  href='https://aktivaku.com/wp-content/plugins/email-subscribers/widget/es-widget.css?ver=4.9.2' type='text/css' media='all' />
+<link rel='stylesheet' id='sdm-styles-css'  href='https://aktivaku.com/wp-content/plugins/simple-download-monitor/css/sdm_wp_styles.css?ver=4.9.2' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-pagenavi-css'  href='https://aktivaku.com/wp-content/plugins/wp-pagenavi/pagenavi-css.css?ver=2.70' type='text/css' media='all' />
+<link rel='stylesheet' id='newsletter-css'  href='https://aktivaku.com/wp-content/plugins/newsletter/style.css?ver=5.6.4' type='text/css' media='all' />
+<script type='text/javascript' src='https://aktivaku.com/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var sdm_ajax_script = {"ajaxurl":"https:\/\/aktivaku.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/plugins/simple-download-monitor/js/sdm_wp_scripts.js?ver=4.9.2'></script>
+<link rel='https://api.w.org/' href='https://aktivaku.com/en/wp-json/' />
+<link rel="alternate" type="application/json+oembed" href="https://aktivaku.com/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faktivaku.com%2Fen%2Flaporan-keuangan%2F" />
+<style type="text/css">
+.qtranxs_flag_en {background-image: url(https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/gb.png); background-repeat: no-repeat;}
+.qtranxs_flag_de {background-image: url(https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/de.png); background-repeat: no-repeat;}
+</style>
+<link hreflang="id" href="https://aktivaku.com/id/laporan-keuangan/" rel="alternate" />
+<link hreflang="en" href="https://aktivaku.com/en/laporan-keuangan/" rel="alternate" />
+<link hreflang="x-default" href="https://aktivaku.com/laporan-keuangan/" rel="alternate" />
+<meta name="generator" content="qTranslate-X 3.4.6.8" />
+<link rel="icon" href="https://aktivaku.com/wp-content/uploads/2018/09/cropped-icon-180x180.png" sizes="32x32" />
+<link rel="icon" href="https://aktivaku.com/wp-content/uploads/2018/09/cropped-icon-180x180.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="https://aktivaku.com/wp-content/uploads/2018/09/cropped-icon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://aktivaku.com/wp-content/uploads/2018/09/cropped-icon-180x180.png" />
+
+<!-- BEGIN ExactMetrics v5.3.7 Global Site Tag - https://exactmetrics.com/ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-134129307-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-134129307-1', {
+	'allow_display_features': false
+  });
+
+  if (window.performance) {
+    var timeSincePageLoad = Math.round(performance.now());
+    gtag('event', 'timing_complete', {
+      'name': 'load',
+      'value': timeSincePageLoad,
+      'event_category': 'JS Dependencies'
+    });
+  }
+</script>
+<!-- END ExactMetrics Global Site Tag -->
+
+    </head>
+    <body class="page-template page-template-template-download page-template-template-download-php page page-id-2089 loading laporan-keuangan" oncontextmenu ="return false;">
+
+        <div id="loader">
+            <!--<div id="fountainG">
+                <div id="fountainG_1" class="fountainG"></div>
+                <div id="fountainG_2" class="fountainG"></div>
+                <div id="fountainG_3" class="fountainG"></div>
+                <div id="fountainG_4" class="fountainG"></div>
+                <div id="fountainG_5" class="fountainG"></div>
+                <div id="fountainG_6" class="fountainG"></div>
+                <div id="fountainG_7" class="fountainG"></div>
+                <div id="fountainG_8" class="fountainG"></div>
+            </div>-->
+        </div>
+
+        <!-- wrapper -->
+        <div class="wrapper">
+
+                
+            <header class="header">
+                <div class="menu-desktop">
+                    
+
+                    <div class="container-menu-desktop">
+                        <div class="container-logo left">
+                            <div class="logo">
+                                <a href="https://aktivaku.com/en">
+                                    <img src="https://aktivaku.com/wp-content/uploads/2018/09/logo.jpg" />
+                                </a>
+                            </div>
+                        </div>
+                        <div class="menu-sign-in right">
+                        	
+                            <ul class="menu-access">
+                                <li class="menu">
+                                    <div class="logo_ojk">
+                                        <a href="https://ojk.go.id/" traget="_blank"><img src="https://aktivaku.com/wp-content/uploads/2019/07/OJK_DSK_AK_enG2.png" alt="Otoritas Jasa Keuangan" /></a>
+                                    </div>
+                                </li>
+                                <li class="menu">
+                                    <div class="menu-login">
+                                        <a href="https://web.aktivaku.com/"><span class="usr"></span>Login</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="navigation-inner">
+                            <nav role="navigation" class="header-nav open-widget">
+                                 <ul class='main-menu nav navbar-nav flex-row justify-content-end'><li class='menu-item-536 menu-first '><a href='https://aktivaku.com/en/pinjaman/' target=''>Loan</a></li><li class='menu-item-537 menu-first '><a href='https://aktivaku.com/en/pendanaan/' target=''>Funding</a></li><li class='menu-item-308 menu-first '><a href='https://aktivaku.com/en/tentang-kami/' target=''>About Us</a></li><li class='menu-item-135 menu-first '><a href='https://aktivaku.com/en/faq/' target=''>FAQ</a></li><li class='dropdown menu-first menu-item-999'><a class='dropdown-toggle' href='#'>Publication</a><ul class='dropdown-menu publikasi'><li class='menu-item-986 '><a href='https://aktivaku.com/en/kalendar-kegiatan/' target=''>Activity Calendar</a></li><li class='menu-item-1040 '><a href='https://aktivaku.com/en/blog/' target=''>Blog</a></li><li class='menu-item-2089 active'><a href='https://aktivaku.com/en/laporan-keuangan/' target=''>Financial Statements</a></li></ul></li><li class='dropdown menu-first menu-item-763'><a class='dropdown-toggle' href='#'>Language:&nbsp;<img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/gb.png" alt="English" /></a><ul class='dropdown-menu language'><li class='menu-item-763 '><a href='https://aktivaku.com/id/laporan-keuangan/' target=''><img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/id.png" alt="Indonesia" />&nbsp;Indonesia</a></li><li class='menu-item-763 '><a href='https://aktivaku.com/en/laporan-keuangan/' target=''><img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/gb.png" alt="English" />&nbsp;English</a></li></ul></li></ul>                            </nav>
+                        </div>
+                    </div>
+
+                </div><!--end desktop menu-->
+                <div class="menu-mobile">
+
+                	<div class="left ojkleft" style="width: 100%;background: #2a388f;border-bottom: 2px solid #86d533;">
+					    <div id="ojkLpmubti" class="c_white ojkLpmubti" style="float: right;">
+					    	<a href="#" data-toggle="modal" data-target="#ojkModal">
+					            <p>TKB90 = 97.59&#37;
+					            	<i class="fa fa-question-circle"></i>
+					            </p>
+					        </a>
+                        </div>
+
+                        <div id="ojkLpmubti" class="c_white ojkLpmubti" style="float: right;">
+					    	<a href="#" data-toggle="modal" data-target="#tkbtotalModal">
+					            <p>TKB TOTAL = 99.27&#37;
+					            	<i class="fa fa-question-circle"></i>
+					            </p>
+					        </a>
+				        </div>
+				    </div>
+
+                    <div class="primary-mobile">
+                        <div class="logo left">
+                            <a href="https://aktivaku.com/en">
+                                <img src="https://aktivaku.com/wp-content/uploads/2018/09/logo.jpg" />
+                            </a>
+                        </div>
+                        <div class="mobile-menu right">
+                            <a href="#" class="button-menu"></a>
+                        </div>
+                        <div class="log-ojk right">
+                            <a href="https://ojk.go.id/" target="_blank" class="right">
+                                <img src="https://aktivaku.com/wp-content/uploads/2019/07/OJK_DSK_AK_enG2.png" alt="Otoritas Jasa Keuangan" class="right"/>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="navigation-inner-mobile">
+                        <nav role="navigation" class="header-nav open-widget">
+                             <ul class='main-menu nav navbar-nav flex-row justify-content-end'><li class='menu-item-536 menu-first '><a href='https://aktivaku.com/en/pinjaman/' target=''>Loan</a></li><li class='menu-item-537 menu-first '><a href='https://aktivaku.com/en/pendanaan/' target=''>Funding</a></li><li class='menu-item-308 menu-first '><a href='https://aktivaku.com/en/tentang-kami/' target=''>About Us</a></li><li class='menu-item-135 menu-first '><a href='https://aktivaku.com/en/faq/' target=''>FAQ</a></li><li class='dropdown menu-first menu-item-999'><a class='dropdown-toggle' href='#'>Publication</a><ul class='dropdown-menu publikasi'><li class='menu-item-986 '><a href='https://aktivaku.com/en/kalendar-kegiatan/' target=''>Activity Calendar</a></li><li class='menu-item-1040 '><a href='https://aktivaku.com/en/blog/' target=''>Blog</a></li><li class='menu-item-2089 active'><a href='https://aktivaku.com/en/laporan-keuangan/' target=''>Financial Statements</a></li></ul></li><li class='dropdown menu-first menu-item-763'><a class='dropdown-toggle' href='#'>Language:&nbsp;<img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/gb.png" alt="English" /></a><ul class='dropdown-menu language'><li class='menu-item-763 '><a href='https://aktivaku.com/id/laporan-keuangan/' target=''><img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/id.png" alt="Indonesia" />&nbsp;Indonesia</a></li><li class='menu-item-763 '><a href='https://aktivaku.com/en/laporan-keuangan/' target=''><img src="https://aktivaku.com/wp-content/plugins/qtranslate-x/flags/gb.png" alt="English" />&nbsp;English</a></li></ul></li></ul>                        </nav>
+                        <div class="second-mobile">
+                            <div class="menu-login">
+                                <a href="https://web.aktivaku.com/" class="right"><span class="usr"></span>Login</a>
+                            </div>
+                        </div>
+                    </div>
+                </div><!--end mobile menu-->
+            </header><!--end header-->
+
+ 	<main role="main">
+							<section id="aktivaku" class="section-first section-page-default section-dynamic">
+				<div class="container">
+					<!-- <div class="breadcrumb">
+	</div> -->
+					<div class="row make-columns">
+						<div class="col-sm-12">
+							<div class="inner-page-default">
+																<h1>Financial Statements</h1>
+							</div>
+
+							
+                            <div class="container">
+
+                                <div class="row">
+                                    <div class="content-download col-sm-12">
+                                        <table style="font-family: arial, sans-serif; border-collapse: collapse; width: 100%;">
+<tbody>
+<tr>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid; margin: 10px 0;">Financial Statements 2021</td>
+<td style="padding: 10px 0; border-bottom: 1px solid; margin: 10px 0;"><div class="sdm_download_link"><a href="https://aktivaku.com/en/?smd_process_download=1&download_id=2199" class="sdm_download blue" title="Laporan Keuangan 2020 -2021" target="_blank">Download Now!</a></div></td>
+</tr>
+<tr>
+<td style="padding: 10px 0; border-bottom: 1px solid; margin: 10px 0;">Financial Statements 2020</td>
+<td style="padding: 10px 0; border-bottom: 1px solid; margin: 10px 0;"><div class="sdm_download_link"><a href="https://aktivaku.com/en/?smd_process_download=1&download_id=2199" class="sdm_download blue" title="Laporan Keuangan 2020 -2021" target="_blank">Download Now!</a></div></td>
+</tr>
+</tbody>
+</table>
+                                    </div>
+                                </div>
+                            
+                            </div>
+
+						</div>
+					</div>
+				</div>
+			</section>
+			</main>
+			<!-- footer -->
+			<footer class="footer">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm-4">
+							<div class="inner-footer">
+								<h3>PT. Aktivaku Investama Teknologi</h3>
+								<ul id="menu-footer-menu" class="list-unstyled"><li id="menu-item-570" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-570"><a href="https://aktivaku.com/en/tentang-kami/">About Us</a></li>
+<li id="menu-item-2099" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2099"><a href="https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf">Financial Statements</a></li>
+<li id="menu-item-567" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-567"><a href="https://aktivaku.com/en/kebijakan-cookie/">Cookie Policy</a></li>
+<li id="menu-item-568" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-568"><a href="https://aktivaku.com/en/kebijakan-privacy/">Privacy Policy</a></li>
+<li id="menu-item-569" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-569"><a href="https://aktivaku.com/en/syarat-dan-ketentuan/">Terms and Conditions</a></li>
+<li id="menu-item-1869" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1869"><a href="https://aktivaku.com/en/ketentuan-layanan-pengaduan/">Ketentuan Layanan Pengaduan</a></li>
+<li id="menu-item-566" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-566"><a href="https://aktivaku.com/en/faq/">FAQ</a></li>
+</ul>							</div>
+						</div>
+						<div class="col-sm-3">
+							<div class="inner-footer">
+								<h3>Hubungi Kami</h3>
+<p style="line-height: 1.5; margin: bottom:0;">PT Aktivaku Investama Teknologi Kertanegara Office, Lantai 1 Jl.Kertanegara No. 16, Jakarta Selatan 12110 Indonesia</p>
+<p><i class="fa fa-phone" aria-hidden="true"></i> +62 21 7398364 <i class="fa fa-envelope" aria-hidden="true"></i> <a style="color: #ffffff;" href="mailto:care@aktivaku.com" target="_blank" rel="noopener noreferrer">care@aktivaku.com</a></p>
+								<ul class="sosial-list-footer list-unstyled">
+																			<li class="social-twitter"><a href="https://twitter.com/aktivaku" target="_blank"><i class="fab fa-twitter"></i></a></li>
+																			<li class="social-instagram"><a href="https://www.instagram.com/aktivaku/" target="_blank"><i class="fab fa-instagram"></i></a></li>
+																			<li class="social-facebook"><a href="https://www.facebook.com/aktivaku/" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+																	</ul>
+							</div>
+						</div>
+						<div class="col-sm">
+							<div class="inner-footer text-right clearfix">
+								<div class="footer-images-list">
+									<a href="https://ojk.go.id/" target="_blank"><img src="https://aktivaku.com/wp-content/uploads/2019/11/ojk_footer.png" alt="Otoritas Jasa Keuangan" width="115"></a>
+								</div>
+								<div class="footer-images-list">
+									<a href="[:id]https://www.afpi.or.id/[:]" target="_blank"><img src="https://aktivaku.com/wp-content/uploads/2021/12/afpi_aktivaku.png" alt="AFPI" width="115"></a>
+								</div>
+								<div class="footer-images-list">
+									<a href="" target="_blank"><img src="https://aktivaku.com/wp-content/uploads/2019/11/aktivaku-inklusi-keuangan_update.jpg" alt="Inklusi" width="115"></a>
+								</div>
+								<div class="footer-images-list">
+									<a href="https://fintech.id/"><img src="https://aktivaku.com/wp-content/uploads/2019/11/FI_update.jpg" alt="Otoritas Jasa Keuangan" width="115"></a>
+								</div>
+								<div class="footer-images-list">
+									<a href="" target="_blank"><img src="https://aktivaku.com/wp-content/uploads/2022/04/logo_kan2022_small.jpg" alt="ISO" width="115"></a>
+								</div>
+								<div class="footer-images-list">
+									<a href="https://www.idscore.id/" target="_blank"><img src="https://aktivaku.com/wp-content/uploads/2020/07/pefindo_bureau_small.png" alt="PEFINDO" width="115"></a>
+								</div>								
+								<div class="footer-images-list">
+									<script language="JavaScript" type="text/javascript">
+									TrustLogo("https://aktivaku.com/wp-content/uploads/2019/11/positivessl_trust_seal_update.jpg", "CL1", "none");
+									</script>
+									<a  href="https://www.positivessl.com/" id="comodoTL" style="color:#fff;">Positive SSL Wildcard</a>
+									<!-- <a href="#" id="comodoTL"><img src="https://aktivaku.com/wp-content/uploads/2019/11/positivessl_trust_seal_update.jpg" alt="Otoritas Jasa Keuangan" width="115"></a> -->
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- copyright -->
+					<p class="copyright">
+						&copy; 2022 PT Aktivaku Investama Teknologi. All Rights Reserved. <a href=""></a>
+					</p>
+					<!-- /copyright -->
+				</div>
+			</footer>
+			<!-- /footer -->
+		</div>
+		<!-- /wrapper -->
+		<script type='text/javascript' src='https://aktivaku.com/wp-content/themes/aktivaku/assets/js/swiper.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/themes/aktivaku/assets/js/isotope.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/themes/aktivaku/assets/js/jquery.uniform.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-select/1.12.4/js/bootstrap-select.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/themes/aktivaku/assets/js/slick.min.js?ver=1.0.20'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/themes/aktivaku/assets/js/script.js?ver=1.0.20'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var es_widget_notices = {"es_email_notice":"Please enter email address","es_incorrect_email":"Please provide a valid email address","es_load_more":"loading...","es_ajax_error":"Cannot create XMLHTTP instance","es_success_message":"Successfully Subscribed.","es_success_notice":"Your subscription was successful! Within a few minutes, kindly check the mail in your mailbox and confirm your subscription. If you can't see the mail in your mailbox, please check your spam folder.","es_email_exists":"Email Address already exists!","es_error":"Oops.. Unexpected error occurred.","es_invalid_email":"Invalid email address","es_try_later":"Please try after some time","es_problem_request":"There was a problem with the request"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/plugins/email-subscribers/widget/es-widget.js?ver=4.9.2'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var es_widget_page_notices = {"es_email_notice":"Please enter email address","es_incorrect_email":"Please provide a valid email address","es_load_more":"loading...","es_ajax_error":"Cannot create XMLHTTP instance","es_success_message":"Successfully Subscribed.","es_success_notice":"Your subscription was successful! Within a few minutes, kindly check the mail in your mailbox and confirm your subscription. If you can't see the mail in your mailbox, please check your spam folder.","es_email_exists":"Email Address already exists!","es_error":"Oops.. Unexpected error occurred.","es_invalid_email":"Invalid email address","es_try_later":"Please try after some time","es_problem_request":"There was a problem with the request"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/plugins/email-subscribers/widget/es-widget-page.js?ver=4.9.2'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var newsletter = {"messages":[],"profile_max":"20"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://aktivaku.com/wp-content/plugins/newsletter/subscription/validate.js?ver=5.6.4'></script>
+<script type='text/javascript' src='https://aktivaku.com/wp-includes/js/wp-embed.min.js?ver=4.9.2'></script>
+
+		<!-- Simulasi Cicilan -->
+		<script type="text/javascript">
+			function myJsFunction(){
+		       var nominal=document.getElementById('nominal').value;
+		       var raw_nominal = nominal.replace(/[^,\d]/g, '').toString();
+		       var Bunga=document.getElementById('bunga').value;
+		       var Tenor=document.getElementById('tenor').value;
+
+		       var hasil_persen = raw_nominal*Bunga/100*Tenor/12;
+		       var hasil = parseInt(hasil_persen)+ parseInt(raw_nominal);
+		       
+		       var	number_string = hasil.toString(),
+		            sisa 	= number_string.length % 3,
+		            rupiah 	= number_string.substr(0, sisa),
+		            ribuan 	= number_string.substr(sisa).match(/\d{3}/g);
+		                
+		        if (ribuan) {
+		            separator = sisa ? '.' : '';
+		            rupiah += separator + ribuan.join('.');
+		        }
+
+		       document.getElementById("hasil").value = 'Rp. '+rupiah;
+		    }
+
+		    var rupiah = document.getElementById('nominal');
+		    rupiah.addEventListener('keyup', function(e){
+		        rupiah.value = formatRupiah(this.value, 'Rp. ');
+		    });
+		    function formatRupiah(angka, prefix){
+		        var number_string = angka.replace(/[^,\d]/g, '').toString(),
+		        split   		= number_string.split(','),
+		        sisa     		= split[0].length % 3,
+		        rupiah     		= split[0].substr(0, sisa),
+		        ribuan     		= split[0].substr(sisa).match(/\d{3}/gi);
+
+		        if(ribuan){
+		            separator = sisa ? '.' : '';
+		            rupiah += separator + ribuan.join('.');
+		        }
+
+		        rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
+		        return prefix == undefined ? rupiah : (rupiah ? 'Rp. ' + rupiah : '');
+		    }
+		</script>
+
+		<!-- Facebook Pixel Code -->
+		<script>
+		!function(f,b,e,v,n,t,s)
+		{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+		n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+		if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+		n.queue=[];t=b.createElement(e);t.async=!0;
+		t.src=v;s=b.getElementsByTagName(e)[0];
+		s.parentNode.insertBefore(t,s)}(window,document,'script',
+		'https://connect.facebook.net/en_US/fbevents.js');
+		fbq('init', '391097918103359'); 
+		fbq('track', 'PageView');
+		</script>
+		<noscript>
+		<img height="1" width="1" 
+		src="https://www.facebook.com/tr?id=391097918103359&ev=PageView
+		&noscript=1"/>
+		</noscript>
+		<!-- End Facebook Pixel Code -->
+
+		<!--Start of Tawk.to Script-->
+		<!-- <script type="text/javascript">
+		var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+		(function(){
+		var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+		s1.async=true;
+		s1.src='https://embed.tawk.to/5b4dc534df040c3e9e0ba395/default';
+		s1.charset='UTF-8';
+		s1.setAttribute('crossorigin','*');
+		s0.parentNode.insertBefore(s1,s0);
+		})();
+		</script> -->
+		<!--End of Tawk.to Script-->
+
+		<!--Start of Tawk.to Script-->
+		<script type="text/javascript">
+		var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+		(function(){
+		var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+		s1.async=true;
+		s1.src='https://embed.tawk.to/5b4dc534df040c3e9e0ba395/1evr7jlj5';
+		s1.charset='UTF-8';
+		s1.setAttribute('crossorigin','*');
+		s0.parentNode.insertBefore(s1,s0);
+		})();
+		</script>
+		<!--End of Tawk.to Script-->
+
+		<script>
+			// document.onkeydown = function(e) {
+			// if(event.keyCode == 123) {
+			// return false;
+			// }
+			// if(e.ctrlKey && e.shiftKey && e.keyCode == ‘I’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// if(e.ctrlKey && e.shiftKey && e.keyCode == ‘J’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// if(e.ctrlKey && e.keyCode == ‘U’.charCodeAt(0)){
+			// alert(‘@copyright Yourportfolio for your curiculum vitae , resume & your portfolio’)
+			// return false;
+			// }
+			// }
+		<script>
+		<script type='text/javascript'>
+		if (typeof document.onselectstart != "undefined") {
+		document.onselectstart = new Function("return false");
+		} else {
+		document.onmousedown = new Function("return false");
+		document.onmouseup = new Function("return false");
+		}
+		</script>
+	</body>
+</html>

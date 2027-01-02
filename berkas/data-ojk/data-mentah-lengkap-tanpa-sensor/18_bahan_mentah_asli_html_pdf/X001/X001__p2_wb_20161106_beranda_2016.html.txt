@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<base href="/" >
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta name="viewport" content="width=device-width">
+		<title>KREDITCEPAT.ID</title>
+		<link rel="shortcut icon" href="/css/images/favicon.ico">
+		<link rel="stylesheet" href="/css/main.css?v2.1" media="all">
+		<!--Not merging following cause of easier management-->
+		<link rel="stylesheet" href="/css/vendor/jquery-ui.css" media="all">
+		<link rel="stylesheet" href="/js/vendor/video-js/video-js.css" media="all">
+		<!--Modernizr and Selectivizr must stay in head-->
+		<script type="text/javascript" src="/js/vendor/modernizr-min.js"></script>
+		<script type="text/javascript" src="/js/vendor/selectivizr-min.js"></script>
+		<!--[if lt IE 9]>
+		<script src="/js/vendor/jquery-1.11.2.min.js"></script>
+		<![endif]-->
+		<!--[if gte IE 9]><!-->
+		<script src="/js/vendor/jquery-2.1.4.min.js"></script>
+		<!--<![endif]-->	
+
+		<script>
+		  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+		  ga('create', 'UA-74104233-1', 'auto');
+		  ga('send', 'pageview');
+
+		</script>
+
+	</head>
+	<body>
+
+		<header id="page-header" class="cf">
+
+			<div class="main-width main-padding main-centering cf">
+
+				<div class="left">
+
+					<div class="inner cf">
+						<a href="/" class="logo"><img src="/css/images/logo-simple.png" alt="logo"></a>
+					</div>
+
+				</div>	
+
+				<div class="right">
+					<div class="mobile-menu">
+						<div class="menu-button"></div>
+						<div class="menu-wrapper">
+							<div class="inner">
+								<div class="back-button"></div>
+								<div class="link-holder cf">
+									<a href="/questions"  ><span>TANYA JAWAB</span></a>
+									<a href="/about-us"  ><span>TENTANG KAMI</span></a>
+									<a href="/contact-us" ><span>HUBUNGI KAMI</span></a>
+									<a href="/koperasi" ><span>KOPERASI</span></a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+		</header>
+				<div class="main-width main-padding main-centering cf">
+
+			<div class="page-menu cf">
+				<a href="/" class="home" ></a>
+				<a href="/questions"  ><span>TANYA JAWAB</span></a>
+				<a href="/about-us"  ><span>TENTANG KAMI</span></a>
+				<a href="/contact-us" ><span>HUBUNGI KAMI</span></a>
+				<a href="/koperasi" ><span>KOPERASI</span></a>
+			</div>
+
+		</div>
+						<div class="page-row page-row-expanded">
+
+			<div class="main-width main-padding main-centering cf"><div class="startpage-slider loading">
+	<div>
+		<a href="#" class="banner-el cf">
+			<div class="left" data-src="css/images/banner-1.jpg"></div>
+			<div class="right">
+				<div class="slider-inner">
+					Menata rumah anda
+				</div>
+			</div>
+		</a>
+	</div>
+	<div>
+		<a href="#" class="banner-el cf">
+			<div class="left" data-src="css/images/banner-2.jpg"></div>
+			<div class="right">
+				<div class="slider-inner">
+					Pergi berbelanja bersama teman anda
+				</div>
+			</div>
+		</a>
+	</div>
+	<div>
+		<a href="#" class="banner-el cf">
+			<div class="left" data-src="css/images/banner-3.jpg"></div>
+			<div class="right">
+				<div class="slider-inner">
+					Membeli sepeda motor impian Anda
+				</div>
+			</div>
+		</a>
+	</div>
+	<div>
+		<a href="#" class="banner-el cf">
+			<div class="right">
+				<div class="slider-inner">
+					Dapatkan pinjaman dalam satu hari tanpa agunan Dan raih impian anda!
+				</div>
+			</div>
+		</a>
+	</div>
+</div> 
+
+<form id="post_form" method="POST" action="">
+	<div class="calculator-wrapper cf">
+		<div class="left">
+			<div class="choose-amount">
+				<div class="title-holder">
+					<div class="block-heading">Pilih jumlah pinjaman</div>
+					<div class="small">500.000 - 2.000.000</div>
+				</div>
+				<div class="cf">
+					<div class="slider-wrapper">
+						<div class="left-substitute"></div>
+						<div class="right-substitute"></div>
+						<div class="minus"></div>
+						<div class="plus"></div>
+						<div id="slider-amount" class="slider-style"></div>
+						<div class="borderland-holder"><div class="inner"></div></div>
+					</div>										
+					<input type="text" id="input-slider-amount" readonly>
+				</div>
+			</div>
+			<div class="choose-period">
+				<div class="title-holder">
+					<div class="block-heading">Jangka waktu</div>
+					<div class="small">1 - 30 HARI</div>
+				</div>
+				<div class="cf">
+					<div class="slider-wrapper">
+						<div class="left-substitute"></div>
+						<div class="right-substitute"></div>
+						<div class="minus"></div>
+						<div class="plus"></div>
+						<div id="slider-period" class="slider-style"></div>
+						<div class="borderland-holder"><div class="inner"></div></div>
+					</div>										
+					<input type="text" id="input-slider-period" readonly>
+				</div>										
+			</div>
+		</div>
+		<div class="right">
+				
+					<div class="small-heading">WAKTU PEMBAYARAN</div>
+					<div class="block-heading payment-date">--.--.--</div>
+					<div class="info">
+						<div><span class="highlight">Jumlah pinjaman</span> <span class="credit-sum">--</span> RP</div>
+						<div><span class="highlight">Bunga</span> <span class="commission">--</span> RP</div>
+						<div><span class="highlight">Jumlah yang harus dibayarkan</span> <span class="credit-total">--</span> RP</div>
+					</div>
+					<!--
+					<div class="small-heading">PERPANJANGAN PINJAMAN</div>
+					<div class="info">
+						<div><span class="highlight">7 hari</span> <span class="extention-sum-7">--</span> RP</div>
+						<div><span class="highlight">14 hari</span> <span class="extention-sum-14">--</span> RP</div>
+						<div><span class="highlight">30 hari</span> <span class="extention-sum-30">--</span> RP</div>
+					</div>
+					-->
+					
+					<input type="hidden" name="credit-sum" value="">
+					<input type="hidden" name="commission" value="">
+					<input type="hidden" name="credit-total" value="">
+					<input type="hidden" name="period-days" value="">
+					<input type="hidden" name="payment-date" value="">
+					<input type="hidden" name="form" value="1">
+					<button type="submit" class="calculator-button-style">Dapatkan pinjaman</button>
+					
+		</div>
+	</div>	
+</form>	
+
+<div class="triple-block cf">
+	<div class="item">
+		<div class="inner cf">
+			<div class="item-table">
+				<div class="img-holder">
+					<img src="css/images/icon-1-orange.png">
+				</div>
+				<div class="text-holder">
+					Isi aplikasi
+				</div>
+			</div>
+			<div class="contact-item contact-phone">
+				<div class="button" style="background-image: url('css/images/icon-phone-white.svg');">
+					Hubungi kami
+				</div>
+				<div class="content-wrapper" style="background-image: url('css/images/icon-phone-white.svg');">
+					+62 85717677286
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="inner cf">
+			<div class="item-table">
+				<div class="img-holder">
+					<img src="css/images/icon-2-orange.png">
+				</div>
+				<div class="text-holder">
+					Menjadi anggota koperasi dengan membayar keanggotaan sebesar Rp.100.000
+				</div>
+			</div>
+			<div class="contact-item contact-mail">
+				<div class="button" style="background-image: url('css/images/icon-mail-white.svg');">
+					Surel kami
+				</div>
+				<div class="content-wrapper" style="background-image: url('css/images/icon-mail-white.svg');">
+					<a href="mailto:info@kreditcepat.id">info@kreditcepat.id</a>
+				</div>
+			</div>
+		</div>
+	</div>				
+	<div class="item">
+		<div class="inner cf">
+			<div class="item-table">
+				<div class="img-holder">
+					<img src="css/images/icon-3-orange.png">
+				</div>
+				<div class="text-holder">
+					Mendapatkan uang dalam 1 hari sejak pengisian aplikasi!
+				</div>
+			</div>
+		</div>
+	</div>				
+</div>
+</div>
+
+</div>	
+
+<div class="action-panel">
+	<div class="item contact-phone">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="javascript:void(0);">
+				<div class="inner"></div>
+				<div class="text-holder">021-22715065</div>
+			</a>
+		</div>
+	</div>
+	<div class="item contact-mail">
+		<div class="inner"></div>
+		<div class="options-holder">
+			<a href="mailto:info@kreditcepat.id">
+				<div class="inner"></div>
+				<div class="text-holder">info@kreditcepat.id</div>
+			</a>
+		</div>
+	</div>
+</div>
+
+<footer id="page-footer" class="page-row">	
+	<div class="inner">
+
+		<div class="main-width main-padding main-centering cf">
+
+			<div class="top cf">
+
+				<div class="socials">
+					<a href="https://www.facebook.com/kreditcepat.id/" target="_blank">
+						<img src="/css/images/socials/icon-social-facebook.svg" alt="facebook">
+						<img src="/css/images/socials/icon-social-facebook-orange.svg" alt="facebook" class="hover">
+					</a>
+					<a href="#">
+						<img src="/css/images/socials/icon-social-twitter.svg" alt="twitter">
+						<img src="/css/images/socials/icon-social-twitter-orange.svg" alt="twitter" class="hover">
+					</a>
+				</div>
+
+			</div>
+
+			<div class="bottom">
+				
+			</div>
+
+		</div>
+
+	</div>
+</footer>	
+
+<!--Scripts-->
+
+<script src="/js/vendor/jquery-ui.min.js"></script>	
+<script src="/js/vendor/video-js/video.js"></script>	
+<script src="/js/vendor/slick.min.js"></script>
+<script src="/js/vendor/jquery.colorbox-min.js"></script>
+<script src="/js/vendor/jquery.selectric.js"></script>
+<script src="/js/vendor/jquery.mCustomScrollbar.min.js"></script>
+<script src="/js/vendor/jquery.icheck.min.js"></script>
+<script src="/js/vendor/jquery.placeholder.min.js"></script>
+<script src="/js/vendor/jquery.ui.touch-punch.min.js"></script>
+<script src="/js/vendor/jquery.inputmask.bundle.min.js"></script>
+<script src="/js/vendor/stacktable.js"></script>
+<script src="/js/design.js?v1.3"></script>
+<script src="/js/main.js?v1.3"></script>
+
+</body>
+</html>

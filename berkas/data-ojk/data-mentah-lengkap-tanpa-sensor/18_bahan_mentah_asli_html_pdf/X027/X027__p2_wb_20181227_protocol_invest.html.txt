@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Modalin</title>
+<!-- for-mobile-apps -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Modalin" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+		function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- //for-mobile-apps -->
+<link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+<link href="css/main.css" rel="stylesheet" type="text/css" media="all" />
+<!-- js -->
+<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+<!-- //js -->
+
+</head>
+<body>
+<header class="header header-shadow">
+    <div class="container header-wrap">
+        <div class="col-md-3 col-xs-12"><a href="index.html"><img src="images/logo.jpg" alt="Modalin" width="250" height="80"></a></div>
+        <div class="col-md-9 hidden-xs hidden-sm">
+            <ul class="pull-right">
+                <li><a href="index.html">Halaman Utama</a></li>
+                <li><a href="borrow.html">Pinjaman</a></li>
+                <li><a href="invest.html">Investasi</a></li>
+                <li><a href="aboutus.html">Tentang Kami</a></li>
+                <li><a href="helpcenter.html">Pusat Bantuan</a></li>
+                <li><img src="images/top-phone.png" alt="02122513048">02122513048</li>
+            </ul>
+        </div>
+    </div>
+</header>
+<div class="container aboutus">
+
+    <div class="about-title">PERJANJIAN PENDANAAN PINJAMAN DENGAN
+        PT. MINITECH FINANCE INDONESIA
+    </div>
+
+    Perjanjian Nomor :
+    <br />Pada hari ini, (......) tanggal (......) bulan (......) tahun (......), yang bertanda tangan di bawah ini:
+    <br />1.	Nama		:
+    <br />NIK			:          
+    <br />Pekerjaan		:         
+    <br />Umur		:         
+    <br />Alamat		:
+    <br />
+    <br />Untuk selanjutnya disebut sebagai PIHAK PERTAMA.
+    <br />
+    <br />2.	Nama Perusahaan 	: PT.Minitech Finance Indonesia
+    <br />Nama Direktur Utama	: Zhao Ning
+    <br />NPWP				: 84.336.584.2-067.000
+    <br />No. Tlp				: 021 2598 3963
+    <br />Alamat				: Menara Prima, Lt 26 Unit B , Kuningan Timur, Setiabudi, Jakarta
+    <br />Selatan
+    <br />Untuk selanjutnya disebut sebagai PIHAK KEDUA.
+    <br />
+    <br />Bahwa sebelum ditandatanganinya Surat Perjanjian ini, Para pihak terlebih dahulu menerangkan hal–hal sebagai berikut:
+    <br />1.	Bahwa Pihak Pertama adalah selaku PEMBERI PINJAMAN yang memiliki modal sebesar Rp……………..,- (terbilang) untuk selanjutnya disebut sebagai MODAL INVESTASI untuk project Saya Modalin.
+    <br />2.	Bahwa Pihak Kedua adalah Pengelola Dana Investasi di bidang pijam meminjam elektronik yang berlokasi di tempat tersebut di atas yang menerima DANA PINJAMAN dari Pihak Pertama.
+    <br />3.	Bahwa Pihak Pertama dan Pihak Kedua setuju untuk saling mengikatkan diri dalam suatu perjanjian kerjasama Investasi dalam Peningkatan Modal Investasi di platform eletronik Saya Modalin, sesuai dengan ketentuan ojk dan ketentuan hukum yang berlaku Indonesia.
+    <br />4.	Bahwa berdasarkan hal-hal tersebut di atas, kedua belah pihak menyatakan sepakat dan setuju untuk mengadakan Perjanjian Kerjasama ini yang dilaksanakan dengan ketentuan dan syarat-syarat sebagai berikut :
+    <br />PASAL I
+    <br />MAKSUD DAN TUJUAN
+    <br />Pihak Pertama dalam perjanjian ini memberi DANA PINJAMAN kepada Pihak Kedua sebesar Rp……………..,- ( terbilang ) dan Pihak Kedua dengan ini telah menerima penyerahan DANA PINJAMAN tersebut dari Pihak Pertama serta menyanggupi untuk melaksanakan pengelolaan DANA PINJAMAN tersebut.
+    <br />
+    <br />PASAL II
+    <br />RUANG LINGKUP
+    <br />1.	Dalam pelaksanaan perjanjian ini, Pihak Pertama memberi DANA PINJAMAN kepada Pihak Kedua sebesar Rp……………..,- (terbilang) dengan minimal Rp 500.000 (lima ratus ribu rupiah)  dan maksimal Rp. 20.000.000,- (dua puluh juta rupiah) dan Pihak Kedua dengan ini telah menerima penyerahan DANA PINJAMAN tersebut dari Pihak Pertama serta menyanggupi untuk  dipergunakan di dalam aplikasi pinjam meminjam yang namanya Saya Modalin.
+    <br />2.	Pihak Kedua dengan ini berjanji dan mengikatkan diri untuk melaksanakan operasional DANA PINJAMAN pada Usaha Peningkatan Modal Investasi di bidang  jasa keuangan berbasis teknologi informasi yang berlokasi di Menara Prima, Lt 26 Unit B , Kuningan Timur, Setiabudi, Jakarta Selatan setelah ditandatanganinya perjanjian ini.
+    <br />3.	Pihak Kedua dengan ini berjanji dan mengikatkan diri untuk memberikan keuntungan 20% pertahun (dua puluh persen) saat pelunasan peminjam melebihi tenor pemberi pinjaman, pengembalian bunga investor diakhiri. Setelah Pelunasan keterlambatan, pendapatan investor hanya berdasarkan dana pokok dan bunga tenor pinjaman normal, biaya denda akan diperhitungkan sebagai jaminan dan membantu penagihan peminjam.
+    <br />
+    <br />PASAL III
+    <br />JANGKA WAKTU KERJASAMA
+    <br />1.	Perjanjian kerjasama ini dilakukan dan diterima untuk jangka waktu sesuai Pasal II Ayat 3 , terhitung sejak tanggal dana pinjaman ditransfer ke pihak kedua dengan periode jatuh tempo sebagai berikut: Rp …………….. + Rp…………….. pada tanggal………….. secara utuh tanpa potongan (100%) serta dapat diperpanjang dengan persetujuan kedua belah pihak untuk jangka waktu yang sama.
+    <br />2.	Jangka waktu perjanjian berakhir manakala Pihak Pertama menginginkan DANA PINJAMAN tersebut diminta kembali untuk keseluruhannya, dengan catatan DANA PINJAMAN telah dua bulan sejak perjanjian ini di tandatangani dan Pihak Pertama memberikan pemberitahuan untuk meminta kembali DANA PINJAMAN paling lambat 1 (satu) minggu sebelum diserahkan kembali oleh Pihak Kedua, maka Pihak Kedua akan mengembalikan DANA PINJAMAN kepada Pihak Pertama sejumlah modal dengan pembagian hasil sesuai Pasal II Ayat 3.
+    <br />
+    <br />PASAL IV
+    <br />HAK DAN KEWAJIBAN PIHAK PERTAMA
+    <br />Dalam Perjanjian Kerjasama ini, Pihak Pertama memiliki Hak dan Kewajiban sebagai berikut :
+    <br />1.	Memberikan DANA PINJAMAN kepada Pihak Kedua sebesar Rp……………..,- (terbilang)
+    <br />2.	Berhak meminta kembali DANA PINJAMAN yang telah diserahkan kepada Pihak Kedua dengan ketentuan berdasarkan Pasal III Ayat 2.
+    <br />3.	Menerima hasil keuntungan atas pengelolaan DANA PINJAMAN, sesuai dengan Pasal VI perjanjian ini.
+    <br />4.	Pajak Penghasilan atau PPh yang berkaitan dengan bunga  hasil keuntungan merupakan tanggung jawab Pihak Pertama dan berlaku sesuai dengan ketentuan perpajakan di Indonesia;
+    <br />
+    <br />PASAL V
+    <br />H	AK DAN KEWAJIBAN PIHAK KEDUA
+    <br />Dalam Perjanjian Kerjasama Pinjaman Modal ini, Pihak Kedua memiliki Hak dan Kewajiban sebagai berikut :
+    <br />1.	Menerima DANA PINJAMAN dari Pihak Pertama sebesar Rp……………..,- (terbilang)
+    <br />2.	Memberikan bagian hasil keuntungan kepada Pihak Pertama, sesuai dengan Pasal VI perjanjian ini.
+    <br />
+    <br />PASAL VI
+    <br />PEMBAGIAN HASIL
+    <br />Dalam Perjanjian Kerjasama Pinjaman Modal ini, kedua belah pihak sepakat di dalam hal pemberian bunga hasil pinjaman penyertaan dana  sebagai berikut :
+    <br />1.	Kedua belah pihak sepakat dan setuju bahwa perjanjian kerjasama ini dilakukan dengan  cara  pemberian keuntungan yang  berupa bunga pinjaman yang di dapat dari Pinjaman yang dilakukan oleh Pihak Kedua melalui aplikasi Saya Modalin yang berlokasi di Menara Prima, Lt 26 Unit B , Kuningan Timur, Setiabudi, Jakarta Selatan sebagaimana Pasal II ayat 3 perjanjian ini.
+    <br />2.	Pembagian hasil berupa pemberian bunga yang dimaksud dalam ayat 1 diatas dilakukan dengan memperhitungkan biaya pinjaman sebagaimana tersebut dalam pasal II ayat 1.
+    <br />3.	Pembagian hasil berupa pemberian bunga yang dimaksud dalam ayat 2 di atas berlaku sampai dengan Pihak Pertama menarik kembali DANA PINJAMAN yang telah diserahkan sesuai dengan perhitungan Pasal II ayat 3 perjanjian ini.
+    <br />
+    <br />PASAL VII
+    <br />KEADAAN MEMAKSA (FORCE MAJEUR)
+    <br />1.	Yang termasuk dalam Force Majeur adalah akibat dari kejadian-kejadian diluar kuasa dan kehendak dari kedua belah pihak diantaranya termasuk tidak terbatas bencana alam, banjir, badai, topan, gempa bumi, kebakaran, perang, huru-hara, pemberontakan, demonstrasi, pemogokan, kegagalan investasi.
+    <br />2.	Jika dalam pelaksanaan perjanjian ini tertunda baik secara keseluruhan ataupun sebagian yang dikarenakan hal-hal tersebut dalam ayat 1  diatas,  maka  Pihak Kedua bersedia mengganti sejumlah Dana Pinjaman dari Pihak Pertama secara penuh apabila belum ada pembagian hasil keuntungan, atau pengembalian Dana Pinjaman dikurangi dengan pembagian hasil yang sudah terima oleh Pihak Pertama.
+    <br />3.	Pengembalian Dana Pinjaman sebagaimana tersebut dalam ayat 2, mengenai tata cara pengembaliannya akan diatur secara terpisah melalui addendum perjanjian yang tidak dapat dipisahkan dengan perjanjian ini, dimana addendum di buat antara Pihak Pertama dan Pihak Kedua mengenai proses atau jangka waktu pengembaliannya. imana dalam pembuatan addendum harus sesuai dengan ketentuan OJK.
+    <br />
+    <br />PASAL VIII
+    <br />WANPRESTASI
+    <br />1.	Dalam hal salah satu pihak telah melanggar kewajibannya yang tercantum dalam salah satu Pasal perjanjian ini, telah cukup bukti dan tanpa perlu dibuktikan lebih  lanjut, bahwa pihak yang melanggar tersebut telah melakukan tindakan Wanprestasi.
+    <br />2.	Pihak yang merasa dirugikan atas tindakan Wanprestasi tersebut dalam ayat 1 diatas, berhak meminta ganti kerugian dari pihak yang melakukan wanprestasi  tersebut  atas sejumlah kerugian yang dideritanya, kecuali dalam hal kerugian tersebut disebabkan  karena  adanya force majeur, seperti tercantum dalam Pasal VII.
+    <br />
+    <br />PASAL IX
+    <br />PERSELISIHAN
+    <br />Bilamana dalam pelaksanaan perjanjian Kerjasama ini terdapat perselisihan antara  kedua belah pihak baik dalam pelaksanaannya ataupun dalam penafsiran salah satu Pasal dalam perjanjian ini, maka kedua belah pihak sepakat  untuk  sedapat mungkin menyelesaikan perselisihan tersebut dengan cara musyawarah untuk mufakat. Apabila musyawarah telah dilakukan oleh kedua belah pihak, namun ternyata tidak  berhasil  mencapai suatu kemufakatan maka Para Pihak sepakat bahwa semua sengketa yang timbul  dari  perjanjian ini akan diselesaikan pada Kantor Kepaniteraan Pengadilan Negeri Jakarta Selatan.
+    <br />
+    <br />PASAL X
+    <br />ATURAN PENUTUP
+    <br />Hal-hal yang belum diatur atau belum cukup diatur dalam perjanjian ini apabila dikemudian hari dibutuhkan dan dipandang perlu akan ditetapkan tersendiri secara musyawarah dan selanjutnya akan ditetapkan dalam suatu addendum perjanjian yang tidak dapat dipisahkan dengan perjanjian ini  yang berlaku mengikat bagi kedua belah pihak yang akan direkatkan dan merupakan bagian yang tidak terpisahkan dari Perjanjian ini. Dimana dalam pembuatan addendum harus sesuai dengan ketentuan OJK.
+    <br />Demikianlah surat perjanjian kerjasama ini dibuat dalam rangkap 2 (dua), untuk masing-masing pihak, yang ditandatangani secara elektronik di aplikasi Saya Modalin, yang masing-masing mempunyai kekuatan hukum yang sama dan berlaku sejak ditandatangani.       
+    <br /><br />
+
+    <br /><div class="pull-right">Pihak Kedua</div>Jakarta………………………..                                                             
+    <br />Pihak Pertama                                                                       
+             
+    <br /><br /><br />
+
+
+                                                                                          
+    <br /><div class="pull-right">PT.Minitech Finance Indonesia</div>……………………….                                                          
+    <br /><div class="pull-right">(Pengelola Dana Pinjaman)</div>(Pemberi Pinjaman)                                                              
+
+
+    <br /><br /><br /><br />
+
+
+
+
+
+</div>
+<footer class="bottom">
+    <div class="container">
+        <div class="col-md-4 col-sm-4">
+            <div class="sitelink">
+                <ul>
+                    <li><a href="protocol-borrow.html">Perincian informasi pinjaman</a></li>
+                    <li><a href="protocol-invest.html">Standar penagihan</a></li>
+                    <li><a href="protocol-riskdisclaimer.html">Pernyataan tanggung jawab risiko</a></li>
+                    <li><a href="protocol-privacy.html">Kebijakan privasi</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="bottom-title">Download Modalin</div>
+            <div class="bottom-googleplay">
+                <img src="images/Googleplay.png" alt="google paly" style="cursor:pointer;">
+            </div>
+            <div class="bottom-download">Anda dapat langsung menikmati produk kami <br />dengan mengunduh aplikasi kami.</div>
+        </div>
+        <div class="col-md-4 col-sm-4 bottom-right">
+            <div class="bottom-title">Hotline Layanan Pelanggan</div>
+            <div class="bottom-phone"><img src="images/bottom-phone.png" alt="02122513048">02122513048</div>
+            <div class="bottom-sevice">Senin sampai Jumat dari jam 09:30 sampai jam 18:30</div>
+            <div class="bottom-links">
+                <a href="" target="_blank"><img src="images/Facebook.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/t.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/ins.png" alt=""></a>
+            </div>
+        </div>
+        <div class="col-md-12 col-sm-12 bottom-copyright">Copyright © 2018 Modalin All rights reserved</div>
+    </div>
+</footer>
+</body>
+</html>

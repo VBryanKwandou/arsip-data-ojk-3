@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+		<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="theme-color" content="#3498db">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://www.pasarpinjam.co.id/xmlrpc.php">
+		
+	<title>Kebijakan Privasi &#8211; PasarPinjam</title>
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="PasarPinjam &raquo; Feed" href="https://www.pasarpinjam.co.id/feed/" />
+<link rel="alternate" type="application/rss+xml" title="PasarPinjam &raquo; Comments Feed" href="https://www.pasarpinjam.co.id/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="PasarPinjam &raquo; Kebijakan Privasi Comments Feed" href="https://www.pasarpinjam.co.id/kebijakan-privasi/feed/" />
+<!-- This site uses the Google Analytics by MonsterInsights plugin v7.8.1 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+<script type="text/javascript" data-cfasync="false">
+	var mi_version         = '7.8.1';
+	var mi_track_user      = true;
+	var mi_no_track_reason = '';
+	
+	var disableStr = 'ga-disable-UA-135423610-2';
+
+	/* Function to detect opted out users */
+	function __gaTrackerIsOptedOut() {
+		return document.cookie.indexOf(disableStr + '=true') > -1;
+	}
+
+	/* Disable tracking if the opt-out cookie exists. */
+	if ( __gaTrackerIsOptedOut() ) {
+		window[disableStr] = true;
+	}
+
+	/* Opt-out function */
+	function __gaTrackerOptout() {
+	  document.cookie = disableStr + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+	  window[disableStr] = true;
+	}
+	
+	if ( mi_track_user ) {
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+			(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+			m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','//www.google-analytics.com/analytics.js','__gaTracker');
+
+		__gaTracker('create', 'UA-135423610-2', 'auto');
+		__gaTracker('set', 'forceSSL', true);
+		__gaTracker('require', 'displayfeatures');
+		__gaTracker('send','pageview');
+	} else {
+		console.log( "" );
+		(function() {
+			/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+			var noopfn = function() {
+				return null;
+			};
+			var noopnullfn = function() {
+				return null;
+			};
+			var Tracker = function() {
+				return null;
+			};
+			var p = Tracker.prototype;
+			p.get = noopfn;
+			p.set = noopfn;
+			p.send = noopfn;
+			var __gaTracker = function() {
+				var len = arguments.length;
+				if ( len === 0 ) {
+					return;
+				}
+				var f = arguments[len-1];
+				if ( typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function' ) {
+					console.log( 'Not running function __gaTracker(' + arguments[0] + " ....) because you are not being tracked. " + mi_no_track_reason );
+					return;
+				}
+				try {
+					f.hitCallback();
+				} catch (ex) {
+
+				}
+			};
+			__gaTracker.create = function() {
+				return new Tracker();
+			};
+			__gaTracker.getByName = noopnullfn;
+			__gaTracker.getAll = function() {
+				return [];
+			};
+			__gaTracker.remove = noopfn;
+			window['__gaTracker'] = __gaTracker;
+					})();
+		}
+</script>
+<!-- / Google Analytics by MonsterInsights -->
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/12.0.0-1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/12.0.0-1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.pasarpinjam.co.id\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.2.4"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55357,56424,55356,57342,8205,55358,56605,8205,55357,56424,55356,57340],[55357,56424,55356,57342,8203,55358,56605,8203,55357,56424,55356,57340]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css'  href='https://www.pasarpinjam.co.id/wp-includes/css/dist/block-library/style.min.css?ver=5.2.4' type='text/css' media='all' />
+<link rel='stylesheet' id='collapseomatic-css-css'  href='https://www.pasarpinjam.co.id/wp-content/plugins/jquery-collapse-o-matic/light_style.css?ver=1.6' type='text/css' media='all' />
+<link rel='stylesheet' id='mnky_main-css'  href='https://www.pasarpinjam.co.id/wp-content/themes/fintech-wp/style.css?ver=1.1.5' type='text/css' media='all' />
+<style id='mnky_main-inline-css' type='text/css'>
+input[type='submit'], button, #wp-calendar #today, .pricing-box .plan-badge, .scrollToTop, .widget-area .widget .tagcloud a:hover, blockquote.box-left, blockquote.box-right, blockquote.callout, .article-labels span, .archive-style-2:nth-child(odd) .post-content-bg, .archive-style-2.layout-two-column:nth-child(4n) .post-content-bg, .archive-style-2.layout-two-column:nth-child(4n+1) .post-content-bg, .rating-bar-value, .mp-container .mp-comment, #mobile-site-navigation .mobile-menu-header, #site-navigation-side ul li.menu-button-theme a, #header-container .menu-toggle-wrapper:hover span {background-color:#3498db;}	input[type='submit'], button{border-bottom-color: #1175b8;}input[type=button]:hover, input[type='submit']:hover, button:hover{border-bottom-color: #1175b8; background-color: #1175b8;}.archive-layout.format-video .post-preview:before, .archive-layout.format-gallery .post-preview:before, .archive-layout.format-link .post-preview:before{background-color:rgba(52,152,219,0.70);}.archive-layout.format-video .post-preview:hover:before, .archive-layout.format-gallery .post-preview:hover:before, .archive-layout.format-link .post-preview:hover:before{background-color:rgba(52,152,219,0.80);}::selection{background-color:#e00f0f;}::-moz-selection{background-color:#e00f0f;}.archive-style-2:nth-child(even) .post-content-bg, .archive-style-2.layout-two-column .post-content-bg{background-color:#e00f0f;}		.themecolor_txt, a, a:hover, blockquote.center p, #comments span.required, #comments .comment-reply-link:hover, #comments h3.comment-reply-title #cancel-comment-reply-link:hover, #comments .comment-meta a:hover, .vc_toggle_default .vc_toggle_title .vc_toggle_icon:after, .single-post .entry-header h5 a:hover, .entry-header .entry-meta a:hover, #comments p.comment-notes:before, p.logged-in-as:before, p.must-log-in:before, .sticky .post-preview:after, .pagination a:hover, .page-links a:hover, .format-chat p:nth-child(odd):before, #comments .comment-navigation a:hover, .separator_w_icon i, .mnky_testimonials-slider .flex-control-paging li a.flex-active:after, .mnky-content-slider .flex-control-paging li a.flex-active:after, #site-navigation ul li a:hover, #site-navigation ul li.current-menu-item > a, #site-navigation ul li.megamenu ul li ul li a:hover, #site-navigation ul li.megamenu ul li.current-menu-item > a, .mnky-posts .mp-title a:hover, .mp-author a:hover, .entry-meta-blog .meta-author:hover, .meta-comments a:hover, .archive-layout .entry-category a:hover, .mp-category a:hover, .rating_aspect_value .rating-value, .rating_summary_value, .rating-stars, #mobile-site-navigation ul > li > a:hover, .mnky_team_wrapper .team_member_position, .mnky_team_wrapper .team_content_container i, .mnky_breadcrumbs a:hover span, .site-links .search_button:hover, .site-links .header_cart_link i:hover, .menu-toggle-wrapper:hover, .footer-sidebar .widget a:hover, .site-info .widget a:hover {color:#3498db;}			.archive-layout .entry-category, .archive-layout .entry-category a, .single-post .entry-header h5, .single-post .entry-header h5 a, .mnky_team_wrapper:hover .team_content_container i, .mnky_breadcrumbs span {color:#e00f0f;}		input:focus, textarea:focus, blockquote.border p, blockquote.bold:after, .rating-bar-value:after, #site-navigation-side ul li.menu-button-theme a, #site-navigation-side ul li.menu-button-outline-theme a, #sidebar .widget.widget_nav_menu ul li.current-menu-item a, #sidebar.float-right .widget.widget_nav_menu ul li.current-menu-item a {border-color:#3498db;}		.mp-container .mp-comment:after {border-left-color:#3498db; border-top-color:#3498db;}		#main, #site-header #header-container, #top-bar, #mobile-site-header, #container, .inner, .page-header, .header-search, .header-search .search-input {max-width:1200px; }#site-navigation ul li.megamenu > ul{max-width:1200px; left: calc(50% - 600px);}@media only screen and (max-width : 1200px){#site-navigation .menu-container ul li.megamenu > ul{left:0;}}@media only screen and (max-width : 1260px){.searchform-wrapper {padding:0 30px;} .header-search .toggle-header-search {right:30px;}}#mobile-site-header{width:100% !important;}#site-header, #site-header #header-wrapper {height:100px;}#site-header, #site-header #header-wrapper, #mobile-site-header {background-color:#ffffff;}#site-header #header-wrapper {box-shadow:0px 1px 3px rgba(0,0,0,0.12);} #site-header.header-overlay #header-wrapper {box-shadow:none;}#top-bar-wrapper, #top-bar .widget_nav_menu ul li ul{background:#3ca5d5}#top-bar-wrapper .widget, #top-bar-wrapper .widget a, #top-bar .widget-title, #top-bar .search-input {color:#ffffff}#top-bar-wrapper .widget a:hover{color:#ffffff}#site-navigation ul > li > a, .site-links .menu-toggle-wrapper, .site-links .header_cart_wrapper, .site-links .search_button, #site-logo .site-title, #site-navigation #menu-sidebar {line-height:100px}.header-search .search-input {height:100px}#site-navigation ul li a, .site-links .search_button, .site-links .header_cart_link i, .toggle-mobile-menu i, #mobile-site-header #mobile-site-logo h1.site-title a, #mobile-site-header .toggle-mobile-menu i, .header-search .search-input, .menu-toggle-wrapper {color:#717e9e}.header-search .toggle-header-search span, #header-container .menu-toggle-wrapper span {background-color:#717e9e}#mobile-site-header{background:#34495e}#mobile-site-header .toggle-mobile-menu i, #mobile-site-header #mobile-site-logo h1.site-title a {color:#ffffff}.page-sidebar .widget{color:#666677}body{color:#666677; font-size:16px}#content h4.wpb_toggle, .mp-author a, .entry-meta-blog .meta-author, .meta-comments a, .entry-header .entry-meta, .entry-header .entry-meta a, .pagination a, .page-links a, #comments .comment-meta a, #comments .comment-reply-link, #comments h3.comment-reply-title #cancel-comment-reply-link, #comments .comment-navigation a, .mnky_breadcrumbs a span, .mnky-content-box, .mnky-accordion.vc_tta-style-classic.vc_tta.vc_general .vc_tta-panel-title > a {color:#666677;}.single-post .entry-content, .single-post .post_lead_content {font-size:16px}h1{font-size:30px}h2{font-size:24px}h3{font-size:20px}h4{font-size:18px}h5{font-size:16px}h6{font-size:14px}h1, h2, h3, h4, h5, h6, h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {color:#0b3b5b}#site-logo .site-title a:hover, #comments .comment-author .fn, .mnky_counter_wrapper .count_data, .mnky-accordion.vc_tta-style-classic.vc_tta.vc_general .vc_tta-panel.vc_active .vc_tta-panel-title > a {color:#0b3b5b}.footer-sidebar .vc_col-sm-3:nth-child(1) {width:20%}.footer-sidebar .vc_col-sm-3:nth-child(2) {width:20%}.footer-sidebar .vc_col-sm-3:nth-child(3) {width:20%}.footer-sidebar .vc_col-sm-3:nth-child(4) {width:40%}.site-info {text-align:left}
+</style>
+<link rel='stylesheet' id='font-awesome-css'  href='https://www.pasarpinjam.co.id/wp-content/themes/fintech-wp/css/font-awesome.min.css?ver=4.7.0' type='text/css' media='all' />
+<link rel='stylesheet' id='mnky-fonts-css'  href='//fonts.googleapis.com/css?family=Roboto%3A400%2C300italic%2C300%2C400italic%2C500%2C500italic%2C700%2C700italic%26subset%3Dlatin%2Clatin-ext&#038;ver=1.0.0' type='text/css' media='all' />
+<script type='text/javascript'>
+/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,exe,js,pdf,ppt,tgz,zip,xls","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/www.pasarpinjam.co.id","hash_tracking":"false"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend.min.js?ver=7.8.1'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<link rel='https://api.w.org/' href='https://www.pasarpinjam.co.id/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.pasarpinjam.co.id/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.pasarpinjam.co.id/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.2.4" />
+<link rel="canonical" href="https://www.pasarpinjam.co.id/kebijakan-privasi/" />
+<link rel='shortlink' href='https://www.pasarpinjam.co.id/?p=3' />
+<link rel="alternate" type="application/json+oembed" href="https://www.pasarpinjam.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.pasarpinjam.co.id%2Fkebijakan-privasi%2F" />
+<link rel="icon" href="https://www.pasarpinjam.co.id/wp-content/uploads/2019/09/20190507_PP_toplefticon.png" sizes="32x32" />
+<link rel="icon" href="https://www.pasarpinjam.co.id/wp-content/uploads/2019/09/20190507_PP_toplefticon.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="https://www.pasarpinjam.co.id/wp-content/uploads/2019/09/20190507_PP_toplefticon.png" />
+<meta name="msapplication-TileImage" content="https://www.pasarpinjam.co.id/wp-content/uploads/2019/09/20190507_PP_toplefticon.png" />
+</head>
+	
+<body class="privacy-policy page-template-default page page-id-3" id="site-body" itemscope itemtype="http://schema.org/WebPage">
+		
+	<div id="wrapper">
+		
+	<div id="top-bar-wrapper" class="clearfix">
+		<div id="top-bar" itemscope itemtype="http://schema.org/WPSideBar">
+				
+			
+							<div id="topright-widget-area" class="clearfix">
+					<div id="text-4" class="widget widget_text">			<div class="textwidget"><p>TKB90 = <i>44,12%</i></p>
+</div>
+		</div>				</div>
+				
+		</div>
+	</div>
+	
+		
+			
+
+
+	
+<header id="mobile-site-header" class="mobile-header">
+	<div id="mobile-site-logo">
+		<h1 class="site-title"><a href="https://www.pasarpinjam.co.id/" title="PasarPinjam" rel="home">PasarPinjam</a></h1>	</div>	
+	
+	<div id="mobile-header-sidebar" class="clearfix">
+		<div id="text-7" class="widget widget_text">			<div class="textwidget"><div id="top-bar-wrapper" class="clearfix">
+<div id="top-bar">
+<div id="topright-widget-area" class="clearfix">
+<div id="text-4" class="widget widget_text" title="Shift-click to edit this widget." data-customize-partial-id="widget[text-4]" data-customize-partial-type="widget" data-customize-partial-placement-context="{&quot;sidebar_id&quot;:&quot;top-right-widget-area&quot;,&quot;sidebar_instance_number&quot;:1}" data-customize-widget-id="text-4">
+<div class="textwidget">
+<p>TKB90 = 70.33%</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+		</div>	</div>
+	
+	
+	<a href="#mobile-site-navigation" class="toggle-mobile-menu"><i class="fa fa-bars"></i></a>	
+</header>	
+	
+	
+
+	<header id="site-header" class="header-style-default" itemscope itemtype="http://schema.org/WPHeader">
+		<div id="header-wrapper">
+			<div id="header-container" class="clearfix">
+				<div id="site-logo">
+					<a href="https://www.pasarpinjam.co.id/"><img src="https://www.pasarpinjam.co.id/wp-content/uploads/2019/09/Logo-PP_100px.png" alt="PasarPinjam" /></a>				</div>			
+				
+				<div id="site-navigation" class="" itemscope itemtype="http://schema.org/SiteNavigationElement">
+					<nav id="primary-navigation" class="menu-container"><ul id="menu-main-menu" class="menu"><li id="menu-item-35" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-35"><a href="https://www.pasarpinjam.co.id">Home</a></li>
+<li id="menu-item-42" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42"><a href="https://www.pasarpinjam.co.id/tentang-kami/">Tentang Kami</a></li>
+<li id="menu-item-137" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137"><a href="https://www.pasarpinjam.co.id/tanya-jawab/">Tanya Jawab</a></li>
+</ul></nav>					
+						
+	
+					<div class="site-links menu-float-right">
+																					
+																
+					</div>
+				
+									</div><!-- #site-navigation -->
+												
+				
+			</div><!-- #header-container -->
+		</div><!-- #header-wrapper -->	
+	</header><!-- #site-header -->
+	
+	
+		
+	
+		
+		
+		
+
+			<header class="page-header clearfix">
+			<h1>Kebijakan Privasi</h1>
+					</header><!-- .page-header -->
+		
+		
+		<div id="main" class="clearfix">
+
+		<div id="container">
+					<div id="content">
+			
+				
+				<article id="post-3" class="clearfix post-3 page type-page status-publish" >
+					<div class="entry-content clearfix">
+					
+<h2>Ketentuan Umum</h2>
+
+
+
+<ol><li> PT. Digital Bertahan Indonesia adalah perusahaan Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi yang menyediakan, mengelola, dan mengoperasikan Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (&#8220;<strong>POJK 77</strong>&#8220;) </li><li> Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (&#8220;<strong>Layanan</strong>&#8220;) adalah layanan jasa keuangan untuk mempertemukan pemberi pinjaman dengan penerima pinjaman dalam rangka melakukan perjanjian pinjam meminjam dalam mata uang rupiah secara langsung melalui sistem elektronik dengan menggunakan jaringan internet </li><li>Layanan ini disediakan oleh PT. Digital Bertahan Indonesia sesuai dengan kebijakan, aturan ataupun prosedur internalnya yang dapat berubah dari waktu ke waktu sesuai diskresinya tanpa perlu memperoleh izin dari pihak manapun.</li><li> Layanan ini disediakan dan diberikan PT. Digital Bertahan Indonesia melalui Platform “Pasar Pinjam”, <strong>Platform “Pasar Pinjam”</strong> adalah (a) portal web dan atau versi mobile dari portal web yang dibuat, dimiliki dan dioperasikan oleh PT.Digital Bertahan yang saat ini terletak di dan dapat di akses pada URL berikut: www.PasaPinjam.co.id berikut perubahan URL tersebut dari waktu ke waktu; dan/atau (b) aplikasi mobile dari www.PasaPinjam.co.id yang dibuat, dimiliki dan dioperasikan oleh PT. Digital Bertahan Indonesia, termasuk android berikut perubahannya dari waktu ke waktu </li><li> Prosedur Manajemen Data Pribadi (&#8220;<strong>PMDP</strong>&#8220;) ini berlaku mengikat, dianggap telah dibaca dan dipahami oleh Pengguna serta wajib diperhatikan dan dipatuhi oleh setiap Pengguna (atau disebut sebagai &#8220;<strong>Anda</strong>&#8220;) sebagaimana dimaksud dalam Pasal 1 ayat 9 POJK 77, yaitu Pemberi Pinjaman dan Penerima Pinjaman yang menggunakan Layanan <strong>“Pasar Pinjam”</strong> atau memanfaatkan Platform <strong>“Pasar Pinjam”</strong> Keberlakuan dan daya mengikat secara hukum dari PMDP ini terhadap Pengguna adalah: <ol><li>Dalam konteks Pemberi Pinjaman, yaitu selama Pemberi Pinjaman:<ol><li>Masih terdaftar sebagai &#8220;<strong>Pelanggan</strong>&#8221; pada Platform <strong>“Pasar Pinjam”</strong> berdasarkan Perjanjian Berlangganan layanan <strong>“Pasar Pinjam”</strong> sebagai dasar hukum yang mengawali, meresmikan dan mengikat Pemberi Pinjaman secara hukum sebagai “Pengguna” Layanan <strong>“Pasar Pinjam”</strong> berdasarkan POJK 77 (&#8220;<strong>Perjanjian Berlangganan</strong>&#8220;); dan/atau</li><li>Masih memiliki hak tagih atas pengembalian, pembayaran dan pelunasan piutangnya kepada Penerima Pinjaman berdasarkan perjanjian pinjaman, hutang piutang atau pinjam meminjam terkait berikut perubahannya dari waktu ke waktu termasuk dokumen pendukung (surat pernyataan, persetujuan, <em>non-disclosure agreement</em> dan lain sebagainya) dan jaminan lainnya (&#8220;<strong>Perjanjian Pinjaman</strong>&#8220;).</li></ol></li><li> Dalam konteks Penerima Pinjaman, yaitu selama Penerima Pinjaman: <ol><li> Masih memiliki kewajiban, tanggung jawab finansial, utang atau hal sejenisnya terhadap Pemberi Pinjaman dan/atau <strong>“Pasar Pinjam”</strong> berdasarkan Perjanjian Pinjaman. </li><li> Masih dalam proses pengajuan permohonan perolehan pinjaman berikut asesmen terhadapnya oleh PT. Digital Bertahan Indonesia atau perwakilannya. </li></ol></li></ol></li></ol>
+
+
+
+<h2>Ketentuan Khusus</h2>
+
+
+
+<ol><li><strong>Ruang Lingkup</strong><br>Ruang Lingkup atau cakupan definisi &#8220;<strong>Data Pribadi</strong>&#8221; meliputi segala data, keterangan, informasi dan dokumen Pengguna dan/atau pihak terkait Pengguna (keluarga, rekan, karyawan, perusahaan atau penyedia jasa bagi Pengguna) termasuk data, informasi dan dokumen terkait atau turunannya yang: <ol><li> Dipersyaratkan atau diperoleh PT. Digital Bertahan Indonesia dari Pengguna atau diserahkan, disingkapkan, diunduh atau diajukan Pengguna melalui Platform <strong>“Pasar Pinjam”</strong> atau sumber daya PT. Digital Bertahan Indonesia; </li><li> Diperoleh atau diakses secara sah oleh PT. Digital Bertahan Indonesia berdasarkan kebijakan dan prosedur internal nya terkait Layanan <strong>“Pasar Pinjam”</strong> selama Anda masih terikat pada PMDP ini; dan/atau </li><li> Wajib diserahkan atau telah diberikan oleh Anda secara menurut ketentuan Perjanjian Berlangganan dan/atau Perjanjian Pinjaman atau secara sukarela dari waktu ke waktu. </li></ol></li><li><strong>Tujuan</strong><br>PT. Digital Bertahan Indonesia berhak meminta, memperoleh, mengumpulkan, mengolah, menyimpan, dan menggunakan Data Pribadi Anda dalam rangka atau terkait dengan upaya atau tujuan: <ol><li>  Asesmen, analisis, verifikasi, validasi atau pemeriksaan terhadap (i) permohonan atau aplikasi perolehan pinjaman; (ii) proses atau permohonan pendaftaran sebagai Pemberi Pinjaman; dan/atau (iii) profil Anda; </li><li>Pemenuhan hak dan kewajiban PT. Digital Bertahan Indonesia berdasarkan ketentuan hukum dan peraturan perundang-undangan, Perjanjian Berlangganan dan/atau Perjanjian Pinjaman; </li><li>Pelaksanaan dan pengawasan atas pelaksanaan Perjanjian Berlangganan dan/atau Perjanjian Pinjaman; </li><li>Pelaksanaan kegiatan usaha dan operasional PT. Digital Bertahan Indonesia dari waktu ke waktu dengan iktikad baik; <br>Survey, riset, evaluasi dan/atau pengembangan produk atau layanan oleh PT. Digital Bertahan Indonesia atau pihak terkait yang berkepentingan; dan/atau </li><li>Penegakan hukum dan kepatuhan terhadap ketentuan hukum dan peraturan perundang-undangan.  </li></ol></li></ol>
+
+
+
+<p> Tujuan-tujuan di atas tetap menjadi dasar hukum bagi PT. Digital Bertahan Indonesia untuk menyimpan, mengolah dan menggunakan Data Pribadi Anda sekalipun Anda tidak lagi terikat pada PMDP ini, dan untuk menggunakannya, menyerahkannya atau menyingkapkannya dengan iktikad baik kepada: <br> </p>
+
+
+
+<ol><li> Bank, biro penilai kredit, agen penagihan atau penyedia jasa pihak ketiga lain yang berkepentingan selama terikat pada suatu tanggung jawab kerahasiaan atas Data Pribadi Anda;</li><li> Pihak manapun yang terkait atau merupakan bagian dari PT. Digital Bertahan Indonesia dan berada dalam tanggung jawab kerahasiaan atas Data Pribadi Anda untuk tujuan tertentu; dan/atau </li><li>Otoritas Jasa Keuangan, pengadilan, kejaksaan, kepolisian, institusi pemerintah lainnya baik atas inisiatif PT. Digital Bertahan Indonesia atau sebagaimana diwajibkan oleh ketentuan hukum dan peraturan perundang-undangan, arahan, instruksi atau kebijakan institusi pemerintah atau pejabat pemerintah.</li></ol>
+
+
+
+<h2><strong>Cara Perolehan, Pengumpulan dan Penyimpanan Data Pribadi</strong></h2>
+
+
+
+<ul><li>PT.
+Digital Bertahan Indonesia berhak memperoleh, mengumpulkan dan menyimpan Data
+Pribadi (secara terinkripsi) dari atau melalui Platform <strong>“Pasar Pinjam”</strong>,
+telepon, diperoleh dari alat, sistem atau sumber daya lainnya, afiliasi atau
+pihak terkait maupun perwakilan PT. Digital Bertahan Indonesia, maupun diakses PT.
+Digital Bertahan Indonesia atau diajukan oleh Anda melalui atau diperoleh dari
+sistem, perangkat keras (<em>hardware</em>), perangkat lunak (<em>software</em>)
+atau peralatan (<em>devices</em>) yang saling terkoneksi atau Anda gunakan atau
+terlibat dalam pemanfaatan Layanan <strong>“Pasar Pinjam”</strong> atau Platform <strong>“Pasar
+Pinjam”.</strong> </li><li>Penyimpanan
+Data Pribadi oleh PT. Digital Bertahan Indonesia adalah selama paling singkat 5
+(lima) tahun sesuai ketentuan 15 ayat (3) Peraturan Menteri Komunikasi dan
+Informatika Nomor 20 Tahun 2016 tentang Perlindungan Data Pribadi Dalam Sistem
+Elektronik. PT. Digital Bertahan Indonesia akan melakukan penyimpanan ini
+sesuai kebijakan atau diskresi pribadinya, baik melalui sistem <strong>“Pasar
+Pinjam”</strong> atau sistem, server atau&nbsp;<em>database</em>&nbsp;pihak lain atau
+penyedia jasa pihak ketiga lain di dalam wilayah Republik Indonesia (&#8220;<strong>Penunjukan
+Pihak Ketiga Untuk Penyimpanan Data Pribadi</strong>&#8220;).</li><li>Semua informasi dan data yang Anda berikan kepada Kami disimpan dengan aman pada peladen di Negara Republik Indonesia. Semua jenis transaksi pembayaran akan dienkripsi menggunakan teknologi Secure Sockets Layer (SSL). Saat Kami memberikan Anda (atau Anda telah memilih) sebuah kata sandi (password) yang memudahkan Anda untuk mengakses bagian tertentu dari Situs dan Aplikasi <strong>“Pasar Pinjam”</strong>, Anda bertanggung jawab untuk memperlakukan sandi tersebut sebagai sesuatu yang sangat rahasia. Kami mengimbau agar Anda tidak membagikan atau memberitahukan sandi tersebut kepada pihak yang tidak berkepentingan. Perlu diketahui, pengiriman informasi dan data melalui internet tidak sepenuhnya aman. Meskipun Kami telah melakukan hal yang terbaik untuk melindungi informasi dan data pribadi Anda, Kami tidak dapat menjamin keamanan informasi dan data pribadi Anda yang dikirim melalui situs Kami. Pengiriman apapun merupakan tanggung jawab Anda. Ketika Kami menerima informasi Anda, Kami akan menggunakan prosedur yang ketat dan fitur keamanan sebagai usaha untuk mencegah akses yang tidak bertanggung jawab. Sistem keamanan Kami telah memenuhi atau melampaui standar industri dan Kami senantiasa mengamati perkembangan internet guna memastikan sistem Kami berkembang seperti yang disyaratkan. Kami juga melakukan tes terhadap sistem Kami secara berkala untuk memastikan mekanisme keamanan Kami selalu mutakhir dan kami sepenuhnya mematuhi peraturan perundang-undangan yang berlaku tentang perlindungan data di Indonesia </li></ul>
+
+
+
+<ol><li><strong>Batasan dan Ganti Rugi</strong><br>PT. Digital Bertahan Indonesia berkomitmen untuk tidak memperjualbelikan Data Pribadi Anda kepada pihak manapun, dan termasuk mengupayakan sewajarnya bahwa setiap karyawannya tidak terlibat dalam kegiatan jual beli Data Pribadi Anda kepada siapapun. Namun PT. Digital Bertahan Indonesia tidak bertanggung jawab atas kerugian dalam wujud apapun atau resiko kerugian yang Anda alami maupun pihak manapun akibat atau terkait dengan Data Pribadi tersebut meliputi kegagalan atas perlindungan kerahasiaan Data Pribadi, penyerahan, akses, perolehan, pengolahan, penyimpanan atau penggunaannya maupun pengalihannya, termasuk sengketa, investigasi, audit, penegakan hukum dan proses penyelidikan apapun, yang tidak terbukti disebabkan atau melibatkan PT. Digital Bertahan Indonesia maupun karyawan, perwakilan, kuasa, afiliasi atau pihak terkait Pihak lainnya (&#8220;<strong>Kerugian dan Masalah Hukum</strong>&#8220;). Demi kejelasan, kepastian hukum dan transparansi: <ol><li> PT. Digital Bertahan Indonesia tidak akan memberi ganti rugi, meresponi dan tidak dapat dilibatkan, berikut karyawan, anak perusahaan, afiliasi atau perwakilannya, atas setiap klaim, tuntutan, permintaan atau pernyataan apapun yang timbul dari atau terkait Kerugian dan Masalah Hukum yang diajukan tanpa menyertakan perhitungan pasti yang telah dikuantifisir, akurat dan dapat dipertanggungjawabkan atas kerugian riil dan langsung (<em>factual and direct damage</em>) yang Anda alami, berikut bukti yang dapat diterima di oleh pengadilan atau institusi yudisial terkait mengenai kesalahan atau kelalaian PT. Digital Bertahan Indonesia berdasarkan Pasal 1865 dan 1866 Kitab Undang-Undang Hukum Perdata, Pasal 164 Het Herziene Indonesisch Reglement dan Pasal 5 ayat 1 Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik; </li><li> PT. Digital Bertahan Indonesia tidak bertanggung jawab atas akurasi (kecuali Data Pribadi yang telah terverifikasi oleh PT. Digital Bertahan Indonesia sesuai kebijakannya), keabsahan, legalitas dan kelengkapan Data Pribadi Anda dan tidak diwajibkan untuk memberitahu Anda atau pihak manapun perihal tersebut kecuali diwajibkan secara hukum; dan/atau </li><li>PT. Digital Bertahan Indonesia tidak bertanggung jawab atas pelanggaran hukum Anda atau hak pihak ketiga manapun akibat atau terkait perolehan atau pemberian Data Pribadi. Dalam hal terdapat Penunjukan Pihak Ketiga Untuk Penyimpanan Data Pribadi, maka Anda tidak dapat menuntut, meminta ganti rugi atau manfaat apapun dari PT. Digital Bertahan Indonesia maupun karyawan, kuasa, perwakilan, afiliasi atau pihak terkait PT. Digital Bertahan Indonesia dalam hal terjadi pelanggaran kerahasiaan atau kegagalan perlindungan rahasia Data Pribadi atau Kerugian dan Masalah Hukum yang melibatkan, disebabkan atau dilakukan pihak ketiga penyimpan Data Pribadi yang bersangkutan. Namun demikian, PT. Digital Bertahan Indonesia tetap akan berupaya sewajarnya untuk memberitahu Anda perihal pelanggaran kerahasiaan tersebut ketika PT. Digital Bertahan Indonesia mengetahuinya dari pihak ketiga tersebut. </li></ol></li><li><strong>Hak Pengguna Untuk Merubah, Menambah atau Memperbaharui Data Pribadi</strong><br>Untuk memastikan akurasi dan keterbaruan Data Pribadi Anda, maka Pengguna dapat mengajukan permohonan secara tertulis via e-mail kepada PT. Digital Bertahan Indonesia untuk tujuan perubahan, penambahan atau pembaruan Data Pribadi yang sebelumnya telah diperoleh atau diajukan pada PT. Digital Bertahan Indonesia dan setiap permohonan tersebut wajib dikirimkan pada e-mail <strong>“Pasar Pinjam”</strong> di cs <strong><span style="text-decoration: underline;">bantuan@pasarpinjam.co.id</span></strong> untuk dapat ditindaklanjuti oleh PT. Digital Bertahan Indonesia sesuai diskresinya. </li><li><strong>Hak Pengguna Untuk Menentukan Klasifikasi Rahasia dan Tidak Rahasia dari Data Pribadi</strong><br>Pengguna dapat mengajukan pemberitahuan secara tertulis via <em>e-mail</em> kepada PT. Digital Bertahan Indonesia untuk tujuan menentukan informasi, data atau dokumen mana saja yang bersifat rahasia dari atau terkait Data Pribadi tersebut, untuk dapat ditindaklanjuti oleh PT. Digital Bertahan Indonesia dengan mengupayakan perlindungan atas kerahasiaan bagian Data Pribadi yang diklasifikasikan sebagai rahasia tersebut. Pemberitahuan tertulis sebagaimana dimaksud di atas wajib dikirimkan pada e-mail <a><strong>“Pasar Pinjam”</strong></a> di<a href="mailto:cs@do-it.id"><strong> </strong></a><strong>bantuan@pasarpinjam.co.id</strong> untuk dapat ditindaklanjuti oleh PT. Digital Bertahan Indonesia sesuai diskresinya. <br></li></ol>
+
+
+
+<h2><strong>Penggabungan</strong></h2>
+
+
+
+<p>Untuk menghindari adanya keraguan, Kebijakan Privasi beserta istilah-istilah di dalamnya haruslah digabungkan dengan Syarat dan Ketentuan Penggunaan Situs dan Aplikasi <strong>“Pasar Pinjam”</strong> dan jika Anda akhirnya mengambil pinjaman dari <strong>“Pasar Pinjam”</strong>, maka Kebijakan Privasi ini harus digabungkan juga dengan Perjanjian Pinjaman Pribadi dan/atau dokumen lainnya sehubungan dengan penggunaan Layanan <strong>“Pasar Pinjam”.</strong></p>
+					</div><!-- .entry-content -->
+				</article>
+
+												
+						</div><!-- #content -->
+				</div><!-- #container -->
+		
+	</div><!-- #main  -->
+
+	
+<footer class="site-footer" id="site-footer" itemscope itemtype="http://schema.org/WPFooter">
+
+					<div class="footer-sidebar clearfix" itemscope itemtype="http://schema.org/WPSideBar">
+							<div class="inner">
+				<div class="vc_row">
+											<div class="vc_col-sm-3">
+							<div class="widget-area">
+								<div id="text-8" class="widget widget_text">			<div class="textwidget"><p><a href="http://pasarpinjam.co.id/syarat-ketentuan">Syarat dan Ketentuan</a></p>
+<p><a href="http://pasarpinjam.co.id/kebijakan-privasi">Kebijakan Privasi</a></p>
+</div>
+		</div>							</div>
+						</div>
+					
+											<div class="vc_col-sm-3">
+							<div class="widget-area">
+								<div id="text-9" class="widget widget_text">			<div class="textwidget"><p><a href="http://pasarpinjam.co.id/tentang-kami/">Kontak</a></p>
+</div>
+		</div>							</div>	
+						</div>
+					
+					
+									</div><!-- .vc_row -->
+				</div><!-- .inner -->
+						</div><!-- .footer-sidebar -->
+			
+		
+			
+			<div class="site-info" itemscope itemtype="http://schema.org/WPSideBar"> 
+				<div class="inner">
+				<div class="copyright-separator"></div>
+					<div id="text-2" class="widget widget_text">			<div class="textwidget"><p>© 2019 PT Digital Bertahan Indonesia</p>
+</div>
+		</div>				</div>
+						</div>	
+			
+		
+</footer><!-- .site-footer -->	
+	<div id="mobile-menu-bg"></div>
+</div><!-- #wrapper -->
+	
+<nav id="mobile-site-navigation">
+	<span class="mobile-menu-header"><span class="mobile-menu-heading">Menu</span><i class="fa fa-times toggle-mobile-menu"></i></span>
+	<ul id="menu-main-menu-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-35"><a href="https://www.pasarpinjam.co.id">Home</a><span></span></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42"><a href="https://www.pasarpinjam.co.id/tentang-kami/">Tentang Kami</a><span></span></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-137"><a href="https://www.pasarpinjam.co.id/tanya-jawab/">Tanya Jawab</a><span></span></li>
+</ul>	
+	
+	
+</nav><!-- #mobile-site-navigation -->
+
+<a href="#top" class="scrollToTop"><i class="fa fa-angle-up"></i></a>
+<script type='text/javascript'>
+var colomatduration = 'fast';
+var colomatslideEffect = 'slideFade';
+var colomatpauseInit = '';
+var colomattouchstart = '';
+</script><script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-content/plugins/jquery-collapse-o-matic/js/collapse.js?ver=1.6.18'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-content/themes/fintech-wp/js/init.js?ver=5.2.4'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-content/themes/fintech-wp/js/sticky-header.js?ver=5.2.4'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-content/themes/fintech-wp/js/theia-sticky-sidebar.js?ver=5.2.4'></script>
+<script type='text/javascript' src='https://www.pasarpinjam.co.id/wp-includes/js/wp-embed.min.js?ver=5.2.4'></script>
+</body>
+</html>
